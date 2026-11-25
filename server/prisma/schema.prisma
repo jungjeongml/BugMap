@@ -36,11 +36,20 @@ model AppCode {
 }
 
 model User {
-  id          String     @id @db.Uuid
+  id                  String               @id @db.Uuid
   // Nickname uniqueness uses an ASCII-only expression index in the SQL migration.
-  displayName String?    @map("display_name")
-  identities  Identity[]
-  sessions    Session[]
+  displayName         String?              @map("display_name")
+  identities          Identity[]
+  sessions            Session[]
+  mediaAssets         MediaAsset[]
+  sightings           Sighting[]
+  freePosts           FreePost[]
+  comments            FreePostComment[]
+  listings            AdoptionListing[]
+  ownedRooms          ChatRoom[]           @relation("ChatRoomOwner")
+  inquiries           ChatRoom[]           @relation("ChatRoomRequester")
+  messages            ChatMessage[]
+  idempotencyRequests IdempotencyRequest[]
 
   @@map("users")
 }
@@ -79,4 +88,176 @@ model SpentRefreshToken {
 
   @@index([sessionId], map: "spent_refresh_session")
   @@map("spent_refresh_tokens")
+}
+
+// Planned models. See docs/TDD.md §4 for SQL constraints and partial indexes
+// to add when creating the feature migrations.
+
+model MediaAsset {
+  id            String         @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  ownerId       String         @map("owner_id") @db.Uuid
+  owner         User           @relation(fields: [ownerId], references: [id], onDelete: Restrict)
+  objectKey     String         @unique @map("object_key")
+  mimeType      String         @map("mime_type")
+  byteSize      BigInt         @map("byte_size")
+  status        String         @default("pending")
+  expiresAt     DateTime       @map("expires_at") @db.Timestamptz(3)
+  createdAt     DateTime       @default(now()) @map("created_at") @db.Timestamptz(3)
+  sightingPhoto SightingPhoto?
+  adoptionPhoto AdoptionPhoto?
+
+  @@map("media_assets")
+}
+
+model Sighting {
+  id                 String                               @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  authorId           String                               @map("author_id") @db.Uuid
+  author             User                                 @relation(fields: [authorId], references: [id], onDelete: Restrict)
+  speciesLabel       String?                              @map("species_label")
+  kind               String
+  occurredAt         DateTime                             @map("occurred_at") @db.Timestamptz(3)
+  description        String                               @default("")
+  locationVisibility String?                              @map("location_visibility")
+  exactLocation      Unsupported("geometry(Point,4326)")? @map("exact_location")
+  publicLocation     Unsupported("geometry(Point,4326)")? @map("public_location")
+  createdAt          DateTime                             @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt          DateTime                             @default(now()) @updatedAt @map("updated_at") @db.Timestamptz(3)
+  deletedAt          DateTime?                            @map("deleted_at") @db.Timestamptz(3)
+  photos             SightingPhoto[]
+  chatRooms          ChatRoom[]
+
+  @@index([authorId, occurredAt(sort: Desc), id], map: "ix_sightings_author_time")
+  @@map("sightings")
+}
+
+model SightingPhoto {
+  sightingId   String     @map("sighting_id") @db.Uuid
+  sighting     Sighting   @relation(fields: [sightingId], references: [id], onDelete: Restrict)
+  mediaAssetId String     @unique @map("media_asset_id") @db.Uuid
+  mediaAsset   MediaAsset @relation(fields: [mediaAssetId], references: [id], onDelete: Restrict)
+  sortOrder    Int        @map("sort_order")
+
+  @@id([sightingId, mediaAssetId])
+  @@unique([sightingId, sortOrder])
+  @@map("sighting_photos")
+}
+
+model FreePost {
+  id        String            @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  authorId  String            @map("author_id") @db.Uuid
+  author    User              @relation(fields: [authorId], references: [id], onDelete: Restrict)
+  title     String
+  body      String
+  createdAt DateTime          @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt DateTime          @default(now()) @updatedAt @map("updated_at") @db.Timestamptz(3)
+  deletedAt DateTime?         @map("deleted_at") @db.Timestamptz(3)
+  comments  FreePostComment[]
+
+  @@index([authorId, createdAt(sort: Desc), id], map: "ix_free_posts_author_time")
+  @@map("free_posts")
+}
+
+model FreePostComment {
+  id        String    @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  postId    String    @map("post_id") @db.Uuid
+  post      FreePost  @relation(fields: [postId], references: [id], onDelete: Restrict)
+  authorId  String    @map("author_id") @db.Uuid
+  author    User      @relation(fields: [authorId], references: [id], onDelete: Restrict)
+  body      String
+  createdAt DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  deletedAt DateTime? @map("deleted_at") @db.Timestamptz(3)
+
+  @@index([postId, createdAt, id], map: "ix_free_post_comments_post_time")
+  @@map("free_post_comments")
+}
+
+model AdoptionListing {
+  id           String          @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  authorId     String          @map("author_id") @db.Uuid
+  author       User            @relation(fields: [authorId], references: [id], onDelete: Restrict)
+  title        String
+  speciesLabel String?         @map("species_label")
+  description  String
+  regionLabel  String          @map("region_label")
+  listingType  String          @map("listing_type")
+  priceKrw     Int             @map("price_krw")
+  status       String          @default("available")
+  createdAt    DateTime        @default(now()) @map("created_at") @db.Timestamptz(3)
+  updatedAt    DateTime        @default(now()) @updatedAt @map("updated_at") @db.Timestamptz(3)
+  deletedAt    DateTime?       @map("deleted_at") @db.Timestamptz(3)
+  photos       AdoptionPhoto[]
+  chatRooms    ChatRoom[]
+
+  @@index([authorId, createdAt(sort: Desc), id], map: "ix_listings_author_time")
+  @@map("adoption_listings")
+}
+
+model AdoptionPhoto {
+  listingId    String          @map("listing_id") @db.Uuid
+  listing      AdoptionListing @relation(fields: [listingId], references: [id], onDelete: Restrict)
+  mediaAssetId String          @unique @map("media_asset_id") @db.Uuid
+  mediaAsset   MediaAsset      @relation(fields: [mediaAssetId], references: [id], onDelete: Restrict)
+  sortOrder    Int             @map("sort_order")
+
+  @@id([listingId, mediaAssetId])
+  @@unique([listingId, sortOrder])
+  @@map("adoption_photos")
+}
+
+model ChatRoom {
+  id          String           @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
+  sightingId  String?          @map("sighting_id") @db.Uuid
+  sighting    Sighting?        @relation(fields: [sightingId], references: [id], onDelete: Restrict)
+  listingId   String?          @map("listing_id") @db.Uuid
+  listing     AdoptionListing? @relation(fields: [listingId], references: [id], onDelete: Restrict)
+  ownerId     String           @map("owner_id") @db.Uuid
+  owner       User             @relation("ChatRoomOwner", fields: [ownerId], references: [id], onDelete: Restrict)
+  requesterId String           @map("requester_id") @db.Uuid
+  requester   User             @relation("ChatRoomRequester", fields: [requesterId], references: [id], onDelete: Restrict)
+  createdAt   DateTime         @default(now()) @map("created_at") @db.Timestamptz(3)
+  messages    ChatMessage[]
+
+  // PostgreSQL permits repeated NULLs in a unique index.
+  @@unique([sightingId, requesterId], map: "uq_room_sighting_requester")
+  @@unique([listingId, requesterId], map: "uq_room_listing_requester")
+  @@map("chat_rooms")
+}
+
+model ChatMessage {
+  id              BigInt   @id @default(autoincrement())
+  roomId          String   @map("room_id") @db.Uuid
+  room            ChatRoom @relation(fields: [roomId], references: [id], onDelete: Restrict)
+  senderId        String   @map("sender_id") @db.Uuid
+  sender          User     @relation(fields: [senderId], references: [id], onDelete: Restrict)
+  clientMessageId String   @map("client_message_id") @db.Uuid
+  body            String
+  createdAt       DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  @@unique([roomId, senderId, clientMessageId])
+  @@index([roomId, id], map: "ix_chat_messages_room_id")
+  @@map("chat_messages")
+}
+
+model IdempotencyRequest {
+  userId         String   @map("user_id") @db.Uuid
+  user           User     @relation(fields: [userId], references: [id], onDelete: Restrict)
+  operation      String
+  requestKey     String   @map("request_key")
+  requestHash    String   @map("request_hash")
+  responseStatus Int?     @map("response_status")
+  responseBody   Json?    @map("response_body") @db.JsonB
+  createdAt      DateTime @default(now()) @map("created_at") @db.Timestamptz(3)
+
+  @@id([userId, operation, requestKey])
+  @@map("idempotency_requests")
+}
+
+model OutboxEvent {
+  id          BigInt    @id @default(autoincrement())
+  eventType   String    @map("event_type")
+  payload     Json      @db.JsonB
+  createdAt   DateTime  @default(now()) @map("created_at") @db.Timestamptz(3)
+  processedAt DateTime? @map("processed_at") @db.Timestamptz(3)
+
+  @@map("outbox_events")
 }

@@ -86,6 +86,7 @@ flowchart LR
 | `sighting_photos` | 기록별 사진과 순서 | 발견·채집 기록당 사진 1~3장; 동일 자산 중복 연결 금지 |
 | `free_posts`, `free_post_comments` | 자유게시글과 댓글 | 작성자 소유 |
 | `adoption_listings` | 무료/유료, 가격, 상태, 지역 | 무료는 0원, 유료는 양수 |
+| `adoption_photos` | 분양 글별 사진과 순서 | 분양 글당 사진 1장 이상; 동일 자산 중복 연결 금지 |
 | `chat_rooms` | 문의 대상 기록 또는 분양 글, 작성자와 문의자 | 방당 대상은 정확히 하나, 대상·문의자별 방 하나 |
 | `chat_messages` | 메시지, 보낸 사람, 클라이언트 요청 ID | 방 참여자만 전송; 재시도 중복 방지 |
 | `idempotency_requests` | 생성 요청 키와 응답 | 재전송 시 같은 결과 반환 |
@@ -93,7 +94,7 @@ flowchart LR
 
 ### 4.2 PostgreSQL 스키마 초안
 
-아래 위치 제약은 기존 초안이다. 구현 전에 [PRD의 관찰 위치 요구사항](./PRD.md#5-기능-요구사항)에 맞춰 위치 없는 기록을 저장할 수 있도록 수정한다.
+제품 기능의 모델 초안은 [Prisma 스키마](../server/prisma/schema.prisma)에 정의한다. 아래 SQL은 기능별 마이그레이션에 필요한 `CHECK` 제약과 부분 인덱스, PostGIS 인덱스의 참고 기준이다. 현재 인증 테이블 이름과 열은 [인증 마이그레이션](../server/prisma/migrations/20261126000000_auth/migration.sql)을 따른다. 계정 상태와 삭제 시각 등 새 `users` 열은 계정 삭제 기능을 구현할 때 마이그레이션과 함께 추가한다.
 
 실제 마이그레이션의 출발점이다. `created_at`은 서버 기록 시각이며 `occurred_at`은 사용자가 입력한 **발견 시각**이다. 좌표 입력은 API에서 경도 `-180..180`, 위도 `-90..90`을 검증한다. 시간 입력은 UTC로 저장하고 화면에서 사용자 시간대로 변환한다.
 
@@ -151,13 +152,15 @@ CREATE TABLE sightings (
   kind text NOT NULL CHECK (kind IN ('observed','collected')),
   occurred_at timestamptz NOT NULL,
   description text NOT NULL DEFAULT '',
-  location_visibility text NOT NULL
+  location_visibility text
     CHECK (location_visibility IN ('exact','approximate')),
-  exact_location geometry(Point,4326) NOT NULL,
-  public_location geometry(Point,4326) NOT NULL,
+  exact_location geometry(Point,4326),
+  public_location geometry(Point,4326),
   created_at timestamptz NOT NULL DEFAULT now(),
   updated_at timestamptz NOT NULL DEFAULT now(),
-  deleted_at timestamptz
+  deleted_at timestamptz,
+  CHECK (public_location IS NULL OR exact_location IS NOT NULL),
+  CHECK ((public_location IS NULL) = (location_visibility IS NULL))
 );
 
 CREATE TABLE sighting_photos (
@@ -225,9 +228,9 @@ CREATE TABLE chat_rooms (
 );
 
 CREATE UNIQUE INDEX uq_room_sighting_requester
-  ON chat_rooms (sighting_id, requester_id) WHERE sighting_id IS NOT NULL;
+  ON chat_rooms (sighting_id, requester_id);
 CREATE UNIQUE INDEX uq_room_listing_requester
-  ON chat_rooms (listing_id, requester_id) WHERE listing_id IS NOT NULL;
+  ON chat_rooms (listing_id, requester_id);
 
 CREATE TABLE chat_messages (
   id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
@@ -264,14 +267,20 @@ CREATE INDEX ix_sightings_occurred ON sightings (occurred_at DESC, id)
   WHERE deleted_at IS NULL;
 CREATE INDEX ix_sightings_kind_time ON sightings (kind, occurred_at DESC)
   WHERE deleted_at IS NULL;
+CREATE INDEX ix_sightings_author_time ON sightings (author_id, occurred_at DESC, id);
+CREATE INDEX ix_free_posts_author_time ON free_posts (author_id, created_at DESC, id);
+CREATE INDEX ix_free_post_comments_post_time ON free_post_comments (post_id, created_at, id);
 CREATE INDEX ix_chat_messages_room_id ON chat_messages (room_id, id);
 CREATE INDEX ix_listings_status_created ON adoption_listings (status, created_at DESC)
   WHERE deleted_at IS NULL;
+CREATE INDEX ix_listings_author_time ON adoption_listings (author_id, created_at DESC, id);
 CREATE INDEX ix_media_cleanup ON media_assets (expires_at)
   WHERE status IN ('pending','uploaded','delete_pending');
 CREATE INDEX ix_sessions_user_active ON app_sessions (user_id, expires_at)
   WHERE revoked_at IS NULL;
 ```
+
+위치를 입력하지 않은 기록의 좌표 열은 `NULL`이다. 공개 위치가 있는 기록만 지도에 노출하고, 정확 좌표는 작성자에게만 반환한다. 현재 Prisma에서 PostGIS 좌표 열은 `Unsupported`로 선언하며, 공간 조회·수정은 매개변수화된 SQL로 처리한다. 채팅방의 복합 고유 인덱스는 PostgreSQL의 기본 `NULL` 처리로 대상이 지정된 쪽에서만 중복을 막는다.
 
 **스키마로만 강제하기 어려운 규칙:** 발견·채집 기록에는 사진 1~3장, 분양 글에는 사진 1장 이상이 있어야 한다. 생성은 사진 연결까지 **한 DB 트랜잭션**으로 처리하고, 커밋 전 서버에서 각 글의 사진 수를 검증한다. DB에 대한 우회 쓰기까지 막으려면 `DEFERRABLE INITIALLY DEFERRED` 제약 트리거를 마이그레이션에 추가한다. `chat_rooms.owner_id`가 대상 글의 작성자인지, `chat_messages.sender_id`가 방의 두 참여자 중 하나인지도 트랜잭션에서 검사하고 통합 테스트로 검증한다. 분양 상태 전이(`available → reserved → completed`)는 서버에서 허용 경로를 검사한다.
 
