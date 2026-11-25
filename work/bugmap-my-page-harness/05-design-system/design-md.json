@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "generator": "design-harness",
+  "command": "design-md",
+  "at": "2026-11-25T20:22:42.790Z",
+  "inputs": {
+    "05-design-system/components.json": "0136543fbd8ab31c06a981e2b6991b3d3cfd7848689d91daf86d7d4ce744ffb4",
+    "05-design-system/copy.json": "46d9d091d1519ece0bf2827beb598fb41c5d9be860f8b06aa29744c50e208723",
+    "05-design-system/tokens.json": "28915b22f9a2100685c306061f5de236ef49a1e6fe81dbf7e78bdd63b59f3730"
+  },
+  "outputs": {
+    "05-design-system/DESIGN.md": "25719d1852b409d109f53debddc26bf99a5e03287482e0e210c89719af91a517"
+  }
+}

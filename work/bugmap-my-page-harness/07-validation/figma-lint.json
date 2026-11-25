@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "command": "lint:figma",
+  "inputs": {
+    "04-wireframes/wireframes.json": "055104c48b79e3aba927c8baa3b609952add2a26f8509cfd913fe5202a9be0e1",
+    "05-design-system/assets-manifest.json": "4aca822057960ba26092ba5cddaaf0f83c2d7b4c63ecfe42d6cee86fa35092ec",
+    "05-design-system/assets/photos/dragonfly.png": "45da6867e9161e646a0f32d71edcbc32f90482749f8a6564f797534f9e4395b5",
+    "05-design-system/assets/photos/ladybird.png": "4179e6c92ea6fbeecb107589a3935074b7873b6be18106cd720d6490613716ed",
+    "05-design-system/assets/photos/stag-beetle.png": "193d736abd3b5ff8f7dac3e81d7c41060047bef995a7ad942837c2d28571f60f",
+    "05-design-system/assets/photos/white.png": "72b89e50bd31e29c8d3768ef024dbbb5b58a1a4307eac02cae5c4cd750070540",
+    "05-design-system/assets/photos/yellow.png": "0781243852c082f4b21851debe15284a69d2d9b80531962a4501ebaf9e077f71",
+    "05-design-system/components.json": "0136543fbd8ab31c06a981e2b6991b3d3cfd7848689d91daf86d7d4ce744ffb4",
+    "05-design-system/copy.json": "46d9d091d1519ece0bf2827beb598fb41c5d9be860f8b06aa29744c50e208723",
+    "05-design-system/tokens.json": "28915b22f9a2100685c306061f5de236ef49a1e6fe81dbf7e78bdd63b59f3730",
+    "06-figma/node-map.json": "9bd73ad42cb8db720af80ebc83cd664bb7d0b6ad82d4ac178b87cafbc9b925f8",
+    "06-figma/nodes.json": "1fbf759d6c0194a657e34228f938de75bdbb651d07c852e8e00be4b137715319",
+    "control/figma.json": "8bff23bbf527c59a37fa5707ea37dea769cf3dd613936656e52fedcc3dee1afa"
+  },
+  "issues": [],
+  "nodeCount": 957
+}

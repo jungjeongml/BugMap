@@ -1,0 +1,775 @@
+{
+  "approval": "91c86d34-cdf0-4c57-81b9-f15fefe495b0",
+  "plan": "2ff98acd90a89f941e7315c3c2de143db485e39890d9d05289b8db1934266fc0",
+  "metrics": [
+    {
+      "key": "my-records--default",
+      "nodeId": "202:3989",
+      "capture": "captures/my-records--default.png",
+      "sha256": "c760d4fffe9d1ddc208220d5accb5a7a15e7bbcc6c3f468a27868f2d05b00aa4",
+      "imageCount": 4,
+      "scroll": {
+        "id": "202:4016",
+        "width": 390,
+        "height": 404,
+        "clipped": true,
+        "overflow": "VERTICAL",
+        "fifthVisible": null,
+        "sixthBelowFold": null
+      },
+      "nativeFonts": [
+        "Noto Sans KR"
+      ]
+    },
+    {
+      "key": "my-records--loading",
+      "nodeId": "202:4110",
+      "capture": "captures/my-records--loading.png",
+      "sha256": "de3ec80d5e65905b1f922b31cb28199ee58fa9c189734c3aeb8394da0f887c2e",
+      "imageCount": 0,
+      "scroll": {
+        "id": "202:4137",
+        "width": 390,
+        "height": 404,
+        "clipped": true,
+        "overflow": "VERTICAL",
+        "fifthVisible": null,
+        "sixthBelowFold": null
+      },
+      "nativeFonts": [
+        "Noto Sans KR"
+      ]
+    },
+    {
+      "key": "my-records--empty",
+      "nodeId": "202:4172",
+      "capture": "captures/my-records--empty.png",
+      "sha256": "e2eed94370fffc47a8cd34de1cf234b6a0557d607582f8e493ccd4c9a2c41671",
+      "imageCount": 0,
+      "scroll": {
+        "id": "202:4199",
+        "width": 390,
+        "height": 404,
+        "clipped": true,
+        "overflow": "VERTICAL",
+        "fifthVisible": null,
+        "sixthBelowFold": null
+      },
+      "nativeFonts": [
+        "Noto Sans KR"
+      ]
+    },
+    {
+      "key": "my-records--error",
+      "nodeId": "202:4230",
+      "capture": "captures/my-records--error.png",
+      "sha256": "f5a3c24d649b4c0c793f9a98c7ce2d971e9e75d84102418f7c9e6a358a719286",
+      "imageCount": 0,
+      "scroll": {
+        "id": "202:4257",
+        "width": 390,
+        "height": 404,
+        "clipped": true,
+        "overflow": "VERTICAL",
+        "fifthVisible": null,
+        "sixthBelowFold": null
+      },
+      "nativeFonts": [
+        "Noto Sans KR"
+      ]
+    },
+    {
+      "key": "my-posts--default",
+      "nodeId": "202:4290",
+      "capture": "captures/my-posts--default.png",
+      "sha256": "57718bef70311c397c9cd9b2cbe03c2484c7a75c8aeb58c823c763927e32af4d",
+      "imageCount": 0,
+      "scroll": {
+        "id": "202:4317",
+        "width": 390,
+        "height": 404,
+        "clipped": true,
+        "overflow": "VERTICAL",
+        "fifthVisible": null,
+        "sixthBelowFold": null
+      },
+      "nativeFonts": [
+        "Noto Sans KR"
+      ]
+    },
+    {
+      "key": "my-posts--loading",
+      "nodeId": "202:4403",
+      "capture": "captures/my-posts--loading.png",
+      "sha256": "cfcfa7d1ad87f0d6264aaf415f1be9c7f9e685e1e22cfa0c9e1cd5645c83e6d8",
+      "imageCount": 0,
+      "scroll": {
+        "id": "202:4430",
+        "width": 390,
+        "height": 404,
+        "clipped": true,
+        "overflow": "VERTICAL",
+        "fifthVisible": null,
+        "sixthBelowFold": null
+      },
+      "nativeFonts": [
+        "Noto Sans KR"
+      ]
+    },
+    {
+      "key": "my-posts--empty",
+      "nodeId": "202:4465",
+      "capture": "captures/my-posts--empty.png",
+      "sha256": "c1b0600b7092756511d7fb838087d29641a556372de927ed3b3cd59f1ef39665",
+      "imageCount": 0,
+      "scroll": {
+        "id": "202:4492",
+        "width": 390,
+        "height": 404,
+        "clipped": true,
+        "overflow": "VERTICAL",
+        "fifthVisible": null,
+        "sixthBelowFold": null
+      },
+      "nativeFonts": [
+        "Noto Sans KR"
+      ]
+    },
+    {
+      "key": "my-posts--error",
+      "nodeId": "202:4523",
+      "capture": "captures/my-posts--error.png",
+      "sha256": "1a48eec45bb8c24f6307b546e0b654d2958b9e2c6c6e1fd17e789b505d1c2ea5",
+      "imageCount": 0,
+      "scroll": {
+        "id": "202:4550",
+        "width": 390,
+        "height": 404,
+        "clipped": true,
+        "overflow": "VERTICAL",
+        "fifthVisible": null,
+        "sixthBelowFold": null
+      },
+      "nativeFonts": [
+        "Noto Sans KR"
+      ]
+    },
+    {
+      "key": "my-nickname-edit--initial",
+      "nodeId": "202:4583",
+      "capture": "captures/my-nickname-edit--initial.png",
+      "sha256": "d1f6d09c255fd9907c6f56b4ae971f49e7ee51c9ec1acd4dfd82b8035bf2a901",
+      "imageCount": 0,
+      "nativeFonts": [
+        "Noto Sans KR"
+      ]
+    },
+    {
+      "key": "my-nickname-edit--editing",
+      "nodeId": "202:4606",
+      "capture": "captures/my-nickname-edit--editing.png",
+      "sha256": "85e282091d0285c0a72f6a9028b5fd67d0dfba76fef288f0eb15efedef2d54f1",
+      "imageCount": 0,
+      "nativeFonts": [
+        "Noto Sans KR"
+      ]
+    },
+    {
+      "key": "my-nickname-edit--invalid",
+      "nodeId": "202:4630",
+      "capture": "captures/my-nickname-edit--invalid.png",
+      "sha256": "f11f814a000330c03872d2f21d2b91b4ec26d42bb00831afe387ef653998f3bd",
+      "imageCount": 0,
+      "nativeFonts": [
+        "Noto Sans KR"
+      ]
+    },
+    {
+      "key": "my-nickname-edit--duplicate",
+      "nodeId": "202:4653",
+      "capture": "captures/my-nickname-edit--duplicate.png",
+      "sha256": "e6d548a02e60d53fe684e42575d6051e30104c17a10ba49af51ad2e78fbbbd1a",
+      "imageCount": 0,
+      "nativeFonts": [
+        "Noto Sans KR"
+      ]
+    },
+    {
+      "key": "my-nickname-edit--saving",
+      "nodeId": "202:4676",
+      "capture": "captures/my-nickname-edit--saving.png",
+      "sha256": "a89156f801fb1b87485f8e345dcb98cf440aae77d7441aaa8bd137ed2573b3c3",
+      "imageCount": 0,
+      "nativeFonts": [
+        "Noto Sans KR"
+      ]
+    },
+    {
+      "key": "my-nickname-edit--request-error",
+      "nodeId": "202:4699",
+      "capture": "captures/my-nickname-edit--request-error.png",
+      "sha256": "11d716753467cf6f11abfa3fa29a38f29e61a4ee2a2729ed1dbb65558e22c8bf",
+      "imageCount": 0,
+      "nativeFonts": [
+        "Noto Sans KR"
+      ]
+    },
+    {
+      "key": "my-nickname-edit--saved",
+      "nodeId": "202:4723",
+      "capture": "captures/my-nickname-edit--saved.png",
+      "sha256": "8bba156f032d6ca87c187a14ac75500d7e8fc3d9e1e7c95694bf5a9918280b1d",
+      "imageCount": 4,
+      "scroll": {
+        "id": "202:4750",
+        "width": 390,
+        "height": 404,
+        "clipped": true,
+        "overflow": "VERTICAL",
+        "fifthVisible": null,
+        "sixthBelowFold": null
+      },
+      "nativeFonts": [
+        "Noto Sans KR"
+      ]
+    },
+    {
+      "key": "my-posts--many-posts",
+      "nodeId": "202:4848",
+      "capture": "captures/my-posts--many-posts.png",
+      "sha256": "002054231c043311893f2d79867ddb979e32d47803b490a5d641be7cd0a22df1",
+      "imageCount": 0,
+      "scroll": {
+        "id": "202:4875",
+        "width": 390,
+        "height": 404,
+        "clipped": true,
+        "overflow": "VERTICAL",
+        "fifthVisible": 28,
+        "sixthBelowFold": true
+      },
+      "nativeFonts": [
+        "Noto Sans KR"
+      ]
+    },
+    {
+      "key": "my-records--many-records",
+      "nodeId": "202:4950",
+      "capture": "captures/my-records--many-records.png",
+      "sha256": "a0f975b4595fd9641821708488738acc03e7b5933a8ad45072905468a0c514fa",
+      "imageCount": 6,
+      "scroll": {
+        "id": "202:4977",
+        "width": 390,
+        "height": 404,
+        "clipped": true,
+        "overflow": "VERTICAL",
+        "fifthVisible": 28,
+        "sixthBelowFold": true
+      },
+      "nativeFonts": [
+        "Noto Sans KR"
+      ]
+    }
+  ],
+  "installedFonts": {
+    "500": {
+      "family": "Noto Sans KR",
+      "style": "Medium"
+    },
+    "700": {
+      "family": "Noto Sans KR",
+      "style": "Bold"
+    }
+  },
+  "preservedBeforeAdditiveMapTap": 23,
+  "unchangedRootFingerprints": [
+    {
+      "node": {
+        "id": "7:2",
+        "type": "FRAME",
+        "name": "02 · 메인 / 발견 지도",
+        "x": -598,
+        "y": -256,
+        "width": 390,
+        "height": 844
+      },
+      "tree": "38698:4a9869f4:23a50840"
+    },
+    {
+      "node": {
+        "id": "19:2",
+        "type": "FRAME",
+        "name": "05 · 첫 로그인 / 지도 배경",
+        "x": -112,
+        "y": -256,
+        "width": 390,
+        "height": 844
+      },
+      "tree": "36923:6e1e9ac5:6f6c2b49"
+    },
+    {
+      "node": {
+        "id": "41:81",
+        "type": "FRAME",
+        "name": "07 · 메인 / 발견 지도",
+        "x": 374,
+        "y": -256,
+        "width": 390,
+        "height": 844
+      },
+      "tree": "195193:7a647d2d:9a357bd9"
+    },
+    {
+      "node": {
+        "id": "50:1003",
+        "type": "COMPONENT",
+        "name": "RecordCard · 넓적사슴벌레",
+        "x": 1832,
+        "y": -256,
+        "width": 358,
+        "height": 116
+      },
+      "tree": "6096:36dad32d:4c8c6e01"
+    },
+    {
+      "node": {
+        "id": "50:1015",
+        "type": "COMPONENT",
+        "name": "RecordCard · 왕잠자리",
+        "x": 1832,
+        "y": -116,
+        "width": 358,
+        "height": 116
+      },
+      "tree": "6087:59289143:24e6a3b7"
+    },
+    {
+      "node": {
+        "id": "50:1024",
+        "type": "COMPONENT",
+        "name": "RecordCard · 칠성무당벌레",
+        "x": 1832,
+        "y": 24,
+        "width": 358,
+        "height": 116
+      },
+      "tree": "6104:5bf51199:1f3abc0d"
+    },
+    {
+      "node": {
+        "id": "50:1033",
+        "type": "COMPONENT",
+        "name": "MapTab · 메인 내비게이션",
+        "x": 1832,
+        "y": 176,
+        "width": 390,
+        "height": 52
+      },
+      "tree": "12092:b0802ad1:21b91e55"
+    },
+    {
+      "node": {
+        "id": "50:1064",
+        "type": "COMPONENT",
+        "name": "Search · 곤충·지역",
+        "x": 1832,
+        "y": 256,
+        "width": 358,
+        "height": 48
+      },
+      "tree": "3467:61639e89:e9e54515"
+    },
+    {
+      "node": {
+        "id": "50:1072",
+        "type": "COMPONENT",
+        "name": "MapReturn · 지도 보기",
+        "x": 1832,
+        "y": 328,
+        "width": 148,
+        "height": 48
+      },
+      "tree": "3768:da0c5df4:e52d1e50"
+    },
+    {
+      "node": {
+        "id": "50:1081",
+        "type": "FRAME",
+        "name": "08 · 내 주변 발견 / 전체",
+        "x": 860,
+        "y": -256,
+        "width": 390,
+        "height": 844
+      },
+      "tree": "58872:fc42dcc8:8136ef5c"
+    },
+    {
+      "node": {
+        "id": "50:1190",
+        "type": "FRAME",
+        "name": "08 · 내 주변 발견 / 3 km 이내",
+        "x": 1346,
+        "y": -256,
+        "width": 390,
+        "height": 844
+      },
+      "tree": "52723:d9200c93:566858ef"
+    },
+    {
+      "node": {
+        "id": "61:1294",
+        "type": "SECTION",
+        "name": "09 · 발견·채집 기록 / 컴포넌트",
+        "x": 3290,
+        "y": -256,
+        "width": 790,
+        "height": 1536
+      },
+      "tree": "93050:ed9d0667:896aa49b"
+    },
+    {
+      "node": {
+        "id": "61:1295",
+        "type": "FRAME",
+        "name": "09 · 발견·채집 기록 / 첫 진입 · 0/3장",
+        "x": 2318,
+        "y": -256,
+        "width": 390,
+        "height": 844
+      },
+      "tree": "69359:862aff2b:d09e236f"
+    },
+    {
+      "node": {
+        "id": "61:1552",
+        "type": "FRAME",
+        "name": "09 · 발견·채집 기록 / 입력 완료 · 3/3장",
+        "x": 2804,
+        "y": -256,
+        "width": 390,
+        "height": 844
+      },
+      "tree": "81698:3d59fcd3:f0ec13ef"
+    },
+    {
+      "node": {
+        "id": "154:317",
+        "type": "FRAME",
+        "name": "09 · 발견 위치 선택 / 첫 진입",
+        "x": 4176,
+        "y": -256,
+        "width": 390,
+        "height": 844
+      },
+      "tree": "169393:9623cd8a:ddf9eeb6"
+    },
+    {
+      "node": {
+        "id": "154:679",
+        "type": "FRAME",
+        "name": "09 · 발견 위치 선택 / 핀 선택",
+        "x": 4662,
+        "y": -256,
+        "width": 390,
+        "height": 844
+      },
+      "tree": "171753:4d25bab4:3df20528"
+    },
+    {
+      "node": {
+        "id": "162:1191",
+        "type": "COMPONENT",
+        "name": "기록 행 · 주변 관찰 기록",
+        "x": 6120,
+        "y": -256,
+        "width": 358,
+        "height": 104
+      },
+      "tree": "4436:f13327b4:17c5c5e8"
+    },
+    {
+      "node": {
+        "id": "162:1204",
+        "type": "FRAME",
+        "name": "07 · 메인 / 주변 관찰 기록 3건",
+        "x": 5148,
+        "y": -256,
+        "width": 390,
+        "height": 844
+      },
+      "tree": "185722:544df58a:107c3f0e"
+    },
+    {
+      "node": {
+        "id": "162:1597",
+        "type": "FRAME",
+        "name": "07 · 메인 / 주변 관찰 기록 7건",
+        "x": 5634,
+        "y": -256,
+        "width": 390,
+        "height": 844
+      },
+      "tree": "205041:3b34154b:49a89b67"
+    },
+    {
+      "node": {
+        "id": "182:407",
+        "type": "SECTION",
+        "name": "10 · 닉네임 설정 / 공통 컴포넌트",
+        "x": 6620,
+        "y": 664,
+        "width": 1490,
+        "height": 580
+      },
+      "tree": "79808:7e0a846a:dfeb9226"
+    },
+    {
+      "node": {
+        "id": "182:551",
+        "type": "FRAME",
+        "name": "10 · 닉네임 설정 / 첫 입력",
+        "x": 6620,
+        "y": -256,
+        "width": 390,
+        "height": 844
+      },
+      "tree": "79162:ef29114e:1de1e92a"
+    },
+    {
+      "node": {
+        "id": "182:671",
+        "type": "FRAME",
+        "name": "10 · 닉네임 설정 / 저장 가능",
+        "x": 7050,
+        "y": -256,
+        "width": 390,
+        "height": 844
+      },
+      "tree": "78565:481e3dbe:7a781e0a"
+    },
+    {
+      "node": {
+        "id": "182:790",
+        "type": "FRAME",
+        "name": "10 · 닉네임 설정 / 입력 오류",
+        "x": 7480,
+        "y": -256,
+        "width": 390,
+        "height": 844
+      },
+      "tree": "78554:b9377100:1c3ed784"
+    }
+  ],
+  "route": {
+    "id": "41:482",
+    "before": [],
+    "after": [
+      {
+        "action": {
+          "type": "NODE",
+          "destinationId": "202:3989",
+          "navigation": "NAVIGATE",
+          "transition": null,
+          "resetVideoPosition": false
+        },
+        "actions": [
+          {
+            "type": "NODE",
+            "destinationId": "202:3989",
+            "navigation": "NAVIGATE",
+            "transition": null,
+            "resetVideoPosition": false
+          }
+        ],
+        "trigger": {
+          "type": "ON_CLICK"
+        }
+      }
+    ],
+    "destination": "202:3989"
+  },
+  "nativeBridgeFileKey": null,
+  "layoutRevision": [
+    {
+      "key": "my-records--default",
+      "rootId": "202:3989",
+      "viewportId": "202:4016",
+      "listTop": 340,
+      "listBottom": 744,
+      "firstRow": 340,
+      "peek": null,
+      "removedHeadingId": "202:4017"
+    },
+    {
+      "key": "my-records--loading",
+      "rootId": "202:4110",
+      "viewportId": "202:4137",
+      "listTop": 340,
+      "listBottom": 744,
+      "firstRow": null,
+      "peek": null,
+      "removedHeadingId": "202:4138"
+    },
+    {
+      "key": "my-records--empty",
+      "rootId": "202:4172",
+      "viewportId": "202:4199",
+      "listTop": 340,
+      "listBottom": 744,
+      "firstRow": null,
+      "peek": null,
+      "removedHeadingId": "202:4200"
+    },
+    {
+      "key": "my-records--error",
+      "rootId": "202:4230",
+      "viewportId": "202:4257",
+      "listTop": 340,
+      "listBottom": 744,
+      "firstRow": null,
+      "peek": null,
+      "removedHeadingId": "202:4258"
+    },
+    {
+      "key": "my-posts--default",
+      "rootId": "202:4290",
+      "viewportId": "202:4317",
+      "listTop": 340,
+      "listBottom": 744,
+      "firstRow": 340,
+      "peek": null,
+      "removedHeadingId": "202:4318"
+    },
+    {
+      "key": "my-posts--loading",
+      "rootId": "202:4403",
+      "viewportId": "202:4430",
+      "listTop": 340,
+      "listBottom": 744,
+      "firstRow": null,
+      "peek": null,
+      "removedHeadingId": "202:4431"
+    },
+    {
+      "key": "my-posts--empty",
+      "rootId": "202:4465",
+      "viewportId": "202:4492",
+      "listTop": 340,
+      "listBottom": 744,
+      "firstRow": null,
+      "peek": null,
+      "removedHeadingId": "202:4493"
+    },
+    {
+      "key": "my-posts--error",
+      "rootId": "202:4523",
+      "viewportId": "202:4550",
+      "listTop": 340,
+      "listBottom": 744,
+      "firstRow": null,
+      "peek": null,
+      "removedHeadingId": "202:4551"
+    },
+    {
+      "key": "my-nickname-edit--saved",
+      "rootId": "202:4723",
+      "viewportId": "202:4750",
+      "listTop": 340,
+      "listBottom": 744,
+      "firstRow": 340,
+      "peek": null,
+      "removedHeadingId": "202:4751"
+    },
+    {
+      "key": "my-posts--many-posts",
+      "rootId": "202:4848",
+      "viewportId": "202:4875",
+      "listTop": 340,
+      "listBottom": 744,
+      "firstRow": 340,
+      "peek": 28,
+      "removedHeadingId": "202:4876"
+    },
+    {
+      "key": "my-records--many-records",
+      "rootId": "202:4950",
+      "viewportId": "202:4977",
+      "listTop": 340,
+      "listBottom": 744,
+      "firstRow": 340,
+      "peek": 28,
+      "removedHeadingId": "202:4978"
+    }
+  ],
+  "stableRootIds": [
+    {
+      "key": "my-records--default",
+      "id": "202:3989"
+    },
+    {
+      "key": "my-records--loading",
+      "id": "202:4110"
+    },
+    {
+      "key": "my-records--empty",
+      "id": "202:4172"
+    },
+    {
+      "key": "my-records--error",
+      "id": "202:4230"
+    },
+    {
+      "key": "my-posts--default",
+      "id": "202:4290"
+    },
+    {
+      "key": "my-posts--loading",
+      "id": "202:4403"
+    },
+    {
+      "key": "my-posts--empty",
+      "id": "202:4465"
+    },
+    {
+      "key": "my-posts--error",
+      "id": "202:4523"
+    },
+    {
+      "key": "my-nickname-edit--initial",
+      "id": "202:4583"
+    },
+    {
+      "key": "my-nickname-edit--editing",
+      "id": "202:4606"
+    },
+    {
+      "key": "my-nickname-edit--invalid",
+      "id": "202:4630"
+    },
+    {
+      "key": "my-nickname-edit--duplicate",
+      "id": "202:4653"
+    },
+    {
+      "key": "my-nickname-edit--saving",
+      "id": "202:4676"
+    },
+    {
+      "key": "my-nickname-edit--request-error",
+      "id": "202:4699"
+    },
+    {
+      "key": "my-nickname-edit--saved",
+      "id": "202:4723"
+    },
+    {
+      "key": "my-posts--many-posts",
+      "id": "202:4848"
+    },
+    {
+      "key": "my-records--many-records",
+      "id": "202:4950"
+    }
+  ]
+}

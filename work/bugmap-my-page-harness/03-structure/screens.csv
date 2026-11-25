@@ -1,0 +1,4 @@
+screen_id,purpose,primary_action,incoming,outgoing,requirements
+my-records,기본 프로필과 본인 관찰·채집 건수 및 발견 일시 순 목록,기록 행 열기,전역 마이 탭 또는 내 기록 탭,본인 기록 상세 또는 내 커뮤니티 글 또는 닉네임 편집,MY-01|MY-02|MY-04
+my-posts,본인 자유게시판·분양 글 목록,글 행 열기,마이의 내 커뮤니티 글 탭,본인 글 상세 또는 내 기록 또는 닉네임 편집,MY-01|MY-03|MY-05
+my-nickname-edit,현재 공개 닉네임 편집,저장,두 탭의 닉네임 행,원래 탭으로 복귀,MY-01

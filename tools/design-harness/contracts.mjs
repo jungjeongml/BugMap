@@ -1,4 +1,4 @@
-import { object, json, hashes } from './io.mjs';
+import { object, json, hashes, safeStat, within } from './io.mjs';
 export const designInputs = ['05-design-system/tokens.json', '05-design-system/components.json', '05-design-system/copy.json'];
 export const id = value => typeof value === 'string' && /^[a-zA-Z0-9][a-zA-Z0-9_-]*$/.test(value);
 export const text = value => typeof value === 'string' && !!value.trim();
@@ -85,12 +85,15 @@ export function reviewThreshold(base) {
   if (typeof threshold !== 'number' || !Number.isFinite(threshold) || threshold < 0 || threshold > 5) throw new Error('reviewMinScore must be in 0..5');
   return threshold;
 }
-// 승인된 디자인 시스템 캡처가 시각 비교의 기준이다: <screen>--<state>.html → <가로>x<세로>-<state>.png, 상태가 없으면 default.
-export function visualBaselinePath(htmlPath, size) {
+// Prefer a screen-specific capture when several screens share a state name.
+export function visualBaselinePath(htmlPath, size, base) {
   const name = htmlPath.split('/').pop().replace(/\.html$/, '');
   const state = name.includes('--') ? name.split('--').pop() : 'default';
   if (!id(state)) throw new Error(`Invalid state in HTML name: ${htmlPath}`);
-  return `05-design-system/captures/${size.width}x${size.height}-${state}.png`;
+  const prefix = `05-design-system/captures/${size.width}x${size.height}-`;
+  const scoped = `${prefix}${name}.png`;
+  if (base && name.includes('--') && id(name) && safeStat(within(base, scoped))?.isFile()) return scoped;
+  return `${prefix}${state}.png`;
 }
 export function visualTolerance(base) {
   const project = json(base, 'control/project.json');

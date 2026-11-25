@@ -1,0 +1,6 @@
+requirement,status,evidence,note
+MY-01,verified-in-design,../06-figma/captures/my-nickname-edit--initial.png | ../06-figma/captures/my-nickname-edit--request-error.png | ../06-figma/captures/my-nickname-edit--saved.png,기본 아바타 밑의 닉네임 수정 진입과 저장 성공·실패 및 입력 유지 상태의 표현을 확인했다. 실제 입력과 서버 저장 및 출발 상태 복귀는 후속 확인
+MY-02,verified-in-design,../06-figma/captures/my-records--default.png | ../06-figma/captures/my-records--many-records.png,초기 행과 관찰·채집 건수 및 대표 사진·이름·발견일 표시를 확인했다. 실제 본인 데이터 조회·정렬 및 위치 추가 진입은 앱에서 확인
+MY-03,verified-in-design,../06-figma/captures/my-posts--many-posts.png | ../06-figma/native-readback.json,전체 건수와 글 목록 및 분양 유형·상태를 확인했다. 본인 데이터 선별과 글 상세 목적지는 후속
+MY-04,verified-in-design,../06-figma/captures/my-records--empty.png | ../06-figma/captures/my-records--loading.png | ../06-figma/captures/my-records--error.png,빈 결과와 로딩 및 재시도 표시를 확인했다. 실제 데이터 응답은 후속 확인
+MY-05,verified-in-design,../06-figma/captures/my-posts--empty.png | ../06-figma/captures/my-posts--loading.png | ../06-figma/captures/my-posts--error.png,빈 결과와 로딩 및 재시도 표시를 확인했다. 실제 데이터 응답은 후속 확인

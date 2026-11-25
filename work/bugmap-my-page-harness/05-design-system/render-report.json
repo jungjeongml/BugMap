@@ -1,0 +1,969 @@
+{
+  "source": "055104c48b79e3aba927c8baa3b609952add2a26f8509cfd913fe5202a9be0e1",
+  "contrast": [
+    {
+      "fg": "text",
+      "bg": "canvas",
+      "ratio": 16.13,
+      "minimum": 4.5
+    },
+    {
+      "fg": "text",
+      "bg": "surface",
+      "ratio": 13.75,
+      "minimum": 4.5
+    },
+    {
+      "fg": "secondary",
+      "bg": "surface",
+      "ratio": 9,
+      "minimum": 4.5
+    },
+    {
+      "fg": "accent",
+      "bg": "selected",
+      "ratio": 7.96,
+      "minimum": 4.5
+    },
+    {
+      "fg": "onAccent",
+      "bg": "accent",
+      "ratio": 10.86,
+      "minimum": 4.5
+    },
+    {
+      "fg": "danger",
+      "bg": "canvas",
+      "ratio": 9.2,
+      "minimum": 4.5
+    },
+    {
+      "fg": "muted",
+      "bg": "placeholder",
+      "ratio": 6.15,
+      "minimum": 4.5
+    },
+    {
+      "fg": "fieldBorder",
+      "bg": "field",
+      "ratio": 3.48,
+      "minimum": 3
+    }
+  ],
+  "states": [
+    {
+      "state": "my-nickname-edit--duplicate",
+      "preview": "previews/my-nickname-edit--duplicate.svg",
+      "previewSha256": "5f6594a1b7f35683cecf65892a8d1f6de1ec22d3bb4397d7bafecf06882bc22b",
+      "capture": "captures/390x844-my-nickname-edit--duplicate.png",
+      "sha256": "b2c5da1c4e2b5b99cf0c116897c48b2e31567346655807c977fcac8c8a08380a",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": null,
+        "nickname": null,
+        "nicknameControl": null,
+        "pencil": null,
+        "tabTrack": null,
+        "first": null,
+        "heading": false,
+        "fourth": null,
+        "fifth": null,
+        "fifthTitle": null,
+        "listViewportBottom": 744,
+        "imageCount": 0
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard Medium",
+          "postScriptName": "Pretendard-Medium",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    {
+      "state": "my-nickname-edit--editing",
+      "preview": "previews/my-nickname-edit--editing.svg",
+      "previewSha256": "6f3a7db7088a7db6802950cd9f2a11f56e8acef030e634d9290e367870ff286a",
+      "capture": "captures/390x844-my-nickname-edit--editing.png",
+      "sha256": "d43f7aa125ab1ce8f8977702de4ebe150d3238aeba0a126ecb568d0fe419a4bf",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": null,
+        "nickname": null,
+        "nicknameControl": null,
+        "pencil": null,
+        "tabTrack": null,
+        "first": null,
+        "heading": false,
+        "fourth": null,
+        "fifth": null,
+        "fifthTitle": null,
+        "listViewportBottom": 744,
+        "imageCount": 0
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard Medium",
+          "postScriptName": "Pretendard-Medium",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    {
+      "state": "my-nickname-edit--initial",
+      "preview": "previews/my-nickname-edit--initial.svg",
+      "previewSha256": "b5aa04daf57713d80ba5e61ba413cd0015b2d6bdeac7d7fcdfeac5e975743fdb",
+      "capture": "captures/390x844-my-nickname-edit--initial.png",
+      "sha256": "811915e1951869375d95ca27e836152ce6068889809745079ec2398ac088ba0e",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": null,
+        "nickname": null,
+        "nicknameControl": null,
+        "pencil": null,
+        "tabTrack": null,
+        "first": null,
+        "heading": false,
+        "fourth": null,
+        "fifth": null,
+        "fifthTitle": null,
+        "listViewportBottom": 744,
+        "imageCount": 0
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard Medium",
+          "postScriptName": "Pretendard-Medium",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    {
+      "state": "my-nickname-edit--invalid",
+      "preview": "previews/my-nickname-edit--invalid.svg",
+      "previewSha256": "448fad767b4bcc27f7f0910857c58886cfb6b127029c4efcda60ad2a64d37445",
+      "capture": "captures/390x844-my-nickname-edit--invalid.png",
+      "sha256": "d2122818d77b9201927dc760b3c23239d5b65e068433cf13db6493a47a4658cd",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": null,
+        "nickname": null,
+        "nicknameControl": null,
+        "pencil": null,
+        "tabTrack": null,
+        "first": null,
+        "heading": false,
+        "fourth": null,
+        "fifth": null,
+        "fifthTitle": null,
+        "listViewportBottom": 744,
+        "imageCount": 0
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard Medium",
+          "postScriptName": "Pretendard-Medium",
+          "isCustomFont": true,
+          "glyphCount": 1
+        }
+      ]
+    },
+    {
+      "state": "my-nickname-edit--request-error",
+      "preview": "previews/my-nickname-edit--request-error.svg",
+      "previewSha256": "dd8438bce8173cd09fbbb7196c2012765a4e6da5c5ccfd1ef832c8b732c2cca2",
+      "capture": "captures/390x844-my-nickname-edit--request-error.png",
+      "sha256": "7b7c9132f7bca08fecae82bce54baecd63e8d8927e53d77cd679c85e8f5f7420",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": null,
+        "nickname": null,
+        "nicknameControl": null,
+        "pencil": null,
+        "tabTrack": null,
+        "first": null,
+        "heading": false,
+        "fourth": null,
+        "fifth": null,
+        "fifthTitle": null,
+        "listViewportBottom": 744,
+        "imageCount": 0
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard Medium",
+          "postScriptName": "Pretendard-Medium",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    {
+      "state": "my-nickname-edit--saved",
+      "preview": "previews/my-nickname-edit--saved.svg",
+      "previewSha256": "b8f69c08fd540bd5577f426263dca402b6c904826de276dd238f370a5fbb31e4",
+      "capture": "captures/390x844-my-nickname-edit--saved.png",
+      "sha256": "b1e495fb8de2a459e516594ca84db1d8a09b0e77443c9f0e531aa50d82d9f6c1",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": 5,
+        "nickname": {
+          "x": 135.75,
+          "y": 178,
+          "width": 90.75,
+          "height": 25
+        },
+        "nicknameControl": {
+          "x": 123.75,
+          "y": 170,
+          "width": 142.5,
+          "height": 44
+        },
+        "pencil": {
+          "x": 239.5833740234375,
+          "y": 185.3330841064453,
+          "width": 13.333206176757812,
+          "height": 13.333023071289062
+        },
+        "tabTrack": {
+          "x": 20,
+          "y": 264,
+          "width": 350,
+          "height": 48
+        },
+        "first": {
+          "x": 20,
+          "y": 340,
+          "width": 350,
+          "height": 88
+        },
+        "heading": false,
+        "fourth": {
+          "x": 20,
+          "y": 622,
+          "width": 350,
+          "height": 88
+        },
+        "fifth": null,
+        "fifthTitle": null,
+        "listViewportBottom": 744,
+        "imageCount": 4
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard",
+          "postScriptName": "Pretendard-Bold",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    {
+      "state": "my-nickname-edit--saving",
+      "preview": "previews/my-nickname-edit--saving.svg",
+      "previewSha256": "5b0aaf7551105a5887ba9201f3e0a54165935aa56a50cc6b263818279955f67d",
+      "capture": "captures/390x844-my-nickname-edit--saving.png",
+      "sha256": "ced028630f9677ac4f67b5cc25b9c77c0a5bbd2eb6501a86c229ff7753528a92",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": null,
+        "nickname": null,
+        "nicknameControl": null,
+        "pencil": null,
+        "tabTrack": null,
+        "first": null,
+        "heading": false,
+        "fourth": null,
+        "fifth": null,
+        "fifthTitle": null,
+        "listViewportBottom": 744,
+        "imageCount": 0
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard Medium",
+          "postScriptName": "Pretendard-Medium",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    {
+      "state": "my-posts--default",
+      "preview": "previews/my-posts--default.svg",
+      "previewSha256": "3d992834a15f4a915f21e6671f80781d45649b7bb9bad029c5fc699fec570b5d",
+      "capture": "captures/390x844-my-posts--default.png",
+      "sha256": "f474ff68458f7679d6bdbde1933177c3a3b3cc3d1240f3d3dfa74e2f68a1bc4d",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": 5,
+        "nickname": {
+          "x": 135.75,
+          "y": 178,
+          "width": 90.75,
+          "height": 25
+        },
+        "nicknameControl": {
+          "x": 123.75,
+          "y": 170,
+          "width": 142.5,
+          "height": 44
+        },
+        "pencil": {
+          "x": 239.5833740234375,
+          "y": 185.3330841064453,
+          "width": 13.333206176757812,
+          "height": 13.333023071289062
+        },
+        "tabTrack": {
+          "x": 20,
+          "y": 264,
+          "width": 350,
+          "height": 48
+        },
+        "first": {
+          "x": 20,
+          "y": 340,
+          "width": 350,
+          "height": 88
+        },
+        "heading": false,
+        "fourth": {
+          "x": 20,
+          "y": 622,
+          "width": 350,
+          "height": 88
+        },
+        "fifth": null,
+        "fifthTitle": null,
+        "listViewportBottom": 744,
+        "imageCount": 0
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard",
+          "postScriptName": "Pretendard-Bold",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    {
+      "state": "my-posts--empty",
+      "preview": "previews/my-posts--empty.svg",
+      "previewSha256": "685306cc510b0b7395f41243f146679769b9a6c33f157526ba21ee87ddf2d7fb",
+      "capture": "captures/390x844-my-posts--empty.png",
+      "sha256": "bb12c61627d41705825bcced6aa20522bd2e34dcb90a476bf5e9ef9527f8d73f",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": 5,
+        "nickname": {
+          "x": 135.75,
+          "y": 178,
+          "width": 90.75,
+          "height": 25
+        },
+        "nicknameControl": {
+          "x": 123.75,
+          "y": 170,
+          "width": 142.5,
+          "height": 44
+        },
+        "pencil": {
+          "x": 239.5833740234375,
+          "y": 185.3330841064453,
+          "width": 13.333206176757812,
+          "height": 13.333023071289062
+        },
+        "tabTrack": {
+          "x": 20,
+          "y": 264,
+          "width": 350,
+          "height": 48
+        },
+        "first": null,
+        "heading": false,
+        "fourth": null,
+        "fifth": null,
+        "fifthTitle": null,
+        "listViewportBottom": 744,
+        "imageCount": 0
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard",
+          "postScriptName": "Pretendard-Bold",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    {
+      "state": "my-posts--error",
+      "preview": "previews/my-posts--error.svg",
+      "previewSha256": "b92806a8029af70d96f1b345e5a7349ba22780283cc39e5eba3af3408e165fdd",
+      "capture": "captures/390x844-my-posts--error.png",
+      "sha256": "7f71602fa2e9516b3819873b50453d8a976f478ec47a96f0a678aab8735e6fbb",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": 5,
+        "nickname": {
+          "x": 135.75,
+          "y": 178,
+          "width": 90.75,
+          "height": 25
+        },
+        "nicknameControl": {
+          "x": 123.75,
+          "y": 170,
+          "width": 142.5,
+          "height": 44
+        },
+        "pencil": {
+          "x": 239.5833740234375,
+          "y": 185.3330841064453,
+          "width": 13.333206176757812,
+          "height": 13.333023071289062
+        },
+        "tabTrack": {
+          "x": 20,
+          "y": 264,
+          "width": 350,
+          "height": 48
+        },
+        "first": null,
+        "heading": false,
+        "fourth": null,
+        "fifth": null,
+        "fifthTitle": null,
+        "listViewportBottom": 744,
+        "imageCount": 0
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard",
+          "postScriptName": "Pretendard-Bold",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    {
+      "state": "my-posts--loading",
+      "preview": "previews/my-posts--loading.svg",
+      "previewSha256": "9352739ce906d98368f33650025f8db6e719a025df0260fe7a4a10ebde105186",
+      "capture": "captures/390x844-my-posts--loading.png",
+      "sha256": "c96ba30bd8bde78d4a0a34ba174e2a1151a5761a895be2ede1e6234078c1cf88",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": 5,
+        "nickname": {
+          "x": 135.75,
+          "y": 178,
+          "width": 90.75,
+          "height": 25
+        },
+        "nicknameControl": {
+          "x": 123.75,
+          "y": 170,
+          "width": 142.5,
+          "height": 44
+        },
+        "pencil": {
+          "x": 239.5833740234375,
+          "y": 185.3330841064453,
+          "width": 13.333206176757812,
+          "height": 13.333023071289062
+        },
+        "tabTrack": {
+          "x": 20,
+          "y": 264,
+          "width": 350,
+          "height": 48
+        },
+        "first": null,
+        "heading": false,
+        "fourth": null,
+        "fifth": null,
+        "fifthTitle": null,
+        "listViewportBottom": 744,
+        "imageCount": 0
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard",
+          "postScriptName": "Pretendard-Bold",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    {
+      "state": "my-posts--many-posts",
+      "preview": "previews/my-posts--many-posts.svg",
+      "previewSha256": "78a181a76a6cbabe5e60b02fb3778ff29660ad9ab70fa53fc4f70a25e4363fc0",
+      "capture": "captures/390x844-my-posts--many-posts.png",
+      "sha256": "ededfae07f9052e8b0b6add1391755818d55cd896e63839db7aa998142f45b6a",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": 5,
+        "nickname": {
+          "x": 135.75,
+          "y": 178,
+          "width": 90.75,
+          "height": 25
+        },
+        "nicknameControl": {
+          "x": 123.75,
+          "y": 170,
+          "width": 142.5,
+          "height": 44
+        },
+        "pencil": {
+          "x": 239.5833740234375,
+          "y": 185.3330841064453,
+          "width": 13.333206176757812,
+          "height": 13.333023071289062
+        },
+        "tabTrack": {
+          "x": 20,
+          "y": 264,
+          "width": 350,
+          "height": 48
+        },
+        "first": {
+          "x": 20,
+          "y": 340,
+          "width": 350,
+          "height": 88
+        },
+        "heading": false,
+        "fourth": {
+          "x": 20,
+          "y": 622,
+          "width": 350,
+          "height": 88
+        },
+        "fifth": {
+          "x": 20,
+          "y": 716,
+          "width": 350,
+          "height": 88
+        },
+        "fifthTitle": {
+          "x": 32,
+          "y": 723,
+          "width": 149.34375,
+          "height": 19
+        },
+        "listViewportBottom": 744,
+        "imageCount": 0
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard",
+          "postScriptName": "Pretendard-Bold",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    {
+      "state": "my-records--default",
+      "preview": "previews/my-records--default.svg",
+      "previewSha256": "fb3ed2a16b72217f660bdeac62ba7c9806d797c7918640a7eb86843baf67b367",
+      "capture": "captures/390x844-my-records--default.png",
+      "sha256": "e660b98921ffb59c12888c3134bc8d15f1b219f7158774f2a6cbfb62c2c9e213",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": 5,
+        "nickname": {
+          "x": 135.75,
+          "y": 178,
+          "width": 90.75,
+          "height": 25
+        },
+        "nicknameControl": {
+          "x": 123.75,
+          "y": 170,
+          "width": 142.5,
+          "height": 44
+        },
+        "pencil": {
+          "x": 239.5833740234375,
+          "y": 185.3330841064453,
+          "width": 13.333206176757812,
+          "height": 13.333023071289062
+        },
+        "tabTrack": {
+          "x": 20,
+          "y": 264,
+          "width": 350,
+          "height": 48
+        },
+        "first": {
+          "x": 20,
+          "y": 340,
+          "width": 350,
+          "height": 88
+        },
+        "heading": false,
+        "fourth": {
+          "x": 20,
+          "y": 622,
+          "width": 350,
+          "height": 88
+        },
+        "fifth": null,
+        "fifthTitle": null,
+        "listViewportBottom": 744,
+        "imageCount": 4
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard",
+          "postScriptName": "Pretendard-Bold",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    {
+      "state": "my-records--empty",
+      "preview": "previews/my-records--empty.svg",
+      "previewSha256": "751cf347a1d699952f1714ea55f67b01f11a1d3e3a7909c5866a65a09225fba8",
+      "capture": "captures/390x844-my-records--empty.png",
+      "sha256": "f690fba583d8a7e614d6bc5475c36af7084b27bafb790efa29bda1228ba9e4db",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": 5,
+        "nickname": {
+          "x": 135.75,
+          "y": 178,
+          "width": 90.75,
+          "height": 25
+        },
+        "nicknameControl": {
+          "x": 123.75,
+          "y": 170,
+          "width": 142.5,
+          "height": 44
+        },
+        "pencil": {
+          "x": 239.5833740234375,
+          "y": 185.3330841064453,
+          "width": 13.333206176757812,
+          "height": 13.333023071289062
+        },
+        "tabTrack": {
+          "x": 20,
+          "y": 264,
+          "width": 350,
+          "height": 48
+        },
+        "first": null,
+        "heading": false,
+        "fourth": null,
+        "fifth": null,
+        "fifthTitle": null,
+        "listViewportBottom": 744,
+        "imageCount": 0
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard",
+          "postScriptName": "Pretendard-Bold",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    {
+      "state": "my-records--error",
+      "preview": "previews/my-records--error.svg",
+      "previewSha256": "3343b3a631f4472db07d60cf70850bd876993fd7d2918e8eb7384171b0a10735",
+      "capture": "captures/390x844-my-records--error.png",
+      "sha256": "aeb04c4e7a973e5d6f2597be900e675a3468888c75cc09e4dee400d55932d383",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": 5,
+        "nickname": {
+          "x": 135.75,
+          "y": 178,
+          "width": 90.75,
+          "height": 25
+        },
+        "nicknameControl": {
+          "x": 123.75,
+          "y": 170,
+          "width": 142.5,
+          "height": 44
+        },
+        "pencil": {
+          "x": 239.5833740234375,
+          "y": 185.3330841064453,
+          "width": 13.333206176757812,
+          "height": 13.333023071289062
+        },
+        "tabTrack": {
+          "x": 20,
+          "y": 264,
+          "width": 350,
+          "height": 48
+        },
+        "first": null,
+        "heading": false,
+        "fourth": null,
+        "fifth": null,
+        "fifthTitle": null,
+        "listViewportBottom": 744,
+        "imageCount": 0
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard",
+          "postScriptName": "Pretendard-Bold",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    {
+      "state": "my-records--loading",
+      "preview": "previews/my-records--loading.svg",
+      "previewSha256": "2fbe5288a0ea15dce145d409abff82f756979ca2dd7e075d7c062e6b3b41f8de",
+      "capture": "captures/390x844-my-records--loading.png",
+      "sha256": "0a4247a12340e05fa2515676aaee28f34941a417bd08a5400d3e75d3c2bf8e86",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": 5,
+        "nickname": {
+          "x": 135.75,
+          "y": 178,
+          "width": 90.75,
+          "height": 25
+        },
+        "nicknameControl": {
+          "x": 123.75,
+          "y": 170,
+          "width": 142.5,
+          "height": 44
+        },
+        "pencil": {
+          "x": 239.5833740234375,
+          "y": 185.3330841064453,
+          "width": 13.333206176757812,
+          "height": 13.333023071289062
+        },
+        "tabTrack": {
+          "x": 20,
+          "y": 264,
+          "width": 350,
+          "height": 48
+        },
+        "first": null,
+        "heading": false,
+        "fourth": null,
+        "fifth": null,
+        "fifthTitle": null,
+        "listViewportBottom": 744,
+        "imageCount": 0
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard",
+          "postScriptName": "Pretendard-Bold",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    },
+    {
+      "state": "my-records--long-nickname",
+      "preview": "previews/my-records--long-nickname.svg",
+      "previewSha256": "62f4199266e722010ea979a999009462f7867f4b6141fd538e41a65bac96fd32",
+      "capture": "captures/390x844-my-records--long-nickname.png",
+      "sha256": "b5c6f1083ca7ea9dce90c0de59b5646e21f3aedc6059cbbe24de44162f2406bc",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": 12,
+        "nickname": {
+          "x": 71,
+          "y": 178,
+          "width": 217.796875,
+          "height": 25
+        },
+        "nicknameControl": {
+          "x": 59,
+          "y": 170,
+          "width": 272,
+          "height": 44
+        },
+        "pencil": {
+          "x": 304.3333740234375,
+          "y": 185.3330841064453,
+          "width": 13.333221435546875,
+          "height": 13.333023071289062
+        },
+        "tabTrack": {
+          "x": 20,
+          "y": 264,
+          "width": 350,
+          "height": 48
+        },
+        "first": {
+          "x": 20,
+          "y": 340,
+          "width": 350,
+          "height": 88
+        },
+        "heading": false,
+        "fourth": {
+          "x": 20,
+          "y": 622,
+          "width": 350,
+          "height": 88
+        },
+        "fifth": null,
+        "fifthTitle": null,
+        "listViewportBottom": 744,
+        "imageCount": 4
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard",
+          "postScriptName": "Pretendard-Bold",
+          "isCustomFont": true,
+          "glyphCount": 12
+        }
+      ]
+    },
+    {
+      "state": "my-records--many-records",
+      "preview": "previews/my-records--many-records.svg",
+      "previewSha256": "13bdabf981420f40d38d9e6e1430046892005294c343d1dba1c509fb954e579c",
+      "capture": "captures/390x844-my-records--many-records.png",
+      "sha256": "f2dd16b73a689e943638205c85a5fd77c5cf38e5a2aa090135beafb4961d43d7",
+      "geometry": {
+        "viewport": [
+          390,
+          844
+        ],
+        "nicknameLength": 5,
+        "nickname": {
+          "x": 135.75,
+          "y": 178,
+          "width": 90.75,
+          "height": 25
+        },
+        "nicknameControl": {
+          "x": 123.75,
+          "y": 170,
+          "width": 142.5,
+          "height": 44
+        },
+        "pencil": {
+          "x": 239.5833740234375,
+          "y": 185.3330841064453,
+          "width": 13.333206176757812,
+          "height": 13.333023071289062
+        },
+        "tabTrack": {
+          "x": 20,
+          "y": 264,
+          "width": 350,
+          "height": 48
+        },
+        "first": {
+          "x": 20,
+          "y": 340,
+          "width": 350,
+          "height": 88
+        },
+        "heading": false,
+        "fourth": {
+          "x": 20,
+          "y": 622,
+          "width": 350,
+          "height": 88
+        },
+        "fifth": {
+          "x": 20,
+          "y": 716,
+          "width": 350,
+          "height": 88
+        },
+        "fifthTitle": {
+          "x": 110,
+          "y": 723,
+          "width": 55.3125,
+          "height": 19
+        },
+        "listViewportBottom": 744,
+        "imageCount": 5
+      },
+      "fonts": [
+        {
+          "familyName": "Pretendard",
+          "postScriptName": "Pretendard-Bold",
+          "isCustomFont": true,
+          "glyphCount": 5
+        }
+      ]
+    }
+  ]
+}

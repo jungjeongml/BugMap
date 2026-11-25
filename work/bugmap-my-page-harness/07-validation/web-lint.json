@@ -1,0 +1,386 @@
+{
+  "version": 1,
+  "generator": "design-harness",
+  "command": "lint:web",
+  "at": "2026-11-25T20:28:22.957Z",
+  "inputs": {
+    "05-design-system/captures/390x844-my-nickname-edit--duplicate.png": "b2c5da1c4e2b5b99cf0c116897c48b2e31567346655807c977fcac8c8a08380a",
+    "05-design-system/captures/390x844-my-nickname-edit--editing.png": "d43f7aa125ab1ce8f8977702de4ebe150d3238aeba0a126ecb568d0fe419a4bf",
+    "05-design-system/captures/390x844-my-nickname-edit--initial.png": "811915e1951869375d95ca27e836152ce6068889809745079ec2398ac088ba0e",
+    "05-design-system/captures/390x844-my-nickname-edit--invalid.png": "d2122818d77b9201927dc760b3c23239d5b65e068433cf13db6493a47a4658cd",
+    "05-design-system/captures/390x844-my-nickname-edit--request-error.png": "7b7c9132f7bca08fecae82bce54baecd63e8d8927e53d77cd679c85e8f5f7420",
+    "05-design-system/captures/390x844-my-nickname-edit--saved.png": "b1e495fb8de2a459e516594ca84db1d8a09b0e77443c9f0e531aa50d82d9f6c1",
+    "05-design-system/captures/390x844-my-nickname-edit--saving.png": "ced028630f9677ac4f67b5cc25b9c77c0a5bbd2eb6501a86c229ff7753528a92",
+    "05-design-system/captures/390x844-my-posts--default.png": "f474ff68458f7679d6bdbde1933177c3a3b3cc3d1240f3d3dfa74e2f68a1bc4d",
+    "05-design-system/captures/390x844-my-posts--empty.png": "bb12c61627d41705825bcced6aa20522bd2e34dcb90a476bf5e9ef9527f8d73f",
+    "05-design-system/captures/390x844-my-posts--error.png": "7f71602fa2e9516b3819873b50453d8a976f478ec47a96f0a678aab8735e6fbb",
+    "05-design-system/captures/390x844-my-posts--loading.png": "c96ba30bd8bde78d4a0a34ba174e2a1151a5761a895be2ede1e6234078c1cf88",
+    "05-design-system/captures/390x844-my-posts--many-posts.png": "ededfae07f9052e8b0b6add1391755818d55cd896e63839db7aa998142f45b6a",
+    "05-design-system/captures/390x844-my-records--default.png": "e660b98921ffb59c12888c3134bc8d15f1b219f7158774f2a6cbfb62c2c9e213",
+    "05-design-system/captures/390x844-my-records--empty.png": "f690fba583d8a7e614d6bc5475c36af7084b27bafb790efa29bda1228ba9e4db",
+    "05-design-system/captures/390x844-my-records--error.png": "aeb04c4e7a973e5d6f2597be900e675a3468888c75cc09e4dee400d55932d383",
+    "05-design-system/captures/390x844-my-records--loading.png": "0a4247a12340e05fa2515676aaee28f34941a417bd08a5400d3e75d3c2bf8e86",
+    "05-design-system/captures/390x844-my-records--long-nickname.png": "b5c6f1083ca7ea9dce90c0de59b5646e21f3aedc6059cbbe24de44162f2406bc",
+    "05-design-system/captures/390x844-my-records--many-records.png": "f2dd16b73a689e943638205c85a5fd77c5cf38e5a2aa090135beafb4961d43d7",
+    "05-design-system/components.json": "0136543fbd8ab31c06a981e2b6991b3d3cfd7848689d91daf86d7d4ce744ffb4",
+    "05-design-system/copy.json": "46d9d091d1519ece0bf2827beb598fb41c5d9be860f8b06aa29744c50e208723",
+    "05-design-system/tokens.json": "28915b22f9a2100685c306061f5de236ef49a1e6fe81dbf7e78bdd63b59f3730",
+    "06-figma/web/README.md": "4d2775116735630eb345abbf73924fdd40be451a48e4ed28ebb350006424c6c4",
+    "06-figma/web/assets/Pretendard-Bold.woff2": "4609c3356e536fafe38f4add0daeceb3d8595d3057bce13c428c33ddbd43d362",
+    "06-figma/web/assets/Pretendard-Medium.woff2": "d03481330eeba0659ab5b87f25ceb504a35de377dd90a0d0aba2982eb2d05e2c",
+    "06-figma/web/assets/lucide-ISC.txt": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+    "06-figma/web/assets/photos/dragonfly.png": "45da6867e9161e646a0f32d71edcbc32f90482749f8a6564f797534f9e4395b5",
+    "06-figma/web/assets/photos/ladybird.png": "4179e6c92ea6fbeecb107589a3935074b7873b6be18106cd720d6490613716ed",
+    "06-figma/web/assets/photos/stag-beetle.png": "193d736abd3b5ff8f7dac3e81d7c41060047bef995a7ad942837c2d28571f60f",
+    "06-figma/web/assets/photos/white.png": "72b89e50bd31e29c8d3768ef024dbbb5b58a1a4307eac02cae5c4cd750070540",
+    "06-figma/web/assets/photos/yellow.png": "0781243852c082f4b21851debe15284a69d2d9b80531962a4501ebaf9e077f71",
+    "06-figma/web/assets/pretendard-OFL.txt": "d31ddd9f2bed32fd7e302a205cf2380ba0de6529152d239ef99cfb6f261bfc04",
+    "06-figma/web/evidence.css": "7b56bf9b5126c8f1d0ca2ce12ee371b7cb079009bca692276cb6f5bed9d7d7ff",
+    "06-figma/web/screens/my-nickname-edit--duplicate.html": "9fe23702fbd6235d95c3a5f210119e65fff81605d01c74f4a2bde45c0811bf75",
+    "06-figma/web/screens/my-nickname-edit--editing.html": "d7430811aae96c084ccefb4aa21ccbf97a187b77a05c975598a44e0c62e8d0be",
+    "06-figma/web/screens/my-nickname-edit--initial.html": "2c9f1aff68df4b5a5d8e19d527d47b870f5d1adc17de2a6a801952065cac6cb4",
+    "06-figma/web/screens/my-nickname-edit--invalid.html": "322a761e49b4778e3e52444d35477ec70a51606783136361f17f49e24b3819a2",
+    "06-figma/web/screens/my-nickname-edit--request-error.html": "0d1d21be4181a67afb7d31f07ba4bc341739033f2ed16e24e53969c47ffe6549",
+    "06-figma/web/screens/my-nickname-edit--saved.html": "71b834fd81b56a33c5f08d035fade01f30009d2c247fa9449ae044861e29e83e",
+    "06-figma/web/screens/my-nickname-edit--saving.html": "6cc234e271356ce8d9a36ab0b5fb5c0659f99542a835b88f51b0b19080a05bf9",
+    "06-figma/web/screens/my-posts--default.html": "6583e97de439b98bbb95012aad23e3f327bc66274cd2a7223e787ecc8a7d8303",
+    "06-figma/web/screens/my-posts--empty.html": "c348fe054c6b610c40035f3ba17744af9d8afd5e4757c424288d2f2498f86f9d",
+    "06-figma/web/screens/my-posts--error.html": "b10ecc54dda4419337c529a38384b60d678b89c5c08fbeccdf967612c9e93690",
+    "06-figma/web/screens/my-posts--loading.html": "98f3a5d3205e920f7a58bc5ac9eaffea4250bea5729e7e65d6a6899b393064f4",
+    "06-figma/web/screens/my-posts--many-posts.html": "2c5dde6054b9a2536f0d4916b6548be03913ceb99d778abed90dc20dd938df9a",
+    "06-figma/web/screens/my-records--default.html": "c4a270eb9a504122c394a8cbab0e618c7d35f25098fbc60ab74452a60e34c62e",
+    "06-figma/web/screens/my-records--empty.html": "406761f2d360f6f2cfe73e2609556ef5dd32c1bd596ff9ba85731a52fed92910",
+    "06-figma/web/screens/my-records--error.html": "889d2e48e111b1d24ad22a1151827fd39e011d1ba59632783098b3a8492eb83a",
+    "06-figma/web/screens/my-records--loading.html": "092f1608048bef9de4d4c30d4b8c3f8ddeef992fd52435274fad12eddde29c16",
+    "06-figma/web/screens/my-records--many-records.html": "d5884d2cca6dbff0f90bd2a9d8189cc0813c31bbc88487f53822ec654a5034cf",
+    "control/project.json": "cc3a0fcf3c345cebc14419f296eee446595b2ee4659e0ed8123c9623459d4c7e"
+  },
+  "outputs": {
+    "07-validation/captures/86e1293d67d6-390x844.png": "b2c5da1c4e2b5b99cf0c116897c48b2e31567346655807c977fcac8c8a08380a",
+    "07-validation/captures/9a8ad438d967-390x844.png": "d43f7aa125ab1ce8f8977702de4ebe150d3238aeba0a126ecb568d0fe419a4bf",
+    "07-validation/captures/30414ffaf46c-390x844.png": "811915e1951869375d95ca27e836152ce6068889809745079ec2398ac088ba0e",
+    "07-validation/captures/0be49eb85a16-390x844.png": "d2122818d77b9201927dc760b3c23239d5b65e068433cf13db6493a47a4658cd",
+    "07-validation/captures/fc2dfb2e0a09-390x844.png": "7b7c9132f7bca08fecae82bce54baecd63e8d8927e53d77cd679c85e8f5f7420",
+    "07-validation/captures/a0ec19ff2ebe-390x844.png": "0362bdfb526c60a41bc4ba260325a608c41537e3a706643e62f835a3a068a7b1",
+    "07-validation/captures/edb3384530a9-390x844.png": "ced028630f9677ac4f67b5cc25b9c77c0a5bbd2eb6501a86c229ff7753528a92",
+    "07-validation/captures/05218fc904e0-390x844.png": "f474ff68458f7679d6bdbde1933177c3a3b3cc3d1240f3d3dfa74e2f68a1bc4d",
+    "07-validation/captures/cb7fdec3eca2-390x844.png": "bb12c61627d41705825bcced6aa20522bd2e34dcb90a476bf5e9ef9527f8d73f",
+    "07-validation/captures/c090b7bdec40-390x844.png": "7f71602fa2e9516b3819873b50453d8a976f478ec47a96f0a678aab8735e6fbb",
+    "07-validation/captures/486a2d0c8be9-390x844.png": "c96ba30bd8bde78d4a0a34ba174e2a1151a5761a895be2ede1e6234078c1cf88",
+    "07-validation/captures/cd3b20c310d0-390x844.png": "5b20f93e30c7953ee823b3431381a8fa2f50690edd0e480fb090b4e6fc254816",
+    "07-validation/captures/590d96448278-390x844.png": "e660b98921ffb59c12888c3134bc8d15f1b219f7158774f2a6cbfb62c2c9e213",
+    "07-validation/captures/72af42c4a217-390x844.png": "f690fba583d8a7e614d6bc5475c36af7084b27bafb790efa29bda1228ba9e4db",
+    "07-validation/captures/4ed9629c0ea2-390x844.png": "aeb04c4e7a973e5d6f2597be900e675a3468888c75cc09e4dee400d55932d383",
+    "07-validation/captures/86f7cb05bc43-390x844.png": "0a4247a12340e05fa2515676aaee28f34941a417bd08a5400d3e75d3c2bf8e86",
+    "07-validation/captures/c33bc238ead9-390x844.png": "5ab6e227bde88bdf63f421163682f1e46d9f60ca5f1e046aa0ccc8fb078e871f"
+  },
+  "minTarget": 44,
+  "runs": [
+    {
+      "html": "06-figma/web/screens/my-nickname-edit--duplicate.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/86e1293d67d6-390x844.png",
+      "issues": [],
+      "title": "BugMap",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-my-nickname-edit--duplicate.png",
+        "width": 390,
+        "height": 844,
+        "changed": 0,
+        "ratio": 0,
+        "box": null
+      }
+    },
+    {
+      "html": "06-figma/web/screens/my-nickname-edit--editing.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/9a8ad438d967-390x844.png",
+      "issues": [],
+      "title": "BugMap",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-my-nickname-edit--editing.png",
+        "width": 390,
+        "height": 844,
+        "changed": 0,
+        "ratio": 0,
+        "box": null
+      }
+    },
+    {
+      "html": "06-figma/web/screens/my-nickname-edit--initial.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/30414ffaf46c-390x844.png",
+      "issues": [],
+      "title": "BugMap",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-my-nickname-edit--initial.png",
+        "width": 390,
+        "height": 844,
+        "changed": 0,
+        "ratio": 0,
+        "box": null
+      }
+    },
+    {
+      "html": "06-figma/web/screens/my-nickname-edit--invalid.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/0be49eb85a16-390x844.png",
+      "issues": [],
+      "title": "BugMap",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-my-nickname-edit--invalid.png",
+        "width": 390,
+        "height": 844,
+        "changed": 0,
+        "ratio": 0,
+        "box": null
+      }
+    },
+    {
+      "html": "06-figma/web/screens/my-nickname-edit--request-error.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/fc2dfb2e0a09-390x844.png",
+      "issues": [],
+      "title": "BugMap",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-my-nickname-edit--request-error.png",
+        "width": 390,
+        "height": 844,
+        "changed": 0,
+        "ratio": 0,
+        "box": null
+      }
+    },
+    {
+      "html": "06-figma/web/screens/my-nickname-edit--saved.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/a0ec19ff2ebe-390x844.png",
+      "issues": [],
+      "title": "BugMap",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-my-nickname-edit--saved.png",
+        "width": 390,
+        "height": 844,
+        "changed": 0,
+        "ratio": 0,
+        "box": null
+      }
+    },
+    {
+      "html": "06-figma/web/screens/my-nickname-edit--saving.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/edb3384530a9-390x844.png",
+      "issues": [],
+      "title": "BugMap",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-my-nickname-edit--saving.png",
+        "width": 390,
+        "height": 844,
+        "changed": 0,
+        "ratio": 0,
+        "box": null
+      }
+    },
+    {
+      "html": "06-figma/web/screens/my-posts--default.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/05218fc904e0-390x844.png",
+      "issues": [],
+      "title": "BugMap",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-my-posts--default.png",
+        "width": 390,
+        "height": 844,
+        "changed": 0,
+        "ratio": 0,
+        "box": null
+      }
+    },
+    {
+      "html": "06-figma/web/screens/my-posts--empty.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/cb7fdec3eca2-390x844.png",
+      "issues": [],
+      "title": "BugMap",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-my-posts--empty.png",
+        "width": 390,
+        "height": 844,
+        "changed": 0,
+        "ratio": 0,
+        "box": null
+      }
+    },
+    {
+      "html": "06-figma/web/screens/my-posts--error.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/c090b7bdec40-390x844.png",
+      "issues": [],
+      "title": "BugMap",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-my-posts--error.png",
+        "width": 390,
+        "height": 844,
+        "changed": 0,
+        "ratio": 0,
+        "box": null
+      }
+    },
+    {
+      "html": "06-figma/web/screens/my-posts--loading.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/486a2d0c8be9-390x844.png",
+      "issues": [],
+      "title": "BugMap",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-my-posts--loading.png",
+        "width": 390,
+        "height": 844,
+        "changed": 0,
+        "ratio": 0,
+        "box": null
+      }
+    },
+    {
+      "html": "06-figma/web/screens/my-posts--many-posts.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/cd3b20c310d0-390x844.png",
+      "issues": [],
+      "title": "BugMap",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-my-posts--many-posts.png",
+        "width": 390,
+        "height": 844,
+        "changed": 0,
+        "ratio": 0,
+        "box": null
+      }
+    },
+    {
+      "html": "06-figma/web/screens/my-records--default.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/590d96448278-390x844.png",
+      "issues": [],
+      "title": "BugMap",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-my-records--default.png",
+        "width": 390,
+        "height": 844,
+        "changed": 0,
+        "ratio": 0,
+        "box": null
+      }
+    },
+    {
+      "html": "06-figma/web/screens/my-records--empty.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/72af42c4a217-390x844.png",
+      "issues": [],
+      "title": "BugMap",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-my-records--empty.png",
+        "width": 390,
+        "height": 844,
+        "changed": 0,
+        "ratio": 0,
+        "box": null
+      }
+    },
+    {
+      "html": "06-figma/web/screens/my-records--error.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/4ed9629c0ea2-390x844.png",
+      "issues": [],
+      "title": "BugMap",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-my-records--error.png",
+        "width": 390,
+        "height": 844,
+        "changed": 0,
+        "ratio": 0,
+        "box": null
+      }
+    },
+    {
+      "html": "06-figma/web/screens/my-records--loading.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/86f7cb05bc43-390x844.png",
+      "issues": [],
+      "title": "BugMap",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-my-records--loading.png",
+        "width": 390,
+        "height": 844,
+        "changed": 0,
+        "ratio": 0,
+        "box": null
+      }
+    },
+    {
+      "html": "06-figma/web/screens/my-records--many-records.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/c33bc238ead9-390x844.png",
+      "issues": [],
+      "title": "BugMap",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-my-records--many-records.png",
+        "width": 390,
+        "height": 844,
+        "changed": 0,
+        "ratio": 0,
+        "box": null
+      }
+    }
+  ]
+}

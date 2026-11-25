@@ -545,3 +545,51 @@
 
 - 인증 컨트롤러·모듈·저장소·소셜 연동을 `server/src/auth/`로 옮기고, 인증 저장소와 SQLite 이관 스크립트의 Prisma 연결을 `server/src/database/prisma.mts`로 통합했다. [서버 구조](../server/README.md#서버-구조)
 - 실제 PostgreSQL 임시 스키마에서 서버 테스트 23개와 루트 타입 검사가 통과했다. 실행 중인 로컬 인증 프로세스의 재시작과 실제 제공자 로그인은 이번 검증 범위 밖이다.
+
+## 2026-11-26 — 마이페이지 디자인 하네스 PRD 초안
+
+- 기본 프로필 이미지와 닉네임 수정, 관찰·채집 건수와 최근 기록, 내 커뮤니티 글 목록을 요구사항 및 수용 조건에 정리했다. [마이페이지 하네스](../work/bugmap-my-page-harness/README.md)
+- 하네스 검사에서 PRD 승인 가능 상태를 확인했다. 사람 승인 후 리서치를 진행하며 Figma 구성과 캡처 검증은 이후 단계에 남아 있다. [재개 안내](../work/bugmap-my-page-harness/control/flow.md)
+
+## 2026-11-26 — 마이페이지 구조·와이어프레임
+
+- 승인된 PRD로 리서치와 화면 구조를 정리하고 내 기록·내 커뮤니티 글·닉네임 수정의 15개 상태를 390×844 와이어프레임으로 생성했다. [리서치](../work/bugmap-my-page-harness/02-research/recommendations.md) · [캡처 검수](../work/bugmap-my-page-harness/04-wireframes/review.md)
+- PNG에서 최근 기록 첫 행의 초기 노출과 두 줄 글 제목 아래의 게시일·분양 상태를 확인했다. 하네스에서 구조가 통과했으며 와이어프레임은 사람 승인 대기다. 실제 조작과 Figma 제작·캡처 검증은 후속 단계에 남아 있다.
+
+- 2026-11-26 추가 · 글이 6개 이상인 첫 화면에서 네 행 전체와 다섯째 행 상단 28px을 표시하는 와이어프레임을 추가했다. 390×844 캡처를 직접 검토했다. 실제 스크롤은 후속 검증 범위다. [캡처](../work/bugmap-my-page-harness/04-wireframes/captures/my-posts/many-posts.png)
+
+- 2026-11-26 추가 · 내 기록에도 6개 이상일 때 다섯째 행 상단 28px이 보이는 첫 화면을 추가하고 390×844 캡처를 검수했다. 와이어프레임은 사람 승인 대기이며 실제 스크롤 검증은 후속 단계에 남아 있다. [내 기록 캡처](../work/bugmap-my-page-harness/04-wireframes/captures/my-records/many-records.png)
+
+## 2026-11-26 — 마이페이지 디자인 시스템
+
+- 기존 BugMap 다크 테마로 내 기록·내 커뮤니티 글·닉네임 수정의 시각 기준과 문구를 정리했다. 17개 기본 상태와 한글 12자 닉네임 예시의 390×844 캡처를 생성했다. [디자인 기준](../work/bugmap-my-page-harness/05-design-system/DESIGN.md) · [캡처 검수](../work/bugmap-my-page-harness/05-design-system/review.md)
+- 두 목록의 다섯째 행 상단 28px, 긴 닉네임과 편집 아이콘 간격, 대표 사진 및 색 대비를 확인했다. 디자인 시스템은 사람 승인 대기다. Figma 구성과 실제 스크롤·편집 검증은 이후 단계에 남아 있다.
+
+- 2026-11-26 추가 · 두 목록 탭에 전체 건수를 표시하는 디자인을 반영하고 18개 캡처를 다시 생성했다. 다건 예시와 빈 목록 표시를 직접 확인했다. [캡처 검수](../work/bugmap-my-page-harness/05-design-system/review.md#목록-탭-전체-건수)
+
+- 2026-11-26 추가 · Cursor 채널에서 Page 1과 기존 지도 프레임을 조회했다. Figma 이미지 검사용 사진 5장의 파일 크기·SHA-256·264×264 치수를 대조해 [자산 매니페스트](../work/bugmap-my-page-harness/05-design-system/assets-manifest.json)를 추가했다. 기존 디자인 시스템 승인은 입력 변경으로 재승인이 필요하며 Figma 화면 제작은 남아 있다.
+
+## 2026-11-26 — 마이페이지 Figma 프레임과 검증
+
+- BugMapHarness Page 1에 편집 가능한 390×844 프레임 17개를 추가하고 기존 지도 마이 탭에서 내 기록으로 연결했다. 두 목록의 건수와 다섯째 행 상단 28px을 네이티브 캡처에서 확인했다. [Figma 제작 기록](../work/bugmap-my-page-harness/06-figma/change-log.md)
+- Figma 노드 963개와 사진 매핑 14개에서 lint 이슈 0개를 확인했다. 화면별 승인 캡처 탐색과 SVG 대비 검사 보완 후 웹 17개가 이슈·픽셀 차이 없이 통과했고 하네스 테스트 49개가 통과했다. [검증 보고서](../work/bugmap-my-page-harness/07-validation/report.md)
+- 독립 비평에서 발견한 재시도와 저장 중간 상태 등의 프로토타입 연결을 보완하려 했으나 Figma 데스크톱이 연결 시간 초과를 반환했다. 기존 17개 노드 트리와 PNG가 유지되고 임시 Cursor 소스가 복원된 것을 확인했다. 클라우드 동기화와 실제 플레이어 검증은 남아 있다.
+
+- 2026-11-26 추가 · 내 기록·내 커뮤니티 글 와이어프레임에서 중복 목록 제목을 제거했다. 기본과 다건 상태 모두 첫 행이 y=340에서 시작하며 두 다건 목록의 다섯째 행 상단 28px을 유지한다. 390×844 캡처를 갱신했고 와이어프레임 재승인 뒤 디자인 시스템과 Figma에 반영할 예정이다. [내 기록](../work/bugmap-my-page-harness/04-wireframes/captures/my-records/default.png) · [내 커뮤니티 글](../work/bugmap-my-page-harness/04-wireframes/captures/my-posts/many-posts.png)
+
+- 2026-11-26 추가 · 승인된 와이어프레임의 목록 제목 제거와 28px 시작 간격을 디자인 시스템에 반영했다. 390×844 캡처 18개를 재생성했으며 두 목록의 건수와 다섯째 행 28px을 검증했다. 수정된 디자인 시스템은 재승인 대기다. [캡처 검수](../work/bugmap-my-page-harness/05-design-system/review.md)
+
+- 2026-11-26 추가 · 두 목록 제목 제거와 첫 행 시작점 통일을 기존 Figma 프레임에 반영했다. 루트 17개와 사진 매핑·상호작용을 보존했고 목록 캡처 11개를 갱신했다. 노드 952개에서 검사 이슈 0건, 웹 17개에서 픽셀 차이 0을 확인했다. 클라우드 동기화와 기존 프로토타입 보완 검증은 남아 있다. [검증 보고서](../work/bugmap-my-page-harness/07-validation/report.md)
+
+- 2026-11-26 추가 · Cursor 채널 `a96g4sav`로 Page 1과 기존 노드를 다시 확인했다. Figma 반응 저장은 10초 연결 시간 초과로 적용되지 않았다. 17개 노드 트리·반응·PNG·사진이 유지되고 임시 소스가 복원됐다. 플레이어에서 지도는 열렸으나 자동화 클릭이 실패해 마이 전환과 스크롤은 미검증이다. [검증 보고서](../work/bugmap-my-page-harness/07-validation/report.md)
+
+- 2026-11-26 추가 · Figma Present 실제 조작에서 지도→마이, 다건 목록 양방향 전환 및 각각 여섯째 항목까지의 스크롤과 고정 하단 메뉴를 확인했다. 탭 재선택과 닉네임 취소 시 기본 목록으로 이동하는 동작을 재현했다. [검증 보고서](../work/bugmap-my-page-harness/07-validation/report.md)
+
+- 2026-11-26 추가 · 새 채널 `kzc48eit`에서 프로토타입 반응 수정에 성공했다. Figma 플레이어에서 탭 재선택, 닉네임 편집 취소와 스크롤 위치 보존, 저장 중·성공, 커뮤니티 글 재시도를 검증했다. 기록 재시도는 노드에서 확인했다. 저장 완료 예시의 출발 탭 복귀와 외부 동기화 확인은 남아 있다. [검증 보고서](../work/bugmap-my-page-harness/07-validation/report.md)
+
+## 2026-11-26 — 마이페이지 핸드오프
+
+- 유효한 7단계 승인으로 Figma 17개 화면, 구현·접근성 기준, 자산 출처 및 미해결 항목을 포함한 핸드오프를 생성했다. [핸드오프](../work/bugmap-my-page-harness/08-handoff/HANDOFF.md) · [검증할 항목](../work/bugmap-my-page-harness/08-handoff/open-items.md)
+- 하네스 검사에서 최종 사람 승인 대기를 확인했다. 제품 구현 및 배포는 별도로 남아 있다.
+
+- 2026-11-26 최종 · 마이페이지 핸드오프 승인 기록을 확인했고 하네스 8개 단계 모두 통과했다. 제품 구현·배포 및 미검증 항목은 [최종 핸드오프](../work/bugmap-my-page-harness/08-handoff/HANDOFF.md)에 인계했다.

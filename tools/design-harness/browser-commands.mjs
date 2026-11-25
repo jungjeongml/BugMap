@@ -72,7 +72,7 @@ export async function lintWeb(base, options) {
         if (new URL(result.finalUrl).origin !== origin) throw new Error(`HTML navigated outside project: ${path}`);
         const capture = webCapturePath(path, size);
         outputs[capture] = await page.screenshot();
-        const reference = visualBaselinePath(path, size);
+        const reference = visualBaselinePath(path, size, base);
         let visual = { reference };
         if (!safeStat(within(base, reference))?.isFile()) {
           result.issues.push({ code: 'visual-baseline-missing', selector: 'document', property: 'capture', value: reference });
