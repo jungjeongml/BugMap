@@ -1,8 +1,12 @@
 import { ArrowLeft } from 'lucide-react-native';
 import { useEffect, type ReactNode } from 'react';
-import { BackHandler, Pressable, StyleSheet, Text, View } from 'react-native';
+import { BackHandler, Platform, Pressable, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { mapFlowColors as colors } from '../../theme/tokens';
+
+export function focusRecordHeader(node: unknown) {
+  if (Platform.OS === 'web' && node instanceof HTMLElement) node.focus();
+}
 
 export function RecordScreen({ title, onBack, children, active = true }: { title: string; onBack: () => void; children: ReactNode; active?: boolean }) {
   useEffect(() => {
@@ -12,7 +16,7 @@ export function RecordScreen({ title, onBack, children, active = true }: { title
   }, [active, onBack]);
   return <SafeAreaView style={styles.screen}>
     <View style={styles.header}>
-      <Pressable accessibilityRole="button" accessibilityLabel="뒤로" onPress={onBack} style={styles.back}><ArrowLeft size={22} color={colors.text} /></Pressable>
+      <Pressable ref={focusRecordHeader} accessibilityRole="button" accessibilityLabel="뒤로" onPress={onBack} style={styles.back}><ArrowLeft size={22} color={colors.text} /></Pressable>
       <Text accessibilityRole="header" style={styles.title}>{title}</Text><View style={styles.back} />
     </View>
     {children}

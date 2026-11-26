@@ -28,7 +28,9 @@ export function createRecordsApi(client: Client) {
           const result = await createSighting({ client, body, headers: { 'Idempotency-Key': key }, throwOnError: false });
           if (result.data) return result.data;
           if (result.response?.status === 400 && result.error?.message === 'Photo unavailable') return { unavailable: true };
-          throw result.error ?? new Error('The record request failed.');
+          const error = result.error ?? new Error('The record request failed.');
+          if (result.response && [400, 401, 403, 404, 409, 422].includes(result.response.status)) return { rejected: error };
+          throw error;
         },
       });
     },
@@ -43,6 +45,10 @@ export function createRecordsApi(client: Client) {
     async detail(id: string, signal: AbortSignal) {
       const { data } = await getSighting({ client, path: { id }, signal, throwOnError: true });
       return data;
+    },
+    async thumbnail(id: string, signal: AbortSignal) {
+      const { data } = await getSighting({ client, path: { id }, signal, throwOnError: true });
+      return data.thumbnailUrl;
     },
   };
 }

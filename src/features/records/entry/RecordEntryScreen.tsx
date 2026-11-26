@@ -8,6 +8,7 @@ import { mapFlowColors as colors } from '../../../theme/tokens';
 import { DiscoveryMapSurface } from '../../discovery-map/DiscoveryMapSurface';
 import type { DiscoveryMapStatus } from '../../discovery-map/discoveryMapLoad';
 import type { RecordsApi } from '../recordsApi';
+import { focusRecordHeader } from '../RecordScreen';
 import type { RecordAttempt } from './submitRecord';
 import { DateTimeInput } from './DateTimeInput';
 import { appendPhotos, buildRecord, createDraft, occurrence, type Position, type RecordDraft } from './recordDraft';
@@ -18,7 +19,7 @@ const token = getPublicMapboxToken(process.env.EXPO_PUBLIC_BUGMAP_MAPBOX_TOKEN);
 
 function Header({ title, onBack }: { title: string; onBack: () => void }) {
   return <View style={styles.header}>
-    <Pressable accessibilityRole="button" accessibilityLabel="뒤로" style={styles.back} onPress={onBack}><ArrowLeft color={colors.text} size={22} /></Pressable>
+    <Pressable ref={focusRecordHeader} accessibilityRole="button" accessibilityLabel="뒤로" style={styles.back} onPress={onBack}><ArrowLeft color={colors.text} size={22} /></Pressable>
     <Text accessibilityRole="header" style={styles.title}>{title}</Text>
     <View style={styles.back} />
   </View>;
@@ -41,10 +42,12 @@ export function RecordEntryScreen({ api, onClose, onSaved }: EntryProps) {
   const [selectingLocation, setSelectingLocation] = useState(false);
   const [saving, setSaving] = useState(false);
   const [picking, setPicking] = useState(false);
+  const [pendingSave, setPendingSave] = useState(false);
   const [notice, setNotice] = useState<string>();
   const savingRef = useRef(false);
   const pickingRef = useRef(false);
   const attempt = useRef<RecordAttempt>({ photos: new Map() });
+  const editDisabled = saving || pendingSave;
 
   function update<K extends keyof RecordDraft>(key: K, value: RecordDraft[K]) {
     setDirty(true);
@@ -64,7 +67,7 @@ export function RecordEntryScreen({ api, onClose, onSaved }: EntryProps) {
   }, [goBack]);
 
   async function addPhotos(camera: boolean) {
-    if (pickingRef.current || savingRef.current) return;
+    if (pickingRef.current || savingRef.current || pendingSave) return;
     pickingRef.current = true;
     setPicking(true);
     setNotice(undefined);
@@ -88,7 +91,9 @@ export function RecordEntryScreen({ api, onClose, onSaved }: EntryProps) {
       const id = await api.submit(draft, attempt.current);
       onSaved(id);
     } catch {
-      setNotice('기록을 저장하지 못했어요. 연결을 확인한 뒤 다시 시도해 주세요.');
+      const unresolved = !!attempt.current.submission;
+      setPendingSave(unresolved);
+      setNotice(unresolved ? '저장 여부를 확인하지 못했어요. 다시 시도해 같은 기록의 저장 결과를 확인해 주세요.' : '기록을 저장하지 못했어요. 연결을 확인한 뒤 다시 시도해 주세요.');
     } finally {
       savingRef.current = false;
       setSaving(false);
@@ -105,13 +110,13 @@ export function RecordEntryScreen({ api, onClose, onSaved }: EntryProps) {
           <View style={styles.group}>
             <View style={[styles.row, styles.between]}><Label note="필수">사진</Label><Text style={styles.muted}>{draft.photos.length}/3장</Text></View>
             <View style={styles.row}>
-              <PhotoButton camera label="촬영하기" disabled={picking || saving || draft.photos.length === 3} onPress={() => void addPhotos(true)} />
-              <PhotoButton label="사진 첨부" disabled={picking || saving || draft.photos.length === 3} onPress={() => void addPhotos(false)} />
+              <PhotoButton camera label="촬영하기" disabled={picking || editDisabled || draft.photos.length === 3} onPress={() => void addPhotos(true)} />
+              <PhotoButton label="사진 첨부" disabled={picking || editDisabled || draft.photos.length === 3} onPress={() => void addPhotos(false)} />
             </View>
             {draft.photos.length ? <View style={styles.row}>
               {draft.photos.map((photo, index) => <View key={photo.id} style={styles.photo}>
                 <Image accessibilityLabel={`첨부 사진 ${index + 1}`} source={{ uri: photo.uri }} style={styles.photoImage} />
-                <Pressable accessibilityRole="button" accessibilityLabel={`사진 ${index + 1} 삭제`} disabled={saving || picking} onPress={() => update('photos', draft.photos.filter(item => item.id !== photo.id))} style={styles.remove}>
+                <Pressable accessibilityRole="button" accessibilityLabel={`사진 ${index + 1} 삭제`} disabled={editDisabled || picking} onPress={() => update('photos', draft.photos.filter(item => item.id !== photo.id))} style={styles.remove}>
                   <View style={styles.removeIcon}><X size={17} color={colors.text} /></View>
                 </Pressable>
               </View>)}
@@ -121,8 +126,8 @@ export function RecordEntryScreen({ api, onClose, onSaved }: EntryProps) {
           <View style={styles.group}>
             <Label>곤충 이름</Label>
             <View style={styles.row}>
-              <TextInput accessibilityLabel="곤충 이름" editable={!draft.unknownName && !saving} value={draft.speciesLabel} onChangeText={value => update('speciesLabel', value)} maxLength={100} placeholder="곤충 이름 입력" placeholderTextColor={colors.textPlaceholder} style={[styles.field, styles.flex]} />
-              <Pressable accessibilityRole="checkbox" accessibilityState={{ checked: draft.unknownName }} disabled={saving} style={[styles.field, styles.choice, draft.unknownName && styles.selected]} onPress={() => {
+              <TextInput accessibilityLabel="곤충 이름" editable={!draft.unknownName && !editDisabled} value={draft.speciesLabel} onChangeText={value => update('speciesLabel', value)} maxLength={100} placeholder="곤충 이름 입력" placeholderTextColor={colors.textPlaceholder} style={[styles.field, styles.flex]} />
+              <Pressable accessibilityRole="checkbox" accessibilityLabel="이름 모름" aria-checked={draft.unknownName} accessibilityState={{ checked: draft.unknownName }} disabled={editDisabled} style={[styles.field, styles.choice, draft.unknownName && styles.selected]} onPress={() => {
                 setDirty(true);
                 setDraft(previous => ({ ...previous, unknownName: !previous.unknownName, speciesLabel: previous.unknownName ? previous.speciesLabel : '' }));
               }}><Text style={styles.body}>{draft.unknownName ? '☑' : '□'} 이름 모름</Text></Pressable>
@@ -132,31 +137,35 @@ export function RecordEntryScreen({ api, onClose, onSaved }: EntryProps) {
           <View style={styles.group}>
             <Label>기록 유형</Label>
             <View style={styles.row} accessibilityRole="radiogroup">
-              {(['observed', 'collected'] as const).map(kind => <Pressable key={kind} accessibilityRole="radio" accessibilityState={{ checked: draft.kind === kind }} disabled={saving} style={[styles.field, styles.choice, styles.flex, draft.kind === kind && styles.selected]} onPress={() => update('kind', kind)}><Text style={styles.body}>{draft.kind === kind ? '◉' : '○'} {kind === 'observed' ? '관찰' : '채집'}</Text></Pressable>)}
+              {(['observed', 'collected'] as const).map(kind => {
+                const label = kind === 'observed' ? '관찰' : '채집';
+                const checked = draft.kind === kind;
+                return <Pressable key={kind} accessibilityRole="radio" accessibilityLabel={label} aria-checked={checked} accessibilityState={{ checked }} disabled={editDisabled} style={[styles.field, styles.choice, styles.flex, checked && styles.selected]} onPress={() => update('kind', kind)}><Text style={styles.body}>{checked ? '◉' : '○'} {label}</Text></Pressable>;
+              })}
             </View>
           </View>
 
           <View style={styles.group}>
             <Label note="선택">발견 위치</Label>
             {draft.location && <Text style={styles.muted}>{coordinateLabel(draft.location)}</Text>}
-            <Pressable accessibilityRole="button" disabled={saving} style={[styles.field, styles.locationField]} onPress={() => setSelectingLocation(true)}>
+            <Pressable accessibilityRole="button" disabled={editDisabled} style={[styles.field, styles.locationField]} onPress={() => setSelectingLocation(true)}>
               <MapPin color={colors.textSecondary} size={18} /><Text style={styles.body}>{draft.location ? '지도에서 변경' : '지도에서 발견 위치 선택'}</Text>
             </Pressable>
-            {draft.location && <Pressable accessibilityRole="button" disabled={saving} style={styles.removeLocation} onPress={() => update('location', null)}><Text style={styles.muted}>선택한 위치 삭제</Text></Pressable>}
+            {draft.location && <Pressable accessibilityRole="button" disabled={editDisabled} style={styles.removeLocation} onPress={() => update('location', null)}><Text style={styles.muted}>선택한 위치 삭제</Text></Pressable>}
           </View>
 
           <View style={styles.group}>
             <Label>발견 날짜·시간</Label>
             <View style={styles.row}>
-              <DateTimeInput mode="date" value={draft.date} onChange={value => update('date', value)} disabled={saving} />
-              <DateTimeInput mode="time" value={draft.time} onChange={value => update('time', value)} disabled={saving} />
+              <DateTimeInput mode="date" value={draft.date} onChange={value => update('date', value)} disabled={editDisabled} />
+              <DateTimeInput mode="time" value={draft.time} onChange={value => update('time', value)} disabled={editDisabled} />
             </View>
-            {draft.date && draft.time && !occurrence(draft.date, draft.time) && <Text accessibilityRole="alert" style={styles.muted}>현재 시각 이전의 올바른 날짜와 시간을 선택해 주세요.</Text>}
+            {!!draft.date && !!draft.time && !occurrence(draft.date, draft.time) && <Text accessibilityRole="alert" style={styles.muted}>현재 시각 이전의 올바른 날짜와 시간을 선택해 주세요.</Text>}
           </View>
 
           <View style={styles.group}>
             <Label note="선택">메모</Label>
-            <TextInput accessibilityLabel="메모" multiline editable={!saving} maxLength={2000} value={draft.description} onChangeText={value => update('description', value)} placeholder="주변 환경이나 곤충 행동을 적어 주세요" placeholderTextColor={colors.textPlaceholder} style={[styles.field, styles.memo]} />
+            <TextInput accessibilityLabel="메모" multiline editable={!editDisabled} maxLength={2000} value={draft.description} onChangeText={value => update('description', value)} placeholder="주변 환경이나 곤충 행동을 적어 주세요" placeholderTextColor={colors.textPlaceholder} style={[styles.field, styles.memo]} />
           </View>
         </ScrollView>
 
@@ -168,7 +177,7 @@ export function RecordEntryScreen({ api, onClose, onSaved }: EntryProps) {
       <Modal visible={confirmClose} transparent animationType="fade" onRequestClose={() => setConfirmClose(false)}>
         <View style={styles.scrim}><View accessibilityViewIsModal style={styles.dialog}>
           <Text accessibilityRole="header" style={styles.title}>기록 작성을 그만할까요?</Text>
-          <Text style={styles.body}>작성 중인 내용은 저장되지 않아요.</Text>
+          <Text style={styles.body}>{pendingSave ? '저장됐을 수 있어요. 내 기록에서 확인할 수 있어요.' : '작성 중인 내용은 저장되지 않아요.'}</Text>
           <Action label="계속 작성" onPress={() => setConfirmClose(false)} />
           <Pressable accessibilityRole="button" style={styles.leave} onPress={onClose}><Text style={styles.muted}>나가기</Text></Pressable>
         </View></View>

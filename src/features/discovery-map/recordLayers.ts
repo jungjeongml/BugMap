@@ -9,6 +9,7 @@ export const clusterLabelLayer = 'bugmap-record-cluster-labels';
 export const pinSourceId = 'bugmap-location-pin';
 export const pinLayer = 'bugmap-location-pin-marker';
 export const clusterRadius = 52;
+export const discoveryMaxZoom = 20;
 
 export function recordsGeoJson(records: MapRecord[]): FeatureCollection<Point, { recordId: string; kind: string }> {
   return { type: 'FeatureCollection', features: records.flatMap(record => record.publicLocation ? [{

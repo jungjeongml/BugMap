@@ -35,7 +35,7 @@ export function MyRecordsScreen({ api, onClose, onOpenRecord, active }: { api: R
 
   return <RecordScreen title="내 기록" onBack={onClose} active={active}>
     <ScrollView contentContainerStyle={styles.list}>
-      {items.map(record => <RecordRow key={record.id} record={record} onPress={() => onOpenRecord(record.id)} showKind />)}
+      {items.map(record => <RecordRow key={record.id} record={record} loadThumbnail={api.thumbnail} onPress={() => onOpenRecord(record.id)} showKind />)}
       {loading && <RecordFeedback text="내 기록을 불러오고 있어요." />}
       {!loading && failed && <RecordFeedback text="내 기록을 불러오지 못했어요." retry={() => void load(cursor ?? undefined)} />}
       {!loading && !failed && !items.length && <RecordFeedback text="아직 작성한 기록이 없어요." />}

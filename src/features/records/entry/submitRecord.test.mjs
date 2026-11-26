@@ -48,7 +48,40 @@ test('uploads again only after the previous create confirms the expired photo is
   assert.notEqual(creates[1].key, creates[2].key);
 });
 
-test('editing the payload uses a new key and reuses an unexpired uploaded photo', async () => {
+test('an ambiguous prior save cannot be replaced by an edited draft', async () => {
+  const attempt = { photos: new Map() };
+  let requests = 0;
+  const deps = {
+    now: () => 0, key: () => 'original', upload: async () => ({ mediaId: 'uploaded', expiresAt: 10 }),
+    create: async () => { requests += 1; if (requests === 1) throw new Error('network response lost'); return { id: 'existing' }; },
+  };
+  await assert.rejects(submitRecord(input, photos, attempt, deps), /response lost/);
+  await assert.rejects(submitRecord({ ...input, description: '수정한 메모' }, photos, attempt, deps), /previous record save/);
+  assert.equal(requests, 1);
+  assert.equal(await submitRecord(input, photos, attempt, deps), 'existing');
+});
+
+test('a rejected replay preserves an ambiguous submission until it can be resolved', async () => {
+  const requests = [];
+  const attempt = { photos: new Map() };
+  const deps = {
+    now: () => 0, key: () => `key-${requests.length}`,
+    upload: async () => ({ mediaId: 'uploaded', expiresAt: 10 }),
+    create: async (body, key) => {
+      requests.push({ body, key });
+      if (requests.length === 1) throw new Error('response lost');
+      if (requests.length === 2) return { rejected: new Error('unauthorized') };
+      return { id: 'existing' };
+    },
+  };
+  await assert.rejects(submitRecord(input, photos, attempt, deps), /response lost/);
+  await assert.rejects(submitRecord(input, photos, attempt, deps), /unauthorized/);
+  await assert.rejects(submitRecord({ ...input, description: '수정한 메모' }, photos, attempt, deps), /previous record save/);
+  assert.equal(await submitRecord(input, photos, attempt, deps), 'existing');
+  assert.deepEqual(requests, Array(3).fill(requests[0]));
+});
+
+test('editing after a definitive rejection uses a new key and reuses an unexpired photo', async () => {
   let uploads = 0;
   let keys = 0;
   const creates = [];
@@ -58,11 +91,11 @@ test('editing the payload uses a new key and reuses an unexpired uploaded photo'
     upload: async () => ({ mediaId: `uploaded-${++uploads}`, expiresAt: 10 }),
     create: async (body, key) => {
       creates.push({ body, key });
-      if (creates.length === 1) throw new Error('network response lost');
+      if (creates.length === 1) return { rejected: new Error('invalid record') };
       return { id: 'new' };
     },
   };
-  await assert.rejects(submitRecord(input, photos, attempt, deps), /response lost/);
+  await assert.rejects(submitRecord(input, photos, attempt, deps), /invalid record/);
   assert.equal(await submitRecord({ ...input, description: '수정한 메모' }, photos, attempt, deps), 'new');
   assert.equal(uploads, 1);
   assert.notEqual(creates[0].key, creates[1].key);

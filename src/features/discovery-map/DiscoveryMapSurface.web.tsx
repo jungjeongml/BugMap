@@ -7,7 +7,7 @@ import { seoulForestCamera } from '../../config/mapbox.mjs';
 import { createMapLoadTracker } from './discoveryMapLoad';
 import { discoveryMapBasemap, discoveryMapStyle } from './discoveryMapStyle';
 import type { DiscoveryMapSurfaceProps } from './DiscoveryMapSurface';
-import { clusterLabelLayer, clusterLayer, clusterRadius, pinGeoJson, pinLayer, pinSourceId, recordsGeoJson, recordsLayer, recordsSourceId } from './recordLayers';
+import { clusterLabelLayer, clusterLayer, clusterRadius, discoveryMaxZoom, pinGeoJson, pinLayer, pinSourceId, recordsGeoJson, recordsLayer, recordsSourceId } from './recordLayers';
 import { mapBounds } from './recordViewport';
 
 type MapResourceError = {
@@ -31,6 +31,17 @@ export function DiscoveryMapSurface(props: DiscoveryMapSurfaceProps) {
     if (cameraTarget) mapRef.current?.easeTo({ center: [cameraTarget.longitude, cameraTarget.latitude], zoom: 14 });
   }, [cameraTarget]);
   useEffect(() => { if (mapRef.current?.getLayer(recordsLayer)) highlight(mapRef.current, selectedCluster, selectedRecord); }, [selectedCluster, selectedRecord]);
+  const clusterOpen = !!clusterPosition;
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!clusterOpen || !map) return;
+    const handlers = [map.dragPan, map.scrollZoom, map.doubleClickZoom, map.touchZoomRotate, map.touchPitch, map.boxZoom, map.keyboard].filter(handler => handler.isEnabled());
+    for (const handler of handlers) handler.disable();
+    return () => {
+      for (const handler of handlers) handler.enable();
+      map.touchZoomRotate.disableRotation();
+    };
+  }, [clusterOpen]);
   useEffect(() => {
     const map = mapRef.current;
     if (!map) return;
@@ -74,6 +85,7 @@ export function DiscoveryMapSurface(props: DiscoveryMapSurfaceProps) {
           config: { basemap: discoveryMapBasemap },
           center: [seoulForestCamera.longitude, seoulForestCamera.latitude],
           zoom: seoulForestCamera.zoom,
+          maxZoom: discoveryMaxZoom,
           projection: 'mercator',
           language: 'ko',
           pitchWithRotate: false,
@@ -210,7 +222,7 @@ function highlight(map: MapboxMap, cluster?: number, record?: string) {
 }
 
 function addRecordLayers(map: MapboxMap, props: DiscoveryMapSurfaceProps) {
-  map.addSource(recordsSourceId, { type: 'geojson', data: recordsGeoJson(props.records ?? []), cluster: true, clusterRadius, clusterMaxZoom: 20 });
+  map.addSource(recordsSourceId, { type: 'geojson', data: recordsGeoJson(props.records ?? []), cluster: true, clusterRadius, clusterMaxZoom: discoveryMaxZoom });
   map.addLayer({ id: clusterLayer, type: 'circle', source: recordsSourceId, filter: ['has', 'point_count'], slot: 'top', paint: { 'circle-radius': 24, 'circle-color': '#18271F', 'circle-stroke-color': '#B5E974' } });
   map.addLayer({ id: clusterLabelLayer, type: 'symbol', source: recordsSourceId, filter: ['has', 'point_count'], slot: 'top', layout: { 'text-field': ['concat', '기록 ', ['get', 'point_count_abbreviated']], 'text-size': 12, 'text-allow-overlap': true }, paint: { 'text-color': '#F3F7EE' } });
   map.addLayer({ id: recordsLayer, type: 'circle', source: recordsSourceId, filter: ['!', ['has', 'point_count']], slot: 'top', paint: { 'circle-radius': 7, 'circle-color': ['match', ['get', 'kind'], 'collected', '#80BFD8', '#C5EE79'], 'circle-stroke-color': '#101C16' } });

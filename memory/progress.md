@@ -598,3 +598,14 @@
 
 - 발견·채집 기록, 사진, 자유게시판·댓글, 분양·사진, 문의방·메시지, 요청 중복 방지와 후속 작업 모델 11개를 추가했다. 발견 위치를 선택 필드로 두고 정확 좌표와 공개 좌표를 구분했다. [Prisma 스키마](../server/prisma/schema.prisma) · [SQL 제약과 인덱스](../docs/TDD.md#42-postgresql-스키마-초안)
 - Prisma 스키마 검증과 SQL 미리보기, 서버 빌드 및 PostgreSQL 인증 테스트 23개가 통과했다. 새 모델의 마이그레이션과 DB 적용, 계정 삭제용 사용자 열, 기능 통합 검증은 이후 작업이다.
+
+## 2026-11-26 — 맥 다운 이후 발견·채집 기록 작업 확인
+
+- `feat/record-entry`의 구현 커밋 `a7e3323`, 지도 묶음 표시 수정 커밋 `417efb8`, 기존 Prisma 설정과 리뷰 수정분이 포함된 미커밋 파일 22개를 확인했다. 이전 세션은 리뷰 수정 이후 서버와 웹을 재검증하는 중에 끊겼다. [구현 계획](../docs/superpowers/plans/2026-11-26-record-entry-and-discovery.md)
+- 현재 작업 트리의 타입 검사와 `npm test` 99개가 통과했다. 리뷰 수정분의 PostGIS·SeaweedFS 서버 통합 테스트, 실제 웹 흐름 및 실기기 검증은 남아 있다.
+
+## 2026-11-26 — 발견·채집 기록 리뷰 수정과 재검증
+
+- 저장 응답 유실 후 인증 오류가 나도 같은 요청 키를 유지하도록 수정했다. 썸네일 읽기 실패 시 서명 URL 갱신, 묶음이 열렸을 때 지도 제스처 잠금, 상세 복귀 시 목록 스크롤과 포커스 복원을 확인했다. 로컬 사진 저장소는 루프백에 바인딩하고, 정리 작업은 한 번의 순회 동안 만료 기준 시각을 고정해 실패한 항목을 다시 처리할 수 있게 했다. [재시도 계약](../docs/TDD.md) · [로컬 저장소 설정](../server/README.md#로컬-사진-저장소)
+- 타입 검사, `npm test` 100개, 실제 PostGIS·SeaweedFS 서버 테스트 34개, OpenAPI 생성 일치 검사와 웹·iOS·Android 번들 내보내기가 통과했다. 웹 390×844에서 두 테스트 계정으로 사진 3장 첨부, 응답 유실 및 `401` 뒤 단일 기록 저장, 다른 계정의 비공개 기록 `404`, 4건 묶음 스크롤·포커스 복귀, 실패한 썸네일 재로딩을 확인했다. [작성 재시도](../work/bugmap-record-entry-verification/2026-11-26/entry-retry.png) · [지도 묶음](../work/bugmap-record-entry-verification/2026-11-26/cluster-four-records.png) · [다른 계정의 공개 상세](../work/bugmap-record-entry-verification/2026-11-26/viewer-detail.png)
+- iOS·Android 실기기 카메라·GPS·키보드, 큰 글자, 기기에서의 서명 URL 접근 검증이 남아 있다.

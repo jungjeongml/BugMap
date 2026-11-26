@@ -46,7 +46,7 @@ npm start
 
 `media` 서비스는 `127.0.0.1:8333`에서 서명 요청을 받는 비공개 SeaweedFS 버킷을 만들고 `media-data` 볼륨에 파일을 보관한다. 기록 작성을 사용하려면 `server/.env.example`의 `MEDIA_S3_*` 항목을 `server/.env`에 채운다.
 
-서버에서 접근하는 주소는 `MEDIA_S3_ENDPOINT`, 브라우저와 기기가 받는 서명 URL의 주소는 `MEDIA_S3_PUBLIC_ENDPOINT`로 설정한다. 개발 기기에서 Mac의 주소가 필요하면 Compose 실행 환경에서 `MEDIA_S3_BIND_HOST`를 해당 개발 인터페이스로 지정하고 서명 주소에 같은 호스트를 사용한다. 기본 브라우저 허용 출처는 `http://localhost:8081`, `http://127.0.0.1:8081`이다. Expo 웹 주소를 바꾸면 Compose의 `MEDIA_S3_ALLOWED_ORIGINS`에도 반영한다.
+서버에서 접근하는 주소는 `MEDIA_S3_ENDPOINT`, 브라우저와 기기가 받는 서명 URL의 주소는 `MEDIA_S3_PUBLIC_ENDPOINT`로 설정한다. Compose의 저장소 포트는 루프백에 바인딩된다. 물리 기기에서는 기본 개발 키와 비밀번호를 교체하고, 기기에서 접근 가능한 비공개 HTTPS 프록시 주소를 서명 주소로 설정한다. 키는 Compose와 서버에서 같은 값을 쓴다. 기본 브라우저 허용 출처는 `http://localhost:8081`, `http://127.0.0.1:8081`이다. Expo 웹 주소를 바꾸면 Compose의 `MEDIA_S3_ALLOWED_ORIGINS`에도 반영한다.
 
 사진마다 10 MiB까지 허용한다. 업로드와 읽기 URL의 유효 기간은 5분이다. 연결되지 않은 업로드는 예약한 지 24시간 후 정리 대상이 된다. 서버는 15분 간격으로 정리하며 연결된 사진의 게시 이미지와 썸네일을 유지한다.
 

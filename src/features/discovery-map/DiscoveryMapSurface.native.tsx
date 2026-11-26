@@ -5,7 +5,7 @@ import { seoulForestCamera } from '../../config/mapbox.mjs';
 import { createMapLoadTracker } from './discoveryMapLoad';
 import { discoveryMapBasemap, discoveryMapStyle } from './discoveryMapStyle';
 import type { DiscoveryMapSurfaceProps } from './DiscoveryMapSurface';
-import { clusterLabelLayer, clusterLayer, clusterRadius, pinGeoJson, pinLayer, pinSourceId, recordsGeoJson, recordsLayer, recordsSourceId } from './recordLayers';
+import { clusterLabelLayer, clusterLayer, clusterRadius, discoveryMaxZoom, pinGeoJson, pinLayer, pinSourceId, recordsGeoJson, recordsLayer, recordsSourceId } from './recordLayers';
 import { mapBounds } from './recordViewport';
 
 type NativeMapbox = typeof import('@rnmapbox/maps');
@@ -75,6 +75,8 @@ export function DiscoveryMapSurface({ token, ornamentInset, onStatus, records, s
       scaleBarEnabled={false}
       rotateEnabled={false}
       pitchEnabled={false}
+      scrollEnabled={!clusterPosition}
+      zoomEnabled={!clusterPosition}
       logoPosition={{ bottom: ornamentInset, left: 16 }}
       attributionPosition={{ bottom: ornamentInset, right: 16 }}
       onMapIdle={onBounds && (state => {
@@ -110,9 +112,9 @@ export function DiscoveryMapSurface({ token, ornamentInset, onStatus, records, s
         }
       }}
     >
-      <Camera ref={camera} defaultSettings={initialCamera} centerCoordinate={cameraTarget ? [cameraTarget.longitude, cameraTarget.latitude] : undefined} zoomLevel={cameraTarget ? 14 : undefined} />
+      <Camera ref={camera} defaultSettings={initialCamera} maxZoomLevel={discoveryMaxZoom} centerCoordinate={cameraTarget ? [cameraTarget.longitude, cameraTarget.latitude] : undefined} zoomLevel={cameraTarget ? 14 : undefined} />
       <StyleImport id="basemap" existing config={discoveryMapBasemap} />
-      {!onPickLocation && <ShapeSource id={recordsSourceId} ref={source} shape={data} cluster clusterRadius={clusterRadius} clusterMaxZoomLevel={20} onPress={async event => {
+      {!onPickLocation && <ShapeSource id={recordsSourceId} ref={source} shape={data} cluster clusterRadius={clusterRadius} clusterMaxZoomLevel={discoveryMaxZoom} onPress={async event => {
         const feature = event.features[0];
         if (!feature || !onSelect) return;
         const version = ++selection.current;

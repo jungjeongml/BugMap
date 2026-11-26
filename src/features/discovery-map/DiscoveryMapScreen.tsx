@@ -1,6 +1,6 @@
 import { LocateFixed, Map, MessageCircle, Plus, Search, UserRound, UsersRound, X } from 'lucide-react-native';
-import { type ReactNode, useCallback, useEffect, useState } from 'react';
-import { BackHandler, Pressable, StatusBar, StyleSheet, Text, View } from 'react-native';
+import { type ComponentRef, type ReactNode, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { BackHandler, Platform, Pressable, StatusBar, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { getPublicMapboxToken } from '../../config/mapbox.mjs';
 import { layout, mapFlowColors as colors } from '../../theme/tokens';
@@ -35,6 +35,14 @@ const statusMessages = {
 type RecordView = 'map' | 'entry' | 'mine';
 const emptyRecords: MapRecord[] = [];
 
+function webFocus() {
+  if (Platform.OS === 'web' && document.activeElement instanceof HTMLElement) return document.activeElement;
+}
+
+function restoreWebFocus(previous?: HTMLElement) {
+  if (previous) requestAnimationFrame(() => { if (previous.isConnected) previous.focus(); });
+}
+
 export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionControls?: ReactNode; recordsApi?: RecordsApi }) {
   const insets = useSafeAreaInsets();
   const [footerHeight, setFooterHeight] = useState(0);
@@ -48,9 +56,29 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionCon
   const [refresh, setRefresh] = useState(0);
   const [saved, setSaved] = useState(false);
   const showMap = view === 'map' && !detailId;
-  const closeScreen = useCallback(() => setView('map'), []);
-  const closeDetail = useCallback(() => setDetailId(undefined), []);
+  const mapLayer = useRef<ComponentRef<typeof View>>(null);
+  const mineLayer = useRef<ComponentRef<typeof View>>(null);
+  const screenFocus = useRef<HTMLElement | undefined>(undefined);
+  const detailFocus = useRef<HTMLElement | undefined>(undefined);
+  const closeScreen = useCallback(() => { setView('map'); restoreWebFocus(screenFocus.current); }, []);
+  const closeDetail = useCallback(() => { setDetailId(undefined); restoreWebFocus(detailFocus.current); }, []);
   const closeSelection = useCallback(() => setSelection(undefined), []);
+
+  function openScreen(screen: 'entry' | 'mine') {
+    screenFocus.current = webFocus();
+    setView(screen);
+  }
+
+  function openDetail(id: string) {
+    detailFocus.current = webFocus();
+    setDetailId(id);
+  }
+
+  useLayoutEffect(() => {
+    if (Platform.OS !== 'web') return;
+    if (mapLayer.current instanceof HTMLElement) mapLayer.current.inert = !showMap;
+    if (mineLayer.current instanceof HTMLElement) mineLayer.current.inert = !!detailId;
+  }, [showMap, view, detailId]);
   const updateBounds = useCallback((next: Bbox) => {
     setBounds(previous => previous?.every((value, index) => Math.abs(value - next[index]) < 0.000001) ? previous : next);
   }, []);
@@ -93,7 +121,7 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionCon
   return (
     <View style={styles.screen}>
       <StatusBar barStyle="light-content" />
-      <View style={StyleSheet.absoluteFill} aria-hidden={!showMap} accessibilityElementsHidden={!showMap} importantForAccessibility={showMap ? 'auto' : 'no-hide-descendants'} pointerEvents={showMap ? 'auto' : 'none'}>
+      <View ref={mapLayer} style={StyleSheet.absoluteFill} aria-hidden={!showMap} accessibilityElementsHidden={!showMap} importantForAccessibility={showMap ? 'auto' : 'no-hide-descendants'} pointerEvents={showMap ? 'auto' : 'none'}>
       {token && (
         <DiscoveryMapSurface
           token={token}
@@ -114,7 +142,7 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionCon
             {saved ? '기록을 저장했어요.' : query === 'failed' ? '기록을 불러오지 못했어요.' : '기록을 보려면 지도를 확대해 주세요.'}
           </Text>
           {query === 'failed' && <Pressable accessibilityRole="button" style={styles.feedbackAction} onPress={() => setRefresh(value => value + 1)}><Text style={styles.feedbackLink}>다시 시도</Text></Pressable>}
-          {saved && <Pressable accessibilityRole="button" style={styles.feedbackAction} onPress={() => setView('mine')}><Text style={styles.feedbackLink}>내 기록</Text></Pressable>}
+          {saved && <Pressable accessibilityRole="button" style={styles.feedbackAction} onPress={() => openScreen('mine')}><Text style={styles.feedbackLink}>내 기록</Text></Pressable>}
         </View>
       )}
 
@@ -136,14 +164,14 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionCon
         </View>
       )}
 
-      {cluster && clusterRecords.length > 0 ? <RecordClusterPanel key={cluster.clusterId} records={clusterRecords} onClose={closeSelection} onOpenRecord={setDetailId} onLayout={event => setFooterHeight(event.nativeEvent.layout.height)} /> : <View
+      {cluster && clusterRecords.length > 0 ? <RecordClusterPanel key={cluster.clusterId} records={clusterRecords} loadThumbnail={recordsApi?.thumbnail} onClose={closeSelection} onOpenRecord={openDetail} onLayout={event => setFooterHeight(event.nativeEvent.layout.height)} /> : <View
         pointerEvents="box-none"
         onLayout={event => setFooterHeight(event.nativeEvent.layout.height)}
         style={styles.footer}
       >
         {selected && <View style={styles.selectedCard}>
           <Pressable accessibilityRole="button" accessibilityLabel="선택한 기록 닫기" style={styles.closeCard} onPress={closeSelection}><X size={20} color={colors.text} /></Pressable>
-          <RecordRow record={selected} showKind onPress={() => setDetailId(selected.id)} />
+          <RecordRow record={selected} loadThumbnail={recordsApi?.thumbnail} showKind onPress={() => openDetail(selected.id)} />
         </View>}
         <View pointerEvents="box-none" style={styles.actions}>
           <Pressable
@@ -159,7 +187,7 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionCon
             accessibilityRole="button"
             accessibilityState={{ disabled: !recordsApi }}
             disabled={!recordsApi}
-            onPress={() => setView('entry')}
+            onPress={() => openScreen('entry')}
             style={styles.record}
           >
             <Plus color={colors.onPrimary} size={24} />
@@ -190,7 +218,7 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionCon
                   accessibilityRole="tab"
                   accessibilityState={{ disabled: !enabled, selected }}
                   disabled={!enabled}
-                  onPress={enabled ? () => setView('mine') : undefined}
+                  onPress={enabled ? () => openScreen('mine') : undefined}
                   style={[styles.tab, selected && styles.selectedTab]}
                 >
                   <Icon color={color} size={24} />
@@ -208,8 +236,8 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionCon
         setSaved(true);
         setRefresh(value => value + 1);
       }} />}
-      {recordsApi && view === 'mine' && <View style={StyleSheet.absoluteFill} aria-hidden={!!detailId} pointerEvents={detailId ? 'none' : 'auto'} accessibilityElementsHidden={!!detailId} importantForAccessibility={detailId ? 'no-hide-descendants' : 'auto'}>
-        <MyRecordsScreen api={recordsApi} onClose={closeScreen} onOpenRecord={setDetailId} active={!detailId} />
+      {recordsApi && view === 'mine' && <View ref={mineLayer} style={StyleSheet.absoluteFill} aria-hidden={!!detailId} pointerEvents={detailId ? 'none' : 'auto'} accessibilityElementsHidden={!!detailId} importantForAccessibility={detailId ? 'no-hide-descendants' : 'auto'}>
+        <MyRecordsScreen api={recordsApi} onClose={closeScreen} onOpenRecord={openDetail} active={!detailId} />
       </View>}
       {recordsApi && detailId && <View style={StyleSheet.absoluteFill}><RecordDetailScreen id={detailId} api={recordsApi} onClose={closeDetail} /></View>}
     </View>

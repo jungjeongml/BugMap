@@ -5,6 +5,42 @@ import sharp from 'sharp';
 import { test } from 'node:test';
 import { json, launchRecords } from './support/records.mjs';
 
+test('public signing endpoints require HTTPS and distinct credentials', async () => {
+  const { createObjectStorage } = await import('../dist/media/object-storage.mjs');
+  const local = { MEDIA_S3_ENDPOINT: 'http://127.0.0.1:8333', MEDIA_S3_BUCKET: 'dev', MEDIA_S3_ACCESS_KEY: 'bugmap-media-dev', MEDIA_S3_SECRET_KEY: 'bugmap-media-dev-secret' };
+  assert.ok(createObjectStorage(local));
+  assert.ok(createObjectStorage({ ...local, MEDIA_S3_PUBLIC_ENDPOINT: '' }));
+  assert.throws(() => createObjectStorage({ ...local, MEDIA_S3_PUBLIC_ENDPOINT: 'https://storage.example.test' }), /non-default/);
+  const distinct = { ...local, MEDIA_S3_ACCESS_KEY: 'test-key', MEDIA_S3_SECRET_KEY: 'test-secret' };
+  assert.throws(() => createObjectStorage({ ...distinct, MEDIA_S3_PUBLIC_ENDPOINT: 'http://storage.example.test' }), /HTTPS/);
+  assert.ok(createObjectStorage({ ...distinct, MEDIA_S3_PUBLIC_ENDPOINT: 'https://storage.example.test' }));
+});
+
+test('pruning continues past a complete batch with repeated storage failures', async t => {
+  const { MediaStore } = await import('../dist/media/media.store.mjs');
+  const storage = memoryBucket();
+  const app = await launchRecords(t, { storage });
+  const owner = await app.login('cleanup-progress');
+  const now = Date.now() - 120_000;
+  const rows = Array.from({ length: 101 }, (_, index) => {
+    const id = randomUUID();
+    return { id, ownerId: owner.userId, objectKey: `temporary/${id}`, mimeType: 'image/jpeg', byteSize: 1n,
+      expiresAt: new Date(now + (index < 51 ? -60_000 : 60_000) + index * 100) };
+  });
+  await app.store.db.mediaAsset.createMany({ data: rows });
+  const blocked = new Set(rows.slice(0, 50).map(row => row.id));
+  const clean = storage.deleteMediaArtifacts.bind(storage);
+  storage.deleteMediaArtifacts = async id => { if (blocked.has(id)) throw new Error('object unavailable'); await clean(id); };
+  const media = new MediaStore(app.store.db, storage);
+  t.mock.timers.enable({ apis: ['Date'], now });
+  await assert.rejects(media.pruneExpired(), AggregateError);
+  t.mock.timers.setTime(now + 120_000);
+  assert.equal(await media.pruneExpired(), 1);
+  blocked.clear();
+  assert.equal(await media.pruneExpired(), 50);
+  assert.equal(await app.store.db.mediaAsset.count(), 50);
+});
+
 function memoryBucket() {
   const objects = new Map();
   return {

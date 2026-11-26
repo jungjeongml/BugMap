@@ -46,8 +46,11 @@ export function AuthFlow() {
   const operationRunning = useRef(false);
   const [nicknameNotice, setNicknameNotice] = useState<string>();
   const verifiedAt = useRef<number | null>(null);
+  const restorePending = useRef<Promise<VerifiedAuthSession | null | undefined> | null>(null);
+  const liveSession = useRef<VerifiedAuthSession | undefined>(undefined);
+  liveSession.current = view.screen === 'authenticated' ? view.session : undefined;
 
-  const restoreSession = useCallback(async (background = false) => {
+  const runSessionRestore = useCallback(async (background: boolean) => {
     if (!client || operationRunning.current) return;
     operationRunning.current = true;
     if (!background) setView({ screen: 'restore' });
@@ -73,6 +76,7 @@ export function AuthFlow() {
       const hadSession = verifiedAt.current !== null;
       const session = callback?.session ?? await client.restoreSession();
       verifiedAt.current = session ? Date.now() : null;
+      liveSession.current = session ?? undefined;
       setView(session
         ? { screen: 'authenticated', session, pending: false }
         : { screen: 'login', pending: null, notice: hadSession ? '로그인 세션이 만료됐어요. 다시 로그인해 주세요.' : undefined });
@@ -89,13 +93,22 @@ export function AuthFlow() {
     }
   }, []);
 
-  const accessToken = view.screen === 'authenticated' ? view.session.accessToken : undefined;
+  const restoreSession = useCallback((background = false) => {
+    if (restorePending.current) return restorePending.current;
+    const pending = runSessionRestore(background);
+    restorePending.current = pending;
+    void pending.finally(() => { if (restorePending.current === pending) restorePending.current = null; });
+    return pending;
+  }, [runSessionRestore]);
   const userId = view.screen === 'authenticated' ? view.session.userId : undefined;
   const renewAccess = useCallback(async () => {
     const session = await restoreSession(true);
     return session?.userId === userId ? session?.accessToken : undefined;
   }, [restoreSession, userId]);
-  const recordsApi = useMemo(() => createRecordsApi(createRecordsClient(accessToken, renewAccess)), [accessToken, renewAccess]);
+  const recordsApi = useMemo(() => createRecordsApi(createRecordsClient(
+    () => liveSession.current?.userId === userId ? liveSession.current?.accessToken : undefined,
+    renewAccess,
+  )), [userId, renewAccess]);
 
   useEffect(() => {
     void restoreSession();

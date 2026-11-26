@@ -27,7 +27,7 @@ services:
       AWS_SECRET_ACCESS_KEY: ${MEDIA_S3_SECRET_KEY:-bugmap-media-dev-secret}
       S3_BUCKET: ${MEDIA_S3_BUCKET:-bugmap-media}
     ports:
-      - "${MEDIA_S3_BIND_HOST:-127.0.0.1}:8333:8333"
+      - "127.0.0.1:8333:8333"
     volumes:
       - media-data:/data
 

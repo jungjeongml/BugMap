@@ -12,6 +12,7 @@ import type { MediaVariant, ObjectStorage } from './object-storage.mjs';
 
 const reservationLifetimeMs = 24 * 60 * 60 * 1000;
 const cleanupIntervalMs = 15 * 60 * 1000;
+const cleanupPageSize = 50;
 const maxInputPixels = 40_000_000;
 const formats: Record<PhotoMimeType, string> = { 'image/jpeg': 'jpeg', 'image/png': 'png', 'image/webp': 'webp' };
 const storageTransaction = { isolationLevel: Prisma.TransactionIsolationLevel.ReadCommitted, timeout: 50_000 };
@@ -51,6 +52,7 @@ export class MediaStore implements OnApplicationBootstrap, OnModuleDestroy {
   private readonly logger = new Logger(MediaStore.name);
   private cleanupTimer?: NodeJS.Timeout;
   private cleanup?: Promise<unknown>;
+  private cleanupCursor?: { id: string; expiresAt: Date; cutoff: Date };
 
   constructor(private readonly db: PrismaClient, private readonly storage?: ObjectStorage) {}
 
@@ -119,10 +121,18 @@ export class MediaStore implements OnApplicationBootstrap, OnModuleDestroy {
 
   async pruneExpired(): Promise<number> {
     const storage = this.requireStorage();
+    const cursor = this.cleanupCursor;
+    const cutoff = cursor?.cutoff ?? new Date();
     const expired = await this.db.mediaAsset.findMany({
-      where: { expiresAt: { lte: new Date() }, cleanedAt: null },
-      select: { id: true }, orderBy: { expiresAt: 'asc' }, take: 50,
+      where: {
+        expiresAt: { lte: cutoff }, cleanedAt: null,
+        ...(cursor && { OR: [{ expiresAt: { gt: cursor.expiresAt } }, { expiresAt: cursor.expiresAt, id: { gt: cursor.id } }] }),
+      },
+      select: { id: true, expiresAt: true }, orderBy: [{ expiresAt: 'asc' }, { id: 'asc' }], take: cleanupPageSize,
     });
+    // Keep the cutoff fixed so new expirations cannot postpone retrying failed rows.
+    const last = expired.at(-1);
+    this.cleanupCursor = expired.length === cleanupPageSize && last ? { ...last, cutoff } : undefined;
     const failures: unknown[] = [];
     let count = 0;
     for (const { id } of expired) {

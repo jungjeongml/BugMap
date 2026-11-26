@@ -1,4 +1,5 @@
 import { Readable } from 'node:stream';
+import { isIP } from 'node:net';
 import {
   DeleteObjectCommand, GetObjectCommand, ListObjectsV2Command, PutObjectCommand, S3Client, S3ServiceException,
 } from '@aws-sdk/client-s3';
@@ -135,11 +136,22 @@ export function createObjectStorage(env: NodeJS.ProcessEnv): ObjectStorage | und
     MEDIA_S3_BUCKET: bucket, MEDIA_S3_ACCESS_KEY: accessKeyId, MEDIA_S3_SECRET_KEY: secretAccessKey } = env;
   if (!endpoint && !external && !bucket && !accessKeyId && !secretAccessKey) return;
   if (!endpoint || !bucket || !accessKeyId || !secretAccessKey) throw new Error('Incomplete MEDIA_S3 configuration');
+  const internalOrigin = readEndpoint(endpoint);
+  const signingOrigin = readEndpoint(external || endpoint);
+  const signingUrl = new URL(signingOrigin);
+  const host = signingUrl.hostname;
+  const loopback = host === 'localhost' || host === '[::1]' || (isIP(host) === 4 && host.startsWith('127.'));
+  if (!loopback) {
+    if (signingUrl.protocol !== 'https:') throw new Error('Non-loopback MEDIA_S3 signing endpoints require HTTPS');
+    if (accessKeyId === 'bugmap-media-dev' || secretAccessKey === 'bugmap-media-dev-secret') {
+      throw new Error('Non-loopback MEDIA_S3 signing endpoints require non-default credentials');
+    }
+  }
   const common = {
     region: region || 'us-east-1', credentials: { accessKeyId, secretAccessKey },
     forcePathStyle: true, requestChecksumCalculation: 'WHEN_REQUIRED', responseChecksumValidation: 'WHEN_REQUIRED',
   } as const;
-  const internal = new S3Client({ ...common, endpoint: readEndpoint(endpoint) });
-  const signedEndpoint = external ? new S3Client({ ...common, endpoint: readEndpoint(external) }) : internal;
+  const internal = new S3Client({ ...common, endpoint: internalOrigin });
+  const signedEndpoint = signingOrigin === internalOrigin ? internal : new S3Client({ ...common, endpoint: signingOrigin });
   return new S3ObjectStorage(internal, signedEndpoint, bucket);
 }
