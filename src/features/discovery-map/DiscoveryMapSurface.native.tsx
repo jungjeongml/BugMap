@@ -10,21 +10,34 @@ import { mapBounds } from './recordViewport';
 
 type NativeMapbox = typeof import('@rnmapbox/maps');
 
-const initialCamera = {
+const initialCamera: { centerCoordinate: GeoJSON.Position; zoomLevel: number } = {
   centerCoordinate: [seoulForestCamera.longitude, seoulForestCamera.latitude],
   zoomLevel: seoulForestCamera.zoom,
 };
 
-export function DiscoveryMapSurface({ token, ornamentInset, onStatus, records, selectedCluster, selectedRecord, onBounds, onSelect, onPickLocation, pin, cameraTarget }: DiscoveryMapSurfaceProps) {
+export function DiscoveryMapSurface({ token, ornamentInset, onStatus, records, selectedCluster, clusterPosition, selectedRecord, onBounds, onSelect, onPickLocation, pin, cameraTarget }: DiscoveryMapSurfaceProps) {
   const [mapbox, setMapbox] = useState<NativeMapbox | null>(null);
   const hasLoadedViewport = useRef(false);
   const load = useMemo(() => createMapLoadTracker(onStatus), [onStatus]);
   const data = useMemo(() => recordsGeoJson(records ?? []), [records]);
   const location = useMemo(() => pinGeoJson(pin), [pin]);
   const source = useRef<InstanceType<NativeMapbox['ShapeSource']>>(null);
+  const camera = useRef<import('@rnmapbox/maps').Camera>(null);
+  const viewport = useRef(initialCamera);
+  const cameraBeforeCluster = useRef<typeof initialCamera | null>(null);
   const selection = useRef(0);
   const latestRecords = useRef(records);
   latestRecords.current = records;
+
+  useEffect(() => {
+    if (clusterPosition) {
+      cameraBeforeCluster.current ??= viewport.current;
+      camera.current?.setCamera({ centerCoordinate: [clusterPosition.longitude, clusterPosition.latitude], padding: { paddingTop: 0, paddingBottom: ornamentInset, paddingLeft: 0, paddingRight: 0 }, animationDuration: 0 });
+    } else if (cameraBeforeCluster.current) {
+      camera.current?.setCamera({ ...cameraBeforeCluster.current, padding: { paddingTop: 0, paddingBottom: 0, paddingLeft: 0, paddingRight: 0 }, animationDuration: 0 });
+      cameraBeforeCluster.current = null;
+    }
+  }, [clusterPosition, ornamentInset]);
 
   useEffect(() => {
     if (isRunningInExpoGo()) {
@@ -65,6 +78,8 @@ export function DiscoveryMapSurface({ token, ornamentInset, onStatus, records, s
       logoPosition={{ bottom: ornamentInset, left: 16 }}
       attributionPosition={{ bottom: ornamentInset, right: 16 }}
       onMapIdle={onBounds && (state => {
+        viewport.current = { centerCoordinate: state.properties.center, zoomLevel: state.properties.zoom };
+        if (clusterPosition) return;
         const { sw, ne } = state.properties.bounds;
         onBounds(mapBounds(sw[0], sw[1], ne[0], ne[1]));
       })}
@@ -95,7 +110,7 @@ export function DiscoveryMapSurface({ token, ornamentInset, onStatus, records, s
         }
       }}
     >
-      <Camera defaultSettings={initialCamera} centerCoordinate={cameraTarget ? [cameraTarget.longitude, cameraTarget.latitude] : undefined} zoomLevel={cameraTarget ? 14 : undefined} />
+      <Camera ref={camera} defaultSettings={initialCamera} centerCoordinate={cameraTarget ? [cameraTarget.longitude, cameraTarget.latitude] : undefined} zoomLevel={cameraTarget ? 14 : undefined} />
       <StyleImport id="basemap" existing config={discoveryMapBasemap} />
       {!onPickLocation && <ShapeSource id={recordsSourceId} ref={source} shape={data} cluster clusterRadius={clusterRadius} clusterMaxZoomLevel={20} onPress={async event => {
         const feature = event.features[0];
@@ -103,11 +118,12 @@ export function DiscoveryMapSurface({ token, ornamentInset, onStatus, records, s
         const version = ++selection.current;
         const { recordId, cluster_id, point_count } = feature.properties ?? {};
         if (typeof recordId === 'string') onSelect({ kind: 'record', id: recordId });
-        if (typeof cluster_id !== 'number' || typeof point_count !== 'number') return;
+        if (typeof cluster_id !== 'number' || typeof point_count !== 'number' || feature.geometry.type !== 'Point') return;
+        const [longitude, latitude] = feature.geometry.coordinates;
         try {
           const leaves = await source.current?.getClusterLeaves(feature, point_count, 0);
           if (!leaves || version !== selection.current || records !== latestRecords.current || leaves.features.length !== point_count) return;
-          onSelect({ kind: 'cluster', clusterId: cluster_id, recordIds: leaves.features.map((item: GeoJSON.Feature) => String(item.properties?.recordId)) });
+          onSelect({ kind: 'cluster', clusterId: cluster_id, recordIds: leaves.features.map((item: GeoJSON.Feature) => String(item.properties?.recordId)), position: { longitude, latitude } });
         } catch { /* The native source can change while the camera moves. */ }
       }}>
         <CircleLayer id={clusterLayer} filter={['has', 'point_count']} slot="top" style={{ circleRadius: 24, circleColor: '#18271F', circleStrokeColor: '#B5E974', circleStrokeWidth: ['case', ['==', ['get', 'cluster_id'], selectedCluster ?? -1], 4, 1] }} />

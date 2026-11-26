@@ -4,7 +4,7 @@ import type { Position } from '../records/entry/recordDraft';
 import type { MapRecord } from '../records/recordsApi';
 import type { Bbox } from './recordViewport';
 
-export type MapSelection = { kind: 'cluster'; clusterId: number; recordIds: string[] } | { kind: 'record'; id: string };
+export type MapSelection = { kind: 'cluster'; clusterId: number; recordIds: string[]; position: Position } | { kind: 'record'; id: string };
 
 export type DiscoveryMapSurfaceProps = {
   token: string;
@@ -12,6 +12,7 @@ export type DiscoveryMapSurfaceProps = {
   onStatus: (status: DiscoveryMapStatus) => void;
   records?: MapRecord[];
   selectedCluster?: number;
+  clusterPosition?: Position;
   selectedRecord?: string;
   onBounds?: (bbox: Bbox) => void;
   onSelect?: (selection: MapSelection) => void;

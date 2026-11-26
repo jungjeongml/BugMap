@@ -103,6 +103,7 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionCon
           onBounds={recordsApi ? updateBounds : undefined}
           onSelect={recordsApi ? setSelection : undefined}
           selectedCluster={cluster?.clusterId}
+          clusterPosition={cluster?.position}
           selectedRecord={selected?.id}
         />
       )}

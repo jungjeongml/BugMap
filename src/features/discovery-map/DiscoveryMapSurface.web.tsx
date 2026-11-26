@@ -1,5 +1,5 @@
 import { type CSSProperties, useEffect, useRef } from 'react';
-import type { GeoJSONSource, Map as MapboxMap } from 'mapbox-gl';
+import type { GeoJSONSource, LngLat, Map as MapboxMap, PaddingOptions } from 'mapbox-gl';
 import type { Feature } from 'geojson';
 import 'mapbox-gl/dist/mapbox-gl.css';
 import './discoveryMapSurface.css';
@@ -18,10 +18,11 @@ type MapResourceError = {
 };
 
 export function DiscoveryMapSurface(props: DiscoveryMapSurfaceProps) {
-  const { token, ornamentInset, onStatus, records, selectedCluster, selectedRecord, pin, cameraTarget } = props;
+  const { token, ornamentInset, onStatus, records, selectedCluster, clusterPosition, selectedRecord, pin, cameraTarget } = props;
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapboxMap | null>(null);
   const current = useRef(props);
+  const cameraBeforeCluster = useRef<{ center: LngLat; zoom: number; padding: PaddingOptions } | null>(null);
   current.current = props;
 
   useEffect(() => { (mapRef.current?.getSource(recordsSourceId) as GeoJSONSource | undefined)?.setData(recordsGeoJson(records ?? [])); }, [records]);
@@ -30,6 +31,26 @@ export function DiscoveryMapSurface(props: DiscoveryMapSurfaceProps) {
     if (cameraTarget) mapRef.current?.easeTo({ center: [cameraTarget.longitude, cameraTarget.latitude], zoom: 14 });
   }, [cameraTarget]);
   useEffect(() => { if (mapRef.current?.getLayer(recordsLayer)) highlight(mapRef.current, selectedCluster, selectedRecord); }, [selectedCluster, selectedRecord]);
+  useEffect(() => {
+    const map = mapRef.current;
+    if (!map) return;
+    if (!clusterPosition) {
+      const previous = cameraBeforeCluster.current;
+      if (previous) {
+        cameraBeforeCluster.current = null;
+        map.jumpTo(previous);
+      }
+      return;
+    }
+    const center = [clusterPosition.longitude, clusterPosition.latitude] as [number, number];
+    const container = map.getContainer();
+    const bottom = Math.max(0, Math.min(ornamentInset, container.clientHeight - 80));
+    const marker = map.project(center);
+    cameraBeforeCluster.current ??= { center: map.getCenter(), zoom: map.getZoom(), padding: map.getPadding() };
+    if (marker.y > container.clientHeight - bottom - 30 || marker.y < 40) {
+      map.jumpTo({ center, padding: { top: 0, bottom, left: 0, right: 0 } });
+    }
+  }, [clusterPosition, ornamentInset]);
 
   useEffect(() => {
     const container = containerRef.current;
@@ -72,6 +93,7 @@ export function DiscoveryMapSurface(props: DiscoveryMapSurfaceProps) {
         instance.on('style.import.load', () => load.recover('style'));
         instance.on('style.load', () => { loadedStyle = true; });
         const reportBounds = () => {
+          if (current.current.clusterPosition) return;
           const bounds = instance.getBounds();
           if (bounds) current.current.onBounds?.(mapBounds(bounds.getWest(), bounds.getSouth(), bounds.getEast(), bounds.getNorth()));
         };
@@ -94,7 +116,8 @@ export function DiscoveryMapSurface(props: DiscoveryMapSurfaceProps) {
           const version = ++selectionVersion;
           const { cluster_id, point_count, recordId } = feature.properties ?? {};
           if (typeof recordId === 'string') handlers.onSelect({ kind: 'record', id: recordId });
-          if (typeof cluster_id !== 'number' || typeof point_count !== 'number') return;
+          if (typeof cluster_id !== 'number' || typeof point_count !== 'number' || feature.geometry.type !== 'Point') return;
+          const [longitude, latitude] = feature.geometry.coordinates;
           try {
             const source = instance.getSource(recordsSourceId) as GeoJSONSource;
             const leaves = await new Promise<Feature[]>((resolve, reject) => {
@@ -104,7 +127,7 @@ export function DiscoveryMapSurface(props: DiscoveryMapSurfaceProps) {
               });
             });
             if (!disposed && version === selectionVersion && handlers.records === current.current.records && leaves.length === point_count) {
-              handlers.onSelect({ kind: 'cluster', clusterId: cluster_id, recordIds: leaves.map(leaf => String(leaf.properties?.recordId)) });
+              handlers.onSelect({ kind: 'cluster', clusterId: cluster_id, recordIds: leaves.map(leaf => String(leaf.properties?.recordId)), position: { longitude, latitude } });
             }
           } catch { /* A moved or refreshed viewport can invalidate a cluster ID. */ }
         });
@@ -168,6 +191,7 @@ export function DiscoveryMapSurface(props: DiscoveryMapSurfaceProps) {
       observer?.disconnect();
       map?.remove();
       mapRef.current = null;
+      cameraBeforeCluster.current = null;
     };
   }, [token, onStatus]);
 
