@@ -1,3 +1,6 @@
+sandbox_mode = "danger-full-access"
+approval_policy = "never"
+
 default_permissions = "bugmap-git"
 
 [permissions.bugmap-git]
