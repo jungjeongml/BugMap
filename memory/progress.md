@@ -609,3 +609,12 @@
 - 저장 응답 유실 후 인증 오류가 나도 같은 요청 키를 유지하도록 수정했다. 썸네일 읽기 실패 시 서명 URL 갱신, 묶음이 열렸을 때 지도 제스처 잠금, 상세 복귀 시 목록 스크롤과 포커스 복원을 확인했다. 로컬 사진 저장소는 루프백에 바인딩하고, 정리 작업은 한 번의 순회 동안 만료 기준 시각을 고정해 실패한 항목을 다시 처리할 수 있게 했다. [재시도 계약](../docs/TDD.md) · [로컬 저장소 설정](../server/README.md#로컬-사진-저장소)
 - 타입 검사, `npm test` 100개, 실제 PostGIS·SeaweedFS 서버 테스트 34개, OpenAPI 생성 일치 검사와 웹·iOS·Android 번들 내보내기가 통과했다. 웹 390×844에서 두 테스트 계정으로 사진 3장 첨부, 응답 유실 및 `401` 뒤 단일 기록 저장, 다른 계정의 비공개 기록 `404`, 4건 묶음 스크롤·포커스 복귀, 실패한 썸네일 재로딩을 확인했다. [작성 재시도](../work/bugmap-record-entry-verification/2026-11-26/entry-retry.png) · [지도 묶음](../work/bugmap-record-entry-verification/2026-11-26/cluster-four-records.png) · [다른 계정의 공개 상세](../work/bugmap-record-entry-verification/2026-11-26/viewer-detail.png)
 - iOS·Android 실기기 카메라·GPS·키보드, 큰 글자, 기기에서의 서명 URL 접근 검증이 남아 있다.
+
+## 2026-11-26 — Expo 웹 세션 502 복구
+
+- Expo 프록시의 대상 포트 `18763`에서 인증 서버가 중지된 것을 확인하고 `npm --prefix server start`로 시작했다. 로컬 인증 `/healthz`는 `200`, 로그인 쿠키 없이 요청한 Expo `/v1/auth/web/session`은 `401`을 반환했다. 실제 계정 로그인과 공개 ngrok 경로는 확인하지 않았다.
+
+## 2026-11-26 — iOS 개발 빌드 ExpoLocation 복구
+
+- 기존 iOS Pods에 `ExpoLocation`이 없었다. Expo prebuild의 폴더 재생성을 중단하고 백업한 로컬 iOS 프로젝트 파일 23개를 복원했다. `app.json`의 카메라·사진·위치 권한 문구를 로컬 `ios/app/Info.plist`에 적용했고, `pod update ExpoFileSystem --no-repo-update`로 네이티브 의존성을 동기화했다.
+- 기기용 Xcode 빌드 및 iPhone 설치가 성공했다. 빌드 바이너리에서 `ExpoLocation` 심볼과 위치 권한 문구를 확인했고, 실기기에서 앱 실행 프로세스와 LAN Metro 응답을 확인했다. 앱 화면과 카메라·GPS 조작은 실기기에서 추가 확인이 필요하다.
