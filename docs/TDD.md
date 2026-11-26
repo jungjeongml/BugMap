@@ -343,6 +343,8 @@ LIMIT :page_size;
 - 조회한 공개 기록을 GeoJSON Point로 만들고 필터 결과를 클러스터링 소스에 넣는다. 묶음 배지와 개별 마커는 `CircleLayer`·`SymbolLayer` 등 지도 레이어로 그린다. 기록별 React Native 뷰 생성은 피한다. 묶음을 누르면 선택한 클러스터의 기록 목록을 하단 패널에 연다. 공개 좌표가 같은 기록도 목록에서 각각 선택할 수 있게 한다. 확대 전환과 클러스터 반경은 밀집 데이터·실기기로 조정한다. [RNMapbox ShapeSource](https://rnmapbox.github.io/docs/components/ShapeSource), [RNMapbox SymbolLayer](https://rnmapbox.github.io/docs/components/SymbolLayer)
 - 내 주변 반경을 적용하면 현재 위치 중심의 GeoJSON 원형 폴리곤을 별도 소스의 채움·윤곽 레이어로 그린다. 반경은 미터 단위 지리 거리로 계산한다. 지도와 ‘내 주변 발견’ 목록에 같은 중심·반경과 공개 좌표를 사용하고, 중심에서 공개 좌표까지의 거리가 반경 이하인 기록을 포함한다. 지도 조회에는 현재 지도 영역 조건도 적용한다. `전체`로 바꾸거나 현재 위치를 확인할 수 없으면 반경 레이어를 숨긴다. [Mapbox GeoJSON 소스 명세](https://docs.mapbox.com/style-spec/reference/sources/#geojson)
 - 개별 마커 탭에서 기록 ID를 읽어 선택 상태를 갱신하고, 지도 위에 React Native 상세 카드 한 장을 표시한다. 전체 기록은 기존 상세 API로 가져온다. 선택한 기록이 필터에서 제외되면 선택 상태를 해제한다.
+- 메인과 작성 지도의 GPS 버튼은 공통 위치 조회를 사용한다. 네이티브는 Expo Location 전경 권한과 일회성 위치 조회를 사용한다. 웹은 브라우저 Geolocation으로 이전 위치 캐시를 사용하지 않고 조회하며, 권한 거부와 조회 실패를 구분한다. 웹과 네이티브 지도의 위치 핀은 별도 GeoJSON 소스로 그린다. 메인 지도에 표시한 기기 좌표는 기록 생성 API로 전달하지 않는다.
+- 야간 지도 위 기록 마커와 위치 핀의 원 레이어는 Mapbox `circle-emissive-strength`를 1로 설정한다. 네이티브 묶음 아이콘은 `Images`에 URI와 크기를 담은 이미지 소스 객체로 전달한다.
 
 ## 6. 핵심 처리 흐름
 

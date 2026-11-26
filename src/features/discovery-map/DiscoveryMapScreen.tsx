@@ -4,11 +4,13 @@ import { BackHandler, Platform, Pressable, StatusBar, StyleSheet, Text, View } f
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { getPublicMapboxToken } from '../../config/mapbox.mjs';
 import { layout, mapFlowColors as colors } from '../../theme/tokens';
+import { useCurrentLocation } from '../current-location/useCurrentLocation';
 import { RecordRow } from '../records/RecordRow';
 import { RecordDetailScreen } from '../records/detail/RecordDetailScreen';
 import { RecordEntryScreen } from '../records/entry/RecordEntryScreen';
 import { MyRecordsScreen } from '../records/mine/MyRecordsScreen';
 import type { MapRecord, RecordsApi } from '../records/recordsApi';
+import type { Position } from '../records/entry/recordDraft';
 import { DiscoveryMapSurface, type MapSelection } from './DiscoveryMapSurface';
 import { RecordClusterPanel } from './RecordClusterPanel';
 import type { DiscoveryMapStatus } from './discoveryMapLoad';
@@ -55,6 +57,9 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionCon
   const [query, setQuery] = useState<'loading' | 'ready' | 'failed' | 'limit'>('loading');
   const [refresh, setRefresh] = useState(0);
   const [saved, setSaved] = useState(false);
+  const [userPosition, setUserPosition] = useState<Position>();
+  const [locationNotice, setLocationNotice] = useState<string>();
+  const { locate, locating } = useCurrentLocation();
   const showMap = view === 'map' && !detailId;
   const mapLayer = useRef<ComponentRef<typeof View>>(null);
   const mineLayer = useRef<ComponentRef<typeof View>>(null);
@@ -72,6 +77,18 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionCon
   function openDetail(id: string) {
     detailFocus.current = webFocus();
     setDetailId(id);
+  }
+
+  async function locateOnMap() {
+    setLocationNotice(undefined);
+    const position = await locate();
+    if (!position) return;
+    if (position === 'denied' || position === 'unavailable') {
+      setLocationNotice(position === 'denied' ? '현재 위치를 보려면 위치 권한을 허용해 주세요.' : '현재 위치를 확인하지 못했어요. 다시 시도해 주세요.');
+      return;
+    }
+    closeSelection();
+    setUserPosition(position);
   }
 
   useLayoutEffect(() => {
@@ -133,6 +150,8 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionCon
           selectedCluster={cluster?.clusterId}
           clusterPosition={cluster?.position}
           selectedRecord={selected?.id}
+          pin={userPosition}
+          cameraTarget={userPosition}
         />
       )}
 
@@ -177,9 +196,10 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionCon
           <Pressable
             accessibilityRole="button"
             accessibilityLabel="내 위치로 이동"
-            accessibilityState={{ disabled: true }}
-            disabled
-            style={styles.locate}
+            accessibilityState={{ disabled: status !== 'ready' || locating, busy: locating }}
+            disabled={status !== 'ready' || locating}
+            onPress={() => void locateOnMap()}
+            style={[styles.locate, status !== 'ready' && styles.locateDisabled]}
           >
             <LocateFixed color={colors.location} size={24} />
           </Pressable>
@@ -196,6 +216,7 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionCon
         </View>
 
         <View style={[styles.panel, { paddingBottom: bottomPadding }]}>
+          {(locating || locationNotice) && <Text accessibilityLiveRegion="polite" style={styles.locationNotice}>{locating ? '현재 위치를 찾고 있어요.' : locationNotice}</Text>}
           <View style={styles.handleArea} accessible={false}>
             <View style={styles.handle} />
           </View>
@@ -282,6 +303,8 @@ const styles = StyleSheet.create({
     alignItems: 'center',
     justifyContent: 'center',
   },
+  locateDisabled: { opacity: 0.5 },
+  locationNotice: { color: colors.text, paddingTop: 12, fontSize: 13 },
   record: {
     minHeight: layout.buttonHeight,
     minWidth: 184,
