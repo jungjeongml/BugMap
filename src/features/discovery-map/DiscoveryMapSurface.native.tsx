@@ -5,6 +5,8 @@ import { seoulForestCamera } from '../../config/mapbox.mjs';
 import { createMapLoadTracker } from './discoveryMapLoad';
 import { discoveryMapBasemap, discoveryMapStyle } from './discoveryMapStyle';
 import type { DiscoveryMapSurfaceProps } from './DiscoveryMapSurface';
+import { clusterLabelLayer, clusterLayer, clusterRadius, pinGeoJson, pinLayer, pinSourceId, recordsGeoJson, recordsLayer, recordsSourceId } from './recordLayers';
+import { mapBounds } from './recordViewport';
 
 type NativeMapbox = typeof import('@rnmapbox/maps');
 
@@ -13,10 +15,16 @@ const initialCamera = {
   zoomLevel: seoulForestCamera.zoom,
 };
 
-export function DiscoveryMapSurface({ token, ornamentInset, onStatus }: DiscoveryMapSurfaceProps) {
+export function DiscoveryMapSurface({ token, ornamentInset, onStatus, records, selectedCluster, selectedRecord, onBounds, onSelect, onPickLocation, pin, cameraTarget }: DiscoveryMapSurfaceProps) {
   const [mapbox, setMapbox] = useState<NativeMapbox | null>(null);
   const hasLoadedViewport = useRef(false);
   const load = useMemo(() => createMapLoadTracker(onStatus), [onStatus]);
+  const data = useMemo(() => recordsGeoJson(records ?? []), [records]);
+  const location = useMemo(() => pinGeoJson(pin), [pin]);
+  const source = useRef<InstanceType<NativeMapbox['ShapeSource']>>(null);
+  const selection = useRef(0);
+  const latestRecords = useRef(records);
+  latestRecords.current = records;
 
   useEffect(() => {
     if (isRunningInExpoGo()) {
@@ -44,7 +52,7 @@ export function DiscoveryMapSurface({ token, ornamentInset, onStatus }: Discover
 
   if (!mapbox) return null;
 
-  const { Camera, MapView, StyleImport } = mapbox;
+  const { Camera, CircleLayer, MapView, ShapeSource, StyleImport, SymbolLayer } = mapbox;
   return (
     <MapView
       style={StyleSheet.absoluteFill}
@@ -56,6 +64,14 @@ export function DiscoveryMapSurface({ token, ornamentInset, onStatus }: Discover
       pitchEnabled={false}
       logoPosition={{ bottom: ornamentInset, left: 16 }}
       attributionPosition={{ bottom: ornamentInset, right: 16 }}
+      onMapIdle={onBounds && (state => {
+        const { sw, ne } = state.properties.bounds;
+        onBounds(mapBounds(sw[0], sw[1], ne[0], ne[1]));
+      })}
+      onPress={onPickLocation && (feature => {
+        const [longitude, latitude] = feature.geometry.coordinates;
+        onPickLocation({ longitude, latitude });
+      })}
       onDidFinishLoadingStyle={() => load.recover('style')}
       onDidFinishLoadingMap={() => {
         hasLoadedViewport.current = true;
@@ -79,8 +95,28 @@ export function DiscoveryMapSurface({ token, ornamentInset, onStatus }: Discover
         }
       }}
     >
-      <Camera defaultSettings={initialCamera} />
+      <Camera defaultSettings={initialCamera} centerCoordinate={cameraTarget ? [cameraTarget.longitude, cameraTarget.latitude] : undefined} zoomLevel={cameraTarget ? 14 : undefined} />
       <StyleImport id="basemap" existing config={discoveryMapBasemap} />
+      {!onPickLocation && <ShapeSource id={recordsSourceId} ref={source} shape={data} cluster clusterRadius={clusterRadius} clusterMaxZoomLevel={20} onPress={async event => {
+        const feature = event.features[0];
+        if (!feature || !onSelect) return;
+        const version = ++selection.current;
+        const { recordId, cluster_id, point_count } = feature.properties ?? {};
+        if (typeof recordId === 'string') onSelect({ kind: 'record', id: recordId });
+        if (typeof cluster_id !== 'number' || typeof point_count !== 'number') return;
+        try {
+          const leaves = await source.current?.getClusterLeaves(feature, point_count, 0);
+          if (!leaves || version !== selection.current || records !== latestRecords.current || leaves.features.length !== point_count) return;
+          onSelect({ kind: 'cluster', clusterId: cluster_id, recordIds: leaves.features.map((item: GeoJSON.Feature) => String(item.properties?.recordId)) });
+        } catch { /* The native source can change while the camera moves. */ }
+      }}>
+        <CircleLayer id={clusterLayer} filter={['has', 'point_count']} slot="top" style={{ circleRadius: 24, circleColor: '#18271F', circleStrokeColor: '#B5E974', circleStrokeWidth: ['case', ['==', ['get', 'cluster_id'], selectedCluster ?? -1], 4, 1] }} />
+        <SymbolLayer id={clusterLabelLayer} filter={['has', 'point_count']} slot="top" style={{ textField: ['concat', '기록 ', ['get', 'point_count_abbreviated']], textSize: 12, textAllowOverlap: true, textColor: '#F3F7EE' }} />
+        <CircleLayer id={recordsLayer} filter={['!', ['has', 'point_count']]} slot="top" style={{ circleRadius: 7, circleColor: ['match', ['get', 'kind'], 'collected', '#80BFD8', '#C5EE79'], circleStrokeColor: '#101C16', circleStrokeWidth: ['case', ['==', ['get', 'recordId'], selectedRecord ?? ''], 4, 1] }} />
+      </ShapeSource>}
+      {onPickLocation && <ShapeSource id={pinSourceId} shape={location}>
+        <CircleLayer id={pinLayer} slot="top" style={{ circleRadius: 9, circleColor: '#C5EE79', circleStrokeColor: '#202E13', circleStrokeWidth: 3 }} />
+      </ShapeSource>}
     </MapView>
   );
 }

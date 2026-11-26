@@ -8,6 +8,9 @@ import { AuthModule } from './auth/auth.module.mjs';
 import { providersToken } from './auth/auth.controller.mjs';
 import type { AuthStore } from './auth/auth.store.mjs';
 import type { Providers } from './auth/providers.mjs';
+import { MediaModule } from './media/media.module.mjs';
+import type { ObjectStorage } from './media/object-storage.mjs';
+import { SightingsModule } from './sightings/sightings.module.mjs';
 
 export function parseWebOrigin(value: string | undefined): URL | undefined {
   if (!value) return;
@@ -32,10 +35,12 @@ class HealthController {
 }
 
 export async function createAuthApp(
-  store: AuthStore, providers: Providers, webOrigin?: URL,
+  store: AuthStore, providers: Providers, webOrigin?: URL, storage?: ObjectStorage,
 ): Promise<NestExpressApplication> {
+  const auth = AuthModule.register(store, providers, webOrigin);
+  const media = MediaModule.register(auth, storage);
   @Module({
-    imports: [AuthModule.register(store, providers, webOrigin)],
+    imports: [auth, media, SightingsModule.register(auth, media)],
     controllers: [HealthController],
   })
   class AppModule {}

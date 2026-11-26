@@ -90,9 +90,6 @@ model SpentRefreshToken {
   @@map("spent_refresh_tokens")
 }
 
-// Planned models. See docs/TDD.md §4 for SQL constraints and partial indexes
-// to add when creating the feature migrations.
-
 model MediaAsset {
   id            String         @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
   ownerId       String         @map("owner_id") @db.Uuid
@@ -102,6 +99,7 @@ model MediaAsset {
   byteSize      BigInt         @map("byte_size")
   status        String         @default("pending")
   expiresAt     DateTime       @map("expires_at") @db.Timestamptz(3)
+  cleanedAt     DateTime?      @map("cleaned_at") @db.Timestamptz(3)
   createdAt     DateTime       @default(now()) @map("created_at") @db.Timestamptz(3)
   sightingPhoto SightingPhoto?
   adoptionPhoto AdoptionPhoto?
@@ -126,7 +124,7 @@ model Sighting {
   photos             SightingPhoto[]
   chatRooms          ChatRoom[]
 
-  @@index([authorId, occurredAt(sort: Desc), id], map: "ix_sightings_author_time")
+  @@index([authorId, occurredAt(sort: Desc), id(sort: Desc)], map: "ix_sightings_author_time")
   @@map("sightings")
 }
 
@@ -142,6 +140,7 @@ model SightingPhoto {
   @@map("sighting_photos")
 }
 
+// Planned models below also require feature-specific SQL migrations.
 model FreePost {
   id        String            @id @default(dbgenerated("gen_random_uuid()")) @db.Uuid
   authorId  String            @map("author_id") @db.Uuid

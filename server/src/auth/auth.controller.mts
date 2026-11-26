@@ -1,34 +1,21 @@
 import {
-  BadRequestException, Body, ConflictException, Controller, ForbiddenException, Get, HttpCode, Inject,
+  BadRequestException, Body, ConflictException, Controller, Get, HttpCode, Inject,
   NotFoundException, Param, Post, Query, Req, Res, UnauthorizedException, UnsupportedMediaTypeException,
 } from '@nestjs/common';
 import type { Request, Response } from 'express';
 import type { Providers } from './providers.mjs';
 import { AuthStore, randomToken, sessionLifetime, stateLifetime } from './auth.store.mjs';
 import type { ProviderId } from './auth.store.mjs';
+import {
+  assertWebOrigin, authenticateBearerRequest, authenticateWebRequest, opaqueToken, readCookie,
+  webCookie, webOriginToken, webScope, webScopePrefix,
+} from './auth-request.mjs';
 
 const appCallback = 'bugmap://auth/callback';
-const opaqueToken = /^[A-Za-z0-9_-]{43}$/;
 const pkceVerifier = /^[A-Za-z0-9._~-]{43,128}$/;
 const appState = /^[A-Za-z0-9._~-]{1,256}$/;
-const accessToken = /^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}\.[A-Za-z0-9_-]{43}$/;
 const cancelErrors = new Set(['access_denied', 'user_cancelled_authorize']);
 export const providersToken = Symbol('providers');
-export const webOriginToken = Symbol('webOrigin');
-const webScopePrefix = 'web:';
-
-function webScope(origin: URL): string {
-  // Keep in-flight web codes and sessions bound to their original app origin without a DB migration.
-  return webScopePrefix + origin.href;
-}
-
-function webCookie(origin: URL) {
-  const secure = origin.protocol === 'https:';
-  return {
-    name: secure ? '__Host-bugmap-session' : 'bugmap-session',
-    options: { path: '/', secure, httpOnly: true, sameSite: 'lax' } as const,
-  };
-}
 
 function providerId(value: unknown): ProviderId {
   if (value === 'kakao' || value === 'google' || value === 'apple') return value;
@@ -54,12 +41,6 @@ function appUrl(destination: string, state: string, outcome: { code: string } | 
 
 function browserCookieName(state: string): string {
   return '__Host-bugmap-' + state;
-}
-
-function readCookie(request: Request, name: string): string {
-  const cookie = request.headers.cookie?.split(';').map(item => item.trim())
-    .find(item => item.startsWith(name + '='));
-  return cookie?.slice(name.length + 1) ?? '';
 }
 
 const browserCookie = { path: '/', secure: true, httpOnly: true, sameSite: 'none' } as const;
@@ -158,11 +139,7 @@ export class AuthController {
 
   @Get('web/session')
   async webSession(@Req() request: Request) {
-    const origin = this.requireWebOrigin();
-    const token = readCookie(request, webCookie(origin).name);
-    const session = opaqueToken.test(token) ? await this.store.findSessionUser(token, webScope(origin)) : undefined;
-    if (!session) throw new UnauthorizedException();
-    return session;
+    return authenticateWebRequest(request, this.store, this.requireWebOrigin());
   }
 
   @Post('web/nickname')
@@ -170,16 +147,15 @@ export class AuthController {
   async webNickname(@Body() body: unknown, @Req() request: Request) {
     const origin = this.requireWebOrigin(request);
     if (!request.is('application/json')) throw new UnsupportedMediaTypeException();
-    const token = readCookie(request, webCookie(origin).name);
-    const session = opaqueToken.test(token) ? await this.store.findSessionUser(token, webScope(origin)) : undefined;
-    if (!session || textValue(body, 'userId') !== session.userId) throw new UnauthorizedException();
+    const session = await authenticateWebRequest(request, this.store, origin);
+    if (textValue(body, 'userId') !== session.userId) throw new UnauthorizedException();
     return this.saveNickname(session.userId, body);
   }
 
   @Post('nickname')
   @HttpCode(200)
-  async nickname(@Body() body: unknown, @Req() request: Request, @Res({ passthrough: true }) response: Response) {
-    return this.saveNickname((await this.me(request, response)).userId, body);
+  async nickname(@Body() body: unknown, @Req() request: Request) {
+    return this.saveNickname((await authenticateBearerRequest(request, this.store)).userId, body);
   }
 
   private async saveNickname(userId: string, body: unknown) {
@@ -220,19 +196,13 @@ export class AuthController {
   }
 
   @Get('me')
-  async me(@Req() request: Request, @Res({ passthrough: true }) response: Response) {
-    const token = /^Bearer (.+)$/i.exec(request.headers.authorization ?? '')?.[1] ?? '';
-    const user = accessToken.test(token) ? await this.store.findAccessUser(token) : undefined;
-    if (!user) {
-      response.set('WWW-Authenticate', 'Bearer');
-      throw new UnauthorizedException();
-    }
-    return user;
+  async me(@Req() request: Request) {
+    return authenticateBearerRequest(request, this.store);
   }
 
   private requireWebOrigin(request?: Request): URL {
     if (!this.webOrigin) throw new NotFoundException();
-    if (request && request.headers.origin !== this.webOrigin.origin) throw new ForbiddenException();
+    if (request) assertWebOrigin(request, this.webOrigin);
     return this.webOrigin;
   }
 

@@ -1,9 +1,11 @@
 import { LogOut } from 'lucide-react-native';
-import { useCallback, useEffect, useRef, useState } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState } from 'react';
 import { ActivityIndicator, AppState, Pressable, StatusBar, StyleSheet, Text, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
 import { colors, layout, mapFlowColors } from '../../theme/tokens';
+import { createRecordsClient } from '../../api/client';
 import { DiscoveryMapScreen } from '../discovery-map/DiscoveryMapScreen';
+import { createRecordsApi } from '../records/recordsApi';
 import { AuthError, shouldRevalidateSession, type AuthProvider } from './session/authClient';
 import { authRuntime, type VerifiedAuthSession } from './session/authRuntime';
 import { LoginScreen } from './login/LoginScreen';
@@ -45,14 +47,14 @@ export function AuthFlow() {
   const [nicknameNotice, setNicknameNotice] = useState<string>();
   const verifiedAt = useRef<number | null>(null);
 
-  const restoreSession = useCallback(async () => {
+  const restoreSession = useCallback(async (background = false) => {
     if (!client || operationRunning.current) return;
     operationRunning.current = true;
-    setView({ screen: 'restore' });
+    if (!background) setView({ screen: 'restore' });
     try {
       let callback;
       try {
-        callback = await client.completeSignIn?.();
+        callback = background ? undefined : await client.completeSignIn?.();
       } catch (error) {
         verifiedAt.current = null;
         setView({
@@ -74,8 +76,9 @@ export function AuthFlow() {
       setView(session
         ? { screen: 'authenticated', session, pending: false }
         : { screen: 'login', pending: null, notice: hadSession ? '로그인 세션이 만료됐어요. 다시 로그인해 주세요.' : undefined });
+      return session;
     } catch (error) {
-      setView({
+      if (!background) setView({
         screen: 'restore',
         notice: error instanceof AuthError && error.kind === 'network'
           ? '연결을 확인한 뒤 다시 시도해 주세요.'
@@ -85,6 +88,14 @@ export function AuthFlow() {
       operationRunning.current = false;
     }
   }, []);
+
+  const accessToken = view.screen === 'authenticated' ? view.session.accessToken : undefined;
+  const userId = view.screen === 'authenticated' ? view.session.userId : undefined;
+  const renewAccess = useCallback(async () => {
+    const session = await restoreSession(true);
+    return session?.userId === userId ? session?.accessToken : undefined;
+  }, [restoreSession, userId]);
+  const recordsApi = useMemo(() => createRecordsApi(createRecordsClient(accessToken, renewAccess)), [accessToken, renewAccess]);
 
   useEffect(() => {
     void restoreSession();
@@ -96,7 +107,7 @@ export function AuthFlow() {
     if (!client || !showingMap) return;
     const subscription = AppState.addEventListener('change', state => {
       if (state === 'active' && shouldRevalidateSession(verifiedAt.current, Date.now())) {
-        void restoreSession();
+        void restoreSession(true);
       }
     });
     return () => subscription.remove();
@@ -226,6 +237,8 @@ export function AuthFlow() {
 
   return (
     <DiscoveryMapScreen
+      key={view.session.userId}
+      recordsApi={recordsApi}
       sessionControls={
         <>
           <Pressable

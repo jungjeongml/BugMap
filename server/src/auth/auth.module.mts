@@ -1,6 +1,7 @@
 import { Inject, Injectable, Module } from '@nestjs/common';
 import type { DynamicModule, OnApplicationShutdown } from '@nestjs/common';
-import { AuthController, providersToken, webOriginToken } from './auth.controller.mjs';
+import { AuthController, providersToken } from './auth.controller.mjs';
+import { webOriginToken } from './auth-request.mjs';
 import { AuthStore } from './auth.store.mjs';
 import type { Providers } from './providers.mjs';
 
@@ -24,7 +25,7 @@ export class AuthModule {
         { provide: webOriginToken, useValue: webOrigin ?? null },
         StoreShutdown,
       ],
-      exports: [providersToken],
+      exports: [AuthStore, providersToken, webOriginToken],
     };
   }
 }
