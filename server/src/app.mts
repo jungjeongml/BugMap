@@ -3,7 +3,7 @@ import { isIP } from 'node:net';
 import { Controller, Get, Inject, Module } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
 import type { NestExpressApplication } from '@nestjs/platform-express';
-import type { Request, Response } from 'express';
+import type { Request, RequestHandler, Response } from 'express';
 import { AuthModule } from './auth/auth.module.mjs';
 import { providersToken } from './auth/auth.controller.mjs';
 import type { AuthStore } from './auth/auth.store.mjs';
@@ -36,6 +36,7 @@ class HealthController {
 
 export async function createAuthApp(
   store: AuthStore, providers: Providers, webOrigin?: URL, storage?: ObjectStorage,
+  mediaProxy?: RequestHandler,
 ): Promise<NestExpressApplication> {
   const auth = AuthModule.register(store, providers, webOrigin);
   const media = MediaModule.register(auth, storage);
@@ -54,6 +55,7 @@ export async function createAuthApp(
     });
     next();
   });
+  if (mediaProxy) app.use(mediaProxy);
   app.useBodyParser('json', { limit: '16kb' });
   app.useBodyParser('urlencoded', { limit: '16kb', extended: false });
   return app;

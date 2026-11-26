@@ -5,12 +5,13 @@ import {
 } from '@aws-sdk/client-s3';
 import { getSignedUrl } from '@aws-sdk/s3-request-presigner';
 import { BadRequestException, ServiceUnavailableException } from '@nestjs/common';
-import type { PhotoMimeType } from './media.dto.mjs';
+import type { PhotoMimeType, UploadIntentRequest } from './media.dto.mjs';
 
 export const uploadUrlLifetimeSeconds = 5 * 60;
 const readUrlLifetimeSeconds = 5 * 60;
 const storageTimeoutMs = 15_000;
 export type MediaVariant = 'image' | 'thumbnail';
+type WrapSignedMediaUrl = (url: string, expiresAt: number, upload?: UploadIntentRequest) => string;
 
 export interface ObjectStorage {
   signUpload(id: string, mimeType: PhotoMimeType, byteSize: number, signingDate: Date): Promise<string>;
@@ -41,17 +42,19 @@ class S3ObjectStorage implements ObjectStorage {
     private readonly internal: S3Client,
     private readonly signedEndpoint: S3Client,
     private readonly bucket: string,
+    private readonly wrapSignedUrl?: WrapSignedMediaUrl,
   ) {}
 
   async signUpload(id: string, mimeType: PhotoMimeType, byteSize: number, signingDate: Date): Promise<string> {
     try {
-      return await getSignedUrl(this.signedEndpoint, new PutObjectCommand({
+      const url = await getSignedUrl(this.signedEndpoint, new PutObjectCommand({
         Bucket: this.bucket, Key: temporaryKey(id), ContentType: mimeType, ContentLength: byteSize,
       }), {
         expiresIn: uploadUrlLifetimeSeconds,
         signingDate,
         signableHeaders: new Set(['content-type', 'content-length']),
       });
+      return this.wrapSignedUrl?.(url, signingDate.getTime() + uploadUrlLifetimeSeconds * 1000, { mimeType, byteSize }) ?? url;
     } catch {
       throw storageUnavailable();
     }
@@ -95,9 +98,11 @@ class S3ObjectStorage implements ObjectStorage {
 
   async signMediaRead(objectKey: string, variant: MediaVariant): Promise<string> {
     try {
-      return await getSignedUrl(this.signedEndpoint, new GetObjectCommand({
+      const signingDate = new Date(Math.floor(Date.now() / 1000) * 1000);
+      const url = await getSignedUrl(this.signedEndpoint, new GetObjectCommand({
         Bucket: this.bucket, Key: publishedKey(objectKey, variant),
-      }), { expiresIn: readUrlLifetimeSeconds });
+      }), { expiresIn: readUrlLifetimeSeconds, signingDate });
+      return this.wrapSignedUrl?.(url, signingDate.getTime() + readUrlLifetimeSeconds * 1000) ?? url;
     } catch {
       throw storageUnavailable();
     }
@@ -131,11 +136,12 @@ function readEndpoint(value: string): string {
   return endpoint.origin;
 }
 
-export function createObjectStorage(env: NodeJS.ProcessEnv): ObjectStorage | undefined {
+export function createObjectStorage(env: NodeJS.ProcessEnv, wrapSignedUrl?: WrapSignedMediaUrl): ObjectStorage | undefined {
   const { MEDIA_S3_ENDPOINT: endpoint, MEDIA_S3_PUBLIC_ENDPOINT: external, MEDIA_S3_REGION: region,
     MEDIA_S3_BUCKET: bucket, MEDIA_S3_ACCESS_KEY: accessKeyId, MEDIA_S3_SECRET_KEY: secretAccessKey } = env;
   if (!endpoint && !external && !bucket && !accessKeyId && !secretAccessKey) return;
   if (!endpoint || !bucket || !accessKeyId || !secretAccessKey) throw new Error('Incomplete MEDIA_S3 configuration');
+  if (wrapSignedUrl && external) throw new Error('Choose either the development media proxy or MEDIA_S3_PUBLIC_ENDPOINT');
   const internalOrigin = readEndpoint(endpoint);
   const signingOrigin = readEndpoint(external || endpoint);
   const signingUrl = new URL(signingOrigin);
@@ -153,5 +159,5 @@ export function createObjectStorage(env: NodeJS.ProcessEnv): ObjectStorage | und
   } as const;
   const internal = new S3Client({ ...common, endpoint: internalOrigin });
   const signedEndpoint = signingOrigin === internalOrigin ? internal : new S3Client({ ...common, endpoint: signingOrigin });
-  return new S3ObjectStorage(internal, signedEndpoint, bucket);
+  return new S3ObjectStorage(internal, signedEndpoint, bucket, wrapSignedUrl);
 }

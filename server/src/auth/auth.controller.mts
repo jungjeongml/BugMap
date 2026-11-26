@@ -36,6 +36,8 @@ function textValue(input: unknown, key: string): string {
 function appUrl(destination: string, state: string, outcome: { code: string } | { error: string }): string {
   const url = new URL(destination);
   url.search = new URLSearchParams({ state, ...outcome }).toString();
+  // An explicit empty fragment prevents the browser from inheriting an earlier fragment.
+  if (destination === appCallback) url.hash = '#';
   return url.href;
 }
 

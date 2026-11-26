@@ -9,7 +9,7 @@ const state = '11'.repeat(32);
 const verifier = 'ab'.repeat(32);
 const session = { accessToken: 'access', refreshToken: 'refresh', userId: 'user', displayName: null };
 
-function setup({ token = null, browser, request } = {}) {
+function setup({ token = null, browser, request, onInvalidCallback } = {}) {
   let stored = token;
   const browserCalls = [];
   const apiCalls = [];
@@ -28,6 +28,7 @@ function setup({ token = null, browser, request } = {}) {
       apiCalls.push([url, init.method, body]);
       return request?.(url, body, init) ?? Response.json(session);
     },
+    onInvalidCallback,
     refreshTokens: {
       read: async () => stored,
       write: async value => { stored = value; },
@@ -82,6 +83,7 @@ test('rejects an unexpected callback URI, state, duplicate parameters, and fragm
     `${redirectUri}?code=c&code=other&state=${state}`,
     `${redirectUri}?code=c&error=access_denied&state=${state}`,
     `${redirectUri}?code=c&state=${state}#access_token=wrong`,
+    `${redirectUri}?code=c&state=${state}##`,
     `${redirectUri}?code=c&state=${state}&refresh_token=wrong`,
     `${redirectUri}?code=%ZZ&state=${state}`,
   ]) {
@@ -89,6 +91,36 @@ test('rejects an unexpected callback URI, state, duplicate parameters, and fragm
     await assert.rejects(client.signIn('kakao'), { kind: 'callback' });
     assert.deepEqual(apiCalls, []);
     assert.equal(stored(), null);
+  }
+});
+
+test('exchanges a Google callback with an empty fragment and restores the saved nickname', async () => {
+  const { client, apiCalls } = setup({
+    browser: () => ({ type: 'success', url: `${redirectUri}?state=${state}&code=app_code#` }),
+    request: () => Response.json({ ...session, displayName: '숲길관찰자' }),
+  });
+  assert.deepEqual(await client.signIn('google'), {
+    kind: 'authenticated', session: { accessToken: 'access', userId: 'user', displayName: '숲길관찰자' },
+  });
+  assert.equal(apiCalls[0][2].code, 'app_code');
+});
+
+test('reports only the reason a mobile login callback is rejected', async () => {
+  for (const [url, reason] of [
+    [`bugmap://other/callback?code=private&state=${state}`, 'return-address'],
+    [`${redirectUri}?code=private&state=${state}#fragment`, 'fragment'],
+    [`${redirectUri}?code=%ZZ&state=${state}`, 'encoding'],
+    [`${redirectUri}?code=private&state=wrong`, 'state'],
+    [`${redirectUri}?code=private&state=${state}&extra=private`, 'parameters'],
+  ]) {
+    const diagnostics = [];
+    const { client, apiCalls } = setup({
+      browser: () => ({ type: 'success', url }),
+      onInvalidCallback: (...args) => diagnostics.push(args),
+    });
+    await assert.rejects(client.signIn('google'), { kind: 'callback' });
+    assert.deepEqual(diagnostics, [[reason]]);
+    assert.deepEqual(apiCalls, []);
   }
 });
 

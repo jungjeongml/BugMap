@@ -46,7 +46,16 @@ npm start
 
 `media` 서비스는 `127.0.0.1:8333`에서 서명 요청을 받는 비공개 SeaweedFS 버킷을 만들고 `media-data` 볼륨에 파일을 보관한다. 기록 작성을 사용하려면 `server/.env.example`의 `MEDIA_S3_*` 항목을 `server/.env`에 채운다.
 
-서버에서 접근하는 주소는 `MEDIA_S3_ENDPOINT`, 브라우저와 기기가 받는 서명 URL의 주소는 `MEDIA_S3_PUBLIC_ENDPOINT`로 설정한다. Compose의 저장소 포트는 루프백에 바인딩된다. 물리 기기에서는 기본 개발 키와 비밀번호를 교체하고, 기기에서 접근 가능한 비공개 HTTPS 프록시 주소를 서명 주소로 설정한다. 키는 Compose와 서버에서 같은 값을 쓴다. 기본 브라우저 허용 출처는 `http://localhost:8081`, `http://127.0.0.1:8081`이다. Expo 웹 주소를 바꾸면 Compose의 `MEDIA_S3_ALLOWED_ORIGINS`에도 반영한다.
+서버에서 접근하는 주소는 `MEDIA_S3_ENDPOINT`로 설정한다. Compose의 저장소 포트는 루프백에 바인딩된다. 키는 Compose와 서버에서 같은 값을 쓴다. 기본 브라우저 허용 출처는 `http://localhost:8081`, `http://127.0.0.1:8081`이다. 별도 저장소 HTTPS 주소를 쓰는 경우 Expo 웹 주소가 바뀌면 Compose의 `MEDIA_S3_ALLOWED_ORIGINS`에도 반영한다.
+
+실기기 개발 테스트에서 인증 서버의 ngrok 주소를 사진에도 사용하려면 `server/.env`에 `MEDIA_S3_PROXY_VIA_API=true`를 넣고 `MEDIA_S3_PUBLIC_ENDPOINT`는 비워 둔다. `npm --prefix server start`로 서버를 재시작하면 기존 `AUTH_PUBLIC_ORIGIN`이 사진의 서명 주소에도 사용된다. 저장소는 루프백에서 실행되며, 개발 프록시는 만료 전에 서버가 서명한 업로드·조회만 전달한다. 서버를 다시 시작하면 기존 단기 URL은 만료되므로 앱에서 업로드를 다시 시도하거나 기록 상세를 새로 연다. ngrok은 `--inspect=false`로 실행하고 프록시 요청 로그에 서명 URL 경로를 남기지 않는다.
+
+별도 HTTPS 저장소를 사용할 때는 `MEDIA_S3_PUBLIC_ENDPOINT`에 해당 주소를 넣는다. 두 설정을 모두 비우면 URL이 `127.0.0.1:8333`으로 발급돼 같은 Mac의 브라우저에서 사용할 수 있다. 별도 터널을 만드는 경우 다음처럼 설정한다.
+
+1. `server/.env`의 `MEDIA_S3_ACCESS_KEY`와 `MEDIA_S3_SECRET_KEY`를 각각 `openssl rand -hex 16`, `openssl rand -hex 32`로 생성한 값으로 교체한다. 기존 `MEDIA_S3_BUCKET`과 `MEDIA_S3_ENDPOINT`를 사용한다.
+2. 프로젝트 루트에서 `docker compose --env-file server/.env up -d --no-deps media`를 실행한다. Compose가 같은 키로 컨테이너를 갱신하고 `media-data` 볼륨의 사진을 계속 사용한다.
+3. 별도 Mac 터미널에서 `cloudflared tunnel --url http://127.0.0.1:8333`을 실행한다. 발급된 HTTPS 주소를 `server/.env`의 `MEDIA_S3_PUBLIC_ENDPOINT`에 넣고 `npm --prefix server start`로 인증·기록 서버를 재시작한다. [Cloudflare Quick Tunnels](https://developers.cloudflare.com/tunnel/get-started/quick-tunnels/)
+4. iPhone에서 새 사진으로 업로드와 기록 저장을 시도하고, 저장한 기록의 사진이 다시 열리는지 확인한다. 터널을 다시 열어 주소가 바뀌면 `MEDIA_S3_PUBLIC_ENDPOINT`를 갱신하고 서버를 다시 시작한다.
 
 사진마다 10 MiB까지 허용한다. 업로드와 읽기 URL의 유효 기간은 5분이다. 연결되지 않은 업로드는 예약한 지 24시간 후 정리 대상이 된다. 서버는 15분 간격으로 정리하며 연결된 사진의 게시 이미지와 썸네일을 유지한다.
 

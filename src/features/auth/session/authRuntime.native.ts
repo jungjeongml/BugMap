@@ -27,6 +27,7 @@ function createAuthRuntime(): AuthRuntime {
         encoding: Crypto.CryptoEncoding.BASE64,
       }),
       openAuthSession: openAuthSessionAsync,
+      onInvalidCallback: __DEV__ ? reason => console.info('[BugMap auth] Callback rejected:', reason) : undefined,
       request: fetch,
       refreshTokens: {
         read: () => SecureStore.getItemAsync(refreshTokenKey, secureStoreOptions),
