@@ -8,12 +8,14 @@ const authRoutes = new Map([
   ['/v1/auth/web/session', 'GET'],
   ['/v1/auth/web/logout', 'POST'],
   ['/v1/auth/web/nickname', 'POST'],
+  ['/v1/auth/web/nickname/edit', 'POST'],
 ]);
 const recordRoutes = [
   ['POST', /^\/v1\/media\/upload-intents$/],
   ['POST', /^\/v1\/media\/[0-9a-f-]{36}\/complete$/],
   ['POST', /^\/v1\/sightings$/],
   ['GET', /^\/v1\/sightings(?:\/mine|\/[0-9a-f-]{36})?$/],
+  ['PATCH', /^\/v1\/sightings\/[0-9a-f-]{36}\/location$/],
 ];
 
 config.server.enhanceMiddleware = (middleware, server) => {

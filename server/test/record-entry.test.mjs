@@ -122,3 +122,60 @@ test('owners can see private records while dateline map pages only return public
   assert.equal(second.nextCursor, null);
   assert.equal((await request('sightings?bbox=1,2,3,91', { session: viewer })).status, 400);
 });
+
+test('my record pages count all active records by kind independently of the cursor', async t => {
+  const { login, pool, request } = await launchRecords(t);
+  const owner = await login('observer');
+  const viewer = await login('viewer');
+  const older = randomUUID();
+  const newer = randomUUID();
+  await pool.query(`
+    INSERT INTO sightings (id, author_id, kind, occurred_at, deleted_at) VALUES
+      ($1, $3, 'observed', '2026-11-01', NULL),
+      ($2, $3, 'collected', '2026-11-02', NULL),
+      (gen_random_uuid(), $3, 'collected', '2026-11-03', now()),
+      (gen_random_uuid(), $4, 'observed', '2026-11-04', NULL)
+  `, [older, newer, owner.userId, viewer.userId]);
+
+  const first = await json(await request('sightings/mine?limit=1', { session: owner }), 200);
+  assert.deepEqual(first.items.map(item => item.id), [newer]);
+  assert.equal(first.items[0].publicLocation, null);
+  assert.deepEqual(first.counts, { observation: 1, collection: 1 });
+  const second = await json(await request(`sightings/mine?limit=1&cursor=${first.nextCursor}`, { session: owner }), 200);
+  assert.deepEqual(second.items.map(item => item.id), [older]);
+  assert.deepEqual(second.counts, first.counts);
+  assert.equal(second.nextCursor, null);
+  const empty = await login('empty');
+  assert.deepEqual(await json(await request('sightings/mine', { session: empty }), 200), {
+    items: [], nextCursor: null, counts: { observation: 0, collection: 0 },
+  });
+});
+
+test('only the owner can add a missing location and retry the same coordinates', async t => {
+  const { login, pool, request } = await launchRecords(t);
+  const owner = await login('observer', true);
+  const viewer = await login('viewer');
+  const { rows: [{ id }] } = await pool.query(
+    "INSERT INTO sightings (author_id, kind, occurred_at) VALUES ($1, 'observed', now()) RETURNING id",
+    [owner.userId],
+  );
+  const exact = { longitude: 127.037, latitude: 37.544 };
+  const path = `sightings/${id}/location`;
+  const update = (session, body, headers) => request(path, { method: 'PATCH', session, body, headers });
+  assert.equal((await update(viewer, exact)).status, 404);
+  assert.equal((await update(owner, exact, { origin: 'https://other.example.test' })).status, 403);
+  assert.equal((await update(owner, { ...exact, latitude: 91 })).status, 400);
+
+  await Promise.all([update(owner, exact), update(owner, exact)].map(async response => {
+    assert.deepEqual(await json(await response, 200), { id });
+  }));
+  assert.equal((await update(owner, { ...exact, latitude: 38 })).status, 409);
+  const owned = await json(await request(`sightings/${id}`, { session: owner }), 200);
+  const shared = await json(await request(`sightings/${id}`, { session: viewer }), 200);
+  assert.deepEqual(owned.exactLocation, exact);
+  assert.equal(Object.hasOwn(shared, 'exactLocation'), false);
+  assert.ok(shared.publicLocation);
+  assert.notDeepEqual(shared.publicLocation, exact);
+  await pool.query('UPDATE sightings SET deleted_at = now() WHERE id = $1', [id]);
+  assert.equal((await update(owner, exact)).status, 404);
+});

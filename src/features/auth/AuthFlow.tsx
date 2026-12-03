@@ -201,6 +201,40 @@ export function AuthFlow() {
     }
   }
 
+  async function editNickname(displayName: string) {
+    if (!client || view.screen !== 'authenticated') throw new AuthError('expired');
+    const owner = view.session.userId;
+    await restorePending.current;
+    let session = liveSession.current;
+    if (!session || session.userId !== owner) throw new AuthError('expired');
+    if (operationRunning.current) throw new AuthError('unavailable');
+    operationRunning.current = true;
+    try {
+      let updated;
+      try {
+        updated = await client.editNickname(session, displayName);
+      } catch (error) {
+        if (!(error instanceof AuthError && error.kind === 'expired')) throw error;
+        const restored = await client.restoreSession();
+        verifiedAt.current = restored ? Date.now() : null;
+        if (!restored || restored.userId !== owner) {
+          setView(restored
+            ? { screen: 'authenticated', session: restored, pending: false }
+            : { screen: 'login', pending: null, notice: '로그인 세션이 만료됐어요. 다시 로그인해 주세요.' });
+          throw error;
+        }
+        session = restored;
+        liveSession.current = session;
+        setView({ screen: 'authenticated', session, pending: false });
+        updated = await client.editNickname(session, displayName);
+      }
+      liveSession.current = updated;
+      setView({ screen: 'authenticated', session: updated, pending: false });
+    } finally {
+      operationRunning.current = false;
+    }
+  }
+
   if (view.screen === 'login') {
     return (
       <LoginScreen
@@ -252,6 +286,7 @@ export function AuthFlow() {
     <DiscoveryMapScreen
       key={view.session.userId}
       recordsApi={recordsApi}
+      myProfile={{ displayName: view.session.displayName, onSaveNickname: editNickname }}
       sessionControls={
         <>
           <Pressable

@@ -72,9 +72,20 @@ class SightingPage {
   nextCursor!: string | null;
 }
 
+export class MySightingCounts {
+  @ApiProperty({ type: 'integer', minimum: 0 })
+  observation!: number;
+
+  @ApiProperty({ type: 'integer', minimum: 0 })
+  collection!: number;
+}
+
 export class MySightingPage extends SightingPage {
   @ApiProperty({ type: [MySightingSummary] })
   items!: MySightingSummary[];
+
+  @ApiProperty({ type: MySightingCounts })
+  counts!: MySightingCounts;
 }
 
 export class MapSightingPage extends SightingPage {
@@ -131,7 +142,7 @@ function readCoordinate(value: unknown, max: number): number {
   return value;
 }
 
-function readLocation(input: unknown): RecordLocation {
+export function readLocation(input: unknown): RecordLocation {
   if (input === null || typeof input !== 'object' || !('longitude' in input) || !('latitude' in input)) {
     throw new BadRequestException('Invalid location');
   }

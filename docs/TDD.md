@@ -322,6 +322,10 @@ CREATE INDEX ix_sessions_user_active ON app_sessions (user_id, expires_at)
 
 `bbox`는 경도·위도 순서로 받으며 범위, 최대 크기, 조회 기간, 페이지 크기 상한을 검증한다. 타인용 응답에는 `exact_location`과 내부 `object_key`를 넣지 않는다. 오류 응답은 일관된 코드(`VALIDATION_ERROR`, `FORBIDDEN`, `NOT_FOUND`, `CONFLICT`, `UPLOAD_NOT_READY`)를 사용한다.
 
+마이 페이지의 `GET /v1/sightings/mine`은 본인의 삭제되지 않은 기록을 발견 일시·ID 내림차순으로 페이지 조회한다. 위치 없는 기록도 반환하며, `counts.observation`과 `counts.collection`은 현재 페이지와 별개로 본인 전체 기록을 집계한다. `PATCH /v1/sightings/:id/location`은 본인의 위치 없는 기록에 발견 위치를 추가한다. 같은 좌표의 재요청은 성공하고, 이미 다른 좌표가 있으면 409를 반환한다. 공개 지도에는 기존과 같은 근사 위치를 반영한다.
+
+마이 페이지의 닉네임 수정은 `POST /v1/auth/nickname/edit`(Bearer) 또는 `POST /v1/auth/web/nickname/edit`(웹 세션)로 처리한다. 최초 닉네임 설정이 끝난 계정만 수정할 수 있으며, 형식과 고유성 규칙은 최초 설정과 공유한다. 웹 요청은 기존 웹 인증과 동일한 Origin 및 본인 계정 확인을 거친다. [마이 페이지 인계서](../work/bugmap-my-page-harness/08-handoff/HANDOFF.md)
+
 ### 지도 조회 쿼리
 
 ```sql

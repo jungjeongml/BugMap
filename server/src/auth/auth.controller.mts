@@ -1,5 +1,5 @@
 import {
-  BadRequestException, Body, ConflictException, Controller, Get, HttpCode, Inject,
+  BadRequestException, Body, ConflictException, Controller, ForbiddenException, Get, HttpCode, Inject,
   NotFoundException, Param, Post, Query, Req, Res, UnauthorizedException, UnsupportedMediaTypeException,
 } from '@nestjs/common';
 import type { Request, Response } from 'express';
@@ -31,6 +31,15 @@ function textValue(input: unknown, key: string): string {
   if (input === null || typeof input !== 'object' || !Object.hasOwn(input, key)) return '';
   const value: unknown = (input as Record<string, unknown>)[key];
   return typeof value === 'string' ? value : '';
+}
+
+function readNickname(body: unknown): string {
+  const displayName = textValue(body, 'displayName').trim().normalize('NFC');
+  const length = [...displayName].length;
+  if (length < 2 || length > 12 || /[\p{Cc}\p{Cs}\p{Zl}\p{Zp}]/u.test(displayName)) {
+    throw new BadRequestException('Invalid nickname');
+  }
+  return displayName;
 }
 
 function appUrl(destination: string, state: string, outcome: { code: string } | { error: string }): string {
@@ -147,10 +156,7 @@ export class AuthController {
   @Post('web/nickname')
   @HttpCode(200)
   async webNickname(@Body() body: unknown, @Req() request: Request) {
-    const origin = this.requireWebOrigin(request);
-    if (!request.is('application/json')) throw new UnsupportedMediaTypeException();
-    const session = await authenticateWebRequest(request, this.store, origin);
-    if (textValue(body, 'userId') !== session.userId) throw new UnauthorizedException();
+    const session = await this.authenticateWebNickname(request, body);
     return this.saveNickname(session.userId, body);
   }
 
@@ -161,12 +167,34 @@ export class AuthController {
   }
 
   private async saveNickname(userId: string, body: unknown) {
-    const displayName = textValue(body, 'displayName').trim().normalize('NFC');
-    const length = [...displayName].length;
-    if (length < 2 || length > 12 || /[\p{Cc}\p{Cs}\p{Zl}\p{Zp}]/u.test(displayName)) {
-      throw new BadRequestException('Invalid nickname');
-    }
-    const user = await this.store.setupNickname(userId, displayName);
+    const user = await this.store.setupNickname(userId, readNickname(body));
+    if (!user) throw new ConflictException('Nickname unavailable');
+    return user;
+  }
+
+  @Post('web/nickname/edit')
+  @HttpCode(200)
+  async editWebNickname(@Body() body: unknown, @Req() request: Request) {
+    return this.saveNicknameEdit(await this.authenticateWebNickname(request, body), body);
+  }
+
+  @Post('nickname/edit')
+  @HttpCode(200)
+  async editNickname(@Body() body: unknown, @Req() request: Request) {
+    return this.saveNicknameEdit(await authenticateBearerRequest(request, this.store), body);
+  }
+
+  private async authenticateWebNickname(request: Request, body: unknown) {
+    const origin = this.requireWebOrigin(request);
+    if (!request.is('application/json')) throw new UnsupportedMediaTypeException();
+    const session = await authenticateWebRequest(request, this.store, origin);
+    if (textValue(body, 'userId') !== session.userId) throw new UnauthorizedException();
+    return session;
+  }
+
+  private async saveNicknameEdit(session: { userId: string; displayName: string | null }, body: unknown) {
+    if (session.displayName === null) throw new ForbiddenException('Set a nickname before editing it');
+    const user = await this.store.editNickname(session.userId, readNickname(body));
     if (!user) throw new ConflictException('Nickname unavailable');
     return user;
   }

@@ -2,7 +2,7 @@
 
 import type { Client, Options as Options2, TDataShape } from './client';
 import { client } from './client.gen';
-import type { CompleteMediaUploadData, CompleteMediaUploadErrors, CompleteMediaUploadResponses, CreateMediaUploadIntentData, CreateMediaUploadIntentErrors, CreateMediaUploadIntentResponses, CreateSightingData, CreateSightingErrors, CreateSightingResponses, GetSightingData, GetSightingErrors, GetSightingResponses, ListMapSightingsData, ListMapSightingsErrors, ListMapSightingsResponses, ListMySightingsData, ListMySightingsErrors, ListMySightingsResponses } from './types.gen';
+import type { CompleteMediaUploadData, CompleteMediaUploadErrors, CompleteMediaUploadResponses, CreateMediaUploadIntentData, CreateMediaUploadIntentErrors, CreateMediaUploadIntentResponses, CreateSightingData, CreateSightingErrors, CreateSightingResponses, GetSightingData, GetSightingErrors, GetSightingResponses, ListMapSightingsData, ListMapSightingsErrors, ListMapSightingsResponses, ListMySightingsData, ListMySightingsErrors, ListMySightingsResponses, SetSightingLocationData, SetSightingLocationErrors, SetSightingLocationResponses } from './types.gen';
 
 export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends boolean = boolean, TResponse = unknown> = Options2<TData, ThrowOnError, TResponse> & {
     /**
@@ -132,4 +132,26 @@ export const getSighting = <ThrowOnError extends boolean = false>(options: Optio
     ],
     url: '/v1/sightings/{id}',
     ...options
+});
+
+export const setSightingLocation = <ThrowOnError extends boolean = false>(options: Options<SetSightingLocationData, ThrowOnError>) => (options.client ?? client).patch<SetSightingLocationResponses, SetSightingLocationErrors, ThrowOnError>({
+    security: [
+        { scheme: 'bearer', type: 'http' },
+        {
+            in: 'cookie',
+            name: '__Host-bugmap-session',
+            type: 'apiKey'
+        },
+        {
+            in: 'cookie',
+            name: 'bugmap-session',
+            type: 'apiKey'
+        }
+    ],
+    url: '/v1/sightings/{id}/location',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
 });

@@ -98,6 +98,8 @@ Cloudflare Quick Tunnel을 사용한 테스트 주소는 터널 프로세스가 
 
 닉네임 저장에는 동일 출처의 `POST /v1/auth/web/nickname`을 사용한다. 웹 프록시는 이 경로도 원래 요청의 쿠키와 Origin 헤더를 유지해 인증 서버에 전달해야 한다. 모바일은 Bearer 인증으로 `POST /v1/auth/nickname`을 호출한다.
 
+이미 저장한 닉네임은 웹의 `POST /v1/auth/web/nickname/edit` 또는 모바일의 `POST /v1/auth/nickname/edit`로 수정한다. 웹 프록시는 수정 경로와 본인 기록에 위치를 추가하는 `PATCH /v1/sightings/:id/location`도 같은 방식으로 전달한다.
+
 Expo의 Metro 개발 서버는 이 네 API와 기록·미디어 요청을 로컬 서버로 전달한다. 앱 환경의 `BUGMAP_WEB_AUTH_LOCAL_PORT`는 인증 서버의 `PORT`가 3000과 다를 때 사용한다. 웹을 배포할 때는 앱과 동일한 HTTPS 호스트에서 인증·미디어·기록 API를 서버로 전달하도록 리버스 프록시를 구성한다.
 
 [Kakao Login REST API](https://developers.kakao.com/docs/en/kakaologin/rest-api) · [Google OpenID Connect](https://developers.google.com/identity/openid-connect/openid-connect) · [Apple 웹 로그인 설정](https://developer.apple.com/documentation/signinwithapple/configuring-your-webpage-for-sign-in-with-apple) · [Apple 토큰 교환](https://developer.apple.com/documentation/SigninwithAppleRESTAPI/Generate-and-validate-tokens)

@@ -8,15 +8,17 @@ export function focusRecordHeader(node: unknown) {
   if (Platform.OS === 'web' && node instanceof HTMLElement) node.focus();
 }
 
-export function RecordScreen({ title, onBack, children, active = true }: { title: string; onBack: () => void; children: ReactNode; active?: boolean }) {
+export function RecordScreen({ title, onBack, children, active = true, backDisabled = false }: {
+  title: string; onBack: () => void; children: ReactNode; active?: boolean; backDisabled?: boolean;
+}) {
   useEffect(() => {
     if (!active) return;
-    const subscription = BackHandler.addEventListener('hardwareBackPress', () => { onBack(); return true; });
+    const subscription = BackHandler.addEventListener('hardwareBackPress', () => { if (!backDisabled) onBack(); return true; });
     return () => subscription.remove();
-  }, [active, onBack]);
+  }, [active, backDisabled, onBack]);
   return <SafeAreaView style={styles.screen}>
     <View style={styles.header}>
-      <Pressable ref={focusRecordHeader} accessibilityRole="button" accessibilityLabel="뒤로" onPress={onBack} style={styles.back}><ArrowLeft size={22} color={colors.text} /></Pressable>
+      <Pressable ref={focusRecordHeader} accessibilityRole="button" accessibilityLabel="뒤로" disabled={backDisabled} onPress={onBack} style={styles.back}><ArrowLeft size={22} color={colors.text} /></Pressable>
       <Text accessibilityRole="header" style={styles.title}>{title}</Text><View style={styles.back} />
     </View>
     {children}

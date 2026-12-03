@@ -1,10 +1,10 @@
 import { randomUUID } from 'expo-crypto';
 import type { createRecordsClient } from '../../api/client';
 import {
-  completeMediaUpload, createMediaUploadIntent, createSighting, getSighting, listMapSightings, listMySightings,
+  completeMediaUpload, createMediaUploadIntent, createSighting, getSighting, listMapSightings, listMySightings, setSightingLocation,
 } from '../../api/generated/sdk.gen';
 import type { Bbox } from '../discovery-map/recordViewport';
-import { buildRecord, type RecordDraft } from './entry/recordDraft';
+import { buildRecord, type Position, type RecordDraft } from './entry/recordDraft';
 import { submitRecord, type RecordAttempt } from './entry/submitRecord';
 import { uploadPhoto } from './entry/uploadPhoto';
 
@@ -45,6 +45,9 @@ export function createRecordsApi(client: Client) {
     async detail(id: string, signal: AbortSignal) {
       const { data } = await getSighting({ client, path: { id }, signal, throwOnError: true });
       return data;
+    },
+    async setLocation(id: string, location: Position) {
+      await setSightingLocation({ client, path: { id }, body: location, throwOnError: true });
     },
     async thumbnail(id: string, signal: AbortSignal) {
       const { data } = await getSighting({ client, path: { id }, signal, throwOnError: true });

@@ -68,6 +68,7 @@ test('OpenAPI exposes the stable endpoints, errors, auth and the public-only map
     ['/v1/sightings', 'get', 'listMapSightings'],
     ['/v1/sightings/mine', 'get', 'listMySightings'],
     ['/v1/sightings/{id}', 'get', 'getSighting'],
+    ['/v1/sightings/{id}/location', 'patch', 'setSightingLocation'],
   ]) {
     assert.equal(paths[path][method].operationId, id);
     assert.ok(paths[path][method].responses['401']);
@@ -83,4 +84,7 @@ test('OpenAPI exposes the stable endpoints, errors, auth and the public-only map
   const item = deref(page.properties.items.items.$ref);
   assert.equal(Object.hasOwn(item.properties, 'exactLocation'), false);
   assert.ok(item.required.includes('publicLocation'));
+  const mine = deref(paths['/v1/sightings/mine'].get.responses['200'].content['application/json'].schema.$ref);
+  assert.ok(mine.required.includes('counts'));
+  assert.deepEqual(deref(mine.properties.counts.$ref).required, ['observation', 'collection']);
 });

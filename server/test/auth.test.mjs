@@ -31,6 +31,41 @@ test('mobile Google redirect replaces any inherited fragment with an empty one',
   assert.deepEqual(redirects, [[303, `${redirectUri}?state=${state}&code=app-code#`]]);
 });
 
+test('nickname editing verifies the session and validates the normalized nickname', async () => {
+  const updates = [];
+  let current = null;
+  const getProfile = async () => ({ userId: 'owner', displayName: current });
+  const controller = new AuthController({
+    findAccessUser: getProfile,
+    findSessionUser: getProfile,
+    async editNickname(userId, displayName) {
+      updates.push({ userId, displayName });
+      if (displayName === 'Taken') return null;
+      current = displayName;
+      return { userId, displayName };
+    },
+  }, {}, new URL('https://app.example.test'));
+  const bearer = { headers: { authorization: `Bearer ${randomUUID()}.${'a'.repeat(43)}` } };
+  const web = { headers: { origin: 'https://app.example.test', cookie: `__Host-bugmap-session=${'b'.repeat(43)}` }, is: () => true };
+  const status = code => error => error.getStatus() === code;
+  await assert.rejects(controller.editNickname({ displayName: '숲길' }, { headers: {} }), status(401));
+  await assert.rejects(controller.editNickname({ displayName: '숲길' }, bearer), status(403));
+  assert.deepEqual(updates, []);
+
+  current = 'BugHunter';
+  for (const displayName of [' ', '숲', 'a'.repeat(13), 'a\nb']) {
+    await assert.rejects(controller.editNickname({ displayName }, bearer), status(400));
+  }
+  await assert.rejects(controller.editWebNickname({ userId: 'owner', displayName: '숲길' }, { ...web, headers: { ...web.headers, origin: 'https://other.example.test' } }), status(403));
+  await assert.rejects(controller.editWebNickname({ userId: 'other', displayName: '숲길' }, web), status(401));
+  await assert.rejects(controller.editWebNickname({ userId: 'owner', displayName: '숲길' }, { ...web, is: () => false }), status(415));
+  assert.deepEqual(updates, []);
+
+  assert.deepEqual(await controller.editNickname({ userId: 'other', displayName: ' bugHunter ' }, bearer), { userId: 'owner', displayName: 'bugHunter' });
+  assert.deepEqual(await controller.editWebNickname({ userId: 'owner', displayName: ' 숲길 ' }, web), { userId: 'owner', displayName: '숲길' });
+  await assert.rejects(controller.editNickname({ displayName: 'Taken' }, bearer), status(409));
+});
+
 async function testDatabase(t) {
   const baseUrl = process.env.AUTH_TEST_DATABASE_URL;
   assert.ok(baseUrl, 'Set AUTH_TEST_DATABASE_URL to a PostgreSQL connection with permission to create schemas');
@@ -190,6 +225,12 @@ test('web callback exchanges a provider code for a session cookie and logout rev
   assert.equal(saved.status, 200);
   assert.deepEqual(await saved.json(), nickname);
   assert.deepEqual(await (await app.request('web/session', { headers: { cookie } })).json(), nickname);
+  const editedNickname = { ...nickname, displayName: '숲길산책자' };
+  assert.equal((await app.post('web/nickname/edit', editedNickname, { cookie })).status, 403);
+  const edited = await app.post('web/nickname/edit', editedNickname, { ...headers, cookie });
+  assert.equal(edited.status, 200);
+  assert.deepEqual(await edited.json(), editedNickname);
+  assert.deepEqual(await (await app.request('web/session', { headers: { cookie } })).json(), editedNickname);
   assert.equal((await app.post('web/logout', {}, { cookie })).status, 403);
   const logout = await app.post('web/logout', {}, { ...headers, cookie });
   assert.equal(logout.status, 204);
@@ -402,6 +443,25 @@ test('persists nicknames in PostgreSQL with ASCII-only case folding', async t =>
     const result = await pool.query('SELECT display_name FROM users WHERE id = $1', [session.userId]);
     assert.deepEqual(result.rows, [{ display_name: displayName }]);
   }
+});
+
+test('edits only the authenticated onboarded nickname and rejects another account’s nickname', async t => {
+  const app = await launch(t);
+  const first = await app.login('google', { code: 'first-edit-observer' });
+  const second = await app.login('kakao', { code: 'second-edit-observer' });
+  const headers = session => ({ authorization: 'Bearer ' + session.accessToken });
+
+  assert.equal((await app.post('nickname/edit', { displayName: 'BugHunter' }, headers(first))).status, 403);
+  assert.equal((await app.post('nickname', { displayName: 'BugHunter' }, headers(first))).status, 200);
+  assert.equal((await app.post('nickname', { displayName: 'ForestScout' }, headers(second))).status, 200);
+  assert.equal((await app.post('nickname/edit', { displayName: 'forestscout' }, headers(first))).status, 409);
+
+  const edit = await app.post('nickname/edit', { displayName: '  bugHunter  ', userId: second.userId }, headers(first));
+  assert.equal(edit.status, 200);
+  assert.deepEqual(await edit.json(), { userId: first.userId, displayName: 'bugHunter' });
+  const setupRetry = await app.post('nickname', { displayName: 'OtherName' }, headers(first));
+  assert.equal((await setupRetry.json()).displayName, 'bugHunter');
+  assert.equal((await (await app.request('me', { headers: headers(second) })).json()).displayName, 'ForestScout');
 });
 
 test('concurrent first logins for one provider subject share a user', async t => {

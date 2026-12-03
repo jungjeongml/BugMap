@@ -1,12 +1,12 @@
-import { Body, Controller, Get, Headers, Inject, Param, Post, Query, Req } from '@nestjs/common';
+import { Body, Controller, Get, Headers, Inject, Param, Patch, Post, Query, Req } from '@nestjs/common';
 import { ApiBody, ApiCreatedResponse, ApiHeader, ApiOkResponse, ApiOperation, ApiParam, ApiQuery } from '@nestjs/swagger';
 import type { Request } from 'express';
 import { AuthStore } from '../auth/auth.store.mjs';
 import { authenticateRequest, webOriginToken } from '../auth/auth-request.mjs';
 import { ApiErrors, AuthenticatedApi, jsonWriteErrors, readJsonObject, readUuid } from '../openapi/http-contract.mjs';
 import {
-  CreateSightingRequest, CreateSightingResponse, MapSightingPage, MySightingPage, SightingDetail,
-  defaultPageLimit, idempotencyKeyPattern, maxPageLimit, parseBoundingBox, parseIdempotencyKey, parsePage, parseSighting,
+  CreateSightingRequest, CreateSightingResponse, MapSightingPage, MySightingPage, RecordLocation, SightingDetail,
+  defaultPageLimit, idempotencyKeyPattern, maxPageLimit, parseBoundingBox, parseIdempotencyKey, parsePage, parseSighting, readLocation,
 } from './sightings.dto.mjs';
 import { SightingsStore } from './sightings.store.mjs';
 
@@ -66,5 +66,16 @@ export class SightingsController {
   async detail(@Req() request: Request, @Param('id') id: unknown): Promise<SightingDetail> {
     const { userId } = await authenticateRequest(request, this.auth, this.webOrigin ?? undefined);
     return this.sightings.detail(userId, readUuid(id));
+  }
+
+  @Patch(':id/location')
+  @ApiOperation({ operationId: 'setSightingLocation' })
+  @ApiParam({ name: 'id', required: true, schema: { type: 'string', format: 'uuid' } })
+  @ApiBody({ type: RecordLocation })
+  @ApiOkResponse({ type: CreateSightingResponse })
+  @ApiErrors({ ...jsonWriteErrors, 404: 'Record unavailable to this session', 409: 'Record already has a different location' })
+  async setLocation(@Req() request: Request, @Param('id') id: unknown, @Body() body: unknown): Promise<CreateSightingResponse> {
+    const { userId } = await authenticateRequest(request, this.auth, this.webOrigin ?? undefined);
+    return this.sightings.setLocation(userId, readUuid(id), readLocation(readJsonObject(request, body)));
   }
 }

@@ -64,9 +64,15 @@ export type MySightingSummary = {
     publicLocation: RecordLocation | null;
 };
 
+export type MySightingCounts = {
+    observation: number;
+    collection: number;
+};
+
 export type MySightingPage = {
     nextCursor: string | null;
     items: Array<MySightingSummary>;
+    counts: MySightingCounts;
 };
 
 export type MapSightingSummary = {
@@ -349,3 +355,51 @@ export type GetSightingResponses = {
 };
 
 export type GetSightingResponse = GetSightingResponses[keyof GetSightingResponses];
+
+export type SetSightingLocationData = {
+    body: RecordLocation;
+    path: {
+        id: string;
+    };
+    query?: never;
+    url: '/v1/sightings/{id}/location';
+};
+
+export type SetSightingLocationErrors = {
+    /**
+     * Invalid request
+     */
+    400: ApiError;
+    /**
+     * Missing, expired or revoked session
+     */
+    401: ApiError;
+    /**
+     * Invalid browser origin
+     */
+    403: ApiError;
+    /**
+     * Record unavailable to this session
+     */
+    404: ApiError;
+    /**
+     * Record already has a different location
+     */
+    409: ApiError;
+    /**
+     * Request body is too large
+     */
+    413: ApiError;
+    /**
+     * Expected JSON content
+     */
+    415: ApiError;
+};
+
+export type SetSightingLocationError = SetSightingLocationErrors[keyof SetSightingLocationErrors];
+
+export type SetSightingLocationResponses = {
+    200: CreateSightingResponse;
+};
+
+export type SetSightingLocationResponse = SetSightingLocationResponses[keyof SetSightingLocationResponses];

@@ -182,4 +182,14 @@ export class AuthStore {
     const user = await this.db.user.findUnique({ where: { id: userId }, select: { displayName: true } });
     return user?.displayName ? { userId, displayName: user.displayName } : null;
   }
+
+  async editNickname(userId: string, displayName: string): Promise<UserProfile | null> {
+    try {
+      const saved = await this.db.user.updateMany({ where: { id: userId, displayName: { not: null } }, data: { displayName } });
+      return saved.count ? { userId, displayName } : null;
+    } catch (error) {
+      if (!(error instanceof Prisma.PrismaClientKnownRequestError) || error.code !== 'P2002') throw error;
+      return null;
+    }
+  }
 }

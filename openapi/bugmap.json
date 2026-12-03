@@ -585,6 +585,129 @@
           "Sightings"
         ]
       }
+    },
+    "/v1/sightings/{id}/location": {
+      "patch": {
+        "operationId": "setSightingLocation",
+        "parameters": [
+          {
+            "name": "id",
+            "required": true,
+            "in": "path",
+            "schema": {
+              "type": "string",
+              "format": "uuid"
+            }
+          }
+        ],
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "$ref": "#/components/schemas/RecordLocation"
+              }
+            }
+          }
+        },
+        "responses": {
+          "200": {
+            "description": "",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/CreateSightingResponse"
+                }
+              }
+            }
+          },
+          "400": {
+            "description": "Invalid request",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "401": {
+            "description": "Missing, expired or revoked session",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "403": {
+            "description": "Invalid browser origin",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "404": {
+            "description": "Record unavailable to this session",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "409": {
+            "description": "Record already has a different location",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "413": {
+            "description": "Request body is too large",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          },
+          "415": {
+            "description": "Expected JSON content",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "$ref": "#/components/schemas/ApiError"
+                }
+              }
+            }
+          }
+        },
+        "security": [
+          {
+            "bearer": []
+          },
+          {
+            "webSession": []
+          },
+          {
+            "loopbackSession": []
+          }
+        ],
+        "summary": "",
+        "tags": [
+          "Sightings"
+        ]
+      }
     }
   },
   "info": {
@@ -837,6 +960,23 @@
           "publicLocation"
         ]
       },
+      "MySightingCounts": {
+        "type": "object",
+        "properties": {
+          "observation": {
+            "type": "integer",
+            "minimum": 0
+          },
+          "collection": {
+            "type": "integer",
+            "minimum": 0
+          }
+        },
+        "required": [
+          "observation",
+          "collection"
+        ]
+      },
       "MySightingPage": {
         "type": "object",
         "properties": {
@@ -849,11 +989,15 @@
             "items": {
               "$ref": "#/components/schemas/MySightingSummary"
             }
+          },
+          "counts": {
+            "$ref": "#/components/schemas/MySightingCounts"
           }
         },
         "required": [
           "nextCursor",
-          "items"
+          "items",
+          "counts"
         ]
       },
       "MapSightingSummary": {
