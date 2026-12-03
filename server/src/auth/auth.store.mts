@@ -40,7 +40,7 @@ const readCommitted = { isolationLevel: Prisma.TransactionIsolationLevel.ReadCom
 const profile = { select: { displayName: true } } as const;
 
 export class AuthStore {
-  private readonly db: PrismaClient;
+  readonly db: PrismaClient;
 
   constructor(connectionString: string) {
     this.db = createPrismaClient(connectionString);

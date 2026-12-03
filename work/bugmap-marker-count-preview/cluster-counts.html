@@ -1,0 +1,49 @@
+<div id="bugmap-cluster-counts-preview" lang="ko" class="viz-dotted-background" aria-label="BugMap 기록 묶음 마커 예시">
+  <figure><div class="map-marker" aria-hidden="true"><i data-lucide="bug"></i><span>99</span></div><figcaption>99건</figcaption></figure>
+  <figure><div class="map-marker" aria-hidden="true"><i data-lucide="bug"></i><span>100</span></div><figcaption>100건</figcaption></figure>
+  <figure><div class="map-marker" aria-hidden="true"><i data-lucide="bug"></i><span>999</span></div><figcaption>999건</figcaption></figure>
+  <figure aria-label="1,000건, 마커에는 1k"><div class="map-marker" aria-hidden="true"><i data-lucide="bug"></i><span>1k</span></div><figcaption>1,000건</figcaption></figure>
+</div>
+<style>
+  @import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@600&display=swap");
+
+  #bugmap-cluster-counts-preview {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 8px;
+    max-width: 400px;
+    padding-block: 12px;
+  }
+  #bugmap-cluster-counts-preview figure {
+    margin: 0;
+    display: grid;
+    justify-items: center;
+    gap: 6px;
+  }
+  #bugmap-cluster-counts-preview figcaption {
+    white-space: nowrap;
+  }
+  #bugmap-cluster-counts-preview .map-marker {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 3px;
+    box-sizing: content-box;
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    border: 1px solid #b5e974;
+    background: #18271f;
+    color: #f3f7ee;
+    font: 600 12px/1 "Open Sans", sans-serif;
+  }
+  #bugmap-cluster-counts-preview .map-marker svg {
+    width: 16px;
+    height: 16px;
+    flex: none;
+    stroke-width: 2.5;
+  }
+  #bugmap-cluster-counts-preview .map-marker span {
+    transform: translateY(-2px);
+  }
+</style>

@@ -1,0 +1,7 @@
+id,severity,status,requirement,summary,verification
+VIS-01,minor,recorded,MY-01|MY-02|MY-03,Figma 데스크톱의 Pretendard가 없어 Noto Sans KR 적용,390×844 Figma 캡처에서 겹침 없음. HTML은 승인 Pretendard 사용
+APP-01,follow-up,open,MY-01|MY-02|MY-03|MY-04|MY-05,실제 데이터와 상세 목적지 및 서버 응답 검증,본인 데이터 필터와 실제 닉네임 입력·저장·상세 및 복귀를 앱에서 확인
+A11Y-01,follow-up,open,MY-01|MY-02|MY-03,좁은 화면과 큰 글자 및 스크린 리더 동작,390×844 정적 캡처와 HTML 검사 외 기기 조작 미확인
+SYNC-01,follow-up,open,MY-01|MY-02|MY-03|MY-04|MY-05,클라우드 별도 확인,데스크톱 저장과 새 플레이어 확인. 공식 도구 호출 한도로 외부 조회 미확인
+PROTO-01,minor,recorded,MY-01,출발 탭이 글이면 닉네임 저장 후 성공 예시에서 내 기록을 연다,17상태 공통 성공 프레임. 앱 저장 복귀는 구현에서 검증
+PROTO-02,follow-up,open,MY-04,내 기록 재시도 플레이어 조작,노드에서 오류→로딩→기본 경로 확인. 글의 재시도는 플레이어에서 확인

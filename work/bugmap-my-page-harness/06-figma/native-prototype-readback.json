@@ -1,0 +1,1108 @@
+{
+  "approval": "91c86d34-cdf0-4c57-81b9-f15fefe495b0",
+  "plan": "838dd5789a62bd67af283f4ff4e8c9dfa4c4a74587a32aaa3f7eb548d4bbf4e7",
+  "phases": [
+    {
+      "mode": "basic",
+      "checks": [
+        {
+          "key": "my-records--default",
+          "id": "202:4106",
+          "name": "내 기록 탭",
+          "reactions": []
+        },
+        {
+          "key": "my-records--loading",
+          "id": "202:4168",
+          "name": "내 기록 탭",
+          "reactions": []
+        },
+        {
+          "key": "my-records--empty",
+          "id": "202:4226",
+          "name": "내 기록 탭",
+          "reactions": []
+        },
+        {
+          "key": "my-records--error",
+          "id": "202:4286",
+          "name": "내 기록 탭",
+          "reactions": []
+        },
+        {
+          "key": "my-records--error",
+          "id": "208:904",
+          "name": "목록 다시 시도",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4110",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4110",
+                  "navigation": "NAVIGATE",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-posts--default",
+          "id": "202:4400",
+          "name": "내 커뮤니티 글 탭",
+          "reactions": []
+        },
+        {
+          "key": "my-posts--loading",
+          "id": "202:4462",
+          "name": "내 커뮤니티 글 탭",
+          "reactions": []
+        },
+        {
+          "key": "my-posts--empty",
+          "id": "202:4520",
+          "name": "내 커뮤니티 글 탭",
+          "reactions": []
+        },
+        {
+          "key": "my-posts--error",
+          "id": "202:4580",
+          "name": "내 커뮤니티 글 탭",
+          "reactions": []
+        },
+        {
+          "key": "my-posts--error",
+          "id": "208:906",
+          "name": "목록 다시 시도",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4403",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4403",
+                  "navigation": "NAVIGATE",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--initial",
+          "id": "208:908",
+          "name": "닉네임 입력 예시",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4606",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4606",
+                  "navigation": "NAVIGATE",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--initial",
+          "id": "202:4605",
+          "name": "취소",
+          "reactions": [
+            {
+              "action": {
+                "type": "BACK"
+              },
+              "actions": [
+                {
+                  "type": "BACK"
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--editing",
+          "id": "202:4629",
+          "name": "저장",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4676",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4676",
+                  "navigation": "NAVIGATE",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--invalid",
+          "id": "208:912",
+          "name": "닉네임 입력 예시",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4606",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4606",
+                  "navigation": "NAVIGATE",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--duplicate",
+          "id": "208:914",
+          "name": "닉네임 입력 예시",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4606",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4606",
+                  "navigation": "NAVIGATE",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--saving",
+          "id": "202:4676",
+          "name": "11 · 마이 / 닉네임 수정 · saving",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4723",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4723",
+                  "navigation": "NAVIGATE",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "AFTER_TIMEOUT",
+                "timeout": 0.699999988079071
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--request-error",
+          "id": "202:4722",
+          "name": "다시 시도",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4676",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4676",
+                  "navigation": "NAVIGATE",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--saved",
+          "id": "202:4844",
+          "name": "내 기록 탭",
+          "reactions": []
+        },
+        {
+          "key": "my-posts--many-posts",
+          "id": "202:4947",
+          "name": "내 커뮤니티 글 탭",
+          "reactions": []
+        },
+        {
+          "key": "my-records--many-records",
+          "id": "202:5060",
+          "name": "내 기록 탭",
+          "reactions": []
+        }
+      ],
+      "retained": 23,
+      "created": [
+        {
+          "id": "208:904",
+          "type": "FRAME",
+          "name": "목록 다시 시도",
+          "x": 20,
+          "y": 410,
+          "width": 125,
+          "height": 48
+        },
+        {
+          "id": "208:906",
+          "type": "FRAME",
+          "name": "목록 다시 시도",
+          "x": 20,
+          "y": 410,
+          "width": 125,
+          "height": 48
+        },
+        {
+          "id": "208:908",
+          "type": "FRAME",
+          "name": "닉네임 입력 예시",
+          "x": 20,
+          "y": 150,
+          "width": 350,
+          "height": 54
+        },
+        {
+          "id": "208:912",
+          "type": "FRAME",
+          "name": "닉네임 입력 예시",
+          "x": 20,
+          "y": 150,
+          "width": 350,
+          "height": 54
+        },
+        {
+          "id": "208:914",
+          "type": "FRAME",
+          "name": "닉네임 입력 예시",
+          "x": 20,
+          "y": 150,
+          "width": 350,
+          "height": 54
+        }
+      ]
+    },
+    {
+      "mode": "overlay",
+      "checks": [
+        {
+          "key": "my-records--default",
+          "id": "202:4108",
+          "name": "닉네임 수정",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4583",
+                "navigation": "OVERLAY",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4583",
+                  "navigation": "OVERLAY",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-records--loading",
+          "id": "202:4170",
+          "name": "닉네임 수정",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4583",
+                "navigation": "OVERLAY",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4583",
+                  "navigation": "OVERLAY",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-records--empty",
+          "id": "202:4228",
+          "name": "닉네임 수정",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4583",
+                "navigation": "OVERLAY",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4583",
+                  "navigation": "OVERLAY",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-records--error",
+          "id": "202:4288",
+          "name": "닉네임 수정",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4583",
+                "navigation": "OVERLAY",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4583",
+                  "navigation": "OVERLAY",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-posts--default",
+          "id": "202:4401",
+          "name": "닉네임 수정",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4583",
+                "navigation": "OVERLAY",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4583",
+                  "navigation": "OVERLAY",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-posts--loading",
+          "id": "202:4463",
+          "name": "닉네임 수정",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4583",
+                "navigation": "OVERLAY",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4583",
+                  "navigation": "OVERLAY",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-posts--empty",
+          "id": "202:4521",
+          "name": "닉네임 수정",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4583",
+                "navigation": "OVERLAY",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4583",
+                  "navigation": "OVERLAY",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-posts--error",
+          "id": "202:4581",
+          "name": "닉네임 수정",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4583",
+                "navigation": "OVERLAY",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4583",
+                  "navigation": "OVERLAY",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--initial",
+          "id": "208:908",
+          "name": "닉네임 입력 예시",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4606",
+                "navigation": "SWAP",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4606",
+                  "navigation": "SWAP",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--initial",
+          "id": "202:4605",
+          "name": "취소",
+          "reactions": [
+            {
+              "action": {
+                "type": "CLOSE"
+              },
+              "actions": [
+                {
+                  "type": "CLOSE"
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--editing",
+          "id": "202:4629",
+          "name": "저장",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4676",
+                "navigation": "SWAP",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4676",
+                  "navigation": "SWAP",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--editing",
+          "id": "202:4628",
+          "name": "취소",
+          "reactions": [
+            {
+              "action": {
+                "type": "CLOSE"
+              },
+              "actions": [
+                {
+                  "type": "CLOSE"
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--invalid",
+          "id": "208:912",
+          "name": "닉네임 입력 예시",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4606",
+                "navigation": "SWAP",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4606",
+                  "navigation": "SWAP",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--invalid",
+          "id": "202:4652",
+          "name": "취소",
+          "reactions": [
+            {
+              "action": {
+                "type": "CLOSE"
+              },
+              "actions": [
+                {
+                  "type": "CLOSE"
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--duplicate",
+          "id": "208:914",
+          "name": "닉네임 입력 예시",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4606",
+                "navigation": "SWAP",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4606",
+                  "navigation": "SWAP",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--duplicate",
+          "id": "202:4675",
+          "name": "취소",
+          "reactions": [
+            {
+              "action": {
+                "type": "CLOSE"
+              },
+              "actions": [
+                {
+                  "type": "CLOSE"
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--request-error",
+          "id": "202:4722",
+          "name": "다시 시도",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4676",
+                "navigation": "SWAP",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4676",
+                  "navigation": "SWAP",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--request-error",
+          "id": "202:4721",
+          "name": "취소",
+          "reactions": [
+            {
+              "action": {
+                "type": "CLOSE"
+              },
+              "actions": [
+                {
+                  "type": "CLOSE"
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-nickname-edit--saved",
+          "id": "202:4846",
+          "name": "닉네임 수정",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4583",
+                "navigation": "OVERLAY",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4583",
+                  "navigation": "OVERLAY",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-posts--many-posts",
+          "id": "202:4948",
+          "name": "닉네임 수정",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4583",
+                "navigation": "OVERLAY",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4583",
+                  "navigation": "OVERLAY",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-records--many-records",
+          "id": "202:5062",
+          "name": "닉네임 수정",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4583",
+                "navigation": "OVERLAY",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4583",
+                  "navigation": "OVERLAY",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "ON_CLICK"
+              }
+            }
+          ]
+        }
+      ],
+      "retained": 23,
+      "created": []
+    },
+    {
+      "mode": "retry",
+      "checks": [
+        {
+          "key": "my-records--loading",
+          "id": "202:4110",
+          "name": "11 · 마이 / 내 기록 · loading",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:3989",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:3989",
+                  "navigation": "NAVIGATE",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "AFTER_TIMEOUT",
+                "timeout": 0.699999988079071
+              }
+            }
+          ]
+        },
+        {
+          "key": "my-posts--loading",
+          "id": "202:4403",
+          "name": "11 · 마이 / 내 커뮤니티 글 · loading",
+          "reactions": [
+            {
+              "action": {
+                "type": "NODE",
+                "destinationId": "202:4290",
+                "navigation": "NAVIGATE",
+                "transition": null,
+                "resetVideoPosition": false
+              },
+              "actions": [
+                {
+                  "type": "NODE",
+                  "destinationId": "202:4290",
+                  "navigation": "NAVIGATE",
+                  "transition": null,
+                  "resetVideoPosition": false
+                }
+              ],
+              "trigger": {
+                "type": "AFTER_TIMEOUT",
+                "timeout": 0.699999988079071
+              }
+            }
+          ]
+        }
+      ],
+      "retained": 23,
+      "created": []
+    }
+  ],
+  "stable": [
+    {
+      "key": "my-records--default",
+      "nodeId": "202:3989",
+      "capture": "captures/my-records--default.png",
+      "sha256": "c760d4fffe9d1ddc208220d5accb5a7a15e7bbcc6c3f468a27868f2d05b00aa4"
+    },
+    {
+      "key": "my-records--loading",
+      "nodeId": "202:4110",
+      "capture": "captures/my-records--loading.png",
+      "sha256": "de3ec80d5e65905b1f922b31cb28199ee58fa9c189734c3aeb8394da0f887c2e"
+    },
+    {
+      "key": "my-records--empty",
+      "nodeId": "202:4172",
+      "capture": "captures/my-records--empty.png",
+      "sha256": "e2eed94370fffc47a8cd34de1cf234b6a0557d607582f8e493ccd4c9a2c41671"
+    },
+    {
+      "key": "my-records--error",
+      "nodeId": "202:4230",
+      "capture": "captures/my-records--error.png",
+      "sha256": "f5a3c24d649b4c0c793f9a98c7ce2d971e9e75d84102418f7c9e6a358a719286"
+    },
+    {
+      "key": "my-posts--default",
+      "nodeId": "202:4290",
+      "capture": "captures/my-posts--default.png",
+      "sha256": "57718bef70311c397c9cd9b2cbe03c2484c7a75c8aeb58c823c763927e32af4d"
+    },
+    {
+      "key": "my-posts--loading",
+      "nodeId": "202:4403",
+      "capture": "captures/my-posts--loading.png",
+      "sha256": "cfcfa7d1ad87f0d6264aaf415f1be9c7f9e685e1e22cfa0c9e1cd5645c83e6d8"
+    },
+    {
+      "key": "my-posts--empty",
+      "nodeId": "202:4465",
+      "capture": "captures/my-posts--empty.png",
+      "sha256": "c1b0600b7092756511d7fb838087d29641a556372de927ed3b3cd59f1ef39665"
+    },
+    {
+      "key": "my-posts--error",
+      "nodeId": "202:4523",
+      "capture": "captures/my-posts--error.png",
+      "sha256": "1a48eec45bb8c24f6307b546e0b654d2958b9e2c6c6e1fd17e789b505d1c2ea5"
+    },
+    {
+      "key": "my-nickname-edit--initial",
+      "nodeId": "202:4583",
+      "capture": "captures/my-nickname-edit--initial.png",
+      "sha256": "d1f6d09c255fd9907c6f56b4ae971f49e7ee51c9ec1acd4dfd82b8035bf2a901"
+    },
+    {
+      "key": "my-nickname-edit--editing",
+      "nodeId": "202:4606",
+      "capture": "captures/my-nickname-edit--editing.png",
+      "sha256": "85e282091d0285c0a72f6a9028b5fd67d0dfba76fef288f0eb15efedef2d54f1"
+    },
+    {
+      "key": "my-nickname-edit--invalid",
+      "nodeId": "202:4630",
+      "capture": "captures/my-nickname-edit--invalid.png",
+      "sha256": "f11f814a000330c03872d2f21d2b91b4ec26d42bb00831afe387ef653998f3bd"
+    },
+    {
+      "key": "my-nickname-edit--duplicate",
+      "nodeId": "202:4653",
+      "capture": "captures/my-nickname-edit--duplicate.png",
+      "sha256": "e6d548a02e60d53fe684e42575d6051e30104c17a10ba49af51ad2e78fbbbd1a"
+    },
+    {
+      "key": "my-nickname-edit--saving",
+      "nodeId": "202:4676",
+      "capture": "captures/my-nickname-edit--saving.png",
+      "sha256": "a89156f801fb1b87485f8e345dcb98cf440aae77d7441aaa8bd137ed2573b3c3"
+    },
+    {
+      "key": "my-nickname-edit--request-error",
+      "nodeId": "202:4699",
+      "capture": "captures/my-nickname-edit--request-error.png",
+      "sha256": "11d716753467cf6f11abfa3fa29a38f29e61a4ee2a2729ed1dbb65558e22c8bf"
+    },
+    {
+      "key": "my-nickname-edit--saved",
+      "nodeId": "202:4723",
+      "capture": "captures/my-nickname-edit--saved.png",
+      "sha256": "8bba156f032d6ca87c187a14ac75500d7e8fc3d9e1e7c95694bf5a9918280b1d"
+    },
+    {
+      "key": "my-posts--many-posts",
+      "nodeId": "202:4848",
+      "capture": "captures/my-posts--many-posts.png",
+      "sha256": "002054231c043311893f2d79867ddb979e32d47803b490a5d641be7cd0a22df1"
+    },
+    {
+      "key": "my-records--many-records",
+      "nodeId": "202:4950",
+      "capture": "captures/my-records--many-records.png",
+      "sha256": "a0f975b4595fd9641821708488738acc03e7b5933a8ad45072905468a0c514fa"
+    }
+  ],
+  "restored": {
+    "mode": "restore",
+    "checks": [
+      {
+        "file": "code.js",
+        "sha256": "2f454042289d25172a76599ccbdb582a8a6a197b2b554f255a6f12d4f2653c66"
+      },
+      {
+        "file": "ui.html",
+        "sha256": "bf429c00fd778a79812262907a81385931bf6972dd24b0386da52726dfe74f1c"
+      }
+    ],
+    "manifestSha256": "678f196adb480f4647c032ca14901e9ab2849baaebd9af2a4b003ece2d1f38ee"
+  }
+}

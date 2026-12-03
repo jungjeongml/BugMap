@@ -24,7 +24,7 @@
 |---|---|---|---|
 | TD-01 | **채택:** React Native 앱 + NestJS 백엔드; 백엔드는 모듈형 단일 서비스로 시작 | 사용자가 지정한 앱·서버 기술을 기준으로 지도·게시판·채팅 기능을 분리한다. | 서비스 분리는 운영 규모와 팀 구성이 정해지면 재검토. |
 | TD-02 | **채택:** PostgreSQL + PostGIS, ORM은 Prisma | 지도 영역 조회에 공간 인덱스를 쓰고, 기록·사진·채팅·분양의 관계 및 트랜잭션을 한 DB에서 관리한다. | 좌표 조회가 단순한 초소형 시제품이라면 일반 PostgreSQL 좌표 컬럼으로 시작 가능하나, 지도 필터 확장 전에 재설계 필요. |
-| TD-03 | **권장:** 객체 저장소에 사진, DB에 메타데이터 | 큰 파일을 DB 트랜잭션에서 분리한다. | 작은 프로토타입에서 직접 업로드 가능. 배포 전 접근 제어와 정리 작업 필요. |
+| TD-03 | **개발 환경 채택:** 로컬 SeaweedFS에 사진, PostgreSQL에 메타데이터 | 실제 서명 URL과 비공개 버킷을 Compose로 검증한다. | 운영 저장소와 보관 정책은 출시 전에 결정한다. |
 | TD-04 | **권장:** HTTP API + 인증된 WebSocket 채팅 | 기록·게시판은 요청/응답, 메시지는 실시간 이벤트에 맞다. | 연결 안정성이 낮다면 HTTP 폴링으로 시작 가능. |
 | TD-05 | **채택:** Mapbox Maps SDK와 지도 레이어로 기록 묶음·개별 마커 표시. 초기에는 클라이언트 클러스터링을 적용한다. | 사용자 지정 지도 제공자와 확대 동작을 적용하고, 밀집 기록을 지도 레이어에서 렌더링한다. | 실제 데이터·기기 측정으로 확대 전환과 클러스터 반경을 조정한다. 필요 시 서버 집계를 검토한다. |
 | TD-06 | **설계안:** 새 기록의 대략적인 공개 위치를 서버에서 생성 | 발견 위치만 입력해 지도에 기록을 표시할 수 있다. | 공개 해상도는 제품 결정 필요. |
@@ -86,6 +86,7 @@ flowchart LR
 | `sighting_photos` | 기록별 사진과 순서 | 발견·채집 기록당 사진 1~3장; 동일 자산 중복 연결 금지 |
 | `free_posts`, `free_post_comments` | 자유게시글과 댓글 | 작성자 소유 |
 | `adoption_listings` | 무료/유료, 가격, 상태, 지역 | 무료는 0원, 유료는 양수 |
+| `adoption_photos` | 분양 글별 사진과 순서 | 분양 글당 사진 1장 이상; 동일 자산 중복 연결 금지 |
 | `chat_rooms` | 문의 대상 기록 또는 분양 글, 작성자와 문의자 | 방당 대상은 정확히 하나, 대상·문의자별 방 하나 |
 | `chat_messages` | 메시지, 보낸 사람, 클라이언트 요청 ID | 방 참여자만 전송; 재시도 중복 방지 |
 | `idempotency_requests` | 생성 요청 키와 응답 | 재전송 시 같은 결과 반환 |
@@ -93,7 +94,7 @@ flowchart LR
 
 ### 4.2 PostgreSQL 스키마 초안
 
-아래 위치 제약은 기존 초안이다. 구현 전에 [PRD의 관찰 위치 요구사항](./PRD.md#5-기능-요구사항)에 맞춰 위치 없는 기록을 저장할 수 있도록 수정한다.
+제품 기능의 모델 초안은 [Prisma 스키마](../server/prisma/schema.prisma)에 정의한다. 아래 SQL은 기능별 마이그레이션에 필요한 `CHECK` 제약과 부분 인덱스, PostGIS 인덱스의 참고 기준이다. 현재 인증 테이블 이름과 열은 [인증 마이그레이션](../server/prisma/migrations/20261126000000_auth/migration.sql)을 따른다. 계정 상태와 삭제 시각 등 새 `users` 열은 계정 삭제 기능을 구현할 때 마이그레이션과 함께 추가한다.
 
 실제 마이그레이션의 출발점이다. `created_at`은 서버 기록 시각이며 `occurred_at`은 사용자가 입력한 **발견 시각**이다. 좌표 입력은 API에서 경도 `-180..180`, 위도 `-90..90`을 검증한다. 시간 입력은 UTC로 저장하고 화면에서 사용자 시간대로 변환한다.
 
@@ -151,13 +152,15 @@ CREATE TABLE sightings (
   kind text NOT NULL CHECK (kind IN ('observed','collected')),
   occurred_at timestamptz NOT NULL,
   description text NOT NULL DEFAULT '',
-  location_visibility text NOT NULL
+  location_visibility text
     CHECK (location_visibility IN ('exact','approximate')),
-  exact_location geometry(Point,4326) NOT NULL,
-  public_location geometry(Point,4326) NOT NULL,
+  exact_location geometry(Point,4326),
+  public_location geometry(Point,4326),
   created_at timestamptz NOT NULL DEFAULT now(),
   updated_at timestamptz NOT NULL DEFAULT now(),
-  deleted_at timestamptz
+  deleted_at timestamptz,
+  CHECK (public_location IS NULL OR exact_location IS NOT NULL),
+  CHECK ((public_location IS NULL) = (location_visibility IS NULL))
 );
 
 CREATE TABLE sighting_photos (
@@ -225,9 +228,9 @@ CREATE TABLE chat_rooms (
 );
 
 CREATE UNIQUE INDEX uq_room_sighting_requester
-  ON chat_rooms (sighting_id, requester_id) WHERE sighting_id IS NOT NULL;
+  ON chat_rooms (sighting_id, requester_id);
 CREATE UNIQUE INDEX uq_room_listing_requester
-  ON chat_rooms (listing_id, requester_id) WHERE listing_id IS NOT NULL;
+  ON chat_rooms (listing_id, requester_id);
 
 CREATE TABLE chat_messages (
   id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
@@ -264,14 +267,20 @@ CREATE INDEX ix_sightings_occurred ON sightings (occurred_at DESC, id)
   WHERE deleted_at IS NULL;
 CREATE INDEX ix_sightings_kind_time ON sightings (kind, occurred_at DESC)
   WHERE deleted_at IS NULL;
+CREATE INDEX ix_sightings_author_time ON sightings (author_id, occurred_at DESC, id);
+CREATE INDEX ix_free_posts_author_time ON free_posts (author_id, created_at DESC, id);
+CREATE INDEX ix_free_post_comments_post_time ON free_post_comments (post_id, created_at, id);
 CREATE INDEX ix_chat_messages_room_id ON chat_messages (room_id, id);
 CREATE INDEX ix_listings_status_created ON adoption_listings (status, created_at DESC)
   WHERE deleted_at IS NULL;
+CREATE INDEX ix_listings_author_time ON adoption_listings (author_id, created_at DESC, id);
 CREATE INDEX ix_media_cleanup ON media_assets (expires_at)
   WHERE status IN ('pending','uploaded','delete_pending');
 CREATE INDEX ix_sessions_user_active ON app_sessions (user_id, expires_at)
   WHERE revoked_at IS NULL;
 ```
+
+위치를 입력하지 않은 기록의 좌표 열은 `NULL`이다. 공개 위치가 있는 기록만 지도에 노출하고, 정확 좌표는 작성자에게만 반환한다. 현재 Prisma에서 PostGIS 좌표 열은 `Unsupported`로 선언하며, 공간 조회·수정은 매개변수화된 SQL로 처리한다. 채팅방의 복합 고유 인덱스는 PostgreSQL의 기본 `NULL` 처리로 대상이 지정된 쪽에서만 중복을 막는다.
 
 **스키마로만 강제하기 어려운 규칙:** 발견·채집 기록에는 사진 1~3장, 분양 글에는 사진 1장 이상이 있어야 한다. 생성은 사진 연결까지 **한 DB 트랜잭션**으로 처리하고, 커밋 전 서버에서 각 글의 사진 수를 검증한다. DB에 대한 우회 쓰기까지 막으려면 `DEFERRABLE INITIALLY DEFERRED` 제약 트리거를 마이그레이션에 추가한다. `chat_rooms.owner_id`가 대상 글의 작성자인지, `chat_messages.sender_id`가 방의 두 참여자 중 하나인지도 트랜잭션에서 검사하고 통합 테스트로 검증한다. 분양 상태 전이(`available → reserved → completed`)는 서버에서 허용 경로를 검사한다.
 
@@ -293,6 +302,7 @@ CREATE INDEX ix_sessions_user_active ON app_sessions (user_id, expires_at)
 | `POST /v1/media/{id}/complete` | 업로드 확인 | 객체 존재·크기·형식 확인 → `uploaded` |
 | `POST /v1/sightings` | 기록 생성 | `Idempotency-Key`, 사진 ID들, 곤충명, 유형, 발견 시각, 선택 관찰 위치(경도·위도), 선택 메모(`description`) → 기록 ID |
 | `GET /v1/sightings?bbox=...` | 지도 조회 | 서·남·동·북 경계, 기간, 이름, 유형, 커서 → 공개 좌표·썸네일·발견 시각 요약 |
+| `GET /v1/sightings/mine` | 내 기록 조회 | 발견 시각 최신순, 위치 미지정 기록 포함, 커서 → 본인 기록 요약 |
 | `GET /v1/sightings/{id}` | 기록 상세 | 공개 좌표, 사진, 설명, 작성자, 실제 발견 시각. 본인의 기록 조회에는 지정한 관찰 위치가 있으면 함께 반환. |
 | `PATCH/DELETE /v1/sightings/{id}` | 본인 기록 변경 | 작성자 권한 검사 |
 | `GET/POST /v1/posts` | 자유게시글 | 페이지 조회·작성 |
@@ -303,6 +313,10 @@ CREATE INDEX ix_sessions_user_active ON app_sessions (user_id, expires_at)
 | `GET /v1/chat-rooms/{id}/messages?afterId=...` | 메시지 복구 | 메시지 ID 순서로 이어받기 |
 | `POST /v1/chat-rooms/{id}/messages` | 메시지 저장 | `clientMessageId`, 본문 → 서버 메시지 ID |
 | `WS /v1/chat` | 실시간 수신 | 인증 후 참여 방 구독, `message.created` 이벤트 |
+
+현재 기록 등록·조회 계약은 [OpenAPI 명세](../openapi/bugmap.json)로 검증한다. NestJS DTO에서 명세를 내보내고 Expo에서 `@hey-api/openapi-ts`로 Fetch SDK를 생성한다. 초기 지도 조회에는 지도 영역과 커서를 적용한다.
+
+서버를 `SWAGGER_ENABLED=true`로 시작하면 같은 기록·사진 계약을 `/docs`의 Swagger UI와 `/docs-json`의 OpenAPI JSON에서 확인할 수 있다. [서버 실행 방법](../server/README.md#swagger-api-문서)
 
 소셜 가입 시 내부 사용자, 소셜 식별자, 세션을 생성한다. 가입·갱신과 세션 조회는 `displayName`을 함께 반환한다. `NULL`이면 발견 지도 전에 닉네임 설정으로 이동한다. 닉네임은 앞뒤 공백 제거와 NFC 정규화 후 유니코드 코드 포인트 기준 2~12자이며 제어 문자, 단독 서로게이트, 줄·단락 구분자를 거부한다. 저장은 영문 대소문자를 무시해 고유성을 보장하고 중복이면 409를 반환한다. 최초 저장이 완료된 계정에 같은 설정 요청이 다시 오면 저장된 값을 반환한다. `users.status`는 계정 운영 상태를 나타낸다. PostgreSQL 인증 스키마는 Prisma 마이그레이션으로 관리한다. 현재 구현된 인증 테이블과 열은 [Prisma 스키마](../server/prisma/schema.prisma)를 따른다.
 
@@ -331,6 +345,8 @@ LIMIT :page_size;
 - 조회한 공개 기록을 GeoJSON Point로 만들고 필터 결과를 클러스터링 소스에 넣는다. 묶음 배지와 개별 마커는 `CircleLayer`·`SymbolLayer` 등 지도 레이어로 그린다. 기록별 React Native 뷰 생성은 피한다. 묶음을 누르면 선택한 클러스터의 기록 목록을 하단 패널에 연다. 공개 좌표가 같은 기록도 목록에서 각각 선택할 수 있게 한다. 확대 전환과 클러스터 반경은 밀집 데이터·실기기로 조정한다. [RNMapbox ShapeSource](https://rnmapbox.github.io/docs/components/ShapeSource), [RNMapbox SymbolLayer](https://rnmapbox.github.io/docs/components/SymbolLayer)
 - 내 주변 반경을 적용하면 현재 위치 중심의 GeoJSON 원형 폴리곤을 별도 소스의 채움·윤곽 레이어로 그린다. 반경은 미터 단위 지리 거리로 계산한다. 지도와 ‘내 주변 발견’ 목록에 같은 중심·반경과 공개 좌표를 사용하고, 중심에서 공개 좌표까지의 거리가 반경 이하인 기록을 포함한다. 지도 조회에는 현재 지도 영역 조건도 적용한다. `전체`로 바꾸거나 현재 위치를 확인할 수 없으면 반경 레이어를 숨긴다. [Mapbox GeoJSON 소스 명세](https://docs.mapbox.com/style-spec/reference/sources/#geojson)
 - 개별 마커 탭에서 기록 ID를 읽어 선택 상태를 갱신하고, 지도 위에 React Native 상세 카드 한 장을 표시한다. 전체 기록은 기존 상세 API로 가져온다. 선택한 기록이 필터에서 제외되면 선택 상태를 해제한다.
+- 메인과 작성 지도의 GPS 버튼은 공통 위치 조회를 사용한다. 네이티브는 Expo Location 전경 권한과 일회성 위치 조회를 사용한다. 웹은 브라우저 Geolocation으로 이전 위치 캐시를 사용하지 않고 조회하며, 권한 거부와 조회 실패를 구분한다. 웹과 네이티브 지도의 위치 핀은 별도 GeoJSON 소스로 그린다. 메인 지도에 표시한 기기 좌표는 기록 생성 API로 전달하지 않는다.
+- 야간 지도 위 기록 마커와 위치 핀의 원 레이어는 Mapbox `circle-emissive-strength`를 1로 설정한다. 네이티브 묶음 아이콘은 `Images`에 URI와 크기를 담은 이미지 소스 객체로 전달한다.
 
 ## 6. 핵심 처리 흐름
 
@@ -348,6 +364,8 @@ LIMIT :page_size;
 
 앱은 시스템 인증 창에서 BugMap 서버의 제공자별 인증 시작 주소를 열고 `bugmap://auth/callback`의 1회용 코드를 받는다. 서버가 제공자의 HTTPS 콜백과 자격 증명을 확인하고, 앱은 반환 주소와 state를 검증해 S256 검증값과 함께 코드를 서버 세션으로 교환한다. 앱 갱신 토큰은 Expo SecureStore에 저장된다. 서버는 PostgreSQL에 계정과 세션의 토큰 해시를 저장하며, 공개 HTTPS와 제공자 설정을 갖춘 뒤 네이티브 기기에서 확인한다. [서버 설정](../server/README.md) · [앱·서버 계약](superpowers/plans/2026-11-20-social-login-and-mapbox.md)
 
+서버는 모바일 반환 주소 끝에 빈 프래그먼트(`#`)를 붙여 브라우저가 이전 주소의 프래그먼트 값을 전달하지 않도록 한다. 앱은 빈 프래그먼트를 허용하고, 값이 들어 있으면 코드 교환 전에 거절한다. [OAuth 2.0 보안 권고](https://www.rfc-editor.org/rfc/rfc9700.html#section-4.1.3)
+
 ### 6.2 사진 등록과 재시도
 
 1. 로그인 사용자가 사진 업로드 예약을 요청한다. 서버가 파일 정책을 확인하고 본인 소유 `media_assets(pending)` 및 단기 서명 URL을 만든다.
@@ -358,9 +376,13 @@ LIMIT :page_size;
 
 **동시성:** 동일 멱등 키 요청은 유일성 제약과 행 잠금으로 한 건만 완료한다. 다른 키로 동일 사진을 연결하려는 요청은 미디어 행 잠금과 `sighting_photos.media_asset_id UNIQUE`로 차단한다.
 
+실기기 개발 환경에서는 `MEDIA_S3_PROXY_VIA_API=true`로 인증 서버의 HTTPS 출처를 사진 전송에 함께 사용할 수 있다. 프록시는 고정된 루프백 저장소로 만료·메서드를 검증한 서명 요청만 전달하고, 업로드는 예약된 형식·크기를 확인한다. [실기기 사진 저장소 설정](../server/README.md#로컬-사진-저장소)
+
+저장 응답이 유실되면 앱은 편집을 잠그고 같은 본문과 멱등성 키로 재시도한다. 재시도의 인증·검증 오류가 이전 저장 결과를 확정하지 못하면 해당 키를 보존한다. 서버가 같은 키의 이력을 조회한 뒤 사진을 사용할 수 없다고 응답한 경우에만 새 사진 업로드와 새 키로 저장을 시도한다.
+
 ### 6.3 공개 위치
 
-현재 위치를 확인하거나 지도에 직접 핀을 찍어 관찰 위치를 지정한 경우 해당 좌표를 `exact_location`에 저장하고 격자 중심을 `public_location`에 저장하는 안이다. **격자 크기는 미정**이다. 위치 없이 저장한 기록은 소유자 조회에서 확인하고, 공개 위치가 생긴 뒤 지도 검색과 클러스터에 포함한다. 정확한 좌표는 작성자 본인에게만 응답하고, 관리자 접근은 별도 권한·감사 정책을 정한다. 타인용 지도 검색·클러스터·응답에는 공개 좌표만 사용한다. 게시용 사진의 EXIF 위치 정보는 공개 전에 제거한다.
+현재 위치를 확인하거나 지도에 직접 핀을 찍어 관찰 위치를 지정한 경우 해당 좌표를 `exact_location`에 저장하고 격자 중심을 `public_location`에 저장한다. 개발 환경의 공개 격자 기본값은 500m이며 출시 전 운영 기준을 확정한다. 위치 없이 저장한 기록은 소유자 조회에서 확인하고, 공개 위치가 생긴 뒤 지도 검색과 클러스터에 포함한다. 정확한 좌표는 작성자 본인에게만 응답하고, 관리자 접근은 별도 권한·감사 정책을 정한다. 타인용 지도 검색·클러스터·응답에는 공개 좌표만 사용한다. 게시용 사진의 EXIF 위치 정보는 공개 전에 제거한다.
 
 ### 6.4 채팅 저장·동기화
 

@@ -5,7 +5,13 @@
     "scheme": "bugmap",
     "plugins": [
       "expo-secure-store",
-      "@rnmapbox/maps"
+      "@rnmapbox/maps",
+      ["expo-image-picker", {
+        "photosPermission": "발견·채집 기록에 올릴 사진을 선택하려면 사진 접근이 필요해요.",
+        "cameraPermission": "발견·채집 기록에 올릴 사진을 촬영하려면 카메라 접근이 필요해요.",
+        "microphonePermission": false
+      }],
+      ["expo-location", { "locationWhenInUsePermission": "지도에서 내 위치를 보거나 발견 위치를 선택할 때 현재 위치를 사용해요." }]
     ],
     "version": "0.1.0",
     "orientation": "portrait",

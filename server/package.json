@@ -14,18 +14,24 @@
     "db:deploy": "prisma migrate deploy",
     "db:generate": "prisma generate",
     "prebuild": "npm run db:generate",
-    "pretypecheck": "npm run db:generate"
+    "pretypecheck": "npm run db:generate",
+    "prisma:studio": "prisma studio",
+    "api:export": "npm run --silent build 1>&2 && node dist/openapi/export-openapi.mjs"
   },
   "dependencies": {
+    "@aws-sdk/client-s3": "3.1178.0",
+    "@aws-sdk/s3-request-presigner": "3.1178.0",
     "@nestjs/common": "11.2.11",
     "@nestjs/core": "11.2.11",
     "@nestjs/platform-express": "11.2.11",
+    "@nestjs/swagger": "11.4.8",
     "@prisma/adapter-pg": "7.10.1",
-    "@prisma/client": "7.10.1",
+    "@prisma/client": "^7.10.1",
     "jose": "6.2.15",
     "pg": "8.16.3",
     "reflect-metadata": "0.2.2",
-    "rxjs": "7.8.2"
+    "rxjs": "7.8.2",
+    "sharp": "0.35.5"
   },
   "devDependencies": {
     "@types/express": "5.0.6",

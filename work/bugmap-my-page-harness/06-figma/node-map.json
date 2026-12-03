@@ -1,0 +1,243 @@
+{
+  "nodes": [
+    {
+      "screen": "my-records",
+      "state": "default",
+      "nodeId": "202:3989",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=202-3989",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/my-records--default.png"
+    },
+    {
+      "screen": "my-records",
+      "state": "loading",
+      "nodeId": "202:4110",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=202-4110",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/my-records--loading.png"
+    },
+    {
+      "screen": "my-records",
+      "state": "empty",
+      "nodeId": "202:4172",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=202-4172",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/my-records--empty.png"
+    },
+    {
+      "screen": "my-records",
+      "state": "error",
+      "nodeId": "202:4230",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=202-4230",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/my-records--error.png"
+    },
+    {
+      "screen": "my-posts",
+      "state": "default",
+      "nodeId": "202:4290",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=202-4290",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/my-posts--default.png"
+    },
+    {
+      "screen": "my-posts",
+      "state": "loading",
+      "nodeId": "202:4403",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=202-4403",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/my-posts--loading.png"
+    },
+    {
+      "screen": "my-posts",
+      "state": "empty",
+      "nodeId": "202:4465",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=202-4465",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/my-posts--empty.png"
+    },
+    {
+      "screen": "my-posts",
+      "state": "error",
+      "nodeId": "202:4523",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=202-4523",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/my-posts--error.png"
+    },
+    {
+      "screen": "my-nickname-edit",
+      "state": "initial",
+      "nodeId": "202:4583",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=202-4583",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/my-nickname-edit--initial.png"
+    },
+    {
+      "screen": "my-nickname-edit",
+      "state": "editing",
+      "nodeId": "202:4606",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=202-4606",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/my-nickname-edit--editing.png"
+    },
+    {
+      "screen": "my-nickname-edit",
+      "state": "invalid",
+      "nodeId": "202:4630",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=202-4630",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/my-nickname-edit--invalid.png"
+    },
+    {
+      "screen": "my-nickname-edit",
+      "state": "duplicate",
+      "nodeId": "202:4653",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=202-4653",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/my-nickname-edit--duplicate.png"
+    },
+    {
+      "screen": "my-nickname-edit",
+      "state": "saving",
+      "nodeId": "202:4676",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=202-4676",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/my-nickname-edit--saving.png"
+    },
+    {
+      "screen": "my-nickname-edit",
+      "state": "request-error",
+      "nodeId": "202:4699",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=202-4699",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/my-nickname-edit--request-error.png"
+    },
+    {
+      "screen": "my-nickname-edit",
+      "state": "saved",
+      "nodeId": "202:4723",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=202-4723",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/my-nickname-edit--saved.png"
+    },
+    {
+      "screen": "my-posts",
+      "state": "many-posts",
+      "nodeId": "202:4848",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=202-4848",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/my-posts--many-posts.png"
+    },
+    {
+      "screen": "my-records",
+      "state": "many-records",
+      "nodeId": "202:4950",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=202-4950",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/my-records--many-records.png"
+    }
+  ],
+  "images": [
+    {
+      "nodeId": "I202:4026;202:4022",
+      "asset": "assets/photos/stag-beetle.png",
+      "fillIndex": 0,
+      "imageHash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec"
+    },
+    {
+      "nodeId": "I202:4042;202:4038",
+      "asset": "assets/photos/dragonfly.png",
+      "fillIndex": 0,
+      "imageHash": "584fcb6e2e3f342f7a19eb6816cc7ee548efc5db"
+    },
+    {
+      "nodeId": "I202:4058;202:4054",
+      "asset": "assets/photos/white.png",
+      "fillIndex": 0,
+      "imageHash": "ec26bab74557470292d59f7f2ded54bfbe9e32aa"
+    },
+    {
+      "nodeId": "I202:4074;202:4070",
+      "asset": "assets/photos/ladybird.png",
+      "fillIndex": 0,
+      "imageHash": "e870689269fe61525d01165dc58d439bde332c38"
+    },
+    {
+      "nodeId": "I202:4760;202:4756",
+      "asset": "assets/photos/stag-beetle.png",
+      "fillIndex": 0,
+      "imageHash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec"
+    },
+    {
+      "nodeId": "I202:4776;202:4772",
+      "asset": "assets/photos/dragonfly.png",
+      "fillIndex": 0,
+      "imageHash": "584fcb6e2e3f342f7a19eb6816cc7ee548efc5db"
+    },
+    {
+      "nodeId": "I202:4792;202:4788",
+      "asset": "assets/photos/white.png",
+      "fillIndex": 0,
+      "imageHash": "ec26bab74557470292d59f7f2ded54bfbe9e32aa"
+    },
+    {
+      "nodeId": "I202:4808;202:4804",
+      "asset": "assets/photos/ladybird.png",
+      "fillIndex": 0,
+      "imageHash": "e870689269fe61525d01165dc58d439bde332c38"
+    },
+    {
+      "nodeId": "I202:4979;202:4022",
+      "asset": "assets/photos/stag-beetle.png",
+      "fillIndex": 0,
+      "imageHash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec"
+    },
+    {
+      "nodeId": "I202:4987;202:4038",
+      "asset": "assets/photos/dragonfly.png",
+      "fillIndex": 0,
+      "imageHash": "584fcb6e2e3f342f7a19eb6816cc7ee548efc5db"
+    },
+    {
+      "nodeId": "I202:4995;202:4054",
+      "asset": "assets/photos/white.png",
+      "fillIndex": 0,
+      "imageHash": "ec26bab74557470292d59f7f2ded54bfbe9e32aa"
+    },
+    {
+      "nodeId": "I202:5003;202:4070",
+      "asset": "assets/photos/ladybird.png",
+      "fillIndex": 0,
+      "imageHash": "e870689269fe61525d01165dc58d439bde332c38"
+    },
+    {
+      "nodeId": "I202:5017;202:5013",
+      "asset": "assets/photos/yellow.png",
+      "fillIndex": 0,
+      "imageHash": "ef601cc62167de0560d5029f72057f11701b6416"
+    },
+    {
+      "nodeId": "I202:5029;202:5026",
+      "asset": "assets/photos/ladybird.png",
+      "fillIndex": 0,
+      "imageHash": "e870689269fe61525d01165dc58d439bde332c38"
+    }
+  ]
+}

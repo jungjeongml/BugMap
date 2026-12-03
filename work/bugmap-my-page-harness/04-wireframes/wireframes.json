@@ -1,0 +1,3352 @@
+{
+  "screens": [
+    {
+      "id": "my-records",
+      "state": "default",
+      "title": "내 기록",
+      "width": 390,
+      "height": 844,
+      "safeArea": {
+        "top": 44,
+        "bottom": 34
+      },
+      "blocks": [
+        {
+          "id": "status",
+          "type": "text",
+          "x": 14,
+          "y": 11,
+          "width": 80,
+          "height": 25,
+          "text": "9:41"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "x": 12,
+          "y": 44,
+          "width": 180,
+          "height": 34,
+          "text": "마이"
+        },
+        {
+          "id": "avatar",
+          "type": "image",
+          "x": 150,
+          "y": 84,
+          "width": 90,
+          "height": 80,
+          "text": "기본 프로필"
+        },
+        {
+          "id": "edit-name",
+          "type": "button",
+          "x": 137,
+          "y": 170,
+          "width": 116,
+          "height": 44,
+          "text": "숲길탐험가"
+        },
+        {
+          "id": "edit-pencil",
+          "type": "text",
+          "x": 217,
+          "y": 179,
+          "width": 24,
+          "height": 26,
+          "text": "✎"
+        },
+        {
+          "id": "observations",
+          "type": "text",
+          "x": 107,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "관찰 12건"
+        },
+        {
+          "id": "collections",
+          "type": "text",
+          "x": 203,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "채집 4건"
+        },
+        {
+          "id": "records-tab",
+          "type": "button",
+          "x": 20,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 기록"
+        },
+        {
+          "id": "posts-tab",
+          "type": "box",
+          "x": 195,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 커뮤니티 글"
+        },
+        {
+          "id": "nav",
+          "type": "box",
+          "x": 0,
+          "y": 744,
+          "width": 390,
+          "height": 66
+        },
+        {
+          "id": "nav-map",
+          "type": "box",
+          "x": 16,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "지도"
+        },
+        {
+          "id": "nav-community",
+          "type": "box",
+          "x": 107,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "커뮤니티"
+        },
+        {
+          "id": "nav-chat",
+          "type": "box",
+          "x": 198,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "채팅"
+        },
+        {
+          "id": "nav-my",
+          "type": "button",
+          "x": 289,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "마이"
+        },
+        {
+          "id": "home-indicator",
+          "type": "box",
+          "x": 128,
+          "y": 828,
+          "width": 134,
+          "height": 4
+        },
+        {
+          "id": "row-0",
+          "type": "box",
+          "x": 20,
+          "y": 340,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "photo-0",
+          "type": "image",
+          "x": 28,
+          "y": 350,
+          "width": 68,
+          "height": 68,
+          "text": "사진"
+        },
+        {
+          "id": "name-0",
+          "type": "text",
+          "x": 102,
+          "y": 347,
+          "width": 228,
+          "height": 26,
+          "text": "넓적사슴벌레"
+        },
+        {
+          "id": "kind-0",
+          "type": "text",
+          "x": 102,
+          "y": 372,
+          "width": 228,
+          "height": 26,
+          "text": "관찰"
+        },
+        {
+          "id": "chevron-0",
+          "type": "text",
+          "x": 343,
+          "y": 371,
+          "width": 20,
+          "height": 24,
+          "text": "›"
+        },
+        {
+          "id": "meta-0",
+          "type": "text",
+          "x": 102,
+          "y": 395,
+          "width": 228,
+          "height": 26,
+          "text": "11월 25일 15:40 발견"
+        },
+        {
+          "id": "row-1",
+          "type": "box",
+          "x": 20,
+          "y": 434,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "photo-1",
+          "type": "image",
+          "x": 28,
+          "y": 444,
+          "width": 68,
+          "height": 68,
+          "text": "사진"
+        },
+        {
+          "id": "name-1",
+          "type": "text",
+          "x": 102,
+          "y": 441,
+          "width": 228,
+          "height": 26,
+          "text": "왕잠자리"
+        },
+        {
+          "id": "kind-1",
+          "type": "text",
+          "x": 102,
+          "y": 466,
+          "width": 228,
+          "height": 26,
+          "text": "채집"
+        },
+        {
+          "id": "chevron-1",
+          "type": "text",
+          "x": 343,
+          "y": 465,
+          "width": 20,
+          "height": 24,
+          "text": "›"
+        },
+        {
+          "id": "meta-1",
+          "type": "text",
+          "x": 102,
+          "y": 489,
+          "width": 228,
+          "height": 26,
+          "text": "11월 23일 10:15 발견"
+        },
+        {
+          "id": "row-2",
+          "type": "box",
+          "x": 20,
+          "y": 528,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "photo-2",
+          "type": "image",
+          "x": 28,
+          "y": 538,
+          "width": 68,
+          "height": 68,
+          "text": "사진"
+        },
+        {
+          "id": "name-2",
+          "type": "text",
+          "x": 102,
+          "y": 535,
+          "width": 228,
+          "height": 26,
+          "text": "이름 모름"
+        },
+        {
+          "id": "kind-2",
+          "type": "text",
+          "x": 102,
+          "y": 560,
+          "width": 228,
+          "height": 26,
+          "text": "관찰"
+        },
+        {
+          "id": "chevron-2",
+          "type": "text",
+          "x": 343,
+          "y": 559,
+          "width": 20,
+          "height": 24,
+          "text": "›"
+        },
+        {
+          "id": "meta-2",
+          "type": "text",
+          "x": 102,
+          "y": 583,
+          "width": 228,
+          "height": 26,
+          "text": "11월 20일 14:10 발견"
+        },
+        {
+          "id": "row-3",
+          "type": "box",
+          "x": 20,
+          "y": 622,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "photo-3",
+          "type": "image",
+          "x": 28,
+          "y": 632,
+          "width": 68,
+          "height": 68,
+          "text": "사진"
+        },
+        {
+          "id": "name-3",
+          "type": "text",
+          "x": 102,
+          "y": 629,
+          "width": 228,
+          "height": 26,
+          "text": "칠성무당벌레"
+        },
+        {
+          "id": "kind-3",
+          "type": "text",
+          "x": 102,
+          "y": 654,
+          "width": 228,
+          "height": 26,
+          "text": "관찰"
+        },
+        {
+          "id": "chevron-3",
+          "type": "text",
+          "x": 343,
+          "y": 653,
+          "width": 20,
+          "height": 24,
+          "text": "›"
+        },
+        {
+          "id": "meta-3",
+          "type": "text",
+          "x": 102,
+          "y": 677,
+          "width": 228,
+          "height": 26,
+          "text": "11월 18일 09:25 발견"
+        }
+      ],
+      "activeSection": "records"
+    },
+    {
+      "id": "my-records",
+      "state": "loading",
+      "title": "내 기록",
+      "width": 390,
+      "height": 844,
+      "safeArea": {
+        "top": 44,
+        "bottom": 34
+      },
+      "blocks": [
+        {
+          "id": "status",
+          "type": "text",
+          "x": 14,
+          "y": 11,
+          "width": 80,
+          "height": 25,
+          "text": "9:41"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "x": 12,
+          "y": 44,
+          "width": 180,
+          "height": 34,
+          "text": "마이"
+        },
+        {
+          "id": "avatar",
+          "type": "image",
+          "x": 150,
+          "y": 84,
+          "width": 90,
+          "height": 80,
+          "text": "기본 프로필"
+        },
+        {
+          "id": "edit-name",
+          "type": "button",
+          "x": 137,
+          "y": 170,
+          "width": 116,
+          "height": 44,
+          "text": "숲길탐험가"
+        },
+        {
+          "id": "edit-pencil",
+          "type": "text",
+          "x": 217,
+          "y": 179,
+          "width": 24,
+          "height": 26,
+          "text": "✎"
+        },
+        {
+          "id": "observations",
+          "type": "text",
+          "x": 107,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "관찰 —"
+        },
+        {
+          "id": "collections",
+          "type": "text",
+          "x": 203,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "채집 —"
+        },
+        {
+          "id": "records-tab",
+          "type": "button",
+          "x": 20,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 기록"
+        },
+        {
+          "id": "posts-tab",
+          "type": "box",
+          "x": 195,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 커뮤니티 글"
+        },
+        {
+          "id": "nav",
+          "type": "box",
+          "x": 0,
+          "y": 744,
+          "width": 390,
+          "height": 66
+        },
+        {
+          "id": "nav-map",
+          "type": "box",
+          "x": 16,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "지도"
+        },
+        {
+          "id": "nav-community",
+          "type": "box",
+          "x": 107,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "커뮤니티"
+        },
+        {
+          "id": "nav-chat",
+          "type": "box",
+          "x": 198,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "채팅"
+        },
+        {
+          "id": "nav-my",
+          "type": "button",
+          "x": 289,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "마이"
+        },
+        {
+          "id": "home-indicator",
+          "type": "box",
+          "x": 128,
+          "y": 828,
+          "width": 134,
+          "height": 4
+        },
+        {
+          "id": "loading-label",
+          "type": "text",
+          "x": 12,
+          "y": 340,
+          "width": 350,
+          "height": 30,
+          "text": "기록을 불러오는 중이에요."
+        },
+        {
+          "id": "loading-placeholder-1",
+          "type": "box",
+          "x": 20,
+          "y": 384,
+          "width": 350,
+          "height": 68
+        },
+        {
+          "id": "loading-placeholder-2",
+          "type": "box",
+          "x": 20,
+          "y": 464,
+          "width": 350,
+          "height": 68
+        }
+      ],
+      "activeSection": "records"
+    },
+    {
+      "id": "my-records",
+      "state": "empty",
+      "title": "내 기록",
+      "width": 390,
+      "height": 844,
+      "safeArea": {
+        "top": 44,
+        "bottom": 34
+      },
+      "blocks": [
+        {
+          "id": "status",
+          "type": "text",
+          "x": 14,
+          "y": 11,
+          "width": 80,
+          "height": 25,
+          "text": "9:41"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "x": 12,
+          "y": 44,
+          "width": 180,
+          "height": 34,
+          "text": "마이"
+        },
+        {
+          "id": "avatar",
+          "type": "image",
+          "x": 150,
+          "y": 84,
+          "width": 90,
+          "height": 80,
+          "text": "기본 프로필"
+        },
+        {
+          "id": "edit-name",
+          "type": "button",
+          "x": 137,
+          "y": 170,
+          "width": 116,
+          "height": 44,
+          "text": "숲길탐험가"
+        },
+        {
+          "id": "edit-pencil",
+          "type": "text",
+          "x": 217,
+          "y": 179,
+          "width": 24,
+          "height": 26,
+          "text": "✎"
+        },
+        {
+          "id": "observations",
+          "type": "text",
+          "x": 107,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "관찰 0건"
+        },
+        {
+          "id": "collections",
+          "type": "text",
+          "x": 203,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "채집 0건"
+        },
+        {
+          "id": "records-tab",
+          "type": "button",
+          "x": 20,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 기록"
+        },
+        {
+          "id": "posts-tab",
+          "type": "box",
+          "x": 195,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 커뮤니티 글"
+        },
+        {
+          "id": "nav",
+          "type": "box",
+          "x": 0,
+          "y": 744,
+          "width": 390,
+          "height": 66
+        },
+        {
+          "id": "nav-map",
+          "type": "box",
+          "x": 16,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "지도"
+        },
+        {
+          "id": "nav-community",
+          "type": "box",
+          "x": 107,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "커뮤니티"
+        },
+        {
+          "id": "nav-chat",
+          "type": "box",
+          "x": 198,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "채팅"
+        },
+        {
+          "id": "nav-my",
+          "type": "button",
+          "x": 289,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "마이"
+        },
+        {
+          "id": "home-indicator",
+          "type": "box",
+          "x": 128,
+          "y": 828,
+          "width": 134,
+          "height": 4
+        },
+        {
+          "id": "empty",
+          "type": "text",
+          "x": 12,
+          "y": 362,
+          "width": 358,
+          "height": 36,
+          "text": "아직 발견·채집 기록이 없어요."
+        }
+      ],
+      "activeSection": "records"
+    },
+    {
+      "id": "my-records",
+      "state": "error",
+      "title": "내 기록",
+      "width": 390,
+      "height": 844,
+      "safeArea": {
+        "top": 44,
+        "bottom": 34
+      },
+      "blocks": [
+        {
+          "id": "status",
+          "type": "text",
+          "x": 14,
+          "y": 11,
+          "width": 80,
+          "height": 25,
+          "text": "9:41"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "x": 12,
+          "y": 44,
+          "width": 180,
+          "height": 34,
+          "text": "마이"
+        },
+        {
+          "id": "avatar",
+          "type": "image",
+          "x": 150,
+          "y": 84,
+          "width": 90,
+          "height": 80,
+          "text": "기본 프로필"
+        },
+        {
+          "id": "edit-name",
+          "type": "button",
+          "x": 137,
+          "y": 170,
+          "width": 116,
+          "height": 44,
+          "text": "숲길탐험가"
+        },
+        {
+          "id": "edit-pencil",
+          "type": "text",
+          "x": 217,
+          "y": 179,
+          "width": 24,
+          "height": 26,
+          "text": "✎"
+        },
+        {
+          "id": "observations",
+          "type": "text",
+          "x": 107,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "관찰 —"
+        },
+        {
+          "id": "collections",
+          "type": "text",
+          "x": 203,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "채집 —"
+        },
+        {
+          "id": "records-tab",
+          "type": "button",
+          "x": 20,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 기록"
+        },
+        {
+          "id": "posts-tab",
+          "type": "box",
+          "x": 195,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 커뮤니티 글"
+        },
+        {
+          "id": "nav",
+          "type": "box",
+          "x": 0,
+          "y": 744,
+          "width": 390,
+          "height": 66
+        },
+        {
+          "id": "nav-map",
+          "type": "box",
+          "x": 16,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "지도"
+        },
+        {
+          "id": "nav-community",
+          "type": "box",
+          "x": 107,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "커뮤니티"
+        },
+        {
+          "id": "nav-chat",
+          "type": "box",
+          "x": 198,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "채팅"
+        },
+        {
+          "id": "nav-my",
+          "type": "button",
+          "x": 289,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "마이"
+        },
+        {
+          "id": "home-indicator",
+          "type": "box",
+          "x": 128,
+          "y": 828,
+          "width": 134,
+          "height": 4
+        },
+        {
+          "id": "error",
+          "type": "text",
+          "x": 12,
+          "y": 362,
+          "width": 358,
+          "height": 36,
+          "text": "기록을 불러오지 못했어요."
+        },
+        {
+          "id": "retry",
+          "type": "button",
+          "x": 20,
+          "y": 410,
+          "width": 125,
+          "height": 48,
+          "text": "다시 시도"
+        }
+      ],
+      "activeSection": "records"
+    },
+    {
+      "id": "my-posts",
+      "state": "default",
+      "title": "내 커뮤니티 글",
+      "width": 390,
+      "height": 844,
+      "safeArea": {
+        "top": 44,
+        "bottom": 34
+      },
+      "blocks": [
+        {
+          "id": "status",
+          "type": "text",
+          "x": 14,
+          "y": 11,
+          "width": 80,
+          "height": 25,
+          "text": "9:41"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "x": 12,
+          "y": 44,
+          "width": 180,
+          "height": 34,
+          "text": "마이"
+        },
+        {
+          "id": "avatar",
+          "type": "image",
+          "x": 150,
+          "y": 84,
+          "width": 90,
+          "height": 80,
+          "text": "기본 프로필"
+        },
+        {
+          "id": "edit-name",
+          "type": "button",
+          "x": 137,
+          "y": 170,
+          "width": 116,
+          "height": 44,
+          "text": "숲길탐험가"
+        },
+        {
+          "id": "edit-pencil",
+          "type": "text",
+          "x": 217,
+          "y": 179,
+          "width": 24,
+          "height": 26,
+          "text": "✎"
+        },
+        {
+          "id": "observations",
+          "type": "text",
+          "x": 107,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "관찰 12건"
+        },
+        {
+          "id": "collections",
+          "type": "text",
+          "x": 203,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "채집 4건"
+        },
+        {
+          "id": "records-tab",
+          "type": "box",
+          "x": 20,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 기록"
+        },
+        {
+          "id": "posts-tab",
+          "type": "button",
+          "x": 195,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 커뮤니티 글"
+        },
+        {
+          "id": "nav",
+          "type": "box",
+          "x": 0,
+          "y": 744,
+          "width": 390,
+          "height": 66
+        },
+        {
+          "id": "nav-map",
+          "type": "box",
+          "x": 16,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "지도"
+        },
+        {
+          "id": "nav-community",
+          "type": "box",
+          "x": 107,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "커뮤니티"
+        },
+        {
+          "id": "nav-chat",
+          "type": "box",
+          "x": 198,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "채팅"
+        },
+        {
+          "id": "nav-my",
+          "type": "button",
+          "x": 289,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "마이"
+        },
+        {
+          "id": "home-indicator",
+          "type": "box",
+          "x": 128,
+          "y": 828,
+          "width": 134,
+          "height": 4
+        },
+        {
+          "id": "row-0",
+          "type": "box",
+          "x": 20,
+          "y": 340,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "name-0",
+          "type": "text",
+          "x": 24,
+          "y": 347,
+          "width": 306,
+          "height": 26,
+          "text": "서울숲 밤 관찰 후기"
+        },
+        {
+          "id": "kind-0",
+          "type": "text",
+          "x": 24,
+          "y": 372,
+          "width": 306,
+          "height": 26,
+          "text": "자유게시판 · 11월 25일 게시"
+        },
+        {
+          "id": "chevron-0",
+          "type": "text",
+          "x": 338,
+          "y": 371,
+          "width": 24,
+          "height": 24,
+          "text": "❯"
+        },
+        {
+          "id": "row-1",
+          "type": "box",
+          "x": 20,
+          "y": 434,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "name-1",
+          "type": "text",
+          "x": 24,
+          "y": 441,
+          "width": 306,
+          "height": 26,
+          "text": "넓적사슴벌레 유충 나눔"
+        },
+        {
+          "id": "kind-1",
+          "type": "text",
+          "x": 24,
+          "y": 466,
+          "width": 306,
+          "height": 26,
+          "text": "분양 게시판 · 11월 24일 게시"
+        },
+        {
+          "id": "chevron-1",
+          "type": "text",
+          "x": 338,
+          "y": 465,
+          "width": 24,
+          "height": 24,
+          "text": "❯"
+        },
+        {
+          "id": "meta-1",
+          "type": "text",
+          "x": 24,
+          "y": 489,
+          "width": 306,
+          "height": 26,
+          "text": "무료 · 분양 중"
+        },
+        {
+          "id": "row-2",
+          "type": "box",
+          "x": 20,
+          "y": 528,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "name-2",
+          "type": "text",
+          "x": 24,
+          "y": 531,
+          "width": 306,
+          "height": 21,
+          "text": "왕사슴벌레 사육 개체 분양"
+        },
+        {
+          "id": "name-2-continuation",
+          "type": "text",
+          "x": 24,
+          "y": 550,
+          "width": 306,
+          "height": 21,
+          "text": "사육통과 먹이도 함께 드려요"
+        },
+        {
+          "id": "kind-2",
+          "type": "text",
+          "x": 24,
+          "y": 570,
+          "width": 306,
+          "height": 21,
+          "text": "분양 게시판 · 11월 22일 게시"
+        },
+        {
+          "id": "chevron-2",
+          "type": "text",
+          "x": 338,
+          "y": 559,
+          "width": 24,
+          "height": 24,
+          "text": "❯"
+        },
+        {
+          "id": "meta-2",
+          "type": "text",
+          "x": 24,
+          "y": 590,
+          "width": 306,
+          "height": 21,
+          "text": "유료 · 예약 중"
+        },
+        {
+          "id": "row-3",
+          "type": "box",
+          "x": 20,
+          "y": 622,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "name-3",
+          "type": "text",
+          "x": 24,
+          "y": 629,
+          "width": 306,
+          "height": 26,
+          "text": "반려곤충 관찰용 사육통 나눔"
+        },
+        {
+          "id": "kind-3",
+          "type": "text",
+          "x": 24,
+          "y": 654,
+          "width": 306,
+          "height": 26,
+          "text": "분양 게시판 · 11월 19일 게시"
+        },
+        {
+          "id": "chevron-3",
+          "type": "text",
+          "x": 338,
+          "y": 653,
+          "width": 24,
+          "height": 24,
+          "text": "❯"
+        },
+        {
+          "id": "meta-3",
+          "type": "text",
+          "x": 24,
+          "y": 677,
+          "width": 306,
+          "height": 26,
+          "text": "무료 · 분양 완료"
+        }
+      ],
+      "activeSection": "posts"
+    },
+    {
+      "id": "my-posts",
+      "state": "loading",
+      "title": "내 커뮤니티 글",
+      "width": 390,
+      "height": 844,
+      "safeArea": {
+        "top": 44,
+        "bottom": 34
+      },
+      "blocks": [
+        {
+          "id": "status",
+          "type": "text",
+          "x": 14,
+          "y": 11,
+          "width": 80,
+          "height": 25,
+          "text": "9:41"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "x": 12,
+          "y": 44,
+          "width": 180,
+          "height": 34,
+          "text": "마이"
+        },
+        {
+          "id": "avatar",
+          "type": "image",
+          "x": 150,
+          "y": 84,
+          "width": 90,
+          "height": 80,
+          "text": "기본 프로필"
+        },
+        {
+          "id": "edit-name",
+          "type": "button",
+          "x": 137,
+          "y": 170,
+          "width": 116,
+          "height": 44,
+          "text": "숲길탐험가"
+        },
+        {
+          "id": "edit-pencil",
+          "type": "text",
+          "x": 217,
+          "y": 179,
+          "width": 24,
+          "height": 26,
+          "text": "✎"
+        },
+        {
+          "id": "observations",
+          "type": "text",
+          "x": 107,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "관찰 12건"
+        },
+        {
+          "id": "collections",
+          "type": "text",
+          "x": 203,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "채집 4건"
+        },
+        {
+          "id": "records-tab",
+          "type": "box",
+          "x": 20,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 기록"
+        },
+        {
+          "id": "posts-tab",
+          "type": "button",
+          "x": 195,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 커뮤니티 글"
+        },
+        {
+          "id": "nav",
+          "type": "box",
+          "x": 0,
+          "y": 744,
+          "width": 390,
+          "height": 66
+        },
+        {
+          "id": "nav-map",
+          "type": "box",
+          "x": 16,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "지도"
+        },
+        {
+          "id": "nav-community",
+          "type": "box",
+          "x": 107,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "커뮤니티"
+        },
+        {
+          "id": "nav-chat",
+          "type": "box",
+          "x": 198,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "채팅"
+        },
+        {
+          "id": "nav-my",
+          "type": "button",
+          "x": 289,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "마이"
+        },
+        {
+          "id": "home-indicator",
+          "type": "box",
+          "x": 128,
+          "y": 828,
+          "width": 134,
+          "height": 4
+        },
+        {
+          "id": "loading-label",
+          "type": "text",
+          "x": 12,
+          "y": 340,
+          "width": 350,
+          "height": 30,
+          "text": "글을 불러오는 중이에요."
+        },
+        {
+          "id": "loading-placeholder-1",
+          "type": "box",
+          "x": 20,
+          "y": 384,
+          "width": 350,
+          "height": 68
+        },
+        {
+          "id": "loading-placeholder-2",
+          "type": "box",
+          "x": 20,
+          "y": 464,
+          "width": 350,
+          "height": 68
+        }
+      ],
+      "activeSection": "posts"
+    },
+    {
+      "id": "my-posts",
+      "state": "empty",
+      "title": "내 커뮤니티 글",
+      "width": 390,
+      "height": 844,
+      "safeArea": {
+        "top": 44,
+        "bottom": 34
+      },
+      "blocks": [
+        {
+          "id": "status",
+          "type": "text",
+          "x": 14,
+          "y": 11,
+          "width": 80,
+          "height": 25,
+          "text": "9:41"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "x": 12,
+          "y": 44,
+          "width": 180,
+          "height": 34,
+          "text": "마이"
+        },
+        {
+          "id": "avatar",
+          "type": "image",
+          "x": 150,
+          "y": 84,
+          "width": 90,
+          "height": 80,
+          "text": "기본 프로필"
+        },
+        {
+          "id": "edit-name",
+          "type": "button",
+          "x": 137,
+          "y": 170,
+          "width": 116,
+          "height": 44,
+          "text": "숲길탐험가"
+        },
+        {
+          "id": "edit-pencil",
+          "type": "text",
+          "x": 217,
+          "y": 179,
+          "width": 24,
+          "height": 26,
+          "text": "✎"
+        },
+        {
+          "id": "observations",
+          "type": "text",
+          "x": 107,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "관찰 12건"
+        },
+        {
+          "id": "collections",
+          "type": "text",
+          "x": 203,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "채집 4건"
+        },
+        {
+          "id": "records-tab",
+          "type": "box",
+          "x": 20,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 기록"
+        },
+        {
+          "id": "posts-tab",
+          "type": "button",
+          "x": 195,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 커뮤니티 글"
+        },
+        {
+          "id": "nav",
+          "type": "box",
+          "x": 0,
+          "y": 744,
+          "width": 390,
+          "height": 66
+        },
+        {
+          "id": "nav-map",
+          "type": "box",
+          "x": 16,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "지도"
+        },
+        {
+          "id": "nav-community",
+          "type": "box",
+          "x": 107,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "커뮤니티"
+        },
+        {
+          "id": "nav-chat",
+          "type": "box",
+          "x": 198,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "채팅"
+        },
+        {
+          "id": "nav-my",
+          "type": "button",
+          "x": 289,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "마이"
+        },
+        {
+          "id": "home-indicator",
+          "type": "box",
+          "x": 128,
+          "y": 828,
+          "width": 134,
+          "height": 4
+        },
+        {
+          "id": "empty",
+          "type": "text",
+          "x": 12,
+          "y": 362,
+          "width": 358,
+          "height": 36,
+          "text": "아직 작성한 글이 없어요."
+        }
+      ],
+      "activeSection": "posts"
+    },
+    {
+      "id": "my-posts",
+      "state": "error",
+      "title": "내 커뮤니티 글",
+      "width": 390,
+      "height": 844,
+      "safeArea": {
+        "top": 44,
+        "bottom": 34
+      },
+      "blocks": [
+        {
+          "id": "status",
+          "type": "text",
+          "x": 14,
+          "y": 11,
+          "width": 80,
+          "height": 25,
+          "text": "9:41"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "x": 12,
+          "y": 44,
+          "width": 180,
+          "height": 34,
+          "text": "마이"
+        },
+        {
+          "id": "avatar",
+          "type": "image",
+          "x": 150,
+          "y": 84,
+          "width": 90,
+          "height": 80,
+          "text": "기본 프로필"
+        },
+        {
+          "id": "edit-name",
+          "type": "button",
+          "x": 137,
+          "y": 170,
+          "width": 116,
+          "height": 44,
+          "text": "숲길탐험가"
+        },
+        {
+          "id": "edit-pencil",
+          "type": "text",
+          "x": 217,
+          "y": 179,
+          "width": 24,
+          "height": 26,
+          "text": "✎"
+        },
+        {
+          "id": "observations",
+          "type": "text",
+          "x": 107,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "관찰 12건"
+        },
+        {
+          "id": "collections",
+          "type": "text",
+          "x": 203,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "채집 4건"
+        },
+        {
+          "id": "records-tab",
+          "type": "box",
+          "x": 20,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 기록"
+        },
+        {
+          "id": "posts-tab",
+          "type": "button",
+          "x": 195,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 커뮤니티 글"
+        },
+        {
+          "id": "nav",
+          "type": "box",
+          "x": 0,
+          "y": 744,
+          "width": 390,
+          "height": 66
+        },
+        {
+          "id": "nav-map",
+          "type": "box",
+          "x": 16,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "지도"
+        },
+        {
+          "id": "nav-community",
+          "type": "box",
+          "x": 107,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "커뮤니티"
+        },
+        {
+          "id": "nav-chat",
+          "type": "box",
+          "x": 198,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "채팅"
+        },
+        {
+          "id": "nav-my",
+          "type": "button",
+          "x": 289,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "마이"
+        },
+        {
+          "id": "home-indicator",
+          "type": "box",
+          "x": 128,
+          "y": 828,
+          "width": 134,
+          "height": 4
+        },
+        {
+          "id": "error",
+          "type": "text",
+          "x": 12,
+          "y": 362,
+          "width": 358,
+          "height": 36,
+          "text": "글을 불러오지 못했어요."
+        },
+        {
+          "id": "retry",
+          "type": "button",
+          "x": 20,
+          "y": 410,
+          "width": 125,
+          "height": 48,
+          "text": "다시 시도"
+        }
+      ],
+      "activeSection": "posts"
+    },
+    {
+      "id": "my-nickname-edit",
+      "state": "initial",
+      "title": "닉네임 수정",
+      "width": 390,
+      "height": 844,
+      "safeArea": {
+        "top": 44,
+        "bottom": 34
+      },
+      "blocks": [
+        {
+          "id": "status",
+          "type": "text",
+          "x": 14,
+          "y": 11,
+          "width": 80,
+          "height": 25,
+          "text": "9:41"
+        },
+        {
+          "id": "heading",
+          "type": "text",
+          "x": 12,
+          "y": 57,
+          "width": 358,
+          "height": 35,
+          "text": "닉네임 수정"
+        },
+        {
+          "id": "field-label",
+          "type": "text",
+          "x": 12,
+          "y": 117,
+          "width": 358,
+          "height": 27,
+          "text": "닉네임"
+        },
+        {
+          "id": "field",
+          "type": "input",
+          "x": 20,
+          "y": 150,
+          "width": 350,
+          "height": 54,
+          "text": "숲길탐험가"
+        },
+        {
+          "id": "field-feedback",
+          "type": "text",
+          "x": 12,
+          "y": 211,
+          "width": 358,
+          "height": 28,
+          "text": "닉네임은 2~12자로 입력해 주세요."
+        },
+        {
+          "id": "cancel",
+          "type": "button",
+          "x": 20,
+          "y": 275,
+          "width": 166,
+          "height": 48,
+          "text": "취소"
+        },
+        {
+          "id": "save",
+          "type": "box",
+          "x": 196,
+          "y": 275,
+          "width": 174,
+          "height": 48,
+          "text": "저장"
+        },
+        {
+          "id": "keyboard",
+          "type": "box",
+          "x": 0,
+          "y": 540,
+          "width": 390,
+          "height": 270,
+          "text": "시스템 키보드 자리"
+        },
+        {
+          "id": "home-indicator",
+          "type": "box",
+          "x": 128,
+          "y": 828,
+          "width": 134,
+          "height": 4
+        }
+      ],
+      "keyboardPlaceholder": {
+        "top": 540,
+        "height": 270
+      }
+    },
+    {
+      "id": "my-nickname-edit",
+      "state": "editing",
+      "title": "닉네임 수정",
+      "width": 390,
+      "height": 844,
+      "safeArea": {
+        "top": 44,
+        "bottom": 34
+      },
+      "blocks": [
+        {
+          "id": "status",
+          "type": "text",
+          "x": 14,
+          "y": 11,
+          "width": 80,
+          "height": 25,
+          "text": "9:41"
+        },
+        {
+          "id": "heading",
+          "type": "text",
+          "x": 12,
+          "y": 57,
+          "width": 358,
+          "height": 35,
+          "text": "닉네임 수정"
+        },
+        {
+          "id": "field-label",
+          "type": "text",
+          "x": 12,
+          "y": 117,
+          "width": 358,
+          "height": 27,
+          "text": "닉네임"
+        },
+        {
+          "id": "field",
+          "type": "input",
+          "x": 20,
+          "y": 150,
+          "width": 350,
+          "height": 54,
+          "text": "새벽잠자리"
+        },
+        {
+          "id": "field-feedback",
+          "type": "text",
+          "x": 12,
+          "y": 211,
+          "width": 358,
+          "height": 28,
+          "text": "닉네임은 2~12자로 입력해 주세요."
+        },
+        {
+          "id": "cancel",
+          "type": "button",
+          "x": 20,
+          "y": 275,
+          "width": 166,
+          "height": 48,
+          "text": "취소"
+        },
+        {
+          "id": "save",
+          "type": "button",
+          "x": 196,
+          "y": 275,
+          "width": 174,
+          "height": 48,
+          "text": "저장"
+        },
+        {
+          "id": "keyboard",
+          "type": "box",
+          "x": 0,
+          "y": 540,
+          "width": 390,
+          "height": 270,
+          "text": "시스템 키보드 자리"
+        },
+        {
+          "id": "home-indicator",
+          "type": "box",
+          "x": 128,
+          "y": 828,
+          "width": 134,
+          "height": 4
+        }
+      ],
+      "keyboardPlaceholder": {
+        "top": 540,
+        "height": 270
+      }
+    },
+    {
+      "id": "my-nickname-edit",
+      "state": "invalid",
+      "title": "닉네임 수정",
+      "width": 390,
+      "height": 844,
+      "safeArea": {
+        "top": 44,
+        "bottom": 34
+      },
+      "blocks": [
+        {
+          "id": "status",
+          "type": "text",
+          "x": 14,
+          "y": 11,
+          "width": 80,
+          "height": 25,
+          "text": "9:41"
+        },
+        {
+          "id": "heading",
+          "type": "text",
+          "x": 12,
+          "y": 57,
+          "width": 358,
+          "height": 35,
+          "text": "닉네임 수정"
+        },
+        {
+          "id": "field-label",
+          "type": "text",
+          "x": 12,
+          "y": 117,
+          "width": 358,
+          "height": 27,
+          "text": "닉네임"
+        },
+        {
+          "id": "field",
+          "type": "input",
+          "x": 20,
+          "y": 150,
+          "width": 350,
+          "height": 54,
+          "text": "숲"
+        },
+        {
+          "id": "field-feedback",
+          "type": "text",
+          "x": 12,
+          "y": 211,
+          "width": 358,
+          "height": 28,
+          "text": "닉네임을 2자 이상 입력해 주세요."
+        },
+        {
+          "id": "cancel",
+          "type": "button",
+          "x": 20,
+          "y": 275,
+          "width": 166,
+          "height": 48,
+          "text": "취소"
+        },
+        {
+          "id": "save",
+          "type": "box",
+          "x": 196,
+          "y": 275,
+          "width": 174,
+          "height": 48,
+          "text": "저장"
+        },
+        {
+          "id": "keyboard",
+          "type": "box",
+          "x": 0,
+          "y": 540,
+          "width": 390,
+          "height": 270,
+          "text": "시스템 키보드 자리"
+        },
+        {
+          "id": "home-indicator",
+          "type": "box",
+          "x": 128,
+          "y": 828,
+          "width": 134,
+          "height": 4
+        }
+      ],
+      "keyboardPlaceholder": {
+        "top": 540,
+        "height": 270
+      }
+    },
+    {
+      "id": "my-nickname-edit",
+      "state": "duplicate",
+      "title": "닉네임 수정",
+      "width": 390,
+      "height": 844,
+      "safeArea": {
+        "top": 44,
+        "bottom": 34
+      },
+      "blocks": [
+        {
+          "id": "status",
+          "type": "text",
+          "x": 14,
+          "y": 11,
+          "width": 80,
+          "height": 25,
+          "text": "9:41"
+        },
+        {
+          "id": "heading",
+          "type": "text",
+          "x": 12,
+          "y": 57,
+          "width": 358,
+          "height": 35,
+          "text": "닉네임 수정"
+        },
+        {
+          "id": "field-label",
+          "type": "text",
+          "x": 12,
+          "y": 117,
+          "width": 358,
+          "height": 27,
+          "text": "닉네임"
+        },
+        {
+          "id": "field",
+          "type": "input",
+          "x": 20,
+          "y": 150,
+          "width": 350,
+          "height": 54,
+          "text": "새벽잠자리"
+        },
+        {
+          "id": "field-feedback",
+          "type": "text",
+          "x": 12,
+          "y": 211,
+          "width": 358,
+          "height": 28,
+          "text": "이미 사용 중인 닉네임이에요."
+        },
+        {
+          "id": "cancel",
+          "type": "button",
+          "x": 20,
+          "y": 275,
+          "width": 166,
+          "height": 48,
+          "text": "취소"
+        },
+        {
+          "id": "save",
+          "type": "box",
+          "x": 196,
+          "y": 275,
+          "width": 174,
+          "height": 48,
+          "text": "저장"
+        },
+        {
+          "id": "keyboard",
+          "type": "box",
+          "x": 0,
+          "y": 540,
+          "width": 390,
+          "height": 270,
+          "text": "시스템 키보드 자리"
+        },
+        {
+          "id": "home-indicator",
+          "type": "box",
+          "x": 128,
+          "y": 828,
+          "width": 134,
+          "height": 4
+        }
+      ],
+      "keyboardPlaceholder": {
+        "top": 540,
+        "height": 270
+      }
+    },
+    {
+      "id": "my-nickname-edit",
+      "state": "saving",
+      "title": "닉네임 수정",
+      "width": 390,
+      "height": 844,
+      "safeArea": {
+        "top": 44,
+        "bottom": 34
+      },
+      "blocks": [
+        {
+          "id": "status",
+          "type": "text",
+          "x": 14,
+          "y": 11,
+          "width": 80,
+          "height": 25,
+          "text": "9:41"
+        },
+        {
+          "id": "heading",
+          "type": "text",
+          "x": 12,
+          "y": 57,
+          "width": 358,
+          "height": 35,
+          "text": "닉네임 수정"
+        },
+        {
+          "id": "field-label",
+          "type": "text",
+          "x": 12,
+          "y": 117,
+          "width": 358,
+          "height": 27,
+          "text": "닉네임"
+        },
+        {
+          "id": "field",
+          "type": "input",
+          "x": 20,
+          "y": 150,
+          "width": 350,
+          "height": 54,
+          "text": "새벽잠자리"
+        },
+        {
+          "id": "field-feedback",
+          "type": "text",
+          "x": 12,
+          "y": 211,
+          "width": 358,
+          "height": 28,
+          "text": "닉네임은 2~12자로 입력해 주세요."
+        },
+        {
+          "id": "cancel",
+          "type": "box",
+          "x": 20,
+          "y": 275,
+          "width": 166,
+          "height": 48,
+          "text": "취소"
+        },
+        {
+          "id": "save",
+          "type": "box",
+          "x": 196,
+          "y": 275,
+          "width": 174,
+          "height": 48,
+          "text": "저장 중…"
+        },
+        {
+          "id": "keyboard",
+          "type": "box",
+          "x": 0,
+          "y": 540,
+          "width": 390,
+          "height": 270,
+          "text": "시스템 키보드 자리"
+        },
+        {
+          "id": "home-indicator",
+          "type": "box",
+          "x": 128,
+          "y": 828,
+          "width": 134,
+          "height": 4
+        }
+      ],
+      "keyboardPlaceholder": {
+        "top": 540,
+        "height": 270
+      }
+    },
+    {
+      "id": "my-nickname-edit",
+      "state": "request-error",
+      "title": "닉네임 수정",
+      "width": 390,
+      "height": 844,
+      "safeArea": {
+        "top": 44,
+        "bottom": 34
+      },
+      "blocks": [
+        {
+          "id": "status",
+          "type": "text",
+          "x": 14,
+          "y": 11,
+          "width": 80,
+          "height": 25,
+          "text": "9:41"
+        },
+        {
+          "id": "heading",
+          "type": "text",
+          "x": 12,
+          "y": 57,
+          "width": 358,
+          "height": 35,
+          "text": "닉네임 수정"
+        },
+        {
+          "id": "field-label",
+          "type": "text",
+          "x": 12,
+          "y": 117,
+          "width": 358,
+          "height": 27,
+          "text": "닉네임"
+        },
+        {
+          "id": "field",
+          "type": "input",
+          "x": 20,
+          "y": 150,
+          "width": 350,
+          "height": 54,
+          "text": "새벽잠자리"
+        },
+        {
+          "id": "field-feedback",
+          "type": "text",
+          "x": 12,
+          "y": 211,
+          "width": 358,
+          "height": 28,
+          "text": "저장하지 못했어요. 다시 시도해 주세요."
+        },
+        {
+          "id": "cancel",
+          "type": "button",
+          "x": 20,
+          "y": 275,
+          "width": 166,
+          "height": 48,
+          "text": "취소"
+        },
+        {
+          "id": "save",
+          "type": "button",
+          "x": 196,
+          "y": 275,
+          "width": 174,
+          "height": 48,
+          "text": "다시 시도"
+        },
+        {
+          "id": "keyboard",
+          "type": "box",
+          "x": 0,
+          "y": 540,
+          "width": 390,
+          "height": 270,
+          "text": "시스템 키보드 자리"
+        },
+        {
+          "id": "home-indicator",
+          "type": "box",
+          "x": 128,
+          "y": 828,
+          "width": 134,
+          "height": 4
+        }
+      ],
+      "keyboardPlaceholder": {
+        "top": 540,
+        "height": 270
+      }
+    },
+    {
+      "id": "my-nickname-edit",
+      "state": "saved",
+      "title": "닉네임 저장 성공",
+      "width": 390,
+      "height": 844,
+      "safeArea": {
+        "top": 44,
+        "bottom": 34
+      },
+      "blocks": [
+        {
+          "id": "status",
+          "type": "text",
+          "x": 14,
+          "y": 11,
+          "width": 80,
+          "height": 25,
+          "text": "9:41"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "x": 12,
+          "y": 44,
+          "width": 180,
+          "height": 34,
+          "text": "마이"
+        },
+        {
+          "id": "avatar",
+          "type": "image",
+          "x": 150,
+          "y": 84,
+          "width": 90,
+          "height": 80,
+          "text": "기본 프로필"
+        },
+        {
+          "id": "edit-name",
+          "type": "button",
+          "x": 137,
+          "y": 170,
+          "width": 116,
+          "height": 44,
+          "text": "새벽잠자리"
+        },
+        {
+          "id": "edit-pencil",
+          "type": "text",
+          "x": 217,
+          "y": 179,
+          "width": 24,
+          "height": 26,
+          "text": "✎"
+        },
+        {
+          "id": "observations",
+          "type": "text",
+          "x": 107,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "관찰 12건"
+        },
+        {
+          "id": "collections",
+          "type": "text",
+          "x": 203,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "채집 4건"
+        },
+        {
+          "id": "records-tab",
+          "type": "button",
+          "x": 20,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 기록"
+        },
+        {
+          "id": "posts-tab",
+          "type": "box",
+          "x": 195,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 커뮤니티 글"
+        },
+        {
+          "id": "nav",
+          "type": "box",
+          "x": 0,
+          "y": 744,
+          "width": 390,
+          "height": 66
+        },
+        {
+          "id": "nav-map",
+          "type": "box",
+          "x": 16,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "지도"
+        },
+        {
+          "id": "nav-community",
+          "type": "box",
+          "x": 107,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "커뮤니티"
+        },
+        {
+          "id": "nav-chat",
+          "type": "box",
+          "x": 198,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "채팅"
+        },
+        {
+          "id": "nav-my",
+          "type": "button",
+          "x": 289,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "마이"
+        },
+        {
+          "id": "home-indicator",
+          "type": "box",
+          "x": 128,
+          "y": 828,
+          "width": 134,
+          "height": 4
+        },
+        {
+          "id": "row-0",
+          "type": "box",
+          "x": 20,
+          "y": 340,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "photo-0",
+          "type": "image",
+          "x": 28,
+          "y": 350,
+          "width": 68,
+          "height": 68,
+          "text": "사진"
+        },
+        {
+          "id": "name-0",
+          "type": "text",
+          "x": 102,
+          "y": 347,
+          "width": 228,
+          "height": 26,
+          "text": "넓적사슴벌레"
+        },
+        {
+          "id": "kind-0",
+          "type": "text",
+          "x": 102,
+          "y": 372,
+          "width": 228,
+          "height": 26,
+          "text": "관찰"
+        },
+        {
+          "id": "chevron-0",
+          "type": "text",
+          "x": 343,
+          "y": 371,
+          "width": 20,
+          "height": 24,
+          "text": "›"
+        },
+        {
+          "id": "meta-0",
+          "type": "text",
+          "x": 102,
+          "y": 395,
+          "width": 228,
+          "height": 26,
+          "text": "11월 25일 15:40 발견"
+        },
+        {
+          "id": "row-1",
+          "type": "box",
+          "x": 20,
+          "y": 434,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "photo-1",
+          "type": "image",
+          "x": 28,
+          "y": 444,
+          "width": 68,
+          "height": 68,
+          "text": "사진"
+        },
+        {
+          "id": "name-1",
+          "type": "text",
+          "x": 102,
+          "y": 441,
+          "width": 228,
+          "height": 26,
+          "text": "왕잠자리"
+        },
+        {
+          "id": "kind-1",
+          "type": "text",
+          "x": 102,
+          "y": 466,
+          "width": 228,
+          "height": 26,
+          "text": "채집"
+        },
+        {
+          "id": "chevron-1",
+          "type": "text",
+          "x": 343,
+          "y": 465,
+          "width": 20,
+          "height": 24,
+          "text": "›"
+        },
+        {
+          "id": "meta-1",
+          "type": "text",
+          "x": 102,
+          "y": 489,
+          "width": 228,
+          "height": 26,
+          "text": "11월 23일 10:15 발견"
+        },
+        {
+          "id": "row-2",
+          "type": "box",
+          "x": 20,
+          "y": 528,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "photo-2",
+          "type": "image",
+          "x": 28,
+          "y": 538,
+          "width": 68,
+          "height": 68,
+          "text": "사진"
+        },
+        {
+          "id": "name-2",
+          "type": "text",
+          "x": 102,
+          "y": 535,
+          "width": 228,
+          "height": 26,
+          "text": "이름 모름"
+        },
+        {
+          "id": "kind-2",
+          "type": "text",
+          "x": 102,
+          "y": 560,
+          "width": 228,
+          "height": 26,
+          "text": "관찰"
+        },
+        {
+          "id": "chevron-2",
+          "type": "text",
+          "x": 343,
+          "y": 559,
+          "width": 20,
+          "height": 24,
+          "text": "›"
+        },
+        {
+          "id": "meta-2",
+          "type": "text",
+          "x": 102,
+          "y": 583,
+          "width": 228,
+          "height": 26,
+          "text": "11월 20일 14:10 발견"
+        },
+        {
+          "id": "row-3",
+          "type": "box",
+          "x": 20,
+          "y": 622,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "photo-3",
+          "type": "image",
+          "x": 28,
+          "y": 632,
+          "width": 68,
+          "height": 68,
+          "text": "사진"
+        },
+        {
+          "id": "name-3",
+          "type": "text",
+          "x": 102,
+          "y": 629,
+          "width": 228,
+          "height": 26,
+          "text": "칠성무당벌레"
+        },
+        {
+          "id": "kind-3",
+          "type": "text",
+          "x": 102,
+          "y": 654,
+          "width": 228,
+          "height": 26,
+          "text": "관찰"
+        },
+        {
+          "id": "chevron-3",
+          "type": "text",
+          "x": 343,
+          "y": 653,
+          "width": 20,
+          "height": 24,
+          "text": "›"
+        },
+        {
+          "id": "meta-3",
+          "type": "text",
+          "x": 102,
+          "y": 677,
+          "width": 228,
+          "height": 26,
+          "text": "11월 18일 09:25 발견"
+        },
+        {
+          "id": "saved-message",
+          "type": "box",
+          "x": 144,
+          "y": 44,
+          "width": 180,
+          "height": 34,
+          "text": "닉네임을 수정했어요."
+        }
+      ],
+      "returnExample": "my-records"
+    },
+    {
+      "id": "my-posts",
+      "state": "many-posts",
+      "title": "내 커뮤니티 글",
+      "width": 390,
+      "height": 844,
+      "safeArea": {
+        "top": 44,
+        "bottom": 34
+      },
+      "blocks": [
+        {
+          "id": "status",
+          "type": "text",
+          "x": 14,
+          "y": 11,
+          "width": 80,
+          "height": 25,
+          "text": "9:41"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "x": 12,
+          "y": 44,
+          "width": 180,
+          "height": 34,
+          "text": "마이"
+        },
+        {
+          "id": "avatar",
+          "type": "image",
+          "x": 150,
+          "y": 84,
+          "width": 90,
+          "height": 80,
+          "text": "기본 프로필"
+        },
+        {
+          "id": "edit-name",
+          "type": "button",
+          "x": 137,
+          "y": 170,
+          "width": 116,
+          "height": 44,
+          "text": "숲길탐험가"
+        },
+        {
+          "id": "edit-pencil",
+          "type": "text",
+          "x": 217,
+          "y": 179,
+          "width": 24,
+          "height": 26,
+          "text": "✎"
+        },
+        {
+          "id": "observations",
+          "type": "text",
+          "x": 107,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "관찰 12건"
+        },
+        {
+          "id": "collections",
+          "type": "text",
+          "x": 203,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "채집 4건"
+        },
+        {
+          "id": "records-tab",
+          "type": "box",
+          "x": 20,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 기록"
+        },
+        {
+          "id": "posts-tab",
+          "type": "button",
+          "x": 195,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 커뮤니티 글"
+        },
+        {
+          "id": "nav",
+          "type": "box",
+          "x": 0,
+          "y": 744,
+          "width": 390,
+          "height": 66
+        },
+        {
+          "id": "nav-map",
+          "type": "box",
+          "x": 16,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "지도"
+        },
+        {
+          "id": "nav-community",
+          "type": "box",
+          "x": 107,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "커뮤니티"
+        },
+        {
+          "id": "nav-chat",
+          "type": "box",
+          "x": 198,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "채팅"
+        },
+        {
+          "id": "nav-my",
+          "type": "button",
+          "x": 289,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "마이"
+        },
+        {
+          "id": "home-indicator",
+          "type": "box",
+          "x": 128,
+          "y": 828,
+          "width": 134,
+          "height": 4
+        },
+        {
+          "id": "row-0",
+          "type": "box",
+          "x": 20,
+          "y": 340,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "name-0",
+          "type": "text",
+          "x": 24,
+          "y": 347,
+          "width": 306,
+          "height": 26,
+          "text": "서울숲 밤 관찰 후기"
+        },
+        {
+          "id": "kind-0",
+          "type": "text",
+          "x": 24,
+          "y": 372,
+          "width": 306,
+          "height": 26,
+          "text": "자유게시판 · 11월 25일 게시"
+        },
+        {
+          "id": "chevron-0",
+          "type": "text",
+          "x": 338,
+          "y": 371,
+          "width": 24,
+          "height": 24,
+          "text": "❯"
+        },
+        {
+          "id": "row-1",
+          "type": "box",
+          "x": 20,
+          "y": 434,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "name-1",
+          "type": "text",
+          "x": 24,
+          "y": 441,
+          "width": 306,
+          "height": 26,
+          "text": "넓적사슴벌레 유충 나눔"
+        },
+        {
+          "id": "kind-1",
+          "type": "text",
+          "x": 24,
+          "y": 466,
+          "width": 306,
+          "height": 26,
+          "text": "분양 게시판 · 11월 24일 게시"
+        },
+        {
+          "id": "chevron-1",
+          "type": "text",
+          "x": 338,
+          "y": 465,
+          "width": 24,
+          "height": 24,
+          "text": "❯"
+        },
+        {
+          "id": "meta-1",
+          "type": "text",
+          "x": 24,
+          "y": 489,
+          "width": 306,
+          "height": 26,
+          "text": "무료 · 분양 중"
+        },
+        {
+          "id": "row-2",
+          "type": "box",
+          "x": 20,
+          "y": 528,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "name-2",
+          "type": "text",
+          "x": 24,
+          "y": 531,
+          "width": 306,
+          "height": 21,
+          "text": "왕사슴벌레 사육 개체 분양"
+        },
+        {
+          "id": "name-2-continuation",
+          "type": "text",
+          "x": 24,
+          "y": 550,
+          "width": 306,
+          "height": 21,
+          "text": "사육통과 먹이도 함께 드려요"
+        },
+        {
+          "id": "kind-2",
+          "type": "text",
+          "x": 24,
+          "y": 570,
+          "width": 306,
+          "height": 21,
+          "text": "분양 게시판 · 11월 22일 게시"
+        },
+        {
+          "id": "chevron-2",
+          "type": "text",
+          "x": 338,
+          "y": 559,
+          "width": 24,
+          "height": 24,
+          "text": "❯"
+        },
+        {
+          "id": "meta-2",
+          "type": "text",
+          "x": 24,
+          "y": 590,
+          "width": 306,
+          "height": 21,
+          "text": "유료 · 예약 중"
+        },
+        {
+          "id": "row-3",
+          "type": "box",
+          "x": 20,
+          "y": 622,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "name-3",
+          "type": "text",
+          "x": 24,
+          "y": 629,
+          "width": 306,
+          "height": 26,
+          "text": "반려곤충 관찰용 사육통 나눔"
+        },
+        {
+          "id": "kind-3",
+          "type": "text",
+          "x": 24,
+          "y": 654,
+          "width": 306,
+          "height": 26,
+          "text": "분양 게시판 · 11월 19일 게시"
+        },
+        {
+          "id": "chevron-3",
+          "type": "text",
+          "x": 338,
+          "y": 653,
+          "width": 24,
+          "height": 24,
+          "text": "❯"
+        },
+        {
+          "id": "meta-3",
+          "type": "text",
+          "x": 24,
+          "y": 677,
+          "width": 306,
+          "height": 26,
+          "text": "무료 · 분양 완료"
+        },
+        {
+          "id": "row-4-peek",
+          "type": "box",
+          "x": 20,
+          "y": 716,
+          "width": 350,
+          "height": 88,
+          "topRadius": 4,
+          "clipHeight": 28
+        },
+        {
+          "id": "name-4-peek",
+          "type": "text",
+          "x": 24,
+          "y": 721,
+          "width": 306,
+          "height": 22,
+          "text": "가을에 만난 곤충 이야기"
+        }
+      ],
+      "activeSection": "posts"
+    },
+    {
+      "id": "my-records",
+      "state": "many-records",
+      "title": "내 기록",
+      "width": 390,
+      "height": 844,
+      "safeArea": {
+        "top": 44,
+        "bottom": 34
+      },
+      "blocks": [
+        {
+          "id": "status",
+          "type": "text",
+          "x": 14,
+          "y": 11,
+          "width": 80,
+          "height": 25,
+          "text": "9:41"
+        },
+        {
+          "id": "title",
+          "type": "text",
+          "x": 12,
+          "y": 44,
+          "width": 180,
+          "height": 34,
+          "text": "마이"
+        },
+        {
+          "id": "avatar",
+          "type": "image",
+          "x": 150,
+          "y": 84,
+          "width": 90,
+          "height": 80,
+          "text": "기본 프로필"
+        },
+        {
+          "id": "edit-name",
+          "type": "button",
+          "x": 137,
+          "y": 170,
+          "width": 116,
+          "height": 44,
+          "text": "숲길탐험가"
+        },
+        {
+          "id": "edit-pencil",
+          "type": "text",
+          "x": 217,
+          "y": 179,
+          "width": 24,
+          "height": 26,
+          "text": "✎"
+        },
+        {
+          "id": "observations",
+          "type": "text",
+          "x": 107,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "관찰 12건"
+        },
+        {
+          "id": "collections",
+          "type": "text",
+          "x": 203,
+          "y": 222,
+          "width": 91,
+          "height": 26,
+          "text": "채집 4건"
+        },
+        {
+          "id": "records-tab",
+          "type": "button",
+          "x": 20,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 기록"
+        },
+        {
+          "id": "posts-tab",
+          "type": "box",
+          "x": 195,
+          "y": 264,
+          "width": 175,
+          "height": 48,
+          "text": "내 커뮤니티 글"
+        },
+        {
+          "id": "nav",
+          "type": "box",
+          "x": 0,
+          "y": 744,
+          "width": 390,
+          "height": 66
+        },
+        {
+          "id": "nav-map",
+          "type": "box",
+          "x": 16,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "지도"
+        },
+        {
+          "id": "nav-community",
+          "type": "box",
+          "x": 107,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "커뮤니티"
+        },
+        {
+          "id": "nav-chat",
+          "type": "box",
+          "x": 198,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "채팅"
+        },
+        {
+          "id": "nav-my",
+          "type": "button",
+          "x": 289,
+          "y": 753,
+          "width": 85,
+          "height": 48,
+          "text": "마이"
+        },
+        {
+          "id": "home-indicator",
+          "type": "box",
+          "x": 128,
+          "y": 828,
+          "width": 134,
+          "height": 4
+        },
+        {
+          "id": "row-0",
+          "type": "box",
+          "x": 20,
+          "y": 340,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "photo-0",
+          "type": "image",
+          "x": 28,
+          "y": 350,
+          "width": 68,
+          "height": 68,
+          "text": "사진"
+        },
+        {
+          "id": "name-0",
+          "type": "text",
+          "x": 102,
+          "y": 347,
+          "width": 228,
+          "height": 26,
+          "text": "넓적사슴벌레"
+        },
+        {
+          "id": "kind-0",
+          "type": "text",
+          "x": 102,
+          "y": 372,
+          "width": 228,
+          "height": 26,
+          "text": "관찰"
+        },
+        {
+          "id": "chevron-0",
+          "type": "text",
+          "x": 343,
+          "y": 371,
+          "width": 20,
+          "height": 24,
+          "text": "›"
+        },
+        {
+          "id": "meta-0",
+          "type": "text",
+          "x": 102,
+          "y": 395,
+          "width": 228,
+          "height": 26,
+          "text": "11월 25일 15:40 발견"
+        },
+        {
+          "id": "row-1",
+          "type": "box",
+          "x": 20,
+          "y": 434,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "photo-1",
+          "type": "image",
+          "x": 28,
+          "y": 444,
+          "width": 68,
+          "height": 68,
+          "text": "사진"
+        },
+        {
+          "id": "name-1",
+          "type": "text",
+          "x": 102,
+          "y": 441,
+          "width": 228,
+          "height": 26,
+          "text": "왕잠자리"
+        },
+        {
+          "id": "kind-1",
+          "type": "text",
+          "x": 102,
+          "y": 466,
+          "width": 228,
+          "height": 26,
+          "text": "채집"
+        },
+        {
+          "id": "chevron-1",
+          "type": "text",
+          "x": 343,
+          "y": 465,
+          "width": 20,
+          "height": 24,
+          "text": "›"
+        },
+        {
+          "id": "meta-1",
+          "type": "text",
+          "x": 102,
+          "y": 489,
+          "width": 228,
+          "height": 26,
+          "text": "11월 23일 10:15 발견"
+        },
+        {
+          "id": "row-2",
+          "type": "box",
+          "x": 20,
+          "y": 528,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "photo-2",
+          "type": "image",
+          "x": 28,
+          "y": 538,
+          "width": 68,
+          "height": 68,
+          "text": "사진"
+        },
+        {
+          "id": "name-2",
+          "type": "text",
+          "x": 102,
+          "y": 535,
+          "width": 228,
+          "height": 26,
+          "text": "이름 모름"
+        },
+        {
+          "id": "kind-2",
+          "type": "text",
+          "x": 102,
+          "y": 560,
+          "width": 228,
+          "height": 26,
+          "text": "관찰"
+        },
+        {
+          "id": "chevron-2",
+          "type": "text",
+          "x": 343,
+          "y": 559,
+          "width": 20,
+          "height": 24,
+          "text": "›"
+        },
+        {
+          "id": "meta-2",
+          "type": "text",
+          "x": 102,
+          "y": 583,
+          "width": 228,
+          "height": 26,
+          "text": "11월 20일 14:10 발견"
+        },
+        {
+          "id": "row-3",
+          "type": "box",
+          "x": 20,
+          "y": 622,
+          "width": 350,
+          "height": 88
+        },
+        {
+          "id": "photo-3",
+          "type": "image",
+          "x": 28,
+          "y": 632,
+          "width": 68,
+          "height": 68,
+          "text": "사진"
+        },
+        {
+          "id": "name-3",
+          "type": "text",
+          "x": 102,
+          "y": 629,
+          "width": 228,
+          "height": 26,
+          "text": "칠성무당벌레"
+        },
+        {
+          "id": "kind-3",
+          "type": "text",
+          "x": 102,
+          "y": 654,
+          "width": 228,
+          "height": 26,
+          "text": "관찰"
+        },
+        {
+          "id": "chevron-3",
+          "type": "text",
+          "x": 343,
+          "y": 653,
+          "width": 20,
+          "height": 24,
+          "text": "›"
+        },
+        {
+          "id": "meta-3",
+          "type": "text",
+          "x": 102,
+          "y": 677,
+          "width": 228,
+          "height": 26,
+          "text": "11월 18일 09:25 발견"
+        },
+        {
+          "id": "row-4-peek",
+          "type": "box",
+          "x": 20,
+          "y": 716,
+          "width": 350,
+          "height": 88,
+          "topRadius": 4,
+          "clipHeight": 28
+        },
+        {
+          "id": "photo-4-peek",
+          "type": "box",
+          "x": 28,
+          "y": 726,
+          "width": 68,
+          "height": 68,
+          "topRadius": 4,
+          "clipHeight": 18
+        },
+        {
+          "id": "name-4-peek",
+          "type": "text",
+          "x": 102,
+          "y": 722,
+          "width": 229,
+          "height": 21,
+          "text": "노랑나비"
+        }
+      ],
+      "activeSection": "records"
+    }
+  ]
+}

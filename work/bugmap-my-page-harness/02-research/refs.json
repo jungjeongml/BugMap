@@ -1,0 +1,13 @@
+{
+  "references": [
+    {
+      "id": "apple-hig-text-fields",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/text-fields",
+      "viewport": {
+        "width": 1280,
+        "height": 1180
+      },
+      "reason": "MY-01에서 기존 닉네임 값이 입력되어 있어도 읽을 수 있는 입력 레이블을 정한다."
+    }
+  ]
+}

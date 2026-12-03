@@ -50,7 +50,7 @@ export function inspectWeb({ colors, fontSizes, forbidden, origin }) {
         if (property === 'backgroundImage' && /gradient\(/i.test(value) && !colorFunctions.length) issue('unsupported-paint', target, property, value);
       }
     }
-    if (el instanceof SVGElement) for (const property of ['fill', 'stroke']) if (s[property] && s[property] !== 'none') checkColor(target, property, s[property]);
+    if (el instanceof SVGGeometryElement || el instanceof SVGTextContentElement) for (const property of ['fill', 'stroke']) if (s[property] && s[property] !== 'none') checkColor(target, property, s[property]);
   }
   function wording(value, target) {
     const haystack = normalize(value);
@@ -103,6 +103,23 @@ export function inspectWeb({ colors, fontSizes, forbidden, origin }) {
     }
     return layers.reverse().reduce((under, c) => under.map((v, i) => c[i] * (c[3] / 255) + v * (1 - c[3] / 255)), [255, 255, 255]);
   }
+  // SVG scene backgrounds are drawn as rectangles rather than CSS backgrounds.
+  function svgBackdrop(text, sample) {
+    const svg = text.closest('svg');
+    const x = (sample.left + sample.right) / 2;
+    const y = (sample.top + sample.bottom) / 2;
+    const rectangles = [...svg.querySelectorAll('rect')].reverse();
+    for (const rect of rectangles) {
+      if (!(rect.compareDocumentPosition(text) & Node.DOCUMENT_POSITION_FOLLOWING) ||
+          rect.closest('defs,clipPath,mask') || !visible(rect)) continue;
+      const box = rect.getBoundingClientRect();
+      if (x < box.left || x > box.right || y < box.top || y > box.bottom) continue;
+      const style = getComputedStyle(rect);
+      const fill = rgba(style.fill);
+      if (fill?.[3] === 255 && Number(style.fillOpacity) === 1 && Number(style.opacity) === 1) return fill.slice(0, 3);
+    }
+    return backdrop(text);
+  }
   function luminance(rgb) {
     const [r, g, b] = rgb.map(v => { v /= 255; return v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4; });
     return 0.2126 * r + 0.7152 * g + 0.0722 * b;
@@ -134,7 +151,10 @@ export function inspectWeb({ colors, fontSizes, forbidden, origin }) {
         }
       }
     }
-    const s = getComputedStyle(owner), fg = rgba(s.color), bg = backdrop(owner);
+    const s = getComputedStyle(owner);
+    const svgText = owner instanceof SVGTextContentElement;
+    const fg = rgba(svgText ? s.fill : s.color);
+    const bg = svgText ? svgBackdrop(owner, rects[0]) : backdrop(owner);
     if (fg && bg && !owner.closest(':disabled,[aria-disabled="true"]')) {
       const blended = bg.map((v, i) => fg[i] * (fg[3] / 255) + v * (1 - fg[3] / 255));
       const [hi, lo] = [luminance(blended), luminance(bg)].sort((a, b) => b - a);

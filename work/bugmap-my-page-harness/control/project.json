@@ -1,0 +1,22 @@
+{
+  "id": "bugmap-my-page-harness",
+  "purpose": "BugMap 마이페이지와 내 커뮤니티 글 목록 디자인",
+  "platform": "mobile",
+  "language": "ko",
+  "viewports": [
+    {
+      "width": 390,
+      "height": 844
+    }
+  ],
+  "reviewMinScore": 4,
+  "sourceDocuments": {
+    "AGENTS.md": "b63ee6bd1235ca4dd28c916b0b46233fbe82824775c9458f5ce181701c9a7b9e",
+    "docs/PRD.md": "0d81b4d7961d9d3d8a2c02145cb316fc2d5cdddd6ae22c20a1f900e41e0bf3da",
+    "docs/TDD.md": "64b8196d1f24df0d8bbbd0ae31eccd4d2c535e05446104f0208efb840d483055",
+    "docs/DESIGN.md": "fee42b2e4e4b94ec874b29f51af2675b21cc41984ee0d5df5069e54504121c39",
+    "docs/screens/main-map.md": "9b3315402b20b1fa6b6558a951b3fb4a79628bf16450ae2dd3c5a345db07be7f",
+    "docs/screens/record-entry.md": "593d28228d9cc819f516149712220b7bd250337829305fb8ced64acc85755981",
+    "docs/design-harness.md": "12fdfce91455ead826c433eca55fe467938f580457cf3590dedd771e0de8fd11"
+  }
+}

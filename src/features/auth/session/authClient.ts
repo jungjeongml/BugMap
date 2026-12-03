@@ -28,12 +28,14 @@ export type AuthSession = {
 
 type TokenResponse = AuthSession & { refreshToken: string };
 type SignInResult = { kind: 'cancelled' } | { kind: 'authenticated'; session: AuthSession };
+type CallbackFailure = 'return-address' | 'fragment' | 'encoding' | 'state' | 'parameters';
 
 type AuthDependencies = {
   randomBytes: (size: number) => Promise<Uint8Array>;
   sha256Base64: (input: string) => Promise<string>;
   openAuthSession: (url: string, returnTo: string) => Promise<{ type: string; url?: string }>;
   request: (url: string, options: RequestInit) => Promise<Pick<Response, 'ok' | 'status' | 'json'>>;
+  onInvalidCallback?: (reason: CallbackFailure) => void;
   refreshTokens: {
     read: () => Promise<string | null>;
     write: (token: string) => Promise<void>;
@@ -43,33 +45,39 @@ type AuthDependencies = {
 
 type AuthApiPath = '/v1/auth/nickname' | '/v1/auth/exchange' | '/v1/auth/refresh' | '/v1/auth/logout';
 
-function readCallback(url: string, expectedState: string): string | null {
+function readCallback(url: string, expectedState: string, report?: AuthDependencies['onInvalidCallback']): string | null {
+  function reject(reason: CallbackFailure): never {
+    report?.(reason);
+    throw new AuthError('callback');
+  }
+
   const prefix = callbackUri + '?';
-  if (!url.startsWith(prefix) || url.includes('#')) throw new AuthError('callback');
+  if (!url.startsWith(prefix)) reject('return-address');
+  const fragmentStart = url.indexOf('#');
+  if (fragmentStart !== -1 && fragmentStart !== url.length - 1) reject('fragment');
 
   let params: URLSearchParams;
   try {
-    const query = url.slice(prefix.length);
+    const query = url.slice(prefix.length, fragmentStart === -1 ? undefined : fragmentStart);
     // Reject malformed percent encodings on platforms with a forgiving URLSearchParams parser.
     decodeURIComponent(query);
     params = new URLSearchParams(query);
   } catch {
-    throw new AuthError('callback');
+    return reject('encoding');
   }
 
   const states = params.getAll('state');
   const codes = params.getAll('code');
   const errors = params.getAll('error');
-  if (states.length !== 1 || states[0] !== expectedState || params.size !== 2) {
-    throw new AuthError('callback');
-  }
+  if (states.length !== 1 || states[0] !== expectedState) reject('state');
+  if (params.size !== 2) reject('parameters');
 
   if (codes.length === 1 && codes[0]) return codes[0];
   if (errors.length === 1 && errors[0]) {
     if (errors[0] === 'access_denied') return null;
     throw new AuthError(errors[0] === 'provider_unavailable' ? 'provider-unavailable' : 'provider');
   }
-  throw new AuthError('callback');
+  return reject('parameters');
 }
 
 function isTokenResponse(value: unknown): value is TokenResponse {
@@ -158,7 +166,7 @@ export function createAuthClient(apiOrigin: string, deps: AuthDependencies) {
     if (browserResult.type === 'cancel' || browserResult.type === 'dismiss') return { kind: 'cancelled' };
     if (browserResult.type !== 'success' || !browserResult.url) throw new AuthError('unavailable');
 
-    const code = readCallback(browserResult.url, state);
+    const code = readCallback(browserResult.url, state, deps.onInvalidCallback);
     if (code === null) return { kind: 'cancelled' };
     const tokens = await post('/v1/auth/exchange', { provider, code, redirectUri: callbackUri, codeVerifier: verifier });
     if (!tokens) throw new AuthError('provider');

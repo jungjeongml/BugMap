@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-labelledby="screen-title">
+<title id="screen-title">내 기록</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g id="block-0" data-type="text"><text x="22" y="32" font-family="sans-serif" font-size="14" fill="#222222">9:41</text></g>
+<g id="block-1" data-type="text"><text x="20" y="66" font-family="sans-serif" font-size="14" fill="#222222">마이</text></g>
+<g id="block-2" data-type="image"><rect x="150" y="84" width="90" height="80" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="158" y="106" font-family="sans-serif" font-size="14" fill="#222222">기본 프로필</text></g>
+<g id="block-3" data-type="button"><rect x="137" y="170" width="116" height="44" rx="12" fill="#dddddd" stroke="#888888"/><text x="145" y="192" font-family="sans-serif" font-size="14" fill="#222222">숲길탐험가</text></g>
+<g id="block-4" data-type="text"><text x="225" y="201" font-family="sans-serif" font-size="14" fill="#222222">✎</text></g>
+<g id="block-5" data-type="text"><text x="115" y="244" font-family="sans-serif" font-size="14" fill="#222222">관찰 12건</text></g>
+<g id="block-6" data-type="text"><text x="211" y="244" font-family="sans-serif" font-size="14" fill="#222222">채집 4건</text></g>
+<g id="block-7" data-type="button"><rect x="20" y="264" width="175" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="28" y="286" font-family="sans-serif" font-size="14" fill="#222222">내 기록</text></g>
+<g id="block-8" data-type="box"><rect x="195" y="264" width="175" height="48" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="203" y="286" font-family="sans-serif" font-size="14" fill="#222222">내 커뮤니티 글</text></g>
+<g id="block-9" data-type="box"><rect x="0" y="744" width="390" height="66" rx="4" fill="#f7f7f7" stroke="#888888"/></g>
+<g id="block-10" data-type="box"><rect x="16" y="753" width="85" height="48" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="24" y="775" font-family="sans-serif" font-size="14" fill="#222222">지도</text></g>
+<g id="block-11" data-type="box"><rect x="107" y="753" width="85" height="48" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="115" y="775" font-family="sans-serif" font-size="14" fill="#222222">커뮤니티</text></g>
+<g id="block-12" data-type="box"><rect x="198" y="753" width="85" height="48" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="206" y="775" font-family="sans-serif" font-size="14" fill="#222222">채팅</text></g>
+<g id="block-13" data-type="button"><rect x="289" y="753" width="85" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="297" y="775" font-family="sans-serif" font-size="14" fill="#222222">마이</text></g>
+<g id="block-14" data-type="box"><rect x="128" y="828" width="134" height="4" rx="4" fill="#f7f7f7" stroke="#888888"/></g>
+<g id="block-15" data-type="box"><rect x="20" y="340" width="350" height="88" rx="4" fill="#f7f7f7" stroke="#888888"/></g>
+<g id="block-16" data-type="image"><rect x="28" y="350" width="68" height="68" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="36" y="372" font-family="sans-serif" font-size="14" fill="#222222">사진</text></g>
+<g id="block-17" data-type="text"><text x="110" y="369" font-family="sans-serif" font-size="14" fill="#222222">넓적사슴벌레</text></g>
+<g id="block-18" data-type="text"><text x="110" y="394" font-family="sans-serif" font-size="14" fill="#222222">관찰</text></g>
+<g id="block-19" data-type="text"><text x="351" y="391" font-family="sans-serif" font-size="14" fill="#222222">›</text></g>
+<g id="block-20" data-type="text"><text x="110" y="417" font-family="sans-serif" font-size="14" fill="#222222">11월 25일 15:40 발견</text></g>
+<g id="block-21" data-type="box"><rect x="20" y="434" width="350" height="88" rx="4" fill="#f7f7f7" stroke="#888888"/></g>
+<g id="block-22" data-type="image"><rect x="28" y="444" width="68" height="68" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="36" y="466" font-family="sans-serif" font-size="14" fill="#222222">사진</text></g>
+<g id="block-23" data-type="text"><text x="110" y="463" font-family="sans-serif" font-size="14" fill="#222222">왕잠자리</text></g>
+<g id="block-24" data-type="text"><text x="110" y="488" font-family="sans-serif" font-size="14" fill="#222222">채집</text></g>
+<g id="block-25" data-type="text"><text x="351" y="485" font-family="sans-serif" font-size="14" fill="#222222">›</text></g>
+<g id="block-26" data-type="text"><text x="110" y="511" font-family="sans-serif" font-size="14" fill="#222222">11월 23일 10:15 발견</text></g>
+<g id="block-27" data-type="box"><rect x="20" y="528" width="350" height="88" rx="4" fill="#f7f7f7" stroke="#888888"/></g>
+<g id="block-28" data-type="image"><rect x="28" y="538" width="68" height="68" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="36" y="560" font-family="sans-serif" font-size="14" fill="#222222">사진</text></g>
+<g id="block-29" data-type="text"><text x="110" y="557" font-family="sans-serif" font-size="14" fill="#222222">이름 모름</text></g>
+<g id="block-30" data-type="text"><text x="110" y="582" font-family="sans-serif" font-size="14" fill="#222222">관찰</text></g>
+<g id="block-31" data-type="text"><text x="351" y="579" font-family="sans-serif" font-size="14" fill="#222222">›</text></g>
+<g id="block-32" data-type="text"><text x="110" y="605" font-family="sans-serif" font-size="14" fill="#222222">11월 20일 14:10 발견</text></g>
+<g id="block-33" data-type="box"><rect x="20" y="622" width="350" height="88" rx="4" fill="#f7f7f7" stroke="#888888"/></g>
+<g id="block-34" data-type="image"><rect x="28" y="632" width="68" height="68" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="36" y="654" font-family="sans-serif" font-size="14" fill="#222222">사진</text></g>
+<g id="block-35" data-type="text"><text x="110" y="651" font-family="sans-serif" font-size="14" fill="#222222">칠성무당벌레</text></g>
+<g id="block-36" data-type="text"><text x="110" y="676" font-family="sans-serif" font-size="14" fill="#222222">관찰</text></g>
+<g id="block-37" data-type="text"><text x="351" y="673" font-family="sans-serif" font-size="14" fill="#222222">›</text></g>
+<g id="block-38" data-type="text"><text x="110" y="699" font-family="sans-serif" font-size="14" fill="#222222">11월 18일 09:25 발견</text></g>
+</svg>

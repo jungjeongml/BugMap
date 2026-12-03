@@ -10,12 +10,26 @@ import { promisify } from 'node:util';
 import { Pool } from 'pg';
 import { test } from 'node:test';
 import { createAuthApp, parseWebOrigin } from '../dist/app.mjs';
+import { AuthController } from '../dist/auth/auth.controller.mjs';
 import { AuthStore } from '../dist/auth/auth.store.mjs';
 
 const redirectUri = 'bugmap://auth/callback';
 const state = 'app-state';
 const verifier = 'abcdefghijklmnopqrstuvwxyz0123456789uvwxyzABC';
 const challenge = createHash('sha256').update(verifier).digest('base64url');
+
+test('mobile Google redirect replaces any inherited fragment with an empty one', async () => {
+  const providerState = 'a'.repeat(43);
+  const controller = new AuthController({
+    consumeAuthorization: async () => ({ appState: state }),
+    createCode: async () => 'app-code',
+  }, { google: { identify: async () => ({ subject: 'observer' }) } }, null);
+  const redirects = [];
+  await controller.queryCallback('google', { state: providerState, code: 'provider-code' }, {
+    headers: { cookie: `__Host-bugmap-${providerState}=${'b'.repeat(43)}` },
+  }, { clearCookie() {}, redirect: (...args) => redirects.push(args) });
+  assert.deepEqual(redirects, [[303, `${redirectUri}?state=${state}&code=app-code#`]]);
+});
 
 async function testDatabase(t) {
   const baseUrl = process.env.AUTH_TEST_DATABASE_URL;
@@ -84,7 +98,9 @@ async function launch(t, databaseUrl, providerIds = ['google', 'kakao', 'apple']
   async function code(provider, result) {
     const response = await callback(provider, await begin(provider), result);
     assert.equal(response.status, 303);
-    const location = new URL(response.headers.get('location'));
+    const rawLocation = response.headers.get('location');
+    assert.ok(rawLocation.endsWith('#'));
+    const location = new URL(rawLocation);
     assert.equal(location.protocol + '//' + location.hostname + location.pathname, redirectUri);
     assert.equal(location.searchParams.get('state'), state);
     assert.deepEqual([...location.searchParams.keys()].sort(), ['code', 'state']);
@@ -256,7 +272,7 @@ test('returns an unavailable provider to the app only after validating the reque
   assert.equal(invalid.headers.get('location'), null);
   const unavailable = await app.authorize('apple');
   assert.equal(unavailable.status, 303);
-  assert.equal(unavailable.headers.get('location'), redirectUri + '?state=app-state&error=provider_unavailable');
+  assert.equal(unavailable.headers.get('location'), redirectUri + '?state=app-state&error=provider_unavailable#');
 });
 
 test('binds one-use provider state to the initiator and provider', async t => {
@@ -277,7 +293,7 @@ test('normalizes cancel and rejection without reflecting provider details', asyn
   ]) {
     const result = await app.callback(provider, await app.begin(provider), input);
     assert.equal(result.status, 303);
-    assert.equal(result.headers.get('location'), redirectUri + '?state=app-state&error=' + expected);
+    assert.equal(result.headers.get('location'), redirectUri + '?state=app-state&error=' + expected + '#');
   }
 });
 

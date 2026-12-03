@@ -3,11 +3,16 @@ import { isIP } from 'node:net';
 import { Controller, Get, Inject, Module } from '@nestjs/common';
 import { NestFactory } from '@nestjs/core';
 import type { NestExpressApplication } from '@nestjs/platform-express';
-import type { Request, Response } from 'express';
+import { SwaggerModule } from '@nestjs/swagger';
+import type { Request, RequestHandler, Response } from 'express';
 import { AuthModule } from './auth/auth.module.mjs';
 import { providersToken } from './auth/auth.controller.mjs';
 import type { AuthStore } from './auth/auth.store.mjs';
 import type { Providers } from './auth/providers.mjs';
+import { MediaModule } from './media/media.module.mjs';
+import type { ObjectStorage } from './media/object-storage.mjs';
+import { createRecordsOpenApiDocument } from './openapi/records-openapi.mjs';
+import { SightingsModule } from './sightings/sightings.module.mjs';
 
 export function parseWebOrigin(value: string | undefined): URL | undefined {
   if (!value) return;
@@ -32,10 +37,13 @@ class HealthController {
 }
 
 export async function createAuthApp(
-  store: AuthStore, providers: Providers, webOrigin?: URL,
+  store: AuthStore, providers: Providers, webOrigin?: URL, storage?: ObjectStorage,
+  mediaProxy?: RequestHandler, swaggerEnabled = false,
 ): Promise<NestExpressApplication> {
+  const auth = AuthModule.register(store, providers, webOrigin);
+  const media = MediaModule.register(auth, storage);
   @Module({
-    imports: [AuthModule.register(store, providers, webOrigin)],
+    imports: [auth, media, SightingsModule.register(auth, media)],
     controllers: [HealthController],
   })
   class AppModule {}
@@ -49,7 +57,11 @@ export async function createAuthApp(
     });
     next();
   });
+  if (mediaProxy) app.use(mediaProxy);
   app.useBodyParser('json', { limit: '16kb' });
   app.useBodyParser('urlencoded', { limit: '16kb', extended: false });
+  if (swaggerEnabled) {
+    SwaggerModule.setup('docs', app, () => createRecordsOpenApiDocument(app), { raw: ['json'] });
+  }
   return app;
 }
