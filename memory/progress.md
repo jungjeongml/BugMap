@@ -675,3 +675,17 @@
 ## 2026-11-26 — 세 자리 이상 기록 묶음 표시 확인
 
 - 현재 묶음의 `99`, `100`, `999`, `1k` 표기를 예시로 정리했다. 설치된 웹 Mapbox의 축약 로직과 화면 내 1,000건 조회 한도를 코드로 검증했다. 예시는 실기기 캡처가 아니다. [묶음 건수 배치 예시](../work/bugmap-marker-count-preview/cluster-counts.html)
+
+## 2026-11-26 — NestJS Swagger UI
+
+- `SWAGGER_ENABLED=true`로 서버를 시작하면 `/docs`와 `/docs-json`에서 발견 기록과 사진 API를 확인할 수 있다. 서버 문서와 SDK 내보내기에 같은 OpenAPI 생성 코드를 사용한다. [서버 실행 방법](../server/README.md#swagger-api-문서) · [OpenAPI 생성 코드](../server/src/openapi/records-openapi.mts)
+- 서버 빌드, Swagger 응답과 기본 비활성화 테스트 3개, `npm run api:check`가 통과했다. 전체 서버 테스트는 12개 통과, 1개 건너뜀, 테스트 DB 설정이 필요한 27개 실패였다. 이 환경에서 루프백 연결이 `EPERM`으로 제한돼 실행 중인 서버와 브라우저에서의 확인은 남아 있다.
+- Swagger 접속 명령과 문서 경로를 README 및 서버 코드에서 확인했다. `server/.env`에 설정된 포트 `18763`에 연결되지 않아 실행 화면 확인은 남아 있다.
+
+## 2026-11-26 — Swagger 포트 충돌 확인
+
+- 기존 BugMap Node 프로세스가 `127.0.0.1:18763`을 사용 중임을 확인했다. `PORT=18764`로 별도 실행을 시도했으나 작업 환경의 로컬 PostgreSQL 연결이 `EPERM`으로 차단됐고, 기존 포트의 브라우저 탐색도 시간 초과됐다. 터미널에서 재시작 후 [Swagger UI](http://127.0.0.1:18763/docs) 확인이 남아 있다.
+
+## 2026-12-03 — Swagger 변경사항 커밋 검증
+
+- [Swagger 문서와 서버 설정](../server/README.md#swagger-api-문서)을 커밋하기 전 `npm run api:check`, Swagger 테스트 3개, `git diff --check`를 실행해 통과했다. 실행 중인 서버의 브라우저 확인은 남아 있다. Codex 샌드박스 설정 변경은 별도 커밋에 담았다. [Codex 설정](../.codex/config.toml)

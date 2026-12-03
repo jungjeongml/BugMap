@@ -316,6 +316,8 @@ CREATE INDEX ix_sessions_user_active ON app_sessions (user_id, expires_at)
 
 현재 기록 등록·조회 계약은 [OpenAPI 명세](../openapi/bugmap.json)로 검증한다. NestJS DTO에서 명세를 내보내고 Expo에서 `@hey-api/openapi-ts`로 Fetch SDK를 생성한다. 초기 지도 조회에는 지도 영역과 커서를 적용한다.
 
+서버를 `SWAGGER_ENABLED=true`로 시작하면 같은 기록·사진 계약을 `/docs`의 Swagger UI와 `/docs-json`의 OpenAPI JSON에서 확인할 수 있다. [서버 실행 방법](../server/README.md#swagger-api-문서)
+
 소셜 가입 시 내부 사용자, 소셜 식별자, 세션을 생성한다. 가입·갱신과 세션 조회는 `displayName`을 함께 반환한다. `NULL`이면 발견 지도 전에 닉네임 설정으로 이동한다. 닉네임은 앞뒤 공백 제거와 NFC 정규화 후 유니코드 코드 포인트 기준 2~12자이며 제어 문자, 단독 서로게이트, 줄·단락 구분자를 거부한다. 저장은 영문 대소문자를 무시해 고유성을 보장하고 중복이면 409를 반환한다. 최초 저장이 완료된 계정에 같은 설정 요청이 다시 오면 저장된 값을 반환한다. `users.status`는 계정 운영 상태를 나타낸다. PostgreSQL 인증 스키마는 Prisma 마이그레이션으로 관리한다. 현재 구현된 인증 테이블과 열은 [Prisma 스키마](../server/prisma/schema.prisma)를 따른다.
 
 `bbox`는 경도·위도 순서로 받으며 범위, 최대 크기, 조회 기간, 페이지 크기 상한을 검증한다. 타인용 응답에는 `exact_location`과 내부 `object_key`를 넣지 않는다. 오류 응답은 일관된 코드(`VALIDATION_ERROR`, `FORBIDDEN`, `NOT_FOUND`, `CONFLICT`, `UPLOAD_NOT_READY`)를 사용한다.

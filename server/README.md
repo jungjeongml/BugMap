@@ -13,6 +13,19 @@ npm start
 
 `.env`에서 `AUTH_PUBLIC_ORIGIN`에 기기가 접속할 수 있는 HTTPS 도메인을 넣고, 사용할 제공자의 설정을 채운다. 사용하지 않는 제공자는 해당 변수 그룹 전체를 비워 둔다. 서버는 기본적으로 `127.0.0.1:3000`에서 수신한다. ngrok이나 HTTPS 리버스 프록시가 백엔드의 `PORT`로 요청을 전달하도록 설정하고, 앱의 `EXPO_PUBLIC_BUGMAP_AUTH_API_URL`에는 같은 HTTPS origin을 넣는다. Apple 콜백에는 localhost나 IP 주소 대신 공개 도메인이 필요하다. 프록시 요청 로그에는 인증 URL의 쿼리, 요청 본문, 인증 헤더·쿠키를 남기지 않는다.
 
+## Swagger API 문서
+
+서버 설정을 마쳤다면 `server/`에서 다음 명령으로 Swagger를 켜고 서버를 시작한다.
+
+```sh
+SWAGGER_ENABLED=true npm start
+```
+
+- [Swagger UI](http://127.0.0.1:3000/docs)에서 발견 기록과 사진 API의 요청·응답 스키마를 확인할 수 있다. 앱 액세스 토큰이 있으면 **Authorize**에 입력해 API를 호출할 수 있다.
+- [OpenAPI JSON](http://127.0.0.1:3000/docs-json)은 Expo SDK 생성에 쓰는 [OpenAPI 명세](../openapi/bugmap.json)와 같은 코드로 생성한다.
+
+서버의 `PORT`를 변경했다면 URL에도 같은 포트를 사용한다. 문서 경로는 기본적으로 비활성화된다. 활성화 중에는 서버 앞에 둔 프록시가 문서 경로를 전달하는 경우 프록시에서도 열 수 있다.
+
 ## 서버 구조
 
 - `src/main.mts`에서 설정을 읽고 서버를 시작한다. `src/app.mts`가 Nest 모듈과 공통 HTTP 설정, 상태 확인을 맡는다.

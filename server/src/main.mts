@@ -30,7 +30,8 @@ try {
   await store.close();
   throw error;
 }
-const app = await createAuthApp(store, providers, webOrigin, storage, mediaProxy?.handle);
+const swaggerEnabled = process.env.SWAGGER_ENABLED === 'true';
+const app = await createAuthApp(store, providers, webOrigin, storage, mediaProxy?.handle, swaggerEnabled);
 app.enableShutdownHooks();
 await app.listen(port, '127.0.0.1');
 console.info(`BugMap auth listening on 127.0.0.1:${port}`);
