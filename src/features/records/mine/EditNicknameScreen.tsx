@@ -24,17 +24,15 @@ export function EditNicknameScreen({ displayName, onCancel, onSuccess, onSave }:
   const [focused, setFocused] = useState(false);
   const [isComposing, setIsComposing] = useState(false);
   const [saving, setSaving] = useState(false);
-  const [serverError, setServerError] = useState<'duplicate' | 'request'>();
+  const [failure, setFailure] = useState<{ kind: 'duplicate' | 'request'; value: string }>();
   const validation = nicknameEditState(value, displayName);
+  const serverError = failure?.value === validation.value ? failure.kind : undefined;
+  const inputPending = isComposing || (Platform.OS !== 'web' && focused);
   const error = isComposing ? undefined : serverError === 'duplicate'
     ? '이미 사용 중인 닉네임이에요.' : serverError === 'request'
-      ? '저장하지 못했어요. 다시 시도해 주세요.' : !focused ? validation.error : undefined;
-  const disabled = saving || isComposing || (Platform.OS !== 'web' && focused) || !validation.canSave;
-
-  const change = useCallback((next: string) => {
-    setValue(next);
-    setServerError(undefined);
-  }, []);
+      ? '저장하지 못했어요. 다시 시도해 주세요.' : inputPending ? undefined : validation.error;
+  const invalid = Boolean(error && serverError !== 'request');
+  const disabled = saving || inputPending || !validation.canSave || serverError === 'duplicate';
 
   useEffect(() => {
     if (Platform.OS !== 'web') return;
@@ -47,7 +45,7 @@ export function EditNicknameScreen({ displayName, onCancel, onSuccess, onSave }:
     function end(event: Event) {
       composing.current = false;
       setIsComposing(false);
-      change((event.currentTarget as HTMLInputElement).value);
+      setValue((event.currentTarget as HTMLInputElement).value);
     }
     element.addEventListener('compositionstart', start);
     element.addEventListener('compositionend', end);
@@ -55,7 +53,7 @@ export function EditNicknameScreen({ displayName, onCancel, onSuccess, onSave }:
       element.removeEventListener('compositionstart', start);
       element.removeEventListener('compositionend', end);
     };
-  }, [change]);
+  }, []);
 
   const cancel = useCallback(() => {
     if (!requestRunning.current) onCancel();
@@ -87,15 +85,17 @@ export function EditNicknameScreen({ displayName, onCancel, onSuccess, onSave }:
   async function save(candidate: string) {
     const next = nicknameEditState(candidate, displayName);
     if (!next.canSave || composing.current || requestRunning.current) return;
+    if (failure?.kind === 'duplicate' && failure.value === next.value) return;
     requestRunning.current = true;
     setSaving(true);
-    setServerError(undefined);
+    setFailure(undefined);
     try {
       await onSave(next.value);
       leaveHistory();
       onSuccess();
     } catch (error) {
-      setServerError(error instanceof AuthError && error.kind === 'nickname-taken' ? 'duplicate' : 'request');
+      const kind = error instanceof AuthError && error.kind === 'nickname-taken' ? 'duplicate' : 'request';
+      setFailure({ kind, value: next.value });
     } finally {
       requestRunning.current = false;
       setSaving(false);
@@ -113,16 +113,16 @@ export function EditNicknameScreen({ displayName, onCancel, onSuccess, onSave }:
             accessibilityLabel={Platform.OS === 'web' ? undefined : '닉네임'}
             aria-labelledby="edit-nickname-label"
             aria-describedby="edit-nickname-help"
-            aria-invalid={Boolean(error && serverError !== 'request')}
+            aria-invalid={invalid}
             accessibilityHint="닉네임은 2~12자로 입력해 주세요."
             value={value}
-            onChangeText={change}
+            onChangeText={setValue}
             onFocus={() => setFocused(true)}
             onBlur={() => { if (Platform.OS === 'web') setFocused(false); }}
             onEndEditing={event => {
               if (Platform.OS === 'web') return;
               // Native TextInput provides the final IME text when editing ends.
-              change(event.nativeEvent.text);
+              setValue(event.nativeEvent.text);
               setFocused(false);
             }}
             onSubmitEditing={() => { if (Platform.OS === 'web') void save(value); }}
@@ -133,14 +133,18 @@ export function EditNicknameScreen({ displayName, onCancel, onSuccess, onSave }:
             autoCorrect={false}
             editable={!saving}
             selectionColor={colors.primary}
-            style={[styles.input, focused && styles.focus, error && serverError !== 'request' && styles.invalid]}
+            style={[
+              styles.input, ((focused && !saving) || serverError === 'request') && styles.focus, invalid && styles.invalid,
+              Platform.OS === 'web' && focused && invalid && styles.invalidFocus,
+              Platform.OS === 'web' && focused && serverError === 'request' && styles.retryFocus,
+            ]}
           />
           <Text nativeID="edit-nickname-help" accessibilityLiveRegion="polite" style={[styles.hint, error && styles.error]}>
             {error ?? '닉네임은 2~12자로 입력해 주세요.'}
           </Text>
           <View style={styles.actions}>
             <Pressable accessibilityRole="button" accessibilityState={{ disabled: saving }} disabled={saving}
-              onPress={close} style={[styles.button, styles.cancel, saving && styles.disabled]}>
+              onPress={close} style={[styles.button, styles.cancel, saving && styles.cancelSaving]}>
               <Text style={[styles.cancelLabel, saving && styles.disabledLabel]}>취소</Text>
             </Pressable>
             <Pressable accessibilityRole="button" accessibilityState={{ disabled, busy: saving }} disabled={disabled}
@@ -166,15 +170,18 @@ const styles = StyleSheet.create({
   input: {
     minHeight: 54, paddingHorizontal: 15, paddingVertical: 10, borderRadius: 14, borderWidth: 1,
     borderColor: '#698172', backgroundColor: colors.formField, color: colors.text, ...myPageMedium, fontSize: 16, lineHeight: 22,
-    ...(Platform.OS === 'web' ? { outlineWidth: 0 } : {}),
+    ...(Platform.OS === 'web' ? { outlineStyle: 'solid' as const, outlineWidth: 0 } : {}),
   },
   focus: { borderColor: colors.primary },
   invalid: { borderColor: '#FBA69C' },
+  invalidFocus: { outlineColor: '#FBA69C', outlineWidth: 2, outlineOffset: 2 },
+  retryFocus: { outlineColor: colors.primary, outlineWidth: 2, outlineOffset: 2 },
   hint: { color: colors.textSecondary, ...myPageMedium, fontSize: 13, lineHeight: 20, marginTop: 10 },
   error: { color: '#FBA69C' },
   actions: { flexDirection: 'row', gap: 10, marginTop: 40 },
   button: { flex: 1, minHeight: 48, paddingHorizontal: 12, paddingVertical: 8, borderRadius: 14, alignItems: 'center', justifyContent: 'center' },
   cancel: { flex: 0.95, backgroundColor: colors.activeTabSurface, borderColor: colors.activeTabBorder, borderWidth: 1 },
+  cancelSaving: { backgroundColor: colors.observationDetailSurface },
   save: { backgroundColor: colors.primary },
   disabled: { backgroundColor: colors.photoTile, borderColor: colors.photoTile },
   cancelLabel: { color: colors.text, ...myPageBold, fontSize: 15 },

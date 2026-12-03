@@ -1,4 +1,4 @@
-import { Map, MessageCircle, Pencil, UserRound, UsersRound } from 'lucide-react-native';
+import { Check, Map, MessageCircle, Pencil, UserRound, UsersRound } from 'lucide-react-native';
 import { useCallback, useEffect, useLayoutEffect, useRef, useState, type ComponentRef } from 'react';
 import {
   AccessibilityInfo, ActivityIndicator, BackHandler, Platform, Pressable, ScrollView, StyleSheet,
@@ -112,6 +112,7 @@ export function MyRecordsScreen({ api, displayName, onSaveNickname, onClose, onO
 
   if (!fontsReady) return <View style={styles.screen}><ActivityIndicator color={colors.primary} /></View>;
 
+  const showSuccess = saved && active && !editing;
   const profile = <View style={[styles.profile, { paddingTop: Math.max(insets.top, 40) }]}>
     <Text accessibilityRole="header" style={styles.heading}>마이</Text>
     <View style={styles.avatar} accessible accessibilityRole="image" accessibilityLabel="기본 프로필 이미지">
@@ -142,7 +143,14 @@ export function MyRecordsScreen({ api, displayName, onSaveNickname, onClose, onO
         <View style={styles.list}>
           {items.map(record => <RecordRow key={record.id} record={record} loadThumbnail={api.thumbnail}
             onPress={() => onOpenRecord(record.id)} showKind appearance="my-records" />)}
-          {loading && <View style={styles.loading}>
+          {loading && !items.length && <View style={styles.loadingPreview}>
+            <Text accessibilityLiveRegion="polite" style={styles.message}>기록을 불러오는 중이에요.</Text>
+            <View style={styles.skeletonRows} aria-hidden accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+              <View style={styles.skeletonRow}><View style={styles.skeletonLine} /></View>
+              <View style={styles.skeletonRow}><View style={styles.skeletonLine} /></View>
+            </View>
+          </View>}
+          {loading && items.length > 0 && <View style={styles.loadingMore}>
             <ActivityIndicator size="small" color={colors.primary} />
             <Text accessibilityLiveRegion="polite" style={styles.message}>기록을 불러오는 중이에요.</Text>
           </View>}
@@ -178,8 +186,13 @@ export function MyRecordsScreen({ api, displayName, onSaveNickname, onClose, onO
         </View>
       </View>
     </View>
-    <View pointerEvents="none" style={[styles.success, { bottom: 78 + Math.max(insets.bottom, 34) }, saved && styles.successVisible]}>
-      <Text accessibilityLiveRegion="polite" style={styles.successLabel}>{saved ? savedMessage : ''}</Text>
+    <View pointerEvents="none" style={[styles.successOverlay, { top: Math.max(insets.top, 40) + 5 }]}>
+      <View style={styles.successRail}>
+        <View style={showSuccess && styles.successVisible}>
+          {showSuccess && <Check size={14} color={colors.primary} />}
+          <Text accessibilityLiveRegion="polite" style={styles.successLabel}>{showSuccess ? savedMessage : ''}</Text>
+        </View>
+      </View>
     </View>
     {editing && <View style={StyleSheet.absoluteFill}>
       <EditNicknameScreen displayName={displayName} onCancel={closeEditor} onSave={onSaveNickname} onSuccess={savedNickname} />
@@ -211,7 +224,14 @@ const styles = StyleSheet.create({
   scroll: { flex: 1 },
   scrollContent: { paddingBottom: 20 },
   list: { alignSelf: 'center', width: '100%', maxWidth: 480, paddingHorizontal: 20, paddingTop: 28, gap: 6 },
-  loading: { minHeight: 80, flexDirection: 'row', alignItems: 'center', gap: 10 },
+  loadingPreview: { gap: 20 },
+  skeletonRows: { gap: 12 },
+  skeletonRow: {
+    height: 68, borderWidth: 1, borderRadius: 16, borderColor: colors.mapPanelBorder,
+    backgroundColor: colors.observationDetailSurface, paddingHorizontal: 13, paddingTop: 23,
+  },
+  skeletonLine: { width: 142, maxWidth: '100%', height: 10, borderRadius: 5, backgroundColor: colors.photoTile },
+  loadingMore: { minHeight: 80, flexDirection: 'row', alignItems: 'center', gap: 10 },
   feedback: { paddingTop: 26, alignItems: 'flex-start', gap: 20 },
   message: { color: colors.textSecondary, ...myPageMedium, fontSize: 15, lineHeight: 24, flexShrink: 1 },
   secondaryButton: {
@@ -220,9 +240,14 @@ const styles = StyleSheet.create({
     alignItems: 'center', justifyContent: 'center',
   },
   secondaryLabel: { color: colors.primary, ...myPageBold, fontSize: 15, lineHeight: 21 },
-  success: { position: 'absolute', alignSelf: 'center' },
-  successVisible: { backgroundColor: colors.activeTabSurface, padding: 12, borderRadius: 12 },
-  successLabel: { color: colors.primary, ...myPageBold, fontSize: 13, lineHeight: 18 },
+  successOverlay: { position: 'absolute', left: 0, right: 0, alignItems: 'center' },
+  successRail: { width: '100%', maxWidth: 480, paddingHorizontal: 20, alignItems: 'flex-end' },
+  successVisible: {
+    width: 212, maxWidth: '75%', minHeight: 35, flexDirection: 'row', alignItems: 'center', gap: 8,
+    paddingHorizontal: 13, paddingVertical: 6, borderRadius: 12, borderWidth: 1,
+    borderColor: colors.activeTabBorder, backgroundColor: colors.activeTabSurface,
+  },
+  successLabel: { color: colors.primary, ...myPageMedium, fontSize: 13, lineHeight: 18, flexShrink: 1 },
   footer: { borderTopWidth: 1, borderColor: colors.mapPanelBorder, backgroundColor: colors.mapPanel },
   menu: {
     flexDirection: 'row', width: '100%', maxWidth: 480, alignSelf: 'center', alignItems: 'stretch',
