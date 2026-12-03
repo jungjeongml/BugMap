@@ -6,9 +6,11 @@ import { json, safeStat } from '../io.mjs';
 
 // Unknown Figma operations are treated as writes. use_figma can execute arbitrary JS.
 const reads = new Set(['list_files', 'get_document', 'get_node', 'get_selection', 'get_styles', 'get_motion_styles', 'get_node_motion', 'save_screenshots', 'get_metadata', 'get_design_context', 'get_screenshot', 'get_variable_defs', 'search_design_system', 'get_code_connect_map', 'get_code_connect_suggestions', 'get_figma_data', 'get_file', 'get_nodes', 'export_nodes', 'get_status', 'get_session', 'create_session']);
+const cursorReads = new Set(['join_channel', 'get_document_info', 'get_node_info', 'get_nodes_info', 'get_node_tree', 'export_node_as_image']);
 export function isFigmaWrite(name) {
   if (typeof name !== 'string' || !/figma/i.test(name)) return false;
   const operation = name.split('__').at(-1).replace(/^figma_/, '');
+  if (/__talk_to_figma__/.test(name) && cursorReads.has(operation)) return false;
   return !reads.has(operation);
 }
 export function locateProject(cwd) {

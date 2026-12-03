@@ -689,3 +689,18 @@
 ## 2026-12-03 — Swagger 변경사항 커밋 검증
 
 - [Swagger 문서와 서버 설정](../server/README.md#swagger-api-문서)을 커밋하기 전 `npm run api:check`, Swagger 테스트 3개, `git diff --check`를 실행해 통과했다. 실행 중인 서버의 브라우저 확인은 남아 있다. Codex 샌드박스 설정 변경은 별도 커밋에 담았다. [Codex 설정](../.codex/config.toml)
+
+## 2026-12-04 — 프론트엔드 디자인 인계 지침
+
+- 프론트 구현 시 `work/<프로젝트>/08-handoff/HANDOFF.md`를 시작점으로 삼고 BugMapHarness 프레임과 캡처를 대조하도록 [작업 규칙](../AGENTS.md)과 [개발 워크플로](../docs/development-workflow.md#프론트엔드-디자인-인계)를 갱신했다. [마이 페이지 인계서](../work/bugmap-my-page-harness/08-handoff/HANDOFF.md)의 하네스 검사가 통과했다. Cursor MCP의 실시간 연결은 이 세션의 승인 정책에 막혔다. 마이 페이지 프론트·백엔드 구현과 실제 제품 검증은 남아 있다.
+
+## 2026-12-04 — 마이 페이지 P1 구현
+
+- `feat/my-page`에 본인 기록 조회·관찰 및 채집 집계, 닉네임 수정, 위치 없는 본인 기록의 위치 추가를 구현했다. 승인된 내 기록 화면과 닉네임 수정 화면을 연결하고 OpenAPI와 앱 SDK를 갱신했다. 커뮤니티 글 탭은 인계서의 P2 범위에 남겼다. [구현 계획](../docs/superpowers/plans/2026-12-04-my-page.md) · [마이 화면](../src/features/records/mine/MyRecordsScreen.tsx) · [API 명세](../openapi/bugmap.json)
+- 앱 기능 테스트 64개, 서버의 OpenAPI·닉네임 검증 4개, 앱 타입 검사, OpenAPI·SDK 일치 검사와 웹·iOS·Android 번들 생성이 통과했다. 모의 API를 연결한 Chromium 390×844에서 Pretendard 로딩, 다섯째 행 28px 노출, 닉네임 편집의 저장·취소·뒤로 가기와 상세에서 목록 복귀를 확인했다. PostgreSQL 통합 테스트 3개는 `127.0.0.1:55432` 연결의 `EPERM`으로 중단됐다. Cursor MCP 실시간 대조와 실기기 키보드·스크린 리더·실제 데이터 흐름 검증은 남아 있다.
+
+## 2026-12-04 — 화면 구현 승인과 수정 컨텍스트
+
+- Cursor MCP의 라이브 프레임 확인, 로컬 사용자 승인, 승인 이후 라이브 재확인을 화면 기능의 구현·수정 조건으로 추가했다. 신규 CLI·기존 CLI·플러그인 테스트 20개와 마이 페이지의 기존 디자인 하네스 8단계 검사가 통과했다. [작업 규칙](../AGENTS.md) · [구현 승인 명령](../tools/design-harness/README.md#화면-구현-승인)
+- 마이 페이지의 이전 캡처 기반 구현과 실시간 연결 차단을 [수정 컨텍스트](../work/bugmap-my-page-harness/implementation/CONTEXT.md)에 기록했다. 연결 재시도는 세션의 MCP 승인 정책으로 거부돼 실제 작업 요청 및 사용자 승인은 대기 중이다.
+- 마이 페이지 구현을 `565d7a1`에 저장했다. 구현 승인 하네스와 수정 컨텍스트는 별도 커밋으로 묶었다. 커밋 전 앱 기능 64개, 하네스 관련 20개, OpenAPI 3개 테스트와 타입 검사, OpenAPI·SDK 일치 검사가 통과했다.

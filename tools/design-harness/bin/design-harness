@@ -5,12 +5,16 @@ import { createDesignMD } from '../documents.mjs';
 import { recordReview } from '../reviews.mjs';
 import { createHandoff } from '../handoff.mjs';
 import { captureRefs, createWireframes, lintWeb } from '../browser-commands.mjs';
+import { approveImplementation, checkImplementation, requestImplementation } from '../implementation.mjs';
 
 const commands = {
   check: ['--json'], approve: ['--by'], 'refs:capture': ['--browser', '--force', '--json'],
   wireframe: ['--browser', '--force', '--json'], 'design-md': ['--force', '--json'],
   'lint:web': ['--browser', '--force', '--json'], review: ['--by', '--score', '--notes', '--json'],
   handoff: ['--force', '--json'], 'lint:figma': ['--force', '--json'],
+  'implementation-request': ['--scope', '--channel', '--evidence', '--json'],
+  'implementation-approve': ['--request', '--by', '--json'],
+  'implementation-check': ['--request', '--channel', '--evidence', '--json'],
 };
 const usage = `design-harness <command> [options]\nCommands:
   check [--json]
@@ -22,6 +26,9 @@ const usage = `design-harness <command> [options]\nCommands:
   lint:web [--browser <Chromium executable>] [--force]
   review <1..8|stage-ID> --by <name> --score <0..5> --notes <text>
   handoff [--force]
+  implementation-request --scope <text> --channel <channel> --evidence <project-relative JSON>
+  implementation-approve --request <ID> --by <name> (run locally by the user)
+  implementation-check --request <ID> --channel <channel> --evidence <project-relative JSON>
 All commands: --project <ID> (default bugmap), --root <repository> (default cwd)
 Stage IDs: prd, research, structure, wireframes, design-system, figma, validation, handoff`;
 try {
@@ -60,7 +67,8 @@ try {
       console.log(`Approved ${entry.stage} by ${entry.by} (${entry.id})`);
     } else {
       const actions = { 'refs:capture': captureRefs, wireframe: createWireframes, 'design-md': createDesignMD,
-        'lint:figma': lintFigma, 'lint:web': lintWeb, handoff: createHandoff, review: (base, options) => recordReview(base, stage, options) };
+        'lint:figma': lintFigma, 'lint:web': lintWeb, handoff: createHandoff, review: (base, options) => recordReview(base, stage, options),
+        'implementation-request': requestImplementation, 'implementation-approve': approveImplementation, 'implementation-check': checkImplementation };
       const result = await actions[command](base, options);
       console.log(options.json ? JSON.stringify(result, null, 2) : `${command}: ${JSON.stringify(result)}`);
       if (command === 'lint:figma' && result.issues.length) process.exitCode = 1;
