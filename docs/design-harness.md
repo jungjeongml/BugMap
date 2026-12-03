@@ -78,7 +78,7 @@ BugMap 디자인 하네스의 새 화면과 상태별 Figma 결과물은 Figma �
 - `lint:web`는 `06-figma/web/`의 전체 HTML을 프로젝트 viewport마다 브라우저로 열어 계산된 토큰 밖 색/글자 크기·44px 미만 버튼·금지 문구를 검사한다. 2026-11-13 보완으로 글자 잘림·겹침·화면 밖 이탈·WCAG 대비와, 승인된 `05-design-system/captures/`와의 픽셀 비교(숨김·순서 변경·자산 교체 감지)를 추가했다. 로컬 CSS/JS/자산·승인 캡처 변경으로 결과가 오래되면 통과하지 않는다. 클릭 후 상태·iframe/닫힌 shadow DOM·네이티브·실제 Figma 검증은 별도다.
 - `review`는 단계별 reviews.json에 검토자 기입 이름·점수·메모·파일 해시를 추가한다. validation에서는 최신 리뷰의 입력 일치와 최소 점수를 요구한다. 최소 점수 기본 4/5는 구현 기본값이며 project.json.reviewMinScore로 조정한다. 리뷰와 단계 승인은 별개다.
 - `handoff`는 1~7단계 검사 및 필수 승인 후 실제 구현 메모·미해결 사항·파일 링크·승인 ID를 HANDOFF.md와 manifest.json으로 만든다. 마지막 단계의 사람 승인은 자동 생성하지 않는다.
-- 제품 화면 구현에는 마지막 디자인 승인 이후 별도의 로컬 작업 승인이 필요하다. 사용자가 지정한 Cursor MCP 채널의 실시간 확인, `implementation-request`, 사람의 `implementation-approve`, 실시간 재확인과 `implementation-check` 순으로 진행한다. 하나라도 실패하면 화면이 포함된 기능 구현을 멈춘다. [화면 구현 승인 명령](../tools/design-harness/README.md#화면-구현-승인)
+- 디자인 하네스는 승인된 핸드오프를 제품 개발에 제공한다. 이후 제품 화면 승인과 동작 검증은 [구현 하네스](../tools/implementation-harness/README.md)가 담당한다.
 - npm 런타임 의존성은 없다. 실제 캡처/웹 검사는 설치된 Chromium과 별도 임시 headless 프로필을 사용한다. 사용자 요청에 따른 [Playwright 캡처 비교](../tools/design-harness/qa/README.md)는 검증용 별도 도구로 제공한다.
 - `check`는 여전히 읽기 전용이다. 필수 검사의 누락·실패·오래된 결과를 `approve`로 덮을 수 없다. 승인 및 리뷰 이력은 보존하지만 `stages.json` 영속화·원본 자료 전체의 해시 추적·산출물 버전 사본 보관·인증된 승인자 식별·조건부 승인 정책·요구사항/화면별 의미 및 실제 원격 Figma 시각 검증은 후속 범위다. 로컬 노드 lint는 아래 후속 구현을 따른다.
 

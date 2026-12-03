@@ -8,7 +8,11 @@
   },
   "scripts": {
     "design-harness": "node tools/design-harness/bin/design-harness",
-    "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test tools/design-harness/test/*.test.mjs 'src/features/**/*.test.mjs'",
+    "implementation-harness": "node tools/implementation-harness/cli.mjs",
+    "install:implementation-hook": "node tools/implementation-harness/install-hook.mjs",
+    "test": "node --experimental-strip-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test tools/design-harness/test/*.test.mjs tools/implementation-harness/test/*.test.mjs 'src/features/**/*.test.mjs'",
+    "test:implementation": "node --experimental-strip-types --disable-warning=ExperimentalWarning --disable-warning=MODULE_TYPELESS_PACKAGE_JSON --test tools/implementation-harness/test/*.test.mjs 'src/features/**/*.test.mjs'",
+    "test:my-page-browser": "npm --prefix server run build && node --test server/test/my-page.browser.mjs",
     "start": "expo start",
     "ios": "expo run:ios",
     "android": "expo run:android",

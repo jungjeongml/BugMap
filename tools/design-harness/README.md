@@ -29,40 +29,9 @@ design-harness check --project bugmap --json
 
 [설치 두 명령·훅·노드 내보내기·lint:figma 계약](FIGMA.md)을 따른다. 소스 CLI와 설치 플러그인은 같은 구현이다. 실제 Figma 연결이나 사람 승인을 대신하지 않는다.
 
-## 화면 구현 승인
+## 제품 화면 인계
 
-이 명령들은 디자인 하네스의 8단계 승인 이후, 제품 화면 코드를 작성하거나 수정하기 전에 실행한다. 작업마다 `--project`와 사용자 지정 채널을 명시한다.
-
-1. **에이전트**가 데스크톱의 Cursor MCP Plugin에 연결한다. `join_channel` 다음에 `get_document_info`로 대상 페이지를 확인하고 `get_node_tree`로 작업 대상 프레임을 모두 읽는다. 실제 프레임의 캡처도 확인한다. 대상이 다르거나 연결·조회에 실패하면 요청을 만들지 않고 중단한다.
-2. **에이전트**가 라이브 조회 결과를 프로젝트 기준 `control/implementation/observation.json`에 저장하고 요청을 생성한다. `--scope`에는 변경할 화면, 상태 및 연동 API를 명시한다.
-
-   ```sh
-   npm run design-harness -- implementation-request --project <프로젝트> --scope "<작업 범위>" --channel <채널> --evidence control/implementation/observation.json --json
-   ```
-
-3. **사용자**가 에이전트가 제시한 범위·프레임·요청 ID를 확인하고 BugMap 루트 터미널에서 직접 승인한다. 에이전트는 이 명령을 실행하거나 승인 파일을 직접 작성하지 않는다.
-
-   ```sh
-   npm run design-harness -- implementation-approve --project <프로젝트> --request <요청-ID> --by "<승인자>"
-   ```
-
-4. **에이전트**가 같은 채널로 파일·페이지·프레임을 다시 조회하고 관찰 기록을 새로 저장한 후 검사한다.
-
-   ```sh
-   npm run design-harness -- implementation-check --project <프로젝트> --request <요청-ID> --channel <채널> --evidence control/implementation/observation.json --json
-   ```
-
-`status: "ready"`와 종료 코드 0일 때 구현한다. 검사는 읽기 전용이다. 관찰은 최근 15분 내 실제 조회여야 하며, 검사에 쓰는 관찰 시간은 승인 시각보다 이후여야 한다. 요청과 승인 JSON은 프로젝트의 `control/implementation/<요청-ID>/`에 보관하며 Git에서 제외한다.
-
-관찰 JSON의 필드는 다음과 같다.
-
-| 필드 | 값 |
-| --- | --- |
-| `source`, `channel`, `observedAt` | `cursor-talk-to-figma`, 실제 연결 채널, 마지막 프레임 조회를 마친 ISO 8601 시각 |
-| `fileKey`, `documentName`, `pageId`, `pageName` | 라이브 문서와 페이지 정보. 브리지가 키를 반환하지 않으면 `fileKey`는 `null`이며 구성된 이름·페이지 ID가 일치해야 한다. |
-| `frames` | 작업 범위의 모든 프레임. 항목은 `nodeId`, `name`, `sha256`을 가진다. 노드 ID는 `06-figma/node-map.json`과 일치해야 한다. 해시는 각 라이브 노드 트리에서 도구 응답 봉투와 조회 시각을 제외하고 객체 키를 재귀 정렬한 JSON의 SHA-256이다. 배열 순서와 실제 디자인 속성은 유지한다. |
-
-CLI는 로컬 관찰 기록의 형식과 신선도, 핸드오프 및 요청 해시, 승인과 다시 조회한 대상의 일치를 확인한다. MCP 서버에는 직접 접속하지 않으며 승인자의 운영체제 신원이나 제품 파일 쓰기 권한을 제어하지 않는다. 따라서 라이브 호출이 실패하면 관찰 기록을 만들거나 갱신하지 말고 [저장소 작업 규칙](../../AGENTS.md)에 따라 차단 상태를 남긴다.
+디자인 하네스는 승인된 핸드오프를 제공한다. 제품 구현 승인·동작 검증은 [구현 하네스](../implementation-harness/README.md)가 담당한다.
 
 ## 공통 입력과 단계 판정
 

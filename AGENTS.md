@@ -9,6 +9,7 @@
 - 기능 작업이 막히거나 사용자 검증에서 문제가 나오면 `work/<프로젝트>/implementation/CONTEXT.md`에 증상, 근거, 영향 범위, 검증 한계와 재개 조건을 남긴다. 재개 시 해당 문서를 먼저 읽는다.
 - UI 아이콘은 Figma에서 복사·내보내지 않고, [Lucide](https://lucide.dev/icons)에서 의미가 맞는 아이콘을 골라 프로젝트의 Lucide 컴포넌트로 사용한다.
 - 기능 요청에서 배포까지는 [개발·배포 워크플로](docs/development-workflow.md)를 따른다. Planning → Coding → Testing → Review 순으로 작업하며 사람의 승인과 필수 CI 검사를 거친다.
+- 제품 기능의 승인과 수용 검증은 [구현 하네스](tools/implementation-harness/README.md)를 따른다. 보호된 테스트·지원 코드·CI 기준 변경은 기능 구현과 별도로 사람이 검토한다. 필수 수용 검증이 실패했거나 미실행이면 완료로 기록하지 않는다.
 - 프론트엔드는 `src/features/<기능>/`에 모은다. 한 화면 전용 컴포넌트·자산·테스트는 화면 폴더에, 같은 기능의 여러 화면이 쓰는 코드는 기능 폴더에, 여러 기능이 쓰는 코드는 `src`의 공통 폴더에 둔다. 인증 구조는 `src/features/auth/`를 참고한다.
 - 백엔드는 `server/src/<기능>/`에 컨트롤러·모듈·기능 저장소를 모은다. Prisma 연결은 `server/src/database/`, 스키마와 마이그레이션은 `server/prisma/`, 통합 테스트는 `server/test/`에 둔다.
 - 기술 의사결정·구조·구현 설계는 `docs/TDD.md`를 읽고 따른다.

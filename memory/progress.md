@@ -704,3 +704,23 @@
 - Cursor MCP의 라이브 프레임 확인, 로컬 사용자 승인, 승인 이후 라이브 재확인을 화면 기능의 구현·수정 조건으로 추가했다. 신규 CLI·기존 CLI·플러그인 테스트 20개와 마이 페이지의 기존 디자인 하네스 8단계 검사가 통과했다. [작업 규칙](../AGENTS.md) · [구현 승인 명령](../tools/design-harness/README.md#화면-구현-승인)
 - 마이 페이지의 이전 캡처 기반 구현과 실시간 연결 차단을 [수정 컨텍스트](../work/bugmap-my-page-harness/implementation/CONTEXT.md)에 기록했다. 연결 재시도는 세션의 MCP 승인 정책으로 거부돼 실제 작업 요청 및 사용자 승인은 대기 중이다.
 - 마이 페이지 구현을 `565d7a1`에 저장했다. 구현 승인 하네스와 수정 컨텍스트는 별도 커밋으로 묶었다. 커밋 전 앱 기능 64개, 하네스 관련 20개, OpenAPI 3개 테스트와 타입 검사, OpenAPI·SDK 일치 검사가 통과했다.
+
+## 2026-12-04 — 마이 페이지 라이브 조회 및 수정 승인 요청
+
+- Cursor MCP로 BugMapHarness `Page 1`의 마이 프레임 17개와 라이브 캡처를 확인했다. 하네스 8단계 검사 통과 후 내 기록·닉네임 수정 12개 프레임을 대상으로 요청 `38b0ff27-1db2-4131-b0bd-6a2195ef4a42`를 발급했다. [수정 컨텍스트](../work/bugmap-my-page-harness/implementation/CONTEXT.md)
+
+## 2026-12-04 — 마이 페이지 P1 시안 차이 수정
+
+- 로컬 승인 후 라이브 프레임 12개를 재조회했고 `implementation-check`가 통과했다. 내 기록 스켈레톤, 닉네임 수정 포커스·오류·재시도 및 상단 저장 알림을 구현했다. [내 기록 화면](../src/features/records/mine/MyRecordsScreen.tsx) · [닉네임 수정 화면](../src/features/records/mine/EditNicknameScreen.tsx)
+- 앱·하네스 테스트 116개와 로컬 서버 테스트 44개, 타입·OpenAPI 검사, 웹·iOS·Android 번들 생성이 통과했다. 모의 API를 사용한 Chromium에서 로딩·오류·빈 목록과 닉네임 수정 상태를 확인했고, 취소·저장 시 스크롤이 유지됐다. 실기기 키보드·스크린 리더 및 실제 로그인 세션을 통한 검증은 남아 있다. [검증 내역](../work/bugmap-my-page-harness/implementation/CONTEXT.md)
+
+## 2026-12-04 — 마이 페이지 웹 서버 갱신 및 승인 범위 확대
+
+- 웹 프록시가 이전 API 프로세스로 연결돼 닉네임 수정 요청 404와 집계 필드 누락이 발생했다. 최신 빌드로 로컬 API를 재시작했고 웹 프록시의 기록·닉네임 경로 응답과 로컬 PostgreSQL 서버 테스트 43개를 확인했다. 미디어 테스트 1개와 실제 사용자 세션 확인은 이번 실행에서 남아 있다.
+- 두 탭 구현을 포함한 승인 요청 `21d68372-7d75-4ce6-bf1f-23d6057560a7`을 라이브 프레임 17개로 생성했다. 사용자 승인 및 라이브 재확인 후 커뮤니티 글 조회·상세를 구현한다. [수정 컨텍스트](../work/bugmap-my-page-harness/implementation/CONTEXT.md)
+
+## 2026-12-04 — 구현 하네스와 마이 페이지 첫 적용
+
+- 제품 승인 명령을 디자인 CLI에서 분리했다. 마이 페이지의 기존 승인과 라이브 프레임 17개가 새 CLI에서 `ready`를 반환했다. 디자인 하네스 8단계 검사는 통과했다. [구현 하네스](../tools/implementation-harness/README.md)
+- 보호된 테스트·CI 기준을 비교하는 로컬 Git 훅을 설치하고 GitHub Actions에 기준 브랜치 가드와 제품 테스트 워크플로를 추가했다. 임시 Git 저장소에서 정상 구현 커밋은 통과하고 보호 테스트 변경 커밋은 차단됐다. GitHub의 초기 기준 반영과 `main` 필수 검사 설정은 남아 있다.
+- 현재 웹 프록시의 기록·닉네임 경로를 점검했다. 격리 PostGIS와 실제 웹 번들의 Chromium 검사에서 채집 합계와 닉네임 저장·새로고침이 통과했다. 마이 페이지 두 탭 수용 검사 실패는 기능 미구현으로 남아 있다. 서버 검사는 45개 통과했다. [마이 페이지 검증 기록](../work/bugmap-my-page-harness/implementation/CONTEXT.md)

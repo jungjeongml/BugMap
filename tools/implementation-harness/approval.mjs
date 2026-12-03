@@ -1,8 +1,8 @@
 import { randomUUID } from 'node:crypto';
-import { figmaTarget } from './figma.mjs';
-import { isFigmaNodeId } from './figma-node-id.mjs';
-import { check } from './harness.mjs';
-import { hashes, json, object, read, safeStat, sha256, stringify, within, writeBundle } from './io.mjs';
+import { figmaTarget } from '../design-harness/figma.mjs';
+import { isFigmaNodeId } from '../design-harness/figma-node-id.mjs';
+import { check } from '../design-harness/harness.mjs';
+import { hashes, json, object, read, safeStat, sha256, stringify, within, writeBundle } from '../design-harness/io.mjs';
 
 const localDir = 'control/implementation';
 const handoffPath = '08-handoff/HANDOFF.md';

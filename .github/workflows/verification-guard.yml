@@ -1,0 +1,62 @@
+name: Protected verification baseline
+
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+
+permissions:
+  contents: read
+  statuses: write
+
+jobs:
+  protected-verification:
+    name: Check protected paths from the base branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+      - name: Inspect candidate Git objects using the base guard
+        id: guard
+        env:
+          BASE: ${{ github.event.pull_request.base.sha }}
+          CANDIDATE: ${{ github.event.pull_request.head.sha }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          set -eu
+          git fetch --no-tags origin "refs/pull/$PR_NUMBER/head:refs/bugmap-verification/head" "refs/pull/$PR_NUMBER/merge:refs/bugmap-verification/merge"
+          test "$(git rev-parse refs/bugmap-verification/head)" = "$CANDIDATE"
+          merge=$(git rev-parse refs/bugmap-verification/merge)
+          test "$(git show -s --format=%P "$merge")" = "$BASE $CANDIDATE"
+          echo "tested_merge=$merge" >> "$GITHUB_OUTPUT"
+          node tools/implementation-harness/guard.mjs --base "$BASE" --head "$CANDIDATE"
+      - name: Publish the result on the candidate commit
+        if: always()
+        env:
+          CANDIDATE: ${{ github.event.pull_request.head.sha }}
+          TESTED_MERGE: ${{ steps.guard.outputs.tested_merge }}
+          GUARD_RESULT: ${{ steps.guard.outcome }}
+          STATUS_TOKEN: ${{ github.token }}
+        run: |
+          node --input-type=module <<'JS'
+          const { GITHUB_API_URL, GITHUB_REPOSITORY, GITHUB_SERVER_URL, GITHUB_RUN_ID,
+            CANDIDATE, TESTED_MERGE, GUARD_RESULT, STATUS_TOKEN } = process.env;
+          const passed = GUARD_RESULT === 'success';
+          const commits = [CANDIDATE, TESTED_MERGE].filter(Boolean);
+          for (const sha of commits) {
+            const response = await fetch(`${GITHUB_API_URL}/repos/${GITHUB_REPOSITORY}/statuses/${sha}`, {
+              method: 'POST',
+              headers: { Authorization: `Bearer ${STATUS_TOKEN}`, 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                state: passed ? 'success' : 'failure',
+                context: 'implementation/protected-verification',
+                description: passed ? 'Protected test paths unchanged' : 'Protected verification failed',
+                target_url: `${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/actions/runs/${GITHUB_RUN_ID}`,
+              }),
+            });
+            if (!response.ok) throw new Error(`Could not report verification status (HTTP ${response.status})`);
+          }
+          JS

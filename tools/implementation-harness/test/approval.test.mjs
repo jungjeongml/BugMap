@@ -5,16 +5,17 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { fillPipeline } from './fixtures.mjs';
-import { isFigmaWrite } from '../hooks/policy.mjs';
+import { fillPipeline } from '../../design-harness/test/fixtures.mjs';
 
-const cli = fileURLToPath(new URL('../bin/design-harness', import.meta.url));
+const design = fileURLToPath(new URL('../../design-harness/bin/design-harness', import.meta.url));
+const implementation = fileURLToPath(new URL('../cli.mjs', import.meta.url));
 
 function fixture(t) {
   const root = mkdtempSync(join(realpathSync(tmpdir()), 'implementation-gate-'));
   t.after(() => rmSync(root, { recursive: true, force: true }));
   const base = join(root, 'work/demo');
-  const run = (...args) => spawnSync(process.execPath, [cli, ...args, '--root', root, '--project', 'demo'], { encoding: 'utf8' });
+  const run = (...args) => spawnSync(process.execPath, [args[0].startsWith('implementation-') ? implementation : design,
+    ...args, '--root', root, '--project', 'demo'], { encoding: 'utf8' });
   const success = (...args) => {
     const result = run(...args);
     assert.equal(result.status, 0, result.stderr);
@@ -59,14 +60,6 @@ test('implementation requires handoff approval, a separate user approval and a f
   f.evidence();
   writeFileSync(join(f.base, '08-handoff/HANDOFF.md'), 'changed');
   f.failure(/handoff/i, ...check);
-});
-
-test('Cursor channel and evidence reads pass the Figma write guard without opening edits', () => {
-  for (const operation of ['join_channel', 'get_document_info', 'get_node_info', 'get_nodes_info', 'get_node_tree', 'export_node_as_image']) {
-    assert.equal(isFigmaWrite(`mcp__talk_to_figma__${operation}`), false);
-  }
-  assert.equal(isFigmaWrite('mcp__talk_to_figma__set_text_content'), true);
-  assert.equal(isFigmaWrite('mcp__figma__use_figma'), true);
 });
 
 test('implementation rejects offline, wrong-channel, wrong-target, and stale observations', t => {
