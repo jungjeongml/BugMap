@@ -119,6 +119,7 @@
 - 검토: 전체 새 맥락 비평 ready에서 발견한 복구 버튼의 2px 너비 차이를 최소 CSS 수정으로 해결했다. 390px에서 173/173×48px, 360px에서 158/158×48px를 재렌더로 확인했다. 사용량 제한으로 중단된 변경 범위 비평을 새 맥락에서 재개해 ready/수정 필요 없음으로 완료했다. [전체 비평](../work/bugmap-login/05-design-system/critique.md)·[변경 범위 비평](../work/bugmap-login/05-design-system/critique-recovery.md) 원문을 보존했다.
 - 검증: 20상태 렌더 검사 이슈 0, 로컬 HTML의 실제 클릭 전이 3개 통과. 입력/산출물 해시 149개 일치와 사용자 원본 78개 변경 없음을 조정자도 확인했다. 수정된 오류 화면 두 크기를 직접 열었다. 기계 check는 design-system awaiting_approval/canApprove=true, 이후 단계 blocked다. 제품 코드 변경이 없어 앱 테스트는 반복하지 않았다.
 - 남은 일: 사람이 시스템 시각 방향을 승인해야 Figma 단계로 진행한다. 자동 훅 설치/신뢰·브리지 읽기 도구 분류·공식 PNG의 IMAGE-fill lint 지원은 후속 과제이며 아직 해결됐다고 주장하지 않는다. 실제 Figma 편집·최종 검증·인증 SDK·실기기 접근성·정책 연결은 미완료다. 사람 승인/리뷰 대행·사용자 자산 변경·기존 Figma 노드 변경·커밋은 수행하지 않았다. 재개 명령과 사람 승인 명령은 [flow.md](../work/bugmap-login/control/flow.md)에 있다.
+
 # 2026-11-13 — 정식 Figma 대상 확인·준비 코드 보완
 
 - 사용자 URL의 정식 파일 키 `LynbxdW8Qf7TavCrPLd2nY`를 공식 Figma get_metadata로 확인. 기존5루트 ID/위치/크기 일치. 응답: `work/bugmap-login/06-figma/official-metadata.xml`.
@@ -734,3 +735,8 @@
 
 - 메인 지도 내 위치와 발견 등록의 위치 선택에 같은 연두색 중심, 흰 링, 어두운 외곽선과 반투명 연두색 바깥 원을 사용했다. [지도 구현](../src/features/discovery-map/) · [디자인 기준](../docs/DESIGN.md#메인-발견-지도)
 - 로컬 웹에서 같은 테스트 GPS 좌표로 두 핀을 캡처해 비교하고 발견 위치 설정을 확인했다. 타입 검사와 구현 테스트 74개가 통과했다. 네이티브 실기기 화면은 미검증이다.
+
+## 2026-12-10 — 지도 아이콘 변경을 main 기준으로 분리
+
+- 지도 아이콘 커밋 `2b151f6`의 제품 변경을 `fix/map-location-markers`에 옮겼다. 메인 지도와 발견 등록은 동일한 연두색 위치 핀과 GPS 버튼을 공유한다. 지도 단일·묶음 기록의 기본 및 선택 상태도 일관되게 표시한다. [지도 구현](../src/features/discovery-map/) · [발견 등록](../src/features/records/entry/RecordEntryScreen.tsx)
+- `main`의 기존 발견 위치 선택 화면에 변경을 적용했다. 타입 검사, 전체 테스트 109개, Expo 웹 내보내기가 통과했다. 네이티브 실기기 화면은 미검증이다.
