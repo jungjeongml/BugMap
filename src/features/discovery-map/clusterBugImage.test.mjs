@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { clusterBugImages } from './clusterBugImage.ts';
 
-test('supplies the cluster icons and matching spacer as image source objects for the iOS Mapbox loader', () => {
+test('supplies the record icons and count spacer as image source objects for the iOS Mapbox loader', () => {
   assert.deepEqual(Object.keys(clusterBugImages).sort(), ['bugmap-cluster-bug', 'bugmap-cluster-bug-selected', 'bugmap-record-count-spacer']);
   for (const source of Object.values(clusterBugImages)) {
     assert.equal(typeof source, 'object');

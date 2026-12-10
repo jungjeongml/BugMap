@@ -1,4 +1,4 @@
-// Lucide Bug (ISC), the icon used in NicknameScreen, rasterized for Mapbox symbol layers.
+// Lucide Bug (ISC), rasterized for Mapbox symbol layers.
 // The iOS Mapbox image loader reads source objects with a URI.
 export const clusterBugImages = {
   'bugmap-record-count-spacer': {

@@ -33,6 +33,10 @@ test('shows an icon without any count for individual records', () => {
   for (const kind of ['observed', 'collected']) {
     const sections = labelSections(recordMarkerLabel(), { recordId: 'record-42', kind });
     assert.equal(sections.length, 1);
-    assert.equal(sections[0].image.toString(), selectedClusterIcon);
+    assert.equal(sections[0].image.toString(), clusterIcon);
+    const [selected] = labelSections(recordMarkerLabel(undefined, 'record-42'), { recordId: 'record-42', kind });
+    const [other] = labelSections(recordMarkerLabel(undefined, 'record-99'), { recordId: 'record-42', kind });
+    assert.equal(selected.image.toString(), selectedClusterIcon);
+    assert.equal(other.image.toString(), clusterIcon);
   }
 });

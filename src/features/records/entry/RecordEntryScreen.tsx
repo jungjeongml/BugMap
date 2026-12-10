@@ -1,4 +1,4 @@
-import { ArrowLeft, Camera, ImagePlus, LocateFixed, MapPin, X } from 'lucide-react-native';
+import { ArrowLeft, Camera, ImagePlus, MapPin, X } from 'lucide-react-native';
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { BackHandler, Image, KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
@@ -6,6 +6,7 @@ import { getPublicMapboxToken } from '../../../config/mapbox.mjs';
 import { mapFlowColors as colors } from '../../../theme/tokens';
 import { useCurrentLocation } from '../../current-location/useCurrentLocation';
 import { DiscoveryMapSurface } from '../../discovery-map/DiscoveryMapSurface';
+import { MapLocateButton } from '../../discovery-map/MapLocateButton';
 import type { DiscoveryMapStatus } from '../../discovery-map/discoveryMapLoad';
 import type { RecordsApi } from '../recordsApi';
 import { focusRecordHeader } from '../RecordScreen';
@@ -220,9 +221,10 @@ function LocationSelection({ initial, onBack, onSelect }: { initial: Position | 
   return <SafeAreaView style={styles.surface}>
     <Header title="발견 위치 선택" onBack={onBack} />
     <View style={styles.flex}>
-      {token && <DiscoveryMapSurface token={token} ornamentInset={16} onStatus={setStatus} pin={position} cameraTarget={camera} onPickLocation={point => { selection.current += 1; setPosition(point); }} />}
+      {token && <DiscoveryMapSurface token={token} ornamentInset={16} onStatus={setStatus} pin={position} showRecords={false} cameraTarget={camera} onPickLocation={point => { selection.current += 1; setPosition(point); }} />}
       {(!token || status === 'failed') && <Text accessibilityRole="alert" style={styles.mapNotice}>지도를 불러오지 못했어요. 뒤로 돌아가 위치 없이 저장할 수 있어요.</Text>}
-      {token && <Pressable accessibilityRole="button" accessibilityLabel="현재 위치 사용" accessibilityState={{ disabled: locating, busy: locating }} disabled={locating} style={styles.locate} onPress={() => void locateOnMap()}><LocateFixed color={colors.location} size={22} /></Pressable>}
+      {token && <MapLocateButton label="현재 위치 사용" disabled={locating} locating={locating}
+        style={styles.locate} onPress={() => void locateOnMap()} />}
     </View>
     <View style={styles.footer}>
       {notice && <Text accessibilityRole="alert" style={styles.notice}>{notice}</Text>}
@@ -250,5 +252,5 @@ const styles = StyleSheet.create({
   action: { minHeight: 48, width: '100%', alignItems: 'center', justifyContent: 'center', paddingHorizontal: 12, borderRadius: 30, backgroundColor: colors.primary },
   actionText: { color: colors.onPrimary, fontSize: 16, fontWeight: '700' }, disabled: { backgroundColor: colors.formField, opacity: 0.8 }, disabledText: { color: colors.textPlaceholder }, notice: { color: colors.text, textAlign: 'center', fontSize: 14 },
   scrim: { flex: 1, justifyContent: 'center', paddingHorizontal: 24, backgroundColor: '#0009' }, dialog: { backgroundColor: colors.mapPanel, padding: 20, borderRadius: 24, gap: 12 }, leave: { alignItems: 'center', justifyContent: 'center', minHeight: 44 },
-  locate: { position: 'absolute', right: 16, top: 16, width: 48, height: 48, borderRadius: 24, backgroundColor: colors.mapPanel, alignItems: 'center', justifyContent: 'center' }, mapNotice: { margin: 16, alignSelf: 'flex-start', padding: 12, borderRadius: 12, backgroundColor: colors.mapPanel, color: colors.text },
+  locate: { position: 'absolute', right: 16, top: 16 }, mapNotice: { margin: 16, alignSelf: 'flex-start', padding: 12, borderRadius: 12, backgroundColor: colors.mapPanel, color: colors.text },
 });
