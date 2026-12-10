@@ -11,6 +11,7 @@ const authRoutes = new Map([
   ['/v1/auth/web/nickname/edit', 'POST'],
 ]);
 const recordRoutes = [
+  ['GET', /^\/v1\/community\/posts\/mine(?:\/(?:free-post|adoption)\/[0-9a-f-]{36})?$/],
   ['POST', /^\/v1\/media\/upload-intents$/],
   ['POST', /^\/v1\/media\/[0-9a-f-]{36}\/complete$/],
   ['POST', /^\/v1\/sightings$/],
