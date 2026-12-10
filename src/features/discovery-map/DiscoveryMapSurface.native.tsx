@@ -1,13 +1,14 @@
 import { isRunningInExpoGo } from 'expo';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import { StyleSheet } from 'react-native';
+import type { CircleLayerStyle } from '@rnmapbox/maps';
 import { seoulForestCamera } from '../../config/mapbox.mjs';
 import { mapFlowColors as colors } from '../../theme/tokens';
 import { clusterBugImages } from './clusterBugImage';
 import { createMapLoadTracker } from './discoveryMapLoad';
 import { discoveryMapBasemap, discoveryMapStyle } from './discoveryMapStyle';
 import type { DiscoveryMapSurfaceProps } from './DiscoveryMapSurface';
-import { clusterLayer, clusterRadius, discoveryMaxZoom, locationPin, pinGeoJson, pinHaloLayer, pinLayer, pinOutlineLayer, pinSourceId, recordCountLabel, recordCountLayer, recordCountOffset, recordLabelLayer, recordMarkerLabel, recordsGeoJson, recordsLayer, recordsSourceId } from './recordLayers';
+import { clusterLayer, clusterRadius, discoveryMaxZoom, locationPin, mapMarker, markerRadius, pinGeoJson, pinHaloLayer, pinLayer, pinOutlineLayer, pinSourceId, recordCountLabel, recordCountLayer, recordCountOffset, recordLabelLayer, recordMarkerLabel, recordsGeoJson, recordsLayer, recordsSourceId } from './recordLayers';
 import { mapBounds } from './recordViewport';
 
 type NativeMapbox = typeof import('@rnmapbox/maps');
@@ -17,7 +18,7 @@ const initialCamera: { centerCoordinate: GeoJSON.Position; zoomLevel: number } =
   zoomLevel: seoulForestCamera.zoom,
 };
 
-export function DiscoveryMapSurface({ token, ornamentInset, onStatus, records, selectedCluster, clusterPosition, selectedRecord, onBounds, onSelect, onPickLocation, pin, cameraTarget }: DiscoveryMapSurfaceProps) {
+export function DiscoveryMapSurface({ token, ornamentInset, onStatus, records, selectedCluster, clusterPosition, selectedRecord, onBounds, onSelect, onPickLocation, pin, showRecords = true, cameraTarget }: DiscoveryMapSurfaceProps) {
   const [mapbox, setMapbox] = useState<NativeMapbox | null>(null);
   const hasLoadedViewport = useRef(false);
   const load = useMemo(() => createMapLoadTracker(onStatus), [onStatus]);
@@ -85,6 +86,13 @@ export function DiscoveryMapSurface({ token, ornamentInset, onStatus, records, s
   const { Camera, CircleLayer, Images, MapView, ShapeSource, StyleImport, SymbolLayer } = mapbox;
   const clusterActive = ['==', ['get', 'cluster_id'], selectedCluster ?? -1] as const;
   const recordActive = ['==', ['get', 'recordId'], selectedRecord ?? ''] as const;
+  const recordPaint = (selected: typeof clusterActive | typeof recordActive): CircleLayerStyle => ({
+    circleRadius: ['case', selected, markerRadius(mapMarker.selectedOutline), markerRadius(mapMarker.outline)],
+    circleColor: ['case', selected, colors.primary, colors.observationMarkerSurface],
+    circleStrokeColor: ['case', selected, colors.onPrimary, colors.observationOutline],
+    circleStrokeWidth: ['case', selected, mapMarker.selectedOutline, mapMarker.outline],
+    circleEmissiveStrength: 1,
+  });
   return (
     <MapView
       style={StyleSheet.absoluteFill}
@@ -133,13 +141,13 @@ export function DiscoveryMapSurface({ token, ornamentInset, onStatus, records, s
     >
       <Camera ref={camera} defaultSettings={cameraDefaults.current} maxZoomLevel={discoveryMaxZoom} />
       <StyleImport id="basemap" existing config={discoveryMapBasemap} />
+      {showRecords && <Images images={clusterBugImages} />}
       <ShapeSource id={pinSourceId} shape={location}>
-        <CircleLayer id={pinHaloLayer} slot="top" style={{ circleRadius: locationPin.haloRadius, circleColor: colors.locationHalo, circleEmissiveStrength: 1 }} />
+        <CircleLayer id={pinHaloLayer} slot="top" style={{ circleRadius: locationPin.haloRadius, circleColor: colors.locationPinHalo, circleEmissiveStrength: 1 }} />
         <CircleLayer id={pinOutlineLayer} slot="top" style={{ circleRadius: locationPin.outlineRadius, circleColor: colors.background, circleEmissiveStrength: 1 }} />
-        <CircleLayer id={pinLayer} slot="top" style={{ circleRadius: locationPin.radius, circleColor: colors.locationPin, circleStrokeColor: '#FFFFFF', circleStrokeWidth: locationPin.strokeWidth, circleEmissiveStrength: 1 }} />
+        <CircleLayer id={pinLayer} slot="top" style={{ circleRadius: locationPin.radius, circleColor: colors.primary, circleStrokeColor: '#FFFFFF', circleStrokeWidth: locationPin.strokeWidth, circleEmissiveStrength: 1 }} />
       </ShapeSource>
-      {!onPickLocation && <Images images={clusterBugImages} />}
-      {!onPickLocation && <ShapeSource id={recordsSourceId} ref={source} shape={data} cluster clusterRadius={clusterRadius} clusterMaxZoomLevel={discoveryMaxZoom} onPress={async event => {
+      {showRecords && <ShapeSource id={recordsSourceId} ref={source} shape={data} cluster clusterRadius={clusterRadius} clusterMaxZoomLevel={discoveryMaxZoom} onPress={async event => {
         const feature = event.features[0];
         if (!feature || !onSelect) return;
         const version = ++selection.current;
@@ -153,14 +161,14 @@ export function DiscoveryMapSurface({ token, ornamentInset, onStatus, records, s
           onSelect({ kind: 'cluster', clusterId: cluster_id, recordIds: leaves.features.map((item: GeoJSON.Feature) => String(item.properties?.recordId)), position: { longitude, latitude } });
         } catch { /* The native source can change while the camera moves. */ }
       }}>
-        <CircleLayer id={clusterLayer} filter={['has', 'point_count']} slot="top" style={{ circleRadius: 24, circleColor: ['case', clusterActive, colors.primary, colors.observationMarkerSurface], circleStrokeColor: ['case', clusterActive, colors.onPrimary, colors.observationOutline], circleStrokeWidth: ['case', clusterActive, 3, 1], circleEmissiveStrength: 1 }} />
-        <CircleLayer id={recordsLayer} filter={['!', ['has', 'point_count']]} slot="top" style={{ circleRadius: ['case', recordActive, 15, 13], circleColor: ['case', recordActive, colors.primary, ['match', ['get', 'kind'], 'collected', '#80BFD8', colors.observationMarker]], circleStrokeColor: colors.background, circleStrokeWidth: ['case', recordActive, 3, 1], circleEmissiveStrength: 1 }} />
+        <CircleLayer id={clusterLayer} filter={['has', 'point_count']} slot="top" style={recordPaint(clusterActive)} />
+        <CircleLayer id={recordsLayer} filter={['!', ['has', 'point_count']]} slot="top" style={recordPaint(recordActive)} />
         <SymbolLayer id={recordLabelLayer} slot="top" style={{
-          textField: recordMarkerLabel(selectedCluster), textAnchor: 'center', textSize: 12, textAllowOverlap: true,
+          textField: recordMarkerLabel(selectedCluster, selectedRecord), textAnchor: 'center', textSize: 12, textAllowOverlap: true, textEmissiveStrength: 1,
         }} />
         <SymbolLayer id={recordCountLayer} filter={['has', 'point_count']} slot="top" style={{
           textField: recordCountLabel, textAnchor: 'center', textSize: 12, textAllowOverlap: true, textIgnorePlacement: true,
-          textTranslate: recordCountOffset, textTranslateAnchor: 'viewport', textColor: ['case', clusterActive, colors.onPrimary, colors.text],
+          textTranslate: recordCountOffset, textTranslateAnchor: 'viewport', textColor: ['case', clusterActive, colors.onPrimary, colors.text], textEmissiveStrength: 1,
         }} />
       </ShapeSource>}
     </MapView>

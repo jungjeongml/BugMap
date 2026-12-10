@@ -15,6 +15,10 @@ export const clusterIcon = 'bugmap-cluster-bug';
 export const selectedClusterIcon = 'bugmap-cluster-bug-selected';
 export const pinSourceId = 'bugmap-location-pin';
 export const pinLayer = 'bugmap-location-pin-marker';
+export const mapMarker = { diameter: 48, outline: 1, selectedOutline: 3, locateIconSize: 24 } as const;
+// Mapbox adds the stroke outside the circle radius.
+export const markerRadius = (outline: number) => mapMarker.diameter / 2 - outline;
+
 export const pinHaloLayer = 'bugmap-location-pin-halo';
 export const pinOutlineLayer = 'bugmap-location-pin-outline';
 export const locationPin = { radius: 10, strokeWidth: 4, outlineRadius: 17, haloRadius: 23 };
@@ -28,11 +32,14 @@ const countFont = { 'text-font': ['literal', ['Open Sans Semibold', 'Arial Unico
 // Both labels reserve the same space so the count can move vertically without changing the row's horizontal alignment.
 export const recordCountLabel = ['format', ['image', recordCountSpacer], {}, countText, countFont] satisfies MarkerLabelExpression;
 
-export function recordMarkerLabel(selectedCluster?: number) {
+export function recordMarkerLabel(selectedCluster?: number, selectedRecord?: string) {
   return ['format',
     ['image', ['case',
-      ['all', ['has', 'point_count'], ['!=', ['get', 'cluster_id'], selectedCluster ?? -1]],
-      clusterIcon, selectedClusterIcon,
+      ['any',
+        ['==', ['get', 'cluster_id'], selectedCluster ?? -1],
+        ['==', ['get', 'recordId'], selectedRecord ?? ''],
+      ],
+      selectedClusterIcon, clusterIcon,
     ]], {},
     ['case', ['has', 'point_count'], countText, ''], { ...countFont, 'text-color': 'transparent' },
   ] satisfies MarkerLabelExpression;

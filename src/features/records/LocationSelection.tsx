@@ -1,10 +1,10 @@
-import { LocateFixed } from 'lucide-react-native';
 import { useRef, useState } from 'react';
 import { Pressable, StyleSheet, Text, View } from 'react-native';
 import { getPublicMapboxToken } from '../../config/mapbox.mjs';
 import { mapFlowColors as colors } from '../../theme/tokens';
 import { useCurrentLocation } from '../current-location/useCurrentLocation';
 import { DiscoveryMapSurface } from '../discovery-map/DiscoveryMapSurface';
+import { MapLocateButton } from '../discovery-map/MapLocateButton';
 import type { DiscoveryMapStatus } from '../discovery-map/discoveryMapLoad';
 import type { Position } from './entry/recordDraft';
 import { RecordScreen } from './RecordScreen';
@@ -41,11 +41,11 @@ export function LocationSelection({ initial, onBack, onSelect, saving = false, e
   const disabled = !position || saving;
   return <RecordScreen title="발견 위치 선택" onBack={onBack} backDisabled={saving}>
     <View style={styles.map}>
-      {token && <DiscoveryMapSurface token={token} ornamentInset={16} onStatus={setStatus} pin={position} cameraTarget={camera}
+      {token && <DiscoveryMapSurface token={token} ornamentInset={16} onStatus={setStatus} pin={position} showRecords={false} cameraTarget={camera}
         onPickLocation={saving ? undefined : point => { selection.current += 1; setPosition(point); }} />}
       {(!token || status === 'failed') && <Text accessibilityRole="alert" style={styles.mapNotice}>지도를 불러오지 못했어요.</Text>}
-      {token && <Pressable accessibilityRole="button" accessibilityLabel="현재 위치 사용" accessibilityState={{ disabled: saving || locating, busy: locating }} disabled={saving || locating}
-        style={styles.locate} onPress={() => void locateOnMap()}><LocateFixed color={colors.location} size={22} /></Pressable>}
+      {token && <MapLocateButton label="현재 위치 사용" disabled={saving || locating} locating={locating}
+        style={styles.locate} onPress={() => void locateOnMap()} />}
     </View>
     <View style={styles.footer}>
       {(error || notice) && <Text accessibilityRole="alert" style={styles.notice}>{error || notice}</Text>}
@@ -60,7 +60,7 @@ export function LocationSelection({ initial, onBack, onSelect, saving = false, e
 
 const styles = StyleSheet.create({
   map: { flex: 1 },
-  locate: { position: 'absolute', right: 16, top: 16, width: 48, height: 48, borderRadius: 24, backgroundColor: colors.mapPanel, alignItems: 'center', justifyContent: 'center' },
+  locate: { position: 'absolute', right: 16, top: 16 },
   mapNotice: { margin: 16, alignSelf: 'flex-start', padding: 12, borderRadius: 12, backgroundColor: colors.mapPanel, color: colors.text },
   footer: { backgroundColor: colors.formFooter, borderTopWidth: 1, borderColor: colors.formFieldBorder, padding: 16, alignItems: 'center', gap: 8 },
   action: { minHeight: 48, width: '100%', alignItems: 'center', justifyContent: 'center', paddingHorizontal: 12, borderRadius: 30, backgroundColor: colors.primary },
