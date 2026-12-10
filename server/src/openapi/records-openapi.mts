@@ -1,5 +1,6 @@
 import type { INestApplication } from '@nestjs/common';
 import { DocumentBuilder, SwaggerModule } from '@nestjs/swagger';
+import { MyCommunityPostsModule } from '../community/my-community-posts.module.mjs';
 import { MediaModule } from '../media/media.module.mjs';
 import { SightingsModule } from '../sightings/sightings.module.mjs';
 
@@ -11,5 +12,5 @@ export function createRecordsOpenApiDocument(app: INestApplication) {
     .addCookieAuth('__Host-bugmap-session', undefined, 'webSession')
     .addCookieAuth('bugmap-session', undefined, 'loopbackSession')
     .build();
-  return SwaggerModule.createDocument(app, config, { include: [MediaModule, SightingsModule] });
+  return SwaggerModule.createDocument(app, config, { include: [MediaModule, SightingsModule, MyCommunityPostsModule] });
 }

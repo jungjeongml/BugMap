@@ -740,3 +740,8 @@
 
 - 지도 아이콘 커밋 `2b151f6`의 제품 변경을 `fix/map-location-markers`에 옮겼다. 메인 지도와 발견 등록은 동일한 연두색 위치 핀과 GPS 버튼을 공유한다. 지도 단일·묶음 기록의 기본 및 선택 상태도 일관되게 표시한다. [지도 구현](../src/features/discovery-map/) · [발견 등록](../src/features/records/entry/RecordEntryScreen.tsx)
 - `main`의 기존 발견 위치 선택 화면에 변경을 적용했다. 타입 검사, 전체 테스트 109개, Expo 웹 내보내기가 통과했다. 네이티브 실기기 화면은 미검증이다.
+
+## 2026-12-10 — 마이 페이지의 내 기록과 내 커뮤니티 글
+
+- 내 기록·내 커뮤니티 글 탭을 연결했다. 로그인 계정의 자유글·분양글만 최신순으로 조회하고, 탭별 조회·스크롤 위치와 상세 복귀를 제공한다. [마이 페이지](../src/features/records/mine/MyRecordsScreen.tsx) · [조회 API](../server/src/community/)
+- 타입·OpenAPI 검사, 구현 테스트 74개, 검토용 DB 준비 코드를 적용한 서버 테스트 46개와 Chromium 검사 5개가 통과했다. 보호 설정 검토 PR #6·#7 반영 후 PR #3 및 개발 웹에서 다시 확인한다. [검증 기록](../work/bugmap-my-page-harness/implementation/CONTEXT.md)

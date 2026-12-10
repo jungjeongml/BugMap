@@ -115,6 +115,36 @@ export type SightingDetail = {
     description: string;
 };
 
+export type CommunityPostKind = 'free-post' | 'adoption';
+
+export type MyCommunityPost = {
+    id: string;
+    kind: CommunityPostKind;
+    title: string;
+    createdAt: string;
+    listingType: 'free' | 'paid';
+    status: 'available' | 'reserved' | 'completed';
+};
+
+export type MyCommunityPostPage = {
+    items: Array<MyCommunityPost>;
+    total: number;
+    nextCursor: string | null;
+};
+
+export type MyCommunityPostDetail = {
+    id: string;
+    kind: CommunityPostKind;
+    title: string;
+    createdAt: string;
+    listingType: 'free' | 'paid';
+    status: 'available' | 'reserved' | 'completed';
+    body: string;
+    regionLabel: string | null;
+    speciesLabel: string | null;
+    priceKrw: number | null;
+};
+
 export type CreateMediaUploadIntentData = {
     body: UploadIntentRequest;
     path?: never;
@@ -403,3 +433,65 @@ export type SetSightingLocationResponses = {
 };
 
 export type SetSightingLocationResponse = SetSightingLocationResponses[keyof SetSightingLocationResponses];
+
+export type ListMyCommunityPostsData = {
+    body?: never;
+    path?: never;
+    query?: {
+        cursor?: string;
+        limit?: number;
+    };
+    url: '/v1/community/posts/mine';
+};
+
+export type ListMyCommunityPostsErrors = {
+    /**
+     * Invalid pagination
+     */
+    400: ApiError;
+    /**
+     * Missing, expired or revoked session
+     */
+    401: ApiError;
+};
+
+export type ListMyCommunityPostsError = ListMyCommunityPostsErrors[keyof ListMyCommunityPostsErrors];
+
+export type ListMyCommunityPostsResponses = {
+    200: MyCommunityPostPage;
+};
+
+export type ListMyCommunityPostsResponse = ListMyCommunityPostsResponses[keyof ListMyCommunityPostsResponses];
+
+export type GetMyCommunityPostData = {
+    body?: never;
+    path: {
+        id: string;
+        kind: 'free-post' | 'adoption';
+    };
+    query?: never;
+    url: '/v1/community/posts/mine/{kind}/{id}';
+};
+
+export type GetMyCommunityPostErrors = {
+    /**
+     * Invalid post kind or ID
+     */
+    400: ApiError;
+    /**
+     * Missing, expired or revoked session
+     */
+    401: ApiError;
+    /**
+     * Post unavailable to this session
+     */
+    404: ApiError;
+};
+
+export type GetMyCommunityPostError = GetMyCommunityPostErrors[keyof GetMyCommunityPostErrors];
+
+export type GetMyCommunityPostResponses = {
+    200: MyCommunityPostDetail;
+};
+
+export type GetMyCommunityPostResponse = GetMyCommunityPostResponses[keyof GetMyCommunityPostResponses];

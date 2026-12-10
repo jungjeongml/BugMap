@@ -7,8 +7,9 @@ import {
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { mapFlowColors as colors } from '../../../theme/tokens';
 import { RecordRow } from '../RecordRow';
-import type { MyRecord, RecordsApi } from '../recordsApi';
+import type { MyCommunityPost, MyRecord, RecordsApi } from '../recordsApi';
 import { EditNicknameScreen } from './EditNicknameScreen';
+import { communityPostKey, MyCommunityPostRow, MyCommunityPostScreen, useMyCommunityPosts } from './MyCommunityPosts';
 import { myPageBold, myPageMedium, useMyPageFonts } from './myPageTypography';
 
 type Counts = { observation: number; collection: number };
@@ -28,6 +29,8 @@ const menu = [
   { label: '마이', Icon: UserRound },
 ] as const;
 
+type ListTab = 'records' | 'posts';
+
 const savedMessage = '닉네임을 수정했어요.';
 
 export function MyRecordsScreen({ api, displayName, onSaveNickname, onClose, onOpenRecord, active }: Props) {
@@ -39,6 +42,12 @@ export function MyRecordsScreen({ api, displayName, onSaveNickname, onClose, onO
   const [cursor, setCursor] = useState<string | null>(null);
   const [loading, setLoading] = useState(true);
   const [failed, setFailed] = useState(false);
+  const posts = useMyCommunityPosts(api);
+  const [tab, setTab] = useState<ListTab>('records');
+  const [selectedPost, setSelectedPost] = useState<MyCommunityPost>();
+  const scroll = useRef<ComponentRef<typeof ScrollView>>(null);
+  const offsets = useRef<Record<ListTab, number>>({ records: 0, posts: 0 });
+  const pendingOffset = useRef<number | null>(null);
   const [editing, setEditing] = useState(false);
   const [saved, setSaved] = useState(false);
   const request = useRef<AbortController | null>(null);
@@ -71,19 +80,37 @@ export function MyRecordsScreen({ api, displayName, onSaveNickname, onClose, onO
   }, [load]);
 
   useEffect(() => {
-    if (!active || editing || Platform.OS === 'web') return;
+    if (!active || editing || selectedPost || Platform.OS === 'web') return;
     const subscription = BackHandler.addEventListener('hardwareBackPress', () => {
       onClose();
       return true;
     });
     return () => subscription.remove();
-  }, [active, editing, onClose]);
+  }, [active, editing, selectedPost, onClose]);
 
   useLayoutEffect(() => {
     if (Platform.OS === 'web' && listLayer.current instanceof HTMLElement) {
-      listLayer.current.inert = editing || !active;
+      listLayer.current.inert = editing || !!selectedPost || !active;
     }
-  }, [editing, active, fontsReady]);
+  }, [editing, selectedPost, active, fontsReady]);
+
+  useLayoutEffect(() => {
+    if (pendingOffset.current === null) return;
+    const frame = requestAnimationFrame(() => {
+      const y = pendingOffset.current;
+      if (y !== null) scroll.current?.scrollTo({ y, animated: false });
+      pendingOffset.current = null;
+    });
+    return () => cancelAnimationFrame(frame);
+  }, [tab]);
+
+  function switchList(next: ListTab) {
+    if (next === tab) return;
+    pendingOffset.current = offsets.current[next];
+    setTab(next);
+  }
+
+  const closePost = useCallback(() => setSelectedPost(undefined), []);
 
   useEffect(() => {
     if (!saved) return;
@@ -128,44 +155,64 @@ export function MyRecordsScreen({ api, displayName, onSaveNickname, onClose, onO
       <View style={styles.separator} />
       <Text style={styles.count}>채집 {counts ? `${counts.collection}건` : '—'}</Text>
     </View>
-    <View style={styles.tabFrame}>
-      <Text style={styles.tabLabel}>{counts ? `내 기록 ${counts.observation + counts.collection}건` : '내 기록'}</Text>
+    <View accessibilityRole="tablist" accessibilityLabel="마이 목록" style={styles.tabFrame}>
+      {([
+        ['records', counts ? `내 기록 ${counts.observation + counts.collection}건` : '내 기록'],
+        ['posts', posts.total === undefined ? '내 커뮤니티 글' : `내 커뮤니티 글 ${posts.total}건`],
+      ] as const).map(([key, label]) => <Pressable key={key} accessibilityRole="tab"
+        accessibilityState={{ selected: tab === key }} aria-selected={tab === key} style={[styles.listTab, tab === key && styles.listTabSelected]}
+        onPress={() => switchList(key)}>
+        <Text style={[styles.tabLabel, tab === key && styles.tabLabelSelected]}>{label}</Text>
+      </Pressable>)}
     </View>
   </View>;
 
+  const recordsSelected = tab === 'records';
+  const listLoading = recordsSelected ? loading : posts.loading;
+  const listFailed = recordsSelected ? failed : posts.failed;
+  const listCursor = recordsSelected ? cursor : posts.cursor;
+  const listLength = recordsSelected ? items.length : posts.items.length;
+  const loadList = recordsSelected ? load : posts.load;
+  const loadingLabel = recordsSelected ? '기록을 불러오는 중이에요.' : '글을 불러오는 중이에요.';
+  const obscured = editing || !!selectedPost || !active;
+
   return <View style={styles.screen}>
-    <View ref={listLayer} style={styles.screen} aria-hidden={editing || !active}
-      pointerEvents={editing || !active ? 'none' : 'auto'}
-      accessibilityElementsHidden={editing || !active} importantForAccessibility={editing || !active ? 'no-hide-descendants' : 'auto'}>
+    <View ref={listLayer} style={styles.screen} aria-hidden={obscured}
+      pointerEvents={obscured ? 'none' : 'auto'}
+      accessibilityElementsHidden={obscured} importantForAccessibility={obscured ? 'no-hide-descendants' : 'auto'}>
       {!compact && profile}
-      <ScrollView style={styles.scroll} contentContainerStyle={styles.scrollContent}>
+      <ScrollView ref={scroll} style={styles.scroll} contentContainerStyle={styles.scrollContent}
+        scrollEventThrottle={16} onScroll={event => {
+          if (pendingOffset.current === null) offsets.current[tab] = Math.max(0, event.nativeEvent.contentOffset.y);
+        }}>
         {compact && profile}
         <View style={styles.list}>
-          {items.map(record => <RecordRow key={record.id} record={record} loadThumbnail={api.thumbnail}
-            onPress={() => onOpenRecord(record.id)} showKind appearance="my-records" />)}
-          {loading && !items.length && <View style={styles.loadingPreview}>
-            <Text accessibilityLiveRegion="polite" style={styles.message}>기록을 불러오는 중이에요.</Text>
+          {recordsSelected ? items.map(record => <RecordRow key={record.id} record={record} loadThumbnail={api.thumbnail}
+            onPress={() => onOpenRecord(record.id)} showKind appearance="my-records" />) :
+            posts.items.map(post => <MyCommunityPostRow key={communityPostKey(post)} post={post} onOpen={() => setSelectedPost(post)} />)}
+          {listLoading && !listLength && <View style={styles.loadingPreview}>
+            <Text accessibilityLiveRegion="polite" style={styles.message}>{loadingLabel}</Text>
             <View style={styles.skeletonRows} aria-hidden accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
               <View style={styles.skeletonRow}><View style={styles.skeletonLine} /></View>
               <View style={styles.skeletonRow}><View style={styles.skeletonLine} /></View>
             </View>
           </View>}
-          {loading && items.length > 0 && <View style={styles.loadingMore}>
+          {listLoading && listLength > 0 && <View style={styles.loadingMore}>
             <ActivityIndicator size="small" color={colors.primary} />
-            <Text accessibilityLiveRegion="polite" style={styles.message}>기록을 불러오는 중이에요.</Text>
+            <Text accessibilityLiveRegion="polite" style={styles.message}>{loadingLabel}</Text>
           </View>}
-          {!loading && failed && <View style={styles.feedback}>
+          {!listLoading && listFailed && <View style={styles.feedback}>
             <Text accessibilityRole="alert" accessibilityLiveRegion="polite" style={styles.message}>
-              기록을 불러오지 못했어요.
+              {recordsSelected ? '기록을 불러오지 못했어요.' : '글을 불러오지 못했어요.'}
             </Text>
-            <Pressable accessibilityRole="button" onPress={() => void load(cursor ?? undefined)} style={styles.secondaryButton}>
+            <Pressable accessibilityRole="button" onPress={() => void loadList(listCursor ?? undefined)} style={styles.secondaryButton}>
               <Text style={styles.secondaryLabel}>다시 시도</Text>
             </Pressable>
           </View>}
-          {!loading && !failed && !items.length && <View style={styles.feedback}>
-            <Text accessibilityLiveRegion="polite" style={styles.message}>아직 발견·채집 기록이 없어요.</Text>
+          {!listLoading && !listFailed && !listLength && <View style={styles.feedback}>
+            <Text accessibilityLiveRegion="polite" style={styles.message}>{recordsSelected ? '아직 발견·채집 기록이 없어요.' : '아직 작성한 글이 없어요.'}</Text>
           </View>}
-          {!loading && !failed && cursor && <Pressable accessibilityRole="button" style={styles.secondaryButton} onPress={() => void load(cursor)}>
+          {!listLoading && !listFailed && listCursor && <Pressable accessibilityRole="button" style={styles.secondaryButton} onPress={() => void loadList(listCursor)}>
             <Text style={styles.secondaryLabel}>더 보기</Text>
           </Pressable>}
         </View>
@@ -194,6 +241,9 @@ export function MyRecordsScreen({ api, displayName, onSaveNickname, onClose, onO
         </View>
       </View>
     </View>
+    {selectedPost && <View style={StyleSheet.absoluteFill}>
+      <MyCommunityPostScreen api={api} post={selectedPost} onClose={closePost} />
+    </View>}
     {editing && <View style={StyleSheet.absoluteFill}>
       <EditNicknameScreen displayName={displayName} onCancel={closeEditor} onSave={onSaveNickname} onSuccess={savedNickname} />
     </View>}
@@ -216,11 +266,16 @@ const styles = StyleSheet.create({
   count: { color: colors.textSecondary, ...myPageMedium, fontSize: 14, lineHeight: 20 },
   separator: { height: 15, width: 1, backgroundColor: colors.mapPanelBorder },
   tabFrame: {
-    alignSelf: 'stretch', alignItems: 'center', justifyContent: 'center', minHeight: 48, marginTop: 22,
-    borderColor: colors.activeTabBorder, borderWidth: 1, borderRadius: 14,
-    backgroundColor: colors.activeTabSurface, paddingHorizontal: 10, paddingVertical: 8,
+    alignSelf: 'stretch', flexDirection: 'row', marginTop: 22, padding: 1,
+    borderColor: colors.mapPanelBorder, borderWidth: 1, borderRadius: 14, backgroundColor: colors.observationMarkerSurface,
   },
-  tabLabel: { color: colors.primary, ...myPageBold, fontSize: 14, lineHeight: 20, textAlign: 'center' },
+  listTab: {
+    flex: 1, minHeight: 44, alignItems: 'center', justifyContent: 'center',
+    borderColor: 'transparent', borderWidth: 1, borderRadius: 12, paddingHorizontal: 6, paddingVertical: 6,
+  },
+  listTabSelected: { borderColor: colors.activeTabBorder, backgroundColor: colors.activeTabSurface },
+  tabLabel: { color: colors.textSecondary, ...myPageMedium, fontSize: 14, lineHeight: 20, textAlign: 'center' },
+  tabLabelSelected: { color: colors.primary, ...myPageBold },
   scroll: { flex: 1 },
   scrollContent: { paddingBottom: 20 },
   list: { alignSelf: 'center', width: '100%', maxWidth: 480, paddingHorizontal: 20, paddingTop: 28, gap: 6 },
