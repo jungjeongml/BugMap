@@ -1,0 +1,14 @@
+#!/bin/sh
+set -eu
+
+hook_dir=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+root=$(git rev-parse --show-toplevel)
+cd "$root"
+path=tools/implementation-harness/guard.mjs
+base=refs/remotes/origin/main
+if git cat-file -e "$base:$path" 2>/dev/null; then
+  guard=$(git show "$base:$path")
+  printf '%s\n' "$guard" | node --input-type=module - --staged
+else
+  node "$hook_dir/bugmap-implementation-guard.mjs" --staged
+fi

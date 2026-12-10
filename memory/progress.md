@@ -119,6 +119,7 @@
 - 검토: 전체 새 맥락 비평 ready에서 발견한 복구 버튼의 2px 너비 차이를 최소 CSS 수정으로 해결했다. 390px에서 173/173×48px, 360px에서 158/158×48px를 재렌더로 확인했다. 사용량 제한으로 중단된 변경 범위 비평을 새 맥락에서 재개해 ready/수정 필요 없음으로 완료했다. [전체 비평](../work/bugmap-login/05-design-system/critique.md)·[변경 범위 비평](../work/bugmap-login/05-design-system/critique-recovery.md) 원문을 보존했다.
 - 검증: 20상태 렌더 검사 이슈 0, 로컬 HTML의 실제 클릭 전이 3개 통과. 입력/산출물 해시 149개 일치와 사용자 원본 78개 변경 없음을 조정자도 확인했다. 수정된 오류 화면 두 크기를 직접 열었다. 기계 check는 design-system awaiting_approval/canApprove=true, 이후 단계 blocked다. 제품 코드 변경이 없어 앱 테스트는 반복하지 않았다.
 - 남은 일: 사람이 시스템 시각 방향을 승인해야 Figma 단계로 진행한다. 자동 훅 설치/신뢰·브리지 읽기 도구 분류·공식 PNG의 IMAGE-fill lint 지원은 후속 과제이며 아직 해결됐다고 주장하지 않는다. 실제 Figma 편집·최종 검증·인증 SDK·실기기 접근성·정책 연결은 미완료다. 사람 승인/리뷰 대행·사용자 자산 변경·기존 Figma 노드 변경·커밋은 수행하지 않았다. 재개 명령과 사람 승인 명령은 [flow.md](../work/bugmap-login/control/flow.md)에 있다.
+
 # 2026-11-13 — 정식 Figma 대상 확인·준비 코드 보완
 
 - 사용자 URL의 정식 파일 키 `LynbxdW8Qf7TavCrPLd2nY`를 공식 Figma get_metadata로 확인. 기존5루트 ID/위치/크기 일치. 응답: `work/bugmap-login/06-figma/official-metadata.xml`.
@@ -690,7 +691,57 @@
 
 - [Swagger 문서와 서버 설정](../server/README.md#swagger-api-문서)을 커밋하기 전 `npm run api:check`, Swagger 테스트 3개, `git diff --check`를 실행해 통과했다. 실행 중인 서버의 브라우저 확인은 남아 있다. Codex 샌드박스 설정 변경은 별도 커밋에 담았다. [Codex 설정](../.codex/config.toml)
 
+## 2026-12-04 — 프론트엔드 디자인 인계 지침
+
+- 프론트 구현 시 `work/<프로젝트>/08-handoff/HANDOFF.md`를 시작점으로 삼고 BugMapHarness 프레임과 캡처를 대조하도록 [작업 규칙](../AGENTS.md)과 [개발 워크플로](../docs/development-workflow.md#프론트엔드-디자인-인계)를 갱신했다. [마이 페이지 인계서](../work/bugmap-my-page-harness/08-handoff/HANDOFF.md)의 하네스 검사가 통과했다. Cursor MCP의 실시간 연결은 이 세션의 승인 정책에 막혔다. 마이 페이지 프론트·백엔드 구현과 실제 제품 검증은 남아 있다.
+
+## 2026-12-04 — 마이 페이지 P1 구현
+
+- `feat/my-page`에 본인 기록 조회·관찰 및 채집 집계, 닉네임 수정, 위치 없는 본인 기록의 위치 추가를 구현했다. 승인된 내 기록 화면과 닉네임 수정 화면을 연결하고 OpenAPI와 앱 SDK를 갱신했다. 커뮤니티 글 탭은 인계서의 P2 범위에 남겼다. [구현 계획](../docs/superpowers/plans/2026-12-04-my-page.md) · [마이 화면](../src/features/records/mine/MyRecordsScreen.tsx) · [API 명세](../openapi/bugmap.json)
+- 앱 기능 테스트 64개, 서버의 OpenAPI·닉네임 검증 4개, 앱 타입 검사, OpenAPI·SDK 일치 검사와 웹·iOS·Android 번들 생성이 통과했다. 모의 API를 연결한 Chromium 390×844에서 Pretendard 로딩, 다섯째 행 28px 노출, 닉네임 편집의 저장·취소·뒤로 가기와 상세에서 목록 복귀를 확인했다. PostgreSQL 통합 테스트 3개는 `127.0.0.1:55432` 연결의 `EPERM`으로 중단됐다. Cursor MCP 실시간 대조와 실기기 키보드·스크린 리더·실제 데이터 흐름 검증은 남아 있다.
+
+## 2026-12-04 — 화면 구현 승인과 수정 컨텍스트
+
+- Cursor MCP의 라이브 프레임 확인, 로컬 사용자 승인, 승인 이후 라이브 재확인을 화면 기능의 구현·수정 조건으로 추가했다. 신규 CLI·기존 CLI·플러그인 테스트 20개와 마이 페이지의 기존 디자인 하네스 8단계 검사가 통과했다. [작업 규칙](../AGENTS.md) · [구현 승인 명령](../tools/design-harness/README.md#화면-구현-승인)
+- 마이 페이지의 이전 캡처 기반 구현과 실시간 연결 차단을 [수정 컨텍스트](../work/bugmap-my-page-harness/implementation/CONTEXT.md)에 기록했다. 연결 재시도는 세션의 MCP 승인 정책으로 거부돼 실제 작업 요청 및 사용자 승인은 대기 중이다.
+- 마이 페이지 구현을 `565d7a1`에 저장했다. 구현 승인 하네스와 수정 컨텍스트는 별도 커밋으로 묶었다. 커밋 전 앱 기능 64개, 하네스 관련 20개, OpenAPI 3개 테스트와 타입 검사, OpenAPI·SDK 일치 검사가 통과했다.
+
+## 2026-12-04 — 마이 페이지 라이브 조회 및 수정 승인 요청
+
+- Cursor MCP로 BugMapHarness `Page 1`의 마이 프레임 17개와 라이브 캡처를 확인했다. 하네스 8단계 검사 통과 후 내 기록·닉네임 수정 12개 프레임을 대상으로 요청 `38b0ff27-1db2-4131-b0bd-6a2195ef4a42`를 발급했다. [수정 컨텍스트](../work/bugmap-my-page-harness/implementation/CONTEXT.md)
+
+## 2026-12-04 — 마이 페이지 P1 시안 차이 수정
+
+- 로컬 승인 후 라이브 프레임 12개를 재조회했고 `implementation-check`가 통과했다. 내 기록 스켈레톤, 닉네임 수정 포커스·오류·재시도 및 상단 저장 알림을 구현했다. [내 기록 화면](../src/features/records/mine/MyRecordsScreen.tsx) · [닉네임 수정 화면](../src/features/records/mine/EditNicknameScreen.tsx)
+- 앱·하네스 테스트 116개와 로컬 서버 테스트 44개, 타입·OpenAPI 검사, 웹·iOS·Android 번들 생성이 통과했다. 모의 API를 사용한 Chromium에서 로딩·오류·빈 목록과 닉네임 수정 상태를 확인했고, 취소·저장 시 스크롤이 유지됐다. 실기기 키보드·스크린 리더 및 실제 로그인 세션을 통한 검증은 남아 있다. [검증 내역](../work/bugmap-my-page-harness/implementation/CONTEXT.md)
+
+## 2026-12-04 — 마이 페이지 웹 서버 갱신 및 승인 범위 확대
+
+- 웹 프록시가 이전 API 프로세스로 연결돼 닉네임 수정 요청 404와 집계 필드 누락이 발생했다. 최신 빌드로 로컬 API를 재시작했고 웹 프록시의 기록·닉네임 경로 응답과 로컬 PostgreSQL 서버 테스트 43개를 확인했다. 미디어 테스트 1개와 실제 사용자 세션 확인은 이번 실행에서 남아 있다.
+- 두 탭 구현을 포함한 승인 요청 `21d68372-7d75-4ce6-bf1f-23d6057560a7`을 라이브 프레임 17개로 생성했다. 사용자 승인 및 라이브 재확인 후 커뮤니티 글 조회·상세를 구현한다. [수정 컨텍스트](../work/bugmap-my-page-harness/implementation/CONTEXT.md)
+
+## 2026-12-04 — 구현 하네스와 마이 페이지 첫 적용
+
+- 제품 승인 명령을 디자인 CLI에서 분리했다. 마이 페이지의 기존 승인과 라이브 프레임 17개가 새 CLI에서 `ready`를 반환했다. 디자인 하네스 8단계 검사는 통과했다. [구현 하네스](../tools/implementation-harness/README.md)
+- 보호된 테스트·CI 기준을 비교하는 로컬 Git 훅을 설치하고 GitHub Actions에 기준 브랜치 가드와 제품 테스트 워크플로를 추가했다. 임시 Git 저장소에서 정상 구현 커밋은 통과하고 보호 테스트 변경 커밋은 차단됐다. GitHub의 초기 기준 반영과 `main` 필수 검사 설정은 남아 있다.
+- 현재 웹 프록시의 기록·닉네임 경로를 점검했다. 격리 PostGIS와 실제 웹 번들의 Chromium 검사에서 채집 합계와 닉네임 저장·새로고침이 통과했다. 마이 페이지 두 탭 수용 검사 실패는 기능 미구현으로 남아 있다. 서버 검사는 45개 통과했다. [마이 페이지 검증 기록](../work/bugmap-my-page-harness/implementation/CONTEXT.md)
+
+## 2026-12-10 — 메인 지도와 발견 위치 아이콘 반영
+
+- 메인 지도와 발견 등록의 구현 승인이 모두 `ready`인 것을 확인하고 웹·네이티브 코드에 반영했다. 메인 지도의 단일·묶음 마커, 현재 위치 표시, 두 화면의 GPS 버튼에 공통 원형 테두리를 적용했다. 발견 위치 선택 핀의 기존 원형 구조와 크기를 유지하고 중심과 바깥 띠를 BugMap 메인 연두색으로 변경했다. [지도 구현](../src/features/discovery-map/) · [발견 위치 선택](../src/features/records/LocationSelection.tsx)
+- 타입 검사, 테스트 124개, Expo 웹 내보내기가 통과했다. `localhost:8081`에서 테스트 기록과 GPS 좌표로 개별·묶음 마커 선택, 현재 위치 표시, 발견 위치 설정과 핀의 색상을 확인했다. 네이티브 화면과 실제 기기 GPS는 미검증이다.
+
+## 2026-12-10 — 메인 지도와 발견 등록의 위치 핀 통일
+
+- 메인 지도 내 위치와 발견 등록의 위치 선택에 같은 연두색 중심, 흰 링, 어두운 외곽선과 반투명 연두색 바깥 원을 사용했다. [지도 구현](../src/features/discovery-map/) · [디자인 기준](../docs/DESIGN.md#메인-발견-지도)
+- 로컬 웹에서 같은 테스트 GPS 좌표로 두 핀을 캡처해 비교하고 발견 위치 설정을 확인했다. 타입 검사와 구현 테스트 74개가 통과했다. 네이티브 실기기 화면은 미검증이다.
+
 ## 2026-12-10 — 지도 아이콘 변경을 main 기준으로 분리
 
 - 지도 아이콘 커밋 `2b151f6`의 제품 변경을 `fix/map-location-markers`에 옮겼다. 메인 지도와 발견 등록은 동일한 연두색 위치 핀과 GPS 버튼을 공유한다. 지도 단일·묶음 기록의 기본 및 선택 상태도 일관되게 표시한다. [지도 구현](../src/features/discovery-map/) · [발견 등록](../src/features/records/entry/RecordEntryScreen.tsx)
 - `main`의 기존 발견 위치 선택 화면에 변경을 적용했다. 타입 검사, 전체 테스트 109개, Expo 웹 내보내기가 통과했다. 네이티브 실기기 화면은 미검증이다.
+
+## 2026-12-10 — 마이 페이지의 내 기록과 내 커뮤니티 글
+
+- 내 기록·내 커뮤니티 글 탭을 연결했다. 로그인 계정의 자유글·분양글만 최신순으로 조회하고, 탭별 조회·스크롤 위치와 상세 복귀를 제공한다. [마이 페이지](../src/features/records/mine/MyRecordsScreen.tsx) · [조회 API](../server/src/community/)
+- 타입·OpenAPI 검사, 구현 테스트 74개, 검토용 DB 준비 코드를 적용한 서버 테스트 46개와 Chromium 검사 5개가 통과했다. 보호 설정 검토 PR #6·#7 반영 후 PR #3 및 개발 웹에서 다시 확인한다. [검증 기록](../work/bugmap-my-page-harness/implementation/CONTEXT.md)

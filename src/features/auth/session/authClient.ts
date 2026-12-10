@@ -43,7 +43,8 @@ type AuthDependencies = {
   };
 };
 
-type AuthApiPath = '/v1/auth/nickname' | '/v1/auth/exchange' | '/v1/auth/refresh' | '/v1/auth/logout';
+type NicknamePath = '/v1/auth/nickname' | '/v1/auth/nickname/edit';
+type AuthApiPath = NicknamePath | '/v1/auth/exchange' | '/v1/auth/refresh' | '/v1/auth/logout';
 
 function readCallback(url: string, expectedState: string, report?: AuthDependencies['onInvalidCallback']): string | null {
   function reject(reason: CallbackFailure): never {
@@ -114,7 +115,7 @@ export function createAuthClient(apiOrigin: string, deps: AuthDependencies) {
         throw new AuthError('expired');
       }
       if (response.status === 429 || response.status >= 500) throw new AuthError('network');
-      if (path === '/v1/auth/nickname' && response.status === 409) throw new AuthError('nickname-taken');
+      if ((path === '/v1/auth/nickname' || path === '/v1/auth/nickname/edit') && response.status === 409) throw new AuthError('nickname-taken');
       if (!response.ok) throw new AuthError('provider');
       if (path === '/v1/auth/logout') return null;
 
@@ -196,10 +197,11 @@ export function createAuthClient(apiOrigin: string, deps: AuthDependencies) {
   async function saveNickname(
     session: Pick<AuthSession, 'userId'> & Partial<Pick<AuthSession, 'accessToken'>>,
     displayName: string,
+    path: NicknamePath = '/v1/auth/nickname',
   ): Promise<AuthSession> {
     if (!session.accessToken) throw new AuthError('expired');
     const token = session.accessToken;
-    const profile = await post('/v1/auth/nickname', { displayName }, false, token);
+    const profile = await post(path, { displayName }, false, token);
     if (!profile || typeof profile !== 'object' || !('userId' in profile) || profile.userId !== session.userId
       || !('displayName' in profile) || typeof profile.displayName !== 'string' || !profile.displayName) {
       throw new AuthError('provider');
@@ -207,7 +209,8 @@ export function createAuthClient(apiOrigin: string, deps: AuthDependencies) {
     return { accessToken: token, userId: session.userId, displayName: profile.displayName };
   }
 
-  return { signIn, restoreSession, signOut, saveNickname };
+  return { signIn, restoreSession, signOut, saveNickname,
+    editNickname: (session: Parameters<typeof saveNickname>[0], displayName: string) => saveNickname(session, displayName, '/v1/auth/nickname/edit') };
 }
 
 export type AuthClient = ReturnType<typeof createAuthClient>;

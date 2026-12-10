@@ -1,0 +1,53 @@
+name: Implementation harness
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  product-tests:
+    name: Product tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm ci
+      - run: npm --prefix server ci
+      - run: npm run test:implementation
+      - run: npm run typecheck
+      - run: npm run api:check
+      - name: Start PostGIS and media test services
+        run: docker compose up -d --wait db media
+      - name: Server and My Page acceptance tests
+        env:
+          AUTH_TEST_DATABASE_URL: postgresql://bugmap:bugmap_local@127.0.0.1:55432/bugmap
+          MEDIA_TEST_S3_URL: http://127.0.0.1:8333
+        run: npm --prefix server test
+      - name: My Page in Chromium through the real API
+        env:
+          AUTH_TEST_DATABASE_URL: postgresql://bugmap:bugmap_local@127.0.0.1:55432/bugmap
+          # Use the runner's packaged Chrome with its Ubuntu sandbox profile.
+          DESIGN_HARNESS_BROWSER: /usr/bin/google-chrome
+        run: |
+          "$DESIGN_HARNESS_BROWSER" --version
+          npm run test:my-page-browser
+      - name: Web export
+        env:
+          CI: '1'
+          EXPO_NO_DOTENV: '1'
+        run: npm run export:web -- --max-workers 1
+      - name: Stop test services
+        if: always()
+        run: docker compose down

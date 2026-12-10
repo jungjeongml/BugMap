@@ -2,7 +2,7 @@
 
 import type { Client, Options as Options2, TDataShape } from './client';
 import { client } from './client.gen';
-import type { CompleteMediaUploadData, CompleteMediaUploadErrors, CompleteMediaUploadResponses, CreateMediaUploadIntentData, CreateMediaUploadIntentErrors, CreateMediaUploadIntentResponses, CreateSightingData, CreateSightingErrors, CreateSightingResponses, GetSightingData, GetSightingErrors, GetSightingResponses, ListMapSightingsData, ListMapSightingsErrors, ListMapSightingsResponses, ListMySightingsData, ListMySightingsErrors, ListMySightingsResponses } from './types.gen';
+import type { CompleteMediaUploadData, CompleteMediaUploadErrors, CompleteMediaUploadResponses, CreateMediaUploadIntentData, CreateMediaUploadIntentErrors, CreateMediaUploadIntentResponses, CreateSightingData, CreateSightingErrors, CreateSightingResponses, GetMyCommunityPostData, GetMyCommunityPostErrors, GetMyCommunityPostResponses, GetSightingData, GetSightingErrors, GetSightingResponses, ListMapSightingsData, ListMapSightingsErrors, ListMapSightingsResponses, ListMyCommunityPostsData, ListMyCommunityPostsErrors, ListMyCommunityPostsResponses, ListMySightingsData, ListMySightingsErrors, ListMySightingsResponses, SetSightingLocationData, SetSightingLocationErrors, SetSightingLocationResponses } from './types.gen';
 
 export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends boolean = boolean, TResponse = unknown> = Options2<TData, ThrowOnError, TResponse> & {
     /**
@@ -131,5 +131,63 @@ export const getSighting = <ThrowOnError extends boolean = false>(options: Optio
         }
     ],
     url: '/v1/sightings/{id}',
+    ...options
+});
+
+export const setSightingLocation = <ThrowOnError extends boolean = false>(options: Options<SetSightingLocationData, ThrowOnError>) => (options.client ?? client).patch<SetSightingLocationResponses, SetSightingLocationErrors, ThrowOnError>({
+    security: [
+        { scheme: 'bearer', type: 'http' },
+        {
+            in: 'cookie',
+            name: '__Host-bugmap-session',
+            type: 'apiKey'
+        },
+        {
+            in: 'cookie',
+            name: 'bugmap-session',
+            type: 'apiKey'
+        }
+    ],
+    url: '/v1/sightings/{id}/location',
+    ...options,
+    headers: {
+        'Content-Type': 'application/json',
+        ...options.headers
+    }
+});
+
+export const listMyCommunityPosts = <ThrowOnError extends boolean = false>(options?: Options<ListMyCommunityPostsData, ThrowOnError>) => (options?.client ?? client).get<ListMyCommunityPostsResponses, ListMyCommunityPostsErrors, ThrowOnError>({
+    security: [
+        { scheme: 'bearer', type: 'http' },
+        {
+            in: 'cookie',
+            name: '__Host-bugmap-session',
+            type: 'apiKey'
+        },
+        {
+            in: 'cookie',
+            name: 'bugmap-session',
+            type: 'apiKey'
+        }
+    ],
+    url: '/v1/community/posts/mine',
+    ...options
+});
+
+export const getMyCommunityPost = <ThrowOnError extends boolean = false>(options: Options<GetMyCommunityPostData, ThrowOnError>) => (options.client ?? client).get<GetMyCommunityPostResponses, GetMyCommunityPostErrors, ThrowOnError>({
+    security: [
+        { scheme: 'bearer', type: 'http' },
+        {
+            in: 'cookie',
+            name: '__Host-bugmap-session',
+            type: 'apiKey'
+        },
+        {
+            in: 'cookie',
+            name: 'bugmap-session',
+            type: 'apiKey'
+        }
+    ],
+    url: '/v1/community/posts/mine/{kind}/{id}',
     ...options
 });

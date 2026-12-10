@@ -29,6 +29,10 @@ design-harness check --project bugmap --json
 
 [설치 두 명령·훅·노드 내보내기·lint:figma 계약](FIGMA.md)을 따른다. 소스 CLI와 설치 플러그인은 같은 구현이다. 실제 Figma 연결이나 사람 승인을 대신하지 않는다.
 
+## 제품 화면 인계
+
+디자인 하네스는 승인된 핸드오프를 제공한다. 제품 구현 승인·동작 검증은 [구현 하네스](../implementation-harness/README.md)가 담당한다.
+
 ## 공통 입력과 단계 판정
 
 공통 파일은 `README.md`, `control/project.json`, `control/decisions.md`다. `control/figma.json`이 있으면 공통 승인 입력에 포함하고 Figma 단계부터는 필수로 검사한다. `project.json` 예:

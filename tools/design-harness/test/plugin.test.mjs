@@ -4,7 +4,17 @@ import { mkdtempSync, realpathSync, rmSync, mkdirSync, readFileSync, readdirSync
 import { tmpdir } from 'node:os';
 import { resolve, join } from 'node:path';
 import { spawnSync } from 'node:child_process';
+import { isFigmaWrite } from '../hooks/policy.mjs';
 const root = resolve(import.meta.dirname, '../../..');
+
+test('Cursor channel reads and captures do not unlock Figma writes', () => {
+  for (const operation of ['join_channel', 'get_document_info', 'get_node_info', 'get_nodes_info', 'get_node_tree', 'export_node_as_image']) {
+    assert.equal(isFigmaWrite(`mcp__talk_to_figma__${operation}`), false);
+  }
+  assert.equal(isFigmaWrite('mcp__talk_to_figma__set_text_content'), true);
+  assert.equal(isFigmaWrite('mcp__figma__use_figma'), true);
+});
+
 test('two documented commands install a standalone plugin with working CLI and hooks', t => {
   const home = mkdtempSync(join(realpathSync(tmpdir()), 'harness-plugin-'));
   t.after(() => rmSync(home, { recursive: true, force: true }));

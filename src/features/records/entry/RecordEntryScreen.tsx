@@ -2,21 +2,16 @@ import { ArrowLeft, Camera, ImagePlus, MapPin, X } from 'lucide-react-native';
 import { useCallback, useEffect, useRef, useState, type ReactNode } from 'react';
 import { BackHandler, Image, KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, StyleSheet, Text, TextInput, View } from 'react-native';
 import { SafeAreaView } from 'react-native-safe-area-context';
-import { getPublicMapboxToken } from '../../../config/mapbox.mjs';
 import { mapFlowColors as colors } from '../../../theme/tokens';
-import { useCurrentLocation } from '../../current-location/useCurrentLocation';
-import { DiscoveryMapSurface } from '../../discovery-map/DiscoveryMapSurface';
-import { MapLocateButton } from '../../discovery-map/MapLocateButton';
-import type { DiscoveryMapStatus } from '../../discovery-map/discoveryMapLoad';
 import type { RecordsApi } from '../recordsApi';
 import { focusRecordHeader } from '../RecordScreen';
+import { LocationSelection } from '../LocationSelection';
 import type { RecordAttempt } from './submitRecord';
 import { DateTimeInput } from './DateTimeInput';
 import { appendPhotos, buildRecord, createDraft, occurrence, type Position, type RecordDraft } from './recordDraft';
 import { pickRecordPhotos } from './recordPhotos';
 
 type EntryProps = { api: RecordsApi; onClose: () => void; onSaved: (id: string) => void };
-const token = getPublicMapboxToken(process.env.EXPO_PUBLIC_BUGMAP_MAPBOX_TOKEN);
 
 function Header({ title, onBack }: { title: string; onBack: () => void }) {
   return <View style={styles.header}>
@@ -198,42 +193,6 @@ function coordinateLabel(position: Position) {
   return `${position.latitude.toFixed(5)}, ${position.longitude.toFixed(5)}`;
 }
 
-function LocationSelection({ initial, onBack, onSelect }: { initial: Position | null; onBack: () => void; onSelect: (position: Position) => void }) {
-  const [position, setPosition] = useState(initial);
-  const [camera, setCamera] = useState(initial);
-  const [status, setStatus] = useState<DiscoveryMapStatus>('loading');
-  const [notice, setNotice] = useState<string>();
-  const { locate, locating } = useCurrentLocation();
-  const selection = useRef(0);
-  async function locateOnMap() {
-    if (locating) return;
-    const target = ++selection.current;
-    setNotice(undefined);
-    const next = await locate();
-    if (!next || selection.current !== target) return;
-    if (next === 'denied' || next === 'unavailable') {
-      setNotice(next === 'denied' ? '위치 권한을 허용하거나 지도에서 직접 선택해 주세요.' : '현재 위치를 확인하지 못했어요. 지도에서 직접 선택해 주세요.');
-      return;
-    }
-    setPosition(next);
-    setCamera(next);
-  }
-  return <SafeAreaView style={styles.surface}>
-    <Header title="발견 위치 선택" onBack={onBack} />
-    <View style={styles.flex}>
-      {token && <DiscoveryMapSurface token={token} ornamentInset={16} onStatus={setStatus} pin={position} showRecords={false} cameraTarget={camera} onPickLocation={point => { selection.current += 1; setPosition(point); }} />}
-      {(!token || status === 'failed') && <Text accessibilityRole="alert" style={styles.mapNotice}>지도를 불러오지 못했어요. 뒤로 돌아가 위치 없이 저장할 수 있어요.</Text>}
-      {token && <MapLocateButton label="현재 위치 사용" disabled={locating} locating={locating}
-        style={styles.locate} onPress={() => void locateOnMap()} />}
-    </View>
-    <View style={styles.footer}>
-      {notice && <Text accessibilityRole="alert" style={styles.notice}>{notice}</Text>}
-      <Text style={styles.muted}>{position ? coordinateLabel(position) : '지도에서 발견 지점을 선택해 주세요'}</Text>
-      <Action label="이 위치로 설정" disabled={!position} onPress={() => { if (position) onSelect(position); }} />
-    </View>
-  </SafeAreaView>;
-}
-
 const styles = StyleSheet.create({
   surface: { flex: 1, backgroundColor: colors.background }, flex: { flex: 1 },
   header: { minHeight: 56, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', paddingHorizontal: 6 },
@@ -252,5 +211,4 @@ const styles = StyleSheet.create({
   action: { minHeight: 48, width: '100%', alignItems: 'center', justifyContent: 'center', paddingHorizontal: 12, borderRadius: 30, backgroundColor: colors.primary },
   actionText: { color: colors.onPrimary, fontSize: 16, fontWeight: '700' }, disabled: { backgroundColor: colors.formField, opacity: 0.8 }, disabledText: { color: colors.textPlaceholder }, notice: { color: colors.text, textAlign: 'center', fontSize: 14 },
   scrim: { flex: 1, justifyContent: 'center', paddingHorizontal: 24, backgroundColor: '#0009' }, dialog: { backgroundColor: colors.mapPanel, padding: 20, borderRadius: 24, gap: 12 }, leave: { alignItems: 'center', justifyContent: 'center', minHeight: 44 },
-  locate: { position: 'absolute', right: 16, top: 16 }, mapNotice: { margin: 16, alignSelf: 'flex-start', padding: 12, borderRadius: 12, backgroundColor: colors.mapPanel, color: colors.text },
 });

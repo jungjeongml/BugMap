@@ -9,6 +9,7 @@ import { AuthModule } from './auth/auth.module.mjs';
 import { providersToken } from './auth/auth.controller.mjs';
 import type { AuthStore } from './auth/auth.store.mjs';
 import type { Providers } from './auth/providers.mjs';
+import { MyCommunityPostsModule } from './community/my-community-posts.module.mjs';
 import { MediaModule } from './media/media.module.mjs';
 import type { ObjectStorage } from './media/object-storage.mjs';
 import { createRecordsOpenApiDocument } from './openapi/records-openapi.mjs';
@@ -43,7 +44,7 @@ export async function createAuthApp(
   const auth = AuthModule.register(store, providers, webOrigin);
   const media = MediaModule.register(auth, storage);
   @Module({
-    imports: [auth, media, SightingsModule.register(auth, media)],
+    imports: [auth, media, SightingsModule.register(auth, media), MyCommunityPostsModule.register(auth)],
     controllers: [HealthController],
   })
   class AppModule {}

@@ -76,7 +76,7 @@ export function createWebAuthClient({ apiOrigin, webOrigin }: WebAuthConfig, dep
   }
 
   async function requestSession(
-    action: 'exchange' | 'session' | 'logout' | 'nickname',
+    action: 'exchange' | 'session' | 'logout' | 'nickname' | 'nickname/edit',
     payload?: Record<string, string>,
   ): Promise<WebSession | null> {
     const controller = new AbortController();
@@ -104,7 +104,7 @@ export function createWebAuthClient({ apiOrigin, webOrigin }: WebAuthConfig, dep
         throw new AuthError('expired');
       }
       if (response.status === 429 || response.status >= 500) throw new AuthError('network');
-      if (action === 'nickname' && response.status === 409) throw new AuthError('nickname-taken');
+      if ((action === 'nickname' || action === 'nickname/edit') && response.status === 409) throw new AuthError('nickname-taken');
       if (!response.ok) throw new AuthError('provider');
       if (action === 'logout') return null;
 
@@ -210,11 +210,12 @@ export function createWebAuthClient({ apiOrigin, webOrigin }: WebAuthConfig, dep
     await requestSession('logout');
   }
 
-  async function saveNickname(session: Pick<WebSession, 'userId'>, displayName: string): Promise<WebSession> {
-    const profile = await requestSession('nickname', { userId: session.userId, displayName });
+  async function saveNickname(session: Pick<WebSession, 'userId'>, displayName: string, action: 'nickname' | 'nickname/edit' = 'nickname'): Promise<WebSession> {
+    const profile = await requestSession(action, { userId: session.userId, displayName });
     if (!profile || profile.userId !== session.userId || profile.displayName === null) throw new AuthError('provider');
     return profile;
   }
 
-  return { signIn, completeSignIn, restoreSession, signOut, saveNickname };
+  return { signIn, completeSignIn, restoreSession, signOut, saveNickname,
+    editNickname: (session: Pick<WebSession, 'userId'>, displayName: string) => saveNickname(session, displayName, 'nickname/edit') };
 }

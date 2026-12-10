@@ -64,9 +64,15 @@ export type MySightingSummary = {
     publicLocation: RecordLocation | null;
 };
 
+export type MySightingCounts = {
+    observation: number;
+    collection: number;
+};
+
 export type MySightingPage = {
     nextCursor: string | null;
     items: Array<MySightingSummary>;
+    counts: MySightingCounts;
 };
 
 export type MapSightingSummary = {
@@ -107,6 +113,36 @@ export type SightingDetail = {
     author: SightingAuthor;
     createdAt: string;
     description: string;
+};
+
+export type CommunityPostKind = 'free-post' | 'adoption';
+
+export type MyCommunityPost = {
+    id: string;
+    kind: CommunityPostKind;
+    title: string;
+    createdAt: string;
+    listingType: 'free' | 'paid';
+    status: 'available' | 'reserved' | 'completed';
+};
+
+export type MyCommunityPostPage = {
+    items: Array<MyCommunityPost>;
+    total: number;
+    nextCursor: string | null;
+};
+
+export type MyCommunityPostDetail = {
+    id: string;
+    kind: CommunityPostKind;
+    title: string;
+    createdAt: string;
+    listingType: 'free' | 'paid';
+    status: 'available' | 'reserved' | 'completed';
+    body: string;
+    regionLabel: string | null;
+    speciesLabel: string | null;
+    priceKrw: number | null;
 };
 
 export type CreateMediaUploadIntentData = {
@@ -349,3 +385,113 @@ export type GetSightingResponses = {
 };
 
 export type GetSightingResponse = GetSightingResponses[keyof GetSightingResponses];
+
+export type SetSightingLocationData = {
+    body: RecordLocation;
+    path: {
+        id: string;
+    };
+    query?: never;
+    url: '/v1/sightings/{id}/location';
+};
+
+export type SetSightingLocationErrors = {
+    /**
+     * Invalid request
+     */
+    400: ApiError;
+    /**
+     * Missing, expired or revoked session
+     */
+    401: ApiError;
+    /**
+     * Invalid browser origin
+     */
+    403: ApiError;
+    /**
+     * Record unavailable to this session
+     */
+    404: ApiError;
+    /**
+     * Record already has a different location
+     */
+    409: ApiError;
+    /**
+     * Request body is too large
+     */
+    413: ApiError;
+    /**
+     * Expected JSON content
+     */
+    415: ApiError;
+};
+
+export type SetSightingLocationError = SetSightingLocationErrors[keyof SetSightingLocationErrors];
+
+export type SetSightingLocationResponses = {
+    200: CreateSightingResponse;
+};
+
+export type SetSightingLocationResponse = SetSightingLocationResponses[keyof SetSightingLocationResponses];
+
+export type ListMyCommunityPostsData = {
+    body?: never;
+    path?: never;
+    query?: {
+        cursor?: string;
+        limit?: number;
+    };
+    url: '/v1/community/posts/mine';
+};
+
+export type ListMyCommunityPostsErrors = {
+    /**
+     * Invalid pagination
+     */
+    400: ApiError;
+    /**
+     * Missing, expired or revoked session
+     */
+    401: ApiError;
+};
+
+export type ListMyCommunityPostsError = ListMyCommunityPostsErrors[keyof ListMyCommunityPostsErrors];
+
+export type ListMyCommunityPostsResponses = {
+    200: MyCommunityPostPage;
+};
+
+export type ListMyCommunityPostsResponse = ListMyCommunityPostsResponses[keyof ListMyCommunityPostsResponses];
+
+export type GetMyCommunityPostData = {
+    body?: never;
+    path: {
+        id: string;
+        kind: 'free-post' | 'adoption';
+    };
+    query?: never;
+    url: '/v1/community/posts/mine/{kind}/{id}';
+};
+
+export type GetMyCommunityPostErrors = {
+    /**
+     * Invalid post kind or ID
+     */
+    400: ApiError;
+    /**
+     * Missing, expired or revoked session
+     */
+    401: ApiError;
+    /**
+     * Post unavailable to this session
+     */
+    404: ApiError;
+};
+
+export type GetMyCommunityPostError = GetMyCommunityPostErrors[keyof GetMyCommunityPostErrors];
+
+export type GetMyCommunityPostResponses = {
+    200: MyCommunityPostDetail;
+};
+
+export type GetMyCommunityPostResponse = GetMyCommunityPostResponses[keyof GetMyCommunityPostResponses];

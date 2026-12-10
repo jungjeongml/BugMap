@@ -1,0 +1,23 @@
+# Verification baseline changes require maintainer review.
+# Keep these entries aligned with tools/implementation-harness/guard.mjs.
+/.github/ @jungjeongml
+/.githooks/ @jungjeongml
+/AGENTS.md @jungjeongml
+/package.json @jungjeongml
+/package-lock.json @jungjeongml
+/server/package.json @jungjeongml
+/server/package-lock.json @jungjeongml
+/server/tsconfig.json @jungjeongml
+/tsconfig.json @jungjeongml
+/metro.config.js @jungjeongml
+/compose.yaml @jungjeongml
+/tools/implementation-harness/ @jungjeongml
+/tools/design-harness/browser.mjs @jungjeongml
+/tools/design-harness/test/fixtures.mjs @jungjeongml
+/tools/generate-records-api.mjs @jungjeongml
+/server/test/auth.test.mjs @jungjeongml
+/server/test/record-entry.test.mjs @jungjeongml
+/server/test/my-page.acceptance.test.mjs @jungjeongml
+/server/test/my-page.browser.mjs @jungjeongml
+/server/test/support/ @jungjeongml
+/src/features/records/mine/nicknameEdit.test.mjs @jungjeongml

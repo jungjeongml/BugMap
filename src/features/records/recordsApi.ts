@@ -1,10 +1,12 @@
 import { randomUUID } from 'expo-crypto';
 import type { createRecordsClient } from '../../api/client';
+import type { MyCommunityPost } from '../../api/generated/types.gen';
 import {
-  completeMediaUpload, createMediaUploadIntent, createSighting, getSighting, listMapSightings, listMySightings,
+  completeMediaUpload, createMediaUploadIntent, createSighting, getMyCommunityPost, getSighting, listMapSightings,
+  listMyCommunityPosts, listMySightings, setSightingLocation,
 } from '../../api/generated/sdk.gen';
 import type { Bbox } from '../discovery-map/recordViewport';
-import { buildRecord, type RecordDraft } from './entry/recordDraft';
+import { buildRecord, type Position, type RecordDraft } from './entry/recordDraft';
 import { submitRecord, type RecordAttempt } from './entry/submitRecord';
 import { uploadPhoto } from './entry/uploadPhoto';
 
@@ -38,6 +40,14 @@ export function createRecordsApi(client: Client) {
       const { data } = await listMySightings({ client, query: { cursor }, signal, throwOnError: true });
       return data;
     },
+    async myCommunityPosts(cursor?: string, signal?: AbortSignal) {
+      const { data } = await listMyCommunityPosts({ client, query: { cursor }, signal, throwOnError: true });
+      return data;
+    },
+    async myCommunityPost(post: Pick<MyCommunityPost, 'id' | 'kind'>, signal: AbortSignal) {
+      const { data } = await getMyCommunityPost({ client, path: { id: post.id, kind: post.kind }, signal, throwOnError: true });
+      return data;
+    },
     async map(bounds: Bbox, cursor: string | undefined, signal: AbortSignal) {
       const { data } = await listMapSightings({ client, query: { bbox: bounds.join(','), cursor }, signal, throwOnError: true });
       return data;
@@ -45,6 +55,9 @@ export function createRecordsApi(client: Client) {
     async detail(id: string, signal: AbortSignal) {
       const { data } = await getSighting({ client, path: { id }, signal, throwOnError: true });
       return data;
+    },
+    async setLocation(id: string, location: Position) {
+      await setSightingLocation({ client, path: { id }, body: location, throwOnError: true });
     },
     async thumbnail(id: string, signal: AbortSignal) {
       const { data } = await getSighting({ client, path: { id }, signal, throwOnError: true });
@@ -57,3 +70,5 @@ export type RecordsApi = ReturnType<typeof createRecordsApi>;
 export type MapRecord = Awaited<ReturnType<RecordsApi['map']>>['items'][number];
 export type MyRecord = Awaited<ReturnType<RecordsApi['mine']>>['items'][number];
 export type RecordDetail = Awaited<ReturnType<RecordsApi['detail']>>;
+
+export type { MyCommunityPost, MyCommunityPostDetail } from '../../api/generated/types.gen';

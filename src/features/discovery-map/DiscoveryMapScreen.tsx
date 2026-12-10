@@ -46,7 +46,11 @@ function restoreWebFocus(previous?: HTMLElement) {
   if (previous) requestAnimationFrame(() => { if (previous.isConnected) previous.focus(); });
 }
 
-export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionControls?: ReactNode; recordsApi?: RecordsApi }) {
+type MyProfile = { displayName: string; onSaveNickname: (displayName: string) => Promise<void> };
+
+export function DiscoveryMapScreen({ sessionControls, recordsApi, myProfile }: {
+  sessionControls?: ReactNode; recordsApi?: RecordsApi; myProfile?: MyProfile;
+}) {
   const insets = useSafeAreaInsets();
   const [footerHeight, setFooterHeight] = useState(0);
   const [mapStatus, setMapStatus] = useState<DiscoveryMapStatus>('loading');
@@ -230,7 +234,7 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionCon
           <View accessibilityRole="tablist" style={styles.tabs}>
             {tabs.map(({ label, Icon, selected }) => {
               const color = selected ? colors.primary : colors.textSecondary;
-              const enabled = label === '마이' && !!recordsApi;
+              const enabled = label === '마이' && !!recordsApi && !!myProfile;
               return (
                 <Pressable
                   key={label}
@@ -255,10 +259,11 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionCon
         setSaved(true);
         setRefresh(value => value + 1);
       }} />}
-      {recordsApi && view === 'mine' && <View ref={mineLayer} style={StyleSheet.absoluteFill} aria-hidden={!!detailId} pointerEvents={detailId ? 'none' : 'auto'} accessibilityElementsHidden={!!detailId} importantForAccessibility={detailId ? 'no-hide-descendants' : 'auto'}>
-        <MyRecordsScreen api={recordsApi} onClose={closeScreen} onOpenRecord={openDetail} active={!detailId} />
+      {recordsApi && myProfile && view === 'mine' && <View ref={mineLayer} style={StyleSheet.absoluteFill} aria-hidden={!!detailId} pointerEvents={detailId ? 'none' : 'auto'} accessibilityElementsHidden={!!detailId} importantForAccessibility={detailId ? 'no-hide-descendants' : 'auto'}>
+        <MyRecordsScreen api={recordsApi} {...myProfile} onClose={closeScreen} onOpenRecord={openDetail} active={!detailId} />
       </View>}
-      {recordsApi && detailId && <View style={StyleSheet.absoluteFill}><RecordDetailScreen id={detailId} api={recordsApi} onClose={closeDetail} /></View>}
+      {recordsApi && detailId && <View style={StyleSheet.absoluteFill}><RecordDetailScreen key={detailId} id={detailId} api={recordsApi} onClose={closeDetail}
+        onLocationSaved={() => setRefresh(value => value + 1)} /></View>}
     </View>
   );
 }

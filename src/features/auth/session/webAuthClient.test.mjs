@@ -191,3 +191,16 @@ test('saves a nickname through the same-origin session and reports conflicts', a
   assert.equal(last.options.credentials, 'same-origin');
   assert.deepEqual(JSON.parse(last.options.body), { userId: session.userId, displayName: 'Hunter' });
 });
+
+test('edits a nickname through the dedicated same-origin route', async () => {
+  const { client, setResponse, events } = fixture();
+  const session = { userId: 'insect-observer', displayName: '숲길' };
+  setResponse(409);
+  await assert.rejects(client.editNickname(session, '물길'), { kind: 'nickname-taken' });
+  setResponse(200, { ...session, displayName: '물길' });
+  assert.deepEqual(await client.editNickname(session, '물길'), { ...session, displayName: '물길' });
+  const { path, options } = events.at(-1);
+  assert.equal(path, '/v1/auth/web/nickname/edit');
+  assert.equal(options.credentials, 'same-origin');
+  assert.deepEqual(JSON.parse(options.body), { userId: session.userId, displayName: '물길' });
+});

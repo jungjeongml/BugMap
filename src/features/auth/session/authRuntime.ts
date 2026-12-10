@@ -9,6 +9,7 @@ type RuntimeClient = {
   completeSignIn?: () => Promise<CompletedSignIn | null>;
   restoreSession: () => Promise<VerifiedAuthSession | null>;
   saveNickname: (session: VerifiedAuthSession, displayName: string) => Promise<VerifiedAuthSession>;
+  editNickname: (session: VerifiedAuthSession, displayName: string) => Promise<VerifiedAuthSession>;
   signOut: () => Promise<void>;
 };
 

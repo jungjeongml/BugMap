@@ -250,3 +250,16 @@ test('saves the nickname with a mobile Bearer token and reports expired sessions
   const expired = setup({ request: () => new Response(null, { status: 401 }) });
   await assert.rejects(expired.client.saveNickname(verified, '숲길'), { kind: 'expired' });
 });
+
+test('edits an established nickname over the separate authenticated route', async () => {
+  const session = { accessToken: 'access', userId: 'user', displayName: '숲길' };
+  const { client } = setup({ request(url, body, init) {
+    assert.equal(url, apiOrigin + '/v1/auth/nickname/edit');
+    assert.equal(init.headers.Authorization, 'Bearer access');
+    assert.equal(body.displayName, '물길');
+    return Response.json({ userId: 'user', displayName: '물길' });
+  }});
+  assert.deepEqual(await client.editNickname(session, '물길'), { ...session, displayName: '물길' });
+  const duplicate = setup({ request: () => new Response(null, { status: 409 }) });
+  await assert.rejects(duplicate.client.editNickname(session, '물길'), { kind: 'nickname-taken' });
+});

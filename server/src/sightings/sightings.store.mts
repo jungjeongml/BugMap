@@ -113,13 +113,47 @@ export class SightingsStore {
     }, { isolationLevel: Prisma.TransactionIsolationLevel.ReadCommitted });
   }
 
-  mine(userId: string, pagination: PageRequest): Promise<MySightingPage> {
-    return this.page(Prisma.sql`s.author_id = ${userId}::uuid`, pagination);
+  async mine(userId: string, pagination: PageRequest): Promise<MySightingPage> {
+    const owned = Prisma.sql`s.author_id = ${userId}::uuid`;
+    const [rows, [totals]] = await this.db.$transaction([
+      this.pageRows(owned, pagination),
+      this.db.$queryRaw<{ observation: bigint; collection: bigint }[]>`
+        SELECT COUNT(*) FILTER (WHERE s.kind = 'observed') AS observation,
+          COUNT(*) FILTER (WHERE s.kind = 'collected') AS collection
+        FROM sightings s WHERE s.deleted_at IS NULL AND ${owned}
+      `,
+    ], { isolationLevel: Prisma.TransactionIsolationLevel.RepeatableRead });
+    return {
+      ...await this.formatPage(rows, pagination.limit),
+      counts: { observation: Number(totals.observation), collection: Number(totals.collection) },
+    };
   }
 
   async map(bbox: BoundingBox, pagination: PageRequest): Promise<MapSightingPage> {
-    const page = await this.page(Prisma.sql`s.public_location IS NOT NULL AND ${inBounds(bbox)}`, pagination);
+    const rows = await this.pageRows(Prisma.sql`s.public_location IS NOT NULL AND ${inBounds(bbox)}`, pagination);
+    const page = await this.formatPage(rows, pagination.limit);
     return { ...page, items: page.items.map(item => ({ ...item, publicLocation: item.publicLocation! })) };
+  }
+
+  async setLocation(userId: string, id: string, location: RecordLocation): Promise<CreateSightingResponse> {
+    return this.db.$transaction(async tx => {
+      const [record] = await tx.$queryRaw<{ missing: boolean; same: boolean | null }[]>`
+        SELECT exact_location IS NULL AS missing,
+          (public.ST_X(exact_location) = ${location.longitude}
+            AND public.ST_Y(exact_location) = ${location.latitude}) AS same
+        FROM sightings WHERE id = ${id}::uuid AND author_id = ${userId}::uuid AND deleted_at IS NULL
+        FOR UPDATE
+      `;
+      if (!record) throw new NotFoundException();
+      if (record.same) return { id };
+      if (!record.missing) throw new ConflictException('Record already has a location');
+      await tx.$executeRaw`
+        UPDATE sightings SET exact_location = ${point(location)},
+          public_location = ${point(approximateLocation(location))}, location_visibility = 'approximate', updated_at = now()
+        WHERE id = ${id}::uuid
+      `;
+      return { id };
+    }, { isolationLevel: Prisma.TransactionIsolationLevel.ReadCommitted });
   }
 
   async detail(userId: string, id: string): Promise<SightingDetail> {
@@ -151,16 +185,19 @@ export class SightingsStore {
     };
   }
 
-  private async page(where: Prisma.Sql, { limit, position }: PageRequest): Promise<MySightingPage> {
+  private pageRows(where: Prisma.Sql, { limit, position }: PageRequest) {
     const cursor = position
       ? Prisma.sql`AND (s.occurred_at, s.id) < (${position.occurredAt}::timestamptz, ${position.id}::uuid)`
       : Prisma.empty;
-    const rows = await this.db.$queryRaw<SummaryRow[]>`
+    return this.db.$queryRaw<SummaryRow[]>`
       SELECT ${publicFields}, ${coverKey}
       FROM sightings s
       WHERE s.deleted_at IS NULL AND ${where} ${cursor}
       ORDER BY s.occurred_at DESC, s.id DESC LIMIT ${limit + 1}
     `;
+  }
+
+  private async formatPage(rows: SummaryRow[], limit: number): Promise<Omit<MySightingPage, 'counts'>> {
     const last = rows[limit - 1];
     return {
       items: await Promise.all(rows.slice(0, limit).map(row => this.summary(row))),
