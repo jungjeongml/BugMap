@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import { randomUUID } from 'node:crypto';
-import { readFile } from 'node:fs/promises';
+import { readdir, readFile } from 'node:fs/promises';
 import { Pool } from 'pg';
 import { createAuthApp } from '../../dist/app.mjs';
 import { AuthStore, digest } from '../../dist/auth/auth.store.mjs';
@@ -24,8 +24,10 @@ export async function recordsDatabase(t) {
     }
   });
   await pool.query(`CREATE SCHEMA "${schema}"`);
-  for (const migration of ['20261126000000_auth', '20261126010000_record_entry']) {
-    await pool.query(await readFile(new URL(`../../prisma/migrations/${migration}/migration.sql`, import.meta.url), 'utf8'));
+  const migrations = new URL('../../prisma/migrations/', import.meta.url);
+  const entries = await readdir(migrations, { withFileTypes: true });
+  for (const migration of entries.filter(entry => entry.isDirectory()).map(entry => entry.name).sort()) {
+    await pool.query(await readFile(new URL(`${migration}/migration.sql`, migrations), 'utf8'));
   }
   url.searchParams.set('schema', schema);
   return { pool, url: url.href, schema };
