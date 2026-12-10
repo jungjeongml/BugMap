@@ -18,6 +18,7 @@ export type DiscoveryMapSurfaceProps = {
   onSelect?: (selection: MapSelection) => void;
   onPickLocation?: (position: Position) => void;
   pin?: Position | null;
+  showRecords?: boolean;
   cameraTarget?: Position | null;
 };
 

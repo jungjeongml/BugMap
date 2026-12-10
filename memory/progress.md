@@ -689,3 +689,8 @@
 ## 2026-12-03 — Swagger 변경사항 커밋 검증
 
 - [Swagger 문서와 서버 설정](../server/README.md#swagger-api-문서)을 커밋하기 전 `npm run api:check`, Swagger 테스트 3개, `git diff --check`를 실행해 통과했다. 실행 중인 서버의 브라우저 확인은 남아 있다. Codex 샌드박스 설정 변경은 별도 커밋에 담았다. [Codex 설정](../.codex/config.toml)
+
+## 2026-12-10 — 지도 아이콘 변경을 main 기준으로 분리
+
+- 지도 아이콘 커밋 `2b151f6`의 제품 변경을 `fix/map-location-markers`에 옮겼다. 메인 지도와 발견 등록은 동일한 연두색 위치 핀과 GPS 버튼을 공유한다. 지도 단일·묶음 기록의 기본 및 선택 상태도 일관되게 표시한다. [지도 구현](../src/features/discovery-map/) · [발견 등록](../src/features/records/entry/RecordEntryScreen.tsx)
+- `main`의 기존 발견 위치 선택 화면에 변경을 적용했다. 타입 검사, 전체 테스트 109개, Expo 웹 내보내기가 통과했다. 네이티브 실기기 화면은 미검증이다.

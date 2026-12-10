@@ -1,4 +1,4 @@
-import { LocateFixed, Map, MessageCircle, Plus, Search, UserRound, UsersRound, X } from 'lucide-react-native';
+import { Map, MessageCircle, Plus, Search, UserRound, UsersRound, X } from 'lucide-react-native';
 import { type ComponentRef, type ReactNode, useCallback, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { BackHandler, Platform, Pressable, StatusBar, StyleSheet, Text, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -12,6 +12,7 @@ import { MyRecordsScreen } from '../records/mine/MyRecordsScreen';
 import type { MapRecord, RecordsApi } from '../records/recordsApi';
 import type { Position } from '../records/entry/recordDraft';
 import { DiscoveryMapSurface, type MapSelection } from './DiscoveryMapSurface';
+import { MapLocateButton } from './MapLocateButton';
 import { RecordClusterPanel } from './RecordClusterPanel';
 import type { DiscoveryMapStatus } from './discoveryMapLoad';
 import { collectViewport, type Bbox } from './recordViewport';
@@ -193,16 +194,13 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi }: { sessionCon
           <RecordRow record={selected} loadThumbnail={recordsApi?.thumbnail} showKind onPress={() => openDetail(selected.id)} />
         </View>}
         <View pointerEvents="box-none" style={styles.actions}>
-          <Pressable
-            accessibilityRole="button"
-            accessibilityLabel="내 위치로 이동"
-            accessibilityState={{ disabled: status !== 'ready' || locating, busy: locating }}
+          <MapLocateButton
+            label="내 위치로 이동"
             disabled={status !== 'ready' || locating}
+            locating={locating}
             onPress={() => void locateOnMap()}
-            style={[styles.locate, status !== 'ready' && styles.locateDisabled]}
-          >
-            <LocateFixed color={colors.location} size={24} />
-          </Pressable>
+            style={status !== 'ready' && styles.locateDisabled}
+          />
           <Pressable
             accessibilityRole="button"
             accessibilityState={{ disabled: !recordsApi }}
@@ -292,16 +290,6 @@ const styles = StyleSheet.create({
     gap: 8,
     paddingHorizontal: layout.gutter,
     paddingBottom: actionGap,
-  },
-  locate: {
-    width: layout.buttonHeight,
-    height: layout.buttonHeight,
-    borderRadius: 24,
-    borderWidth: 1,
-    borderColor: colors.mapPanelBorder,
-    backgroundColor: colors.observationMarkerSurface,
-    alignItems: 'center',
-    justifyContent: 'center',
   },
   locateDisabled: { opacity: 0.5 },
   locationNotice: { color: colors.text, paddingTop: 12, fontSize: 13 },

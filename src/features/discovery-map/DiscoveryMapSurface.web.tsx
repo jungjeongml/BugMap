@@ -9,7 +9,7 @@ import { clusterBugImages } from './clusterBugImage';
 import { createMapLoadTracker } from './discoveryMapLoad';
 import { discoveryMapBasemap, discoveryMapStyle } from './discoveryMapStyle';
 import type { DiscoveryMapSurfaceProps } from './DiscoveryMapSurface';
-import { clusterLayer, clusterRadius, discoveryMaxZoom, locationPin, pinGeoJson, pinHaloLayer, pinLayer, pinOutlineLayer, pinSourceId, recordCountLabel, recordCountLayer, recordCountOffset, recordLabelLayer, recordMarkerLabel, recordsGeoJson, recordsLayer, recordsSourceId } from './recordLayers';
+import { clusterLayer, clusterRadius, discoveryMaxZoom, locationPin, mapMarker, markerRadius, pinGeoJson, pinHaloLayer, pinLayer, pinOutlineLayer, pinSourceId, recordCountLabel, recordCountLayer, recordCountOffset, recordLabelLayer, recordMarkerLabel, recordsGeoJson, recordsLayer, recordsSourceId } from './recordLayers';
 import { mapBounds } from './recordViewport';
 
 type MapResourceError = {
@@ -20,7 +20,7 @@ type MapResourceError = {
 };
 
 export function DiscoveryMapSurface(props: DiscoveryMapSurfaceProps) {
-  const { token, ornamentInset, onStatus, records, selectedCluster, clusterPosition, selectedRecord, pin, cameraTarget } = props;
+  const { token, ornamentInset, onStatus, records, selectedCluster, clusterPosition, selectedRecord, pin, cameraTarget, showRecords = true } = props;
   const containerRef = useRef<HTMLDivElement>(null);
   const mapRef = useRef<MapboxMap | null>(null);
   const current = useRef(props);
@@ -112,8 +112,9 @@ export function DiscoveryMapSurface(props: DiscoveryMapSurfaceProps) {
           if (bounds) current.current.onBounds?.(mapBounds(bounds.getWest(), bounds.getSouth(), bounds.getEast(), bounds.getNorth()));
         };
         instance.on('load', () => {
-          addRecordLayers(instance, current.current);
-          if (!current.current.onPickLocation) {
+          addLocationPinLayers(instance, current.current.pin);
+          if (showRecords) {
+            addRecordLayers(instance, current.current);
             for (const [id, { uri, scale }] of Object.entries(clusterBugImages)) {
               instance.loadImage(uri, (error, icon) => {
                 if (!disposed && !error && icon) instance.addImage(id, icon, { pixelRatio: scale });
@@ -214,7 +215,7 @@ export function DiscoveryMapSurface(props: DiscoveryMapSurfaceProps) {
       mapRef.current = null;
       cameraBeforeCluster.current = null;
     };
-  }, [token, onStatus]);
+  }, [token, onStatus, showRecords]);
 
   return (
     <div
@@ -228,30 +229,32 @@ export function DiscoveryMapSurface(props: DiscoveryMapSurfaceProps) {
 function highlight(map: MapboxMap, cluster?: number, record?: string) {
   const clusterSelected = ['==', ['get', 'cluster_id'], cluster ?? -1];
   const recordSelected = ['==', ['get', 'recordId'], record ?? ''];
-  map.setPaintProperty(clusterLayer, 'circle-color', ['case', clusterSelected, colors.primary, colors.observationMarkerSurface]);
-  map.setPaintProperty(clusterLayer, 'circle-stroke-color', ['case', clusterSelected, colors.onPrimary, colors.observationOutline]);
-  map.setPaintProperty(clusterLayer, 'circle-stroke-width', ['case', clusterSelected, 3, 1]);
+  for (const [layer, selected] of [[clusterLayer, clusterSelected], [recordsLayer, recordSelected]] as const) {
+    map.setPaintProperty(layer, 'circle-radius', ['case', selected, markerRadius(mapMarker.selectedOutline), markerRadius(mapMarker.outline)]);
+    map.setPaintProperty(layer, 'circle-color', ['case', selected, colors.primary, colors.observationMarkerSurface]);
+    map.setPaintProperty(layer, 'circle-stroke-color', ['case', selected, colors.onPrimary, colors.observationOutline]);
+    map.setPaintProperty(layer, 'circle-stroke-width', ['case', selected, mapMarker.selectedOutline, mapMarker.outline]);
+  }
   map.setPaintProperty(recordCountLayer, 'text-color', ['case', clusterSelected, colors.onPrimary, colors.text]);
-  map.setLayoutProperty(recordLabelLayer, 'text-field', recordMarkerLabel(cluster));
-  map.setPaintProperty(recordsLayer, 'circle-radius', ['case', recordSelected, 15, 13]);
-  map.setPaintProperty(recordsLayer, 'circle-color', ['case', recordSelected, colors.primary, ['match', ['get', 'kind'], 'collected', '#80BFD8', colors.observationMarker]]);
-  map.setPaintProperty(recordsLayer, 'circle-stroke-width', ['case', recordSelected, 3, 1]);
+  map.setLayoutProperty(recordLabelLayer, 'text-field', recordMarkerLabel(cluster, record));
+}
+
+function addLocationPinLayers(map: MapboxMap, pin: DiscoveryMapSurfaceProps['pin']) {
+  map.addSource(pinSourceId, { type: 'geojson', data: pinGeoJson(pin) });
+  map.addLayer({ id: pinHaloLayer, type: 'circle', source: pinSourceId, slot: 'top', paint: { 'circle-radius': locationPin.haloRadius, 'circle-color': colors.locationPinHalo, 'circle-emissive-strength': 1 } });
+  map.addLayer({ id: pinOutlineLayer, type: 'circle', source: pinSourceId, slot: 'top', paint: { 'circle-radius': locationPin.outlineRadius, 'circle-color': colors.background, 'circle-emissive-strength': 1 } });
+  map.addLayer({ id: pinLayer, type: 'circle', source: pinSourceId, slot: 'top', paint: { 'circle-radius': locationPin.radius, 'circle-color': colors.primary, 'circle-stroke-color': '#FFFFFF', 'circle-stroke-width': locationPin.strokeWidth, 'circle-emissive-strength': 1 } });
 }
 
 function addRecordLayers(map: MapboxMap, props: DiscoveryMapSurfaceProps) {
-  map.addSource(pinSourceId, { type: 'geojson', data: pinGeoJson(props.pin) });
-  map.addLayer({ id: pinHaloLayer, type: 'circle', source: pinSourceId, slot: 'top', paint: { 'circle-radius': locationPin.haloRadius, 'circle-color': colors.locationHalo, 'circle-emissive-strength': 1 } });
-  map.addLayer({ id: pinOutlineLayer, type: 'circle', source: pinSourceId, slot: 'top', paint: { 'circle-radius': locationPin.outlineRadius, 'circle-color': colors.background, 'circle-emissive-strength': 1 } });
-  map.addLayer({ id: pinLayer, type: 'circle', source: pinSourceId, slot: 'top', paint: { 'circle-radius': locationPin.radius, 'circle-color': colors.locationPin, 'circle-stroke-color': '#FFFFFF', 'circle-stroke-width': locationPin.strokeWidth, 'circle-emissive-strength': 1 } });
-  if (props.onPickLocation) return;
   map.addSource(recordsSourceId, { type: 'geojson', data: recordsGeoJson(props.records ?? []), cluster: true, clusterRadius, clusterMaxZoom: discoveryMaxZoom });
-  map.addLayer({ id: clusterLayer, type: 'circle', source: recordsSourceId, filter: ['has', 'point_count'], slot: 'top', paint: { 'circle-radius': 24, 'circle-emissive-strength': 1 } });
-  map.addLayer({ id: recordsLayer, type: 'circle', source: recordsSourceId, filter: ['!', ['has', 'point_count']], slot: 'top', paint: { 'circle-stroke-color': colors.background, 'circle-emissive-strength': 1 } });
+  map.addLayer({ id: clusterLayer, type: 'circle', source: recordsSourceId, filter: ['has', 'point_count'], slot: 'top', paint: { 'circle-emissive-strength': 1 } });
+  map.addLayer({ id: recordsLayer, type: 'circle', source: recordsSourceId, filter: ['!', ['has', 'point_count']], slot: 'top', paint: { 'circle-emissive-strength': 1 } });
   map.addLayer({ id: recordLabelLayer, type: 'symbol', source: recordsSourceId, slot: 'top', layout: {
     'text-anchor': 'center', 'text-size': 12, 'text-allow-overlap': true,
-  } });
+  }, paint: { 'text-emissive-strength': 1 } });
   map.addLayer({ id: recordCountLayer, type: 'symbol', source: recordsSourceId, filter: ['has', 'point_count'], slot: 'top', layout: {
     'text-field': recordCountLabel, 'text-anchor': 'center', 'text-size': 12, 'text-allow-overlap': true, 'text-ignore-placement': true,
-  }, paint: { 'text-translate': recordCountOffset, 'text-translate-anchor': 'viewport' } });
+  }, paint: { 'text-translate': recordCountOffset, 'text-translate-anchor': 'viewport', 'text-emissive-strength': 1 } });
   highlight(map, props.selectedCluster, props.selectedRecord);
 }
