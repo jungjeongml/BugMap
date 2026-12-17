@@ -1,0 +1,6 @@
+interface:
+  display_name: "BugMap 팩토리 GitHub 게시 미리보기"
+  short_description: "지정한 후보의 GitHub 게시 미리보기 절차를 진행합니다."
+  default_prompt: "$factory-publish 지정한 후보의 GitHub 게시 미리보기 결과만 보여 줘."
+policy:
+  allow_implicit_invocation: false

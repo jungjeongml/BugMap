@@ -1,0 +1,6 @@
+interface:
+  display_name: "BugMap 팩토리 승인 검사"
+  short_description: "지정한 이슈의 기존 하네스 승인과 검증 보호 상태만 확인합니다."
+  default_prompt: "$factory-gate로 지정한 이슈의 승인 상태만 점검해 줘."
+policy:
+  allow_implicit_invocation: false
