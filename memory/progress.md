@@ -863,3 +863,16 @@ Figma 6개 화면에 Auto Layout 12개를 적용해 다시 조회했고 전후 �
 - [구현 하네스](../tools/implementation-harness/README.md#개발용-웹-프록시-경로-추가)에 기능 브랜치용 [경로 목록](../openapi/web-proxy.routes)을 추가했다. 기존 9개 항목을 옮기고 Metro와 기준 가드가 인증 계약과 경로 문법을 함께 검사하도록 했다. 기존 보안 규칙과 검증 파일 보호를 유지했다.
 - 동일한 잠금 파일을 쓰는 커뮤니티 작업 폴더의 의존성으로 구현 테스트 79개 통과. 격리된 Git 저장소에서 커뮤니티 OpenAPI 조회 5개 추가가 스테이징·커밋 비교 검사를 모두 통과했다. 실제 Metro 미들웨어의 로컬 요청 전달과 헤더 제한도 검사했다.
 - 관리자 검토 및 기준 반영 전이다. 반영 후 기능 브랜치에서 커뮤니티 조회 5개를 추가해야 한다. 원격 CI 및 제품 수용 검증은 수행하지 않았다.
+
+## 2026-12-18 — 커뮤니티 첫 구현과 검증
+
+- 기준 f8e8f11에서 승인된 조회 범위를 구현했다. [재개 기록](../work/bugmap-community-harness/implementation/CONTEXT.md)과 [구현 계획](../docs/superpowers/plans/2026-12-18-community-read.md)에 근거와 범위를 기록했다. 승인 파일 4개의 SHA-256은 변경 전후 일치했다.
+- 독립 체크아웃 ad9bbcc에서 npm test 133개, 임시 PostGIS와 로컬 S3를 사용하는 서버 테스트 48개, 기존 마이페이지 브라우저 검사 4개, 커뮤니티 브라우저 검사 1개 및 타입·OpenAPI 일치 검사를 통과했다. iOS와 Android 내부 번들도 생성했다.
+- 8b3e203에서 필터 포커스를 수정했다. 독립 체크아웃에서 타입과 커뮤니티 브라우저 검사를 다시 통과했다. 360px·390px에서 검색·필터·상세 복귀·탭 전환·마이 스크롤을 확인했고 추가 조회·댓글 실패 재시도와 세션 만료도 확인했다.
+- 개발용 Metro의 허용 경로 변경은 review/community-web-proxy에서 별도 검토 대기 중이다. 실기기와 실제 소셜 로그인, 배포는 미검증이다.
+
+## 2026-12-18 — 커뮤니티 조회 프록시 연결
+
+- PR #10을 포함한 main 5c19596과 커뮤니티 조회 구현을 98abcf1에서 통합했다. 로컬 재승인 4개 파일의 SHA-256이 일치한다.
+- [경로 목록](../openapi/web-proxy.routes)에 조회 GET 5개를 추가했다. [브라우저 검사](../server/test/community-read.browser.mjs)가 실제 Metro 프록시를 사용하도록 변경했다. 이전 Metro 직접 수정안은 필요 없다.
+- npm test 138개, 커뮤니티 서버 2개, Chromium 360px·390px 검사 1개, 타입 및 OpenAPI 일치 검사를 통과했다. 로컬 Expo에서도 GET 5개 전달을 확인했다. [재개 기록](../work/bugmap-community-harness/implementation/CONTEXT.md)에 실기기·운영 환경 검증 범위를 남겼다.

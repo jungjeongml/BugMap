@@ -1,3 +1,4 @@
+import { boardApi } from '../community/boardApi';
 import { randomUUID } from 'expo-crypto';
 import type { createRecordsClient } from '../../api/client';
 import type { MyCommunityPost } from '../../api/generated/types.gen';
@@ -14,6 +15,7 @@ type Client = ReturnType<typeof createRecordsClient>;
 
 export function createRecordsApi(client: Client) {
   return {
+    board: boardApi(client),
     async submit(draft: RecordDraft, attempt: RecordAttempt) {
       const record = buildRecord(draft);
       if (!record) throw new Error('필수 항목을 확인해 주세요.');
