@@ -1,7 +1,8 @@
+import { planBatch, validationMode, verifyPrototype } from './flow.mjs';
 import { verifyFigma } from './figma.mjs';
 import { refs, wireframes, design, viewports } from './contracts.mjs';
 import { designMarkdown, renderWireframe } from './documents.mjs';
-import { read, hashes, verifyEvidence, pngSize, sha256, same } from './io.mjs';
+import { read, json, safeStat, within, hashes, verifyEvidence, pngSize, sha256, same } from './io.mjs';
 import { webInputs } from './snapshots.mjs';
 import { verifyReview } from './reviews.mjs';
 import { handoffDocument } from './handoff-document.mjs';
@@ -10,9 +11,11 @@ function checkPNG(base, path, expected) {
   const actual = pngSize(read(base, path));
   if (!same(actual, expected)) throw new Error(`Capture viewport mismatch: ${path}`);
 }
-export function inspectStage(base, stage, approvals) {
+export function inspectStage(base, stage, approvals, details = {}) {
   try {
-    if (stage.id === 'research') {
+    if (stage.id === 'prd') {
+      details.validationMode = validationMode(base);
+    } else if (stage.id === 'research') {
       const references = refs(base);
       const outputs = references.map(r => `02-research/captures/${r.id}.png`);
       const report = verifyEvidence(base, '02-research/captures.json', 'refs:capture', hashes(base, ['02-research/refs.json']), outputs);
@@ -36,8 +39,15 @@ export function inspectStage(base, stage, approvals) {
       verifyEvidence(base, '05-design-system/design-md.json', 'design-md', inputs, ['05-design-system/DESIGN.md']);
       if (read(base, '05-design-system/DESIGN.md').toString() !== designMarkdown(base)) throw new Error('DESIGN.md differs from source JSON');
     } else if (stage.id === 'figma') {
-      verifyFigma(base);
+      const requireBatch = json(base, 'control/project.json').designFlowVersion === 2
+        || safeStat(within(base, '06-figma/representatives.json'));
+      if (requireBatch) {
+        details.figma = planBatch(base);
+        if (details.figma.phase !== 'inspect') return ['figma: Pending ' + details.figma.phase];
+      }
+      verifyFigma(base, details);
     } else if (stage.id === 'validation') {
+      verifyPrototype(base);
       const { html, inputs } = webInputs(base);
       const sizes = viewports(base);
       const paths = html.flatMap(path => sizes.map(v => webCapturePath(path, v)));

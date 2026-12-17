@@ -1,4 +1,6 @@
 #!/usr/bin/env node
+import { markRun } from '../hooks/continuation.mjs';
+import { advance } from '../advance.mjs';
 import { lintFigma } from '../figma.mjs';
 import { check, approve, projectPath } from '../harness.mjs';
 import { createDesignMD } from '../documents.mjs';
@@ -7,13 +9,15 @@ import { createHandoff } from '../handoff.mjs';
 import { captureRefs, createWireframes, lintWeb } from '../browser-commands.mjs';
 
 const commands = {
-  check: ['--json'], approve: ['--by'], 'refs:capture': ['--browser', '--force', '--json'],
+  next: ['--json'], advance: ['--json', '--force', '--browser'], check: ['--json'], approve: ['--by'], 'refs:capture': ['--browser', '--force', '--json'],
   wireframe: ['--browser', '--force', '--json'], 'design-md': ['--force', '--json'],
   'lint:web': ['--browser', '--force', '--json'], review: ['--by', '--score', '--notes', '--json'],
   handoff: ['--force', '--json'], 'lint:figma': ['--force', '--json'],
 };
 const usage = `design-harness <command> [options]\nCommands:
   check [--json]
+  next [--json]
+  advance [--json] [--browser <Chromium executable>] [--force]
   approve <1..8|stage-ID> --by <name>
   refs:capture [--browser <Chromium executable>] [--force]
   wireframe [--browser <Chromium executable>] [--force]
@@ -44,7 +48,22 @@ try {
       options[flag.slice(2)] = value;
     }
     const base = projectPath(options.root, options.project);
-    if (command === 'check') {
+    if (command === 'next' || command === 'advance') {
+      const p = command === 'next' ? check(base).progress : await advance(base, options);
+      if (command === 'advance') markRun(options.root, options.project, p);
+      if (options.json) console.log(JSON.stringify(p, null, 2));
+      else {
+        console.log(`통과 ${p.passed}/${p.total} · ${p.stage ?? '완료'} · ${p.action} · 검증 ${p.validationMode ?? '미설정'}`);
+        if (p.figma) console.log(`대표 검수 ${p.figma.reviewed}/${p.figma.representatives} · 연결 ${p.figma.mapped}/${p.figma.total} · 캡처 ${p.figma.captured}/${p.figma.total}`);
+        if (p.figma && !p.layout) {
+          const { content, other, exempt, deferred } = p.figma.layout;
+          console.log(`현재 내보내기 기준 · 콘텐츠 검토 ${content.length} · 기타 검토 ${other.length} · 예외 ${exempt} · 후속 ${deferred}`);
+        }
+        if (p.layout) console.log(`배치 검토 후보 ${p.layout.candidates} · 예외 ${p.layout.exempt} · 후속 ${p.layout.deferred} · 기타 위반 ${p.layout.otherIssues}`);
+        for (const issue of p.issues) console.log('  - ' + issue);
+        if (p.batchError) console.log(p.batchError);
+      }
+    } else if (command === 'check') {
       const report = check(base);
       if (options.json) console.log(JSON.stringify(report, null, 2));
       else {

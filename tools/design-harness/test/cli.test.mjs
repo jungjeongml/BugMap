@@ -185,3 +185,73 @@ test('Finder metadata never invalidates approvals or becomes a design input', t 
   f.put('05-design-system/real-design-notes.md', 'Real new design input');
   assert.equal(f.check().stages[4].status, 'needs_revision');
 });
+
+test('next keeps working through missing outputs, pauses only for ready human gates and completes', t => {
+  const f = fixture(t);
+  const next = () => {
+    const result = f.run('next', '--json');
+    assert.equal(result.status, 0, result.stderr);
+    return JSON.parse(result.stdout);
+  };
+  assert.equal(next().action, 'continue');
+  f.fill();
+  assert.equal(next().action, 'approve');
+  assert.equal(next().validationMode, 'static');
+  for (const n of [1, 4, 5]) f.approve(n);
+  const review = readFileSync(join(f.project, '07-validation/reviews.json'));
+  rmSync(join(f.project, '07-validation/reviews.json'));
+  assert.equal(next().action, 'review');
+  rmSync(join(f.project, '07-validation/report.md'));
+  assert.equal(next().action, 'continue');
+  f.put('07-validation/report.md', 'Evidence');
+  f.put('07-validation/reviews.json', review);
+  f.approve(7);
+  assert.equal(next().action, 'continue');
+  assert.equal(f.run('advance', '--json').status, 0);
+  assert.equal(next().action, 'approve');
+  f.approve(8);
+  assert.equal(next().action, 'complete');
+  assert.equal(next().passed, 8);
+  rmSync(join(f.project, '01-prd/PRD.md'));
+  assert.equal(next().action, 'continue');
+  f.put('01-prd/PRD.md', 'changed');
+  assert.equal(next().action, 'approve');
+});
+
+test('prototype evidence is checked only when requested and never replaces static validation', t => {
+  const f = fixture(t); f.fill();
+  f.put('control/project.json', JSON.stringify({ validationMode: 'prototype' }));
+  assert.match(f.check().stages[6].issues.join(' '), /prototype/);
+  f.put('07-validation/prototype.json', JSON.stringify({ runs: [{ flow: 'save', result: 'passed', evidence: '07-validation/prototype/save.png' }] }));
+  assert.match(f.check().stages[6].issues.join(' '), /save.png/);
+  f.put('07-validation/prototype/save.png', 'evidence');
+  assert.match(f.check().stages[6].issues.join(' '), /Stale|mismatch/i);
+  f.put('control/project.json', JSON.stringify({ validationMode: 'typo' }));
+  assert.match(f.check().stages[0].issues.join(' '), /validationMode/);
+});
+
+test('advance honors the first gate, leaves human records untouched and does not regenerate twice', t => {
+  const f = fixture(t); f.fill();
+  const output = join(f.project, '05-design-system/design-md.json');
+  const log = join(f.project, 'control/approvals.json');
+  rmSync(output);
+  const advance = () => {
+    const result = f.run('advance', '--force', '--json');
+    assert.equal(result.status, 0, result.stderr);
+    return JSON.parse(result.stdout);
+  };
+  assert.equal(advance().action, 'approve');
+  assert.equal(existsSync(output), false);
+  f.approve(1); f.approve(4);
+  const before = readFileSync(log, 'utf8');
+  assert.deepEqual(advance().generated, ['design-system']);
+  assert.deepEqual(advance().generated, []);
+  assert.equal(readFileSync(log, 'utf8'), before);
+  assert.equal(advance().action, 'approve');
+});
+
+test('unknown workflow versions cannot silently bypass the batch gate', t => {
+  const f = fixture(t); f.fill();
+  f.put('control/project.json', JSON.stringify({ designFlowVersion: '2' }));
+  assert.equal(f.check().stages[0].canApprove, false);
+});

@@ -160,3 +160,35 @@ design-harness approve validation --by "수진"
 `npm test`는 CLI/계약/승인 회귀 테스트와 Chromium 통합 테스트를 실행한다. 플러그인 설치 테스트에는 Codex CLI가 필요하며 임시 설정 디렉터리만 사용한다. Chromium이 없으면 브라우저 테스트만 skip하며, `DESIGN_HARNESS_BROWSER`로 실행 파일을 지정할 수 있다. localhost 서버 및 headless 프로세스 실행 권한이 필요하다. 브라우저 테스트는 시스템 temp의 `bugmap-design-harness-qa/`에 시각 검토용 캡처를 남긴다.
 
 사용자 요청으로 [Playwright 비교 스크립트](qa/README.md)를 별도 제공한다. 검증용 Playwright/pngjs는 임시 설치할 수 있고 CLI 런타임 의존성에 포함하지 않는다. 비교 결과는 실제 차이 픽셀 수·비율과 expected/actual/diff PNG로 남긴다. 서로 다른 렌더링 경로의 작은 글리프 차이도 숨기지 않고 보고한다.
+
+## 연속 진행
+
+새 프로젝트는 첫 PRD 승인 전에 `control/project.json`에 `"designFlowVersion": 2`를 넣는다. 기존 프로젝트의 승인 입력은 그대로 유지한다. 다음 명령은 저장소 루트에서 실행한다.
+
+```sh
+node tools/design-harness/bin/design-harness next --project demo
+node tools/design-harness/bin/design-harness advance --project demo --json
+```
+
+- `next`는 매번 읽기 전용으로 진행 상태를 계산한다. `check --json`의 `progress`에도 같은 내용이 있다. `passed/total`은 단계 수이며 화면 완성률과 구분한다. `issues`는 현재 단계의 문제만 담는다.
+- `advance`는 첫 미통과 단계에서 원본이 준비된 생성 명령을 실행하고 다시 검사한다. 리서치 캡처, 와이어프레임, 디자인 문서, Figma 검사, 웹 검사, 인계서 생성이 대상이다. 한 호출에서 각 생성기는 최대 한 번만 실행한다. 기존 생성물을 교체할 때만 확인 후 `--force`를 쓴다. 브라우저 지정은 `--browser`를 사용한다. `generated`는 이번에 실행한 단계 목록이다.
+- 두 명령의 종료 코드 0은 상태 계산 성공이다. 전체 통과는 `action=complete` 또는 `check` 종료 코드 0으로 확인한다. `continue`이면 에이전트가 현재 단계의 원본 작성, 실제 MCP 편집, 직접 시각 검토, 비평과 보정을 이어서 수행한다. `review`는 사람의 7단계 검토, `approve`는 사람의 1·4·5·7·8단계 승인 요청이다. 7단계는 두 명령을 함께 안내한다. CLI는 사람 기록을 대신 작성하지 않는다.
+- 설치형 Stop 훅은 `CODEX_THREAD_ID`가 있는 advance 실행에서만 해당 채팅의 진행 신호를 저장소의 `.design-harness-runs/`에 남긴다. 같은 채팅에서 30분 내 미완료 상태로 종료할 때 한 번만 계속 진행을 요청한다. 재진입·다른 채팅·승인 대기·완료에는 개입하지 않는다. 훅을 쓸 수 없는 환경에서는 design-flow 스킬이 연속 진행을 담당한다. 사용자의 직접 중단과 해결할 수 없는 외부 장애는 우선한다.
+
+### 대표 화면과 상태 묶음
+
+5단계 승인 후 `next --json`의 `figma`를 사용한다. 화면별 default 또는 첫 상태가 대표다. 승인된 범위의 총 상태 수, 연결 수, 화면 크기가 일치하는 PNG 수, 대표 검수 수를 따로 계산한다. `layout.content`는 텍스트나 조작을 담은 후보, `other`는 기타 후보이며 두 수치는 실제 수정 확정 건수가 아니다. [레이아웃 판정 기준](FIGMA.md#고정-뷰포트와-svg-래퍼의-auto-layout-검사)을 따른다.
+
+1. `representatives`에서는 공통 컴포넌트로 대표 화면만 먼저 만든다. `06-figma/node-map.json`의 각 연결에 `capture`를 프로젝트 기준 `06-figma/captures/` 아래의 PNG로 지정한다. 부분 내보내기에서 레이아웃 후보를 판정하고 실제 캡처와 비평을 검토한다.
+2. `06-figma/representatives.json`에 `{"reviews":[]}` 형태로 AI 검수 근거를 기록한다. 각 항목은 해당 batch의 `screen, state, nodeId, capture, fingerprint`와 직접 확인한 내용인 `notes`를 담는다. 대표 노드·기준 토큰/컴포넌트/문구·캡처가 달라지면 다시 검수한다. 이 파일은 사람의 reviews.json과 다르다.
+3. `states`에서 에이전트가 각 `sourceNodeId`를 바탕으로 남은 상태를 일괄 제작한다. 이미 연결된 nodeId는 재사용한다. `inspect`에서는 전체 매핑과 최신 lint 결과를 확인한다. v2에서는 대표 근거가 없거나 상태별 캡처가 누락되면 6단계를 통과하지 못한다. 다른 프로젝트도 대표 근거 파일을 추가하면 같은 검사를 적용한다.
+
+### 검증 범위
+
+기본 `validationMode`는 `static`이다. 정적 캡처·토큰·레이아웃·웹 비교·사람 리뷰는 유지한다. 사용자가 요청한 경우에만 `control/project.json`에서 `"validationMode": "prototype"`으로 설정하고 `07-validation/prototype.json`에 실제 재생 결과를 추가한다.
+
+```json
+{"runs":[{"flow":"목록 복귀","result":"passed","evidence":"07-validation/prototype/return.mp4"}]}
+```
+
+요청된 흐름은 PRD와 대조한다. CLI는 기록 형식, 결과와 비어 있지 않은 근거 파일을 확인한다. 실제 재생 여부와 흐름별 충족 여부는 근거를 열어 별도로 검토한다. 정적 검증을 제품 동작 검증으로 보고하지 않는다.
