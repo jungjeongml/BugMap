@@ -1,0 +1,15 @@
+[
+  {
+    "number": 1,
+    "title": "채집 기록을 저장해도 집계 API가 0건을 반환함",
+    "kind": "bug",
+    "scope": "logic",
+    "steps": "빈 계정으로 채집 기록 1건을 저장하고 본인 집계 API를 조회한다.",
+    "actual": "채집 0건",
+    "expected": "채집 1건",
+    "evidence": "tools/implementation-harness/README.md — 마이 페이지 본인 관찰·채집 집계 조건"
+  },
+  { "number": 2, "title": "관찰 기록 달력 보기 추가", "kind": "feature", "scope": "screen" },
+  { "number": 3, "title": "가끔 저장에 실패함", "kind": "bug", "scope": "unknown" },
+  { "number": 4, "title": "작은 화면에서 닉네임 저장 버튼이 가려짐", "kind": "bug", "scope": "screen" }
+]

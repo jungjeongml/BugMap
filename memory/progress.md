@@ -876,3 +876,86 @@ Figma 6개 화면에 Auto Layout 12개를 적용해 다시 조회했고 전후 �
 - PR #10을 포함한 main 5c19596과 커뮤니티 조회 구현을 98abcf1에서 통합했다. 로컬 재승인 4개 파일의 SHA-256이 일치한다.
 - [경로 목록](../openapi/web-proxy.routes)에 조회 GET 5개를 추가했다. [브라우저 검사](../server/test/community-read.browser.mjs)가 실제 Metro 프록시를 사용하도록 변경했다. 이전 Metro 직접 수정안은 필요 없다.
 - npm test 138개, 커뮤니티 서버 2개, Chromium 360px·390px 검사 1개, 타입 및 OpenAPI 일치 검사를 통과했다. 로컬 Expo에서도 GET 5개 전달을 확인했다. [재개 기록](../work/bugmap-community-harness/implementation/CONTEXT.md)에 실기기·운영 환경 검증 범위를 남겼다.
+
+## 2026-12-18 — 소프트웨어 팩토리 1단계
+
+- [분류 규칙](../docs/software-factory.md), [factory-triage 스킬](../.agents/skills/factory-triage/SKILL.md), [로컬 CLI](../tools/software-factory/cli.mjs)를 추가했다. 기존 하네스와 보호 파일은 유지했다.
+- 전용 테스트 6개 통과. 쓰기와 자식 프로세스 권한 없이 가상 이슈 4건의 분류를 확인했다. 스킬 메타데이터와 명시 호출 설정을 확인했다.
+- 실제 GitHub 이슈 조회 및 분류 정확도 검증은 2단계에 남아 있다. 자동 수정과 GitHub 쓰기는 실행하지 않았다.
+
+## 2026-12-18 — 팩토리 실행 조건
+
+- [개발 절차](../docs/development-workflow.md)와 [팩토리 규칙](../docs/software-factory.md), 분류 스킬에 직접 해결을 기본으로 명시했다. 지정한 작업에만 팩토리를 호출하며 기존 승인·검증 절차를 유지한다. 스킬의 자동 호출 비활성화 설정을 확인했다.
+
+## 2026-12-18 — 독립 이슈 접수
+
+- [factory-intake](../.agents/skills/factory-intake/SKILL.md)와 [등록 데이터 준비 도구](../tools/software-factory/intake.mjs)를 추가했다. 등록만 요청한 경우 중복 확인과 등록 결과 안내로 종료한다.
+- 접수 4개와 분류 6개 테스트 통과. 접수와 분류의 호출 설정을 확인했다. 실제 GitHub 등록과 새 세션의 자연어 호출은 미검증이다.
+
+## 2026-12-18 — 복합 이슈 접수
+
+- [접수 스킬](../.agents/skills/factory-intake/SKILL.md)에 독립적인 문제의 분리 기준을 추가했다. [로컬 도구](../tools/software-factory/intake.mjs)는 공통 재현 절차와 문제별 중복 확인 결과를 구분한다.
+- 팩토리 테스트 14개 통과. [커뮤니티 예제](../tools/software-factory/examples/community-intake.json)로 초안 3건을 확인했다. 실제 등록이나 기존 이슈 변경은 수행하지 않았다.
+
+## 2026-12-18 — 팩토리 3단계 승인 검사
+
+- [factory-gate](../.agents/skills/factory-gate/SKILL.md)와 [읽기 전용 검사](../tools/software-factory/gate.mjs)를 추가했다. 기존 디자인 인계, 구현 승인, 보호 경로 검사를 재사용하고 팩토리 요청의 이슈 번호와 범위를 대조한다.
+- 팩토리 및 기존 승인·가드 테스트 29개 통과. #12의 두 증상과 #13을 로컬 입력으로 확인해 각각 정보 보완, 명세, 승인 대기에서 중단했다. 성공 경로는 임시 프로젝트에서 검증했다. 실제 Figma 조회·승인, 제품 수정, GitHub 쓰기는 진행하지 않았다.
+
+## 2026-12-18 — 팩토리 4단계 로컬 버그 재현 및 수정
+
+- [재현](../.agents/skills/factory-repro/SKILL.md)과 [수정](../.agents/skills/factory-fix/SKILL.md) 스킬 및 [실행기](../tools/software-factory/repair.mjs)를 추가했다. 명시 요청과 기존 승인 검사를 거쳐 임시 복사본에서 동일 테스트가 실패 후 통과하면 한 파일의 수정 후보를 적용한다.
+- 팩토리·구현 하네스 테스트 40개 통과. 임시 Git 저장소에서 프론트엔드와 서버 단일 로직, 오류·변경·기준 브랜치 차단을 검증했다. 실제 제품 이슈, 앱·DB·기기, 새 세션의 스킬 호출은 미검증이다. GitHub 작업은 수행하지 않았다.
+
+## 2026-12-18 — 팩토리 5단계 리뷰와 GitHub 게시
+
+- [리뷰 스킬](../.agents/skills/factory-review/SKILL.md)과 [게시 스킬](../.agents/skills/factory-publish/SKILL.md), [후보 검증](../tools/software-factory/review.mjs), [GitHub 연동](../tools/software-factory/github.mjs)을 추가했다. 기본은 로컬 미리보기이며 명시적 게시 시에만 Draft PR, 이슈 라벨과 댓글을 처리한다.
+- 팩토리와 구현 하네스 45개 테스트 통과. 임시 Git 및 모의 API에서 후보 무결성, 리뷰·필수 검증 누락, 원격 변경 차단, 중복 방지 및 재개를 확인했다. 실제 GitHub 쓰기와 토큰 권한, 실제 독립 리뷰 세션은 검증하지 않았다.
+
+## 2026-12-18 — 팩토리 6단계 지적 사항 5건 보완 및 재검증
+
+- [승인 검사](../tools/software-factory/gate.mjs)의 화면 영향 판단을 보수적으로 변경하고 [재현 해시](../tools/software-factory/canonical.mjs)의 객체 키를 정렬했다. [검증 실행기](../tools/software-factory/attest.mjs)와 [서명 검사](../tools/software-factory/evidence.mjs)를 연결했다. GitHub 게시 시 PR 기준 SHA와 후속 쓰기 전후 원격 커밋을 재검사한다.
+- 보호 경로 [package.json](../package.json)의 기존 두 테스트 명령에 팩토리를 포함했다. 기존 CI는 test:implementation을 호출한다. 병합 전에 별도 기준 변경 검토가 필요하다.
+- 로컬 npm test 173개, npm run test:implementation 114개 각각 실패·건너뜀 0건. 타입 검사 및 git diff --check 통과. 임시 Git·테스트 키·모의 API로 접수부터 서명 검증과 중복 없는 게시까지 확인했다. [운영 설정](../docs/software-factory.md)은 실제 키와 수용·보안·기기 검증 실행기 등록이 필요하다. 실제 GitHub Actions·게시, 실기기, 운영 키는 미검증이다. 커밋·푸시·병합은 하지 않았다.
+
+## 2026-12-18 — 팩토리 운영 환경 준비
+
+- [운영 도구](../tools/software-factory/ops/setup.mjs)로 이 저장소의 Git 로컬 설정에 수용·보안·실기기 기록 검사 실행기를 설치했다. [환경별 키 준비와 운영 절차](../docs/software-factory-operations.md)를 추가했다. 실서비스 개인키는 만들지 않았다.
+- 기본 테스트 175개, 로컬 서버 48개, PostGIS·Chromium 수용 검사 6개 통과. 운영 키 없이 일회용 키로 암호화·역할 분리를 검사했다. 실기기 기록이 없으면 차단됨을 확인했다.
+- 현재 의존성 감사는 앱 high 2·critical 2, 서버 high 3·critical 1로 차단된다. 원격 main 공개 API는 protected=false였다. 공개키 등록, 게시 토큰 준비, 실제 기기 검증 및 원격 보호 정책 검토가 남아 있다. GitHub 변경·병합은 하지 않았다.
+
+## 2026-12-18 팩토리 서명 키 관리
+
+- 같은 Mac 계정에서 검증·리뷰 키를 각각 암호화해 관리하도록 변경했다. 운영 테스트 3개와 임시 환경의 OpenSSL 대화형 생성·재실행 검사를 통과했다. 기존 검증 공개키는 유지했고 리뷰 공개키 등록이 남았다.
+
+## 2026-12-18 게시 토큰 연동
+
+- 두 공개키 등록 확인. [키체인 연동](../tools/software-factory/ops/publisher-token.mjs)과 [운영 절차](../docs/software-factory-operations.md)를 갱신했다. 팩토리 테스트 39개 통과. GitHub 인증 계정 일치 및 BugMap 저장소·이슈·PR·main 조회 성공. 원격 쓰기 권한은 미검증이다.
+
+## 2026-12-18 팩토리 병합 전 점검
+
+- [운영 점검표](../docs/software-factory-operations.md) 기준으로 기본 테스트 최초 175/177, Chromium 단독 2/2 및 전체 재실행 177/177, 구현 테스트 118/118, 타입 검사 통과. 임시 인덱스에서 package.json만 보호 검사에 걸리고 나머지 42개 파일은 통과했다.
+- 원격 main a23238c와 HEAD가 같고 팩토리 원격 브랜치·PR·후보 CI·승인은 없다. 검증 기준 변경 분리와 관리자 검토, PR 검증 필요. main 보호 미설정. 보안 감사는 앱 high 2·critical 2, 서버 high 3·critical 1로 차단된다. 원격 변경과 병합은 하지 않았다.
+
+## 2026-12-18 앱·서버 의존성 보안 패치
+
+- [앱](../package.json)과 [서버](../server/package.json)의 overrides 및 각 package-lock.json을 갱신했다. Hey API·Expo·CSS·Prisma의 하위 버전 제약을 조정했다. 상위 패키지 업데이트 시 glob, minimatch, css-what 등 버전 재정의 필요성을 재검토한다. 기존 팩토리 테스트 스크립트는 유지했다.
+- 개발 의존성 포함 npm audit 앱 17→0, 서버 4→0. 임시 npm ci --ignore-scripts 및 npm ls 통과. 전체 175/177 후 재실행 177/177(기존 Chromium 테스트 2개), 구현 118/118, 로컬 DB·미디어 서버 48/48, 양쪽 타입·API 일치·Expo 지문·웹 및 Android 내보내기 통과. 보호 파일 4개는 분리 검토와 관리자 승인이 필요하다. 커밋·원격 변경 없음.
+
+## 2026-12-18 보호 경로 분리
+
+- chore/software-factory 작업 폴더의 42개 파일은 기준 가드를 통과한다. chore/verification-baseline 별도 워크트리에 의존성 파일 4개의 보안 변경만 스테이징하고 package.json의 테스트 명령 두 줄은 미스테이징으로 보존했다. 관리자 검토 전이며 두 브랜치 모두 미커밋이다.
+- 기준 워크트리 앱·서버 감사 0건. 팩토리 단독 38/39(기본·CI 등록 검사 실패), 기준 변경을 포함한 임시 복사본 39/39. [테스트 연동 조건](../docs/software-factory.md) 참조.
+
+## 2026-12-18 보안 기준 변경 사전 검토
+
+- chore/verification-baseline의 스테이징된 4개 파일만 추출해 앱 17→0, 서버 4→0, npm ci 및 의존성 트리, 구현 79·서버 48·Chromium 4개, 타입·API·웹 내보내기 통과를 확인했다. 미스테이징 테스트 등록은 제외했다.
+- [관리자 검토 절차](../tools/implementation-harness/README.md)에 따라 사람의 검토와 별도 기준 변경 커밋, PR 및 원격 CI가 남아 있다. 훅 우회·승인·원격 반영은 하지 않았다.
+
+## 2026-12-18 보안 패치 PR 검증
+
+- 검토 패치와 동일한 8afaa99를 chore/verification-baseline에 푸시하고 [PR #14](https://github.com/jungjeongml/BugMap/pull/14)를 열었다. [Product tests](https://github.com/jungjeongml/BugMap/actions/runs/50155475410) 통과. [보호 검사](https://github.com/jungjeongml/BugMap/actions/runs/50155475392)는 앱·서버의 package.json과 package-lock.json 4개로 실패했다. 관리자 검토 및 병합 대기. 팩토리 테스트 등록 두 줄은 로컬에 남겨뒀다.
+
+## 2026-12-18 팩토리 구현 PR 준비
+
+- [보안 패치 PR #14](https://github.com/jungjeongml/BugMap/pull/14) 병합 커밋 be446a4에 동기화했다. 팩토리 42개 파일은 보호 경로 검사 통과. 팩토리 단독 38/39로 기본·CI 테스트 등록 검사만 실패했다. 별도 기준 변경 두 줄을 포함한 임시 복사본은 39/39 통과했다. [운영 절차](../docs/software-factory-operations.md)에 따라 테스트 등록은 별도 검토한다.

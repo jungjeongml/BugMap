@@ -1,0 +1,6 @@
+interface:
+  display_name: "BugMap 이슈 분류"
+  short_description: "제공된 이슈를 로컬에서 분류하고 근거와 다음 단계를 제시합니다."
+  default_prompt: "$factory-triage로 전달한 이슈를 분류하고 확인이 필요한 내용을 알려 줘."
+policy:
+  allow_implicit_invocation: false
