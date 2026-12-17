@@ -1,0 +1,14 @@
+{
+  "captures": {
+    "324:2296": {
+      "capture": "06-figma/captures/stage6-expiry-copy/324-2296-after.png",
+      "sha256": "7bc191fd6a4c11e591a0798cd1d63cabe49692866480d92e8796f523d8dfca3f"
+    },
+    "334:3944": {
+      "capture": "06-figma/captures/stage6-expiry-copy/334-3944-after.png",
+      "sha256": "e43eae8199518210d43b81ca847c0f475cb6e59d4cf22fbe3beba89527d7ebc9"
+    }
+  },
+  "message": "계속하려면 다시 로그인해 주세요.",
+  "staticOnly": true
+}

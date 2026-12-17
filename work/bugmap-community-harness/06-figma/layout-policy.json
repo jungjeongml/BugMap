@@ -1,0 +1,1533 @@
+{
+  "version": 2,
+  "mode": "content",
+  "reviewedFrames": [
+    {
+      "nodeId": "324:1226",
+      "reason": "fixed-layout",
+      "fingerprint": "657b9bc8c3fd6ac9ce11aecb96b93ff4bd042c285b0c6064c8900e7d705f8cbf"
+    },
+    {
+      "nodeId": "324:1251",
+      "reason": "deferred-feature",
+      "fingerprint": "ef093136e94e5c94175492c1c5ce5f7e2f8cb2724b766df3a1742cb08029d4f9"
+    },
+    {
+      "nodeId": "324:1317",
+      "reason": "fixed-layout",
+      "fingerprint": "4954ae973551369a5dd0dc5e4af32bbdf9b6ee9c3cb9cd1bd38e8d40738efad8"
+    },
+    {
+      "nodeId": "395:1790",
+      "reason": "fixed-layout",
+      "fingerprint": "cf65e3a54381858d11263c9448dc28c0d620243b5a95f47a8cd72542aaa0e467"
+    },
+    {
+      "nodeId": "395:1818",
+      "reason": "fixed-layout",
+      "fingerprint": "a239b33247bb46e2e288ed5abb75cab0e6181762329cf6704c2e03f7442307c7"
+    },
+    {
+      "nodeId": "343:4495",
+      "reason": "fixed-layout",
+      "fingerprint": "64cfaa6e3eb8174014258fb3bc9a9106390b724b4b1804abce252c7ed08bea09"
+    },
+    {
+      "nodeId": "343:4520",
+      "reason": "deferred-feature",
+      "fingerprint": "75c7a7aa2ac89a7a68a5a0194d993d4585e393b846f5b705080b300ac157656c"
+    },
+    {
+      "nodeId": "343:4586",
+      "reason": "fixed-layout",
+      "fingerprint": "7b800c19b553bb6df7558cc3e24b3b5bcb8f149825d4950f70e664b228f550c9"
+    },
+    {
+      "nodeId": "324:1472",
+      "reason": "fixed-layout",
+      "fingerprint": "23dea673078067a265bb007e23180c2fe9e0cf1402f64f09cbb41c9e67414585"
+    },
+    {
+      "nodeId": "324:1497",
+      "reason": "deferred-feature",
+      "fingerprint": "599ccb8fa1dceacf54b3700d26adad8e09e2caec5ebeb84b16a0d528e3724488"
+    },
+    {
+      "nodeId": "324:1563",
+      "reason": "fixed-layout",
+      "fingerprint": "6a0fb525477950611e9862798456bc0a407af7a30c97cc469e57f814a835b332"
+    },
+    {
+      "nodeId": "395:1762",
+      "reason": "fixed-layout",
+      "fingerprint": "cb2e000af8c8833d0e27e79f18da997504235466eafdafcdf7284ca7ead9211a"
+    },
+    {
+      "nodeId": "395:1876",
+      "reason": "fixed-layout",
+      "fingerprint": "6e9f2522efc014fe1ca3c03645ac4c81dbd9cbd6e63b34cee0d686e09a2db2a7"
+    },
+    {
+      "nodeId": "395:1846",
+      "reason": "fixed-layout",
+      "fingerprint": "873451bc9e4a47a1f87b82b2f67185d3ee68662bf13299c420f265eb14caf64f"
+    },
+    {
+      "nodeId": "324:1349",
+      "reason": "fixed-layout",
+      "fingerprint": "1b27e5e09a8dedc8e6f588116cc10af2917af7f248f2eca637a48054983c9c10"
+    },
+    {
+      "nodeId": "324:1374",
+      "reason": "deferred-feature",
+      "fingerprint": "079722662eb3e144b2551f935529852305ca0f15735489c4bd48d56e1da6bf8b"
+    },
+    {
+      "nodeId": "324:1440",
+      "reason": "fixed-layout",
+      "fingerprint": "ad2302058aeb33544c9f59476ea035e2c302b9bbe619ebcb00c1a7fefb3d486d"
+    },
+    {
+      "nodeId": "395:1963",
+      "reason": "fixed-layout",
+      "fingerprint": "42e250f142f39b46e8e2598dcf293499d991e0b50c3603d9ada6ca2c4417d1dc"
+    },
+    {
+      "nodeId": "395:1991",
+      "reason": "fixed-layout",
+      "fingerprint": "eacfdce161c0c2cd28e637a891e64a73176977bd758971b938f797d6ae9a1bbf"
+    },
+    {
+      "nodeId": "395:1906",
+      "reason": "fixed-layout",
+      "fingerprint": "ca734123189705beae691ebf54637620400b8b5d0c5b4b01e014855f50c1d747"
+    },
+    {
+      "nodeId": "395:1934",
+      "reason": "fixed-layout",
+      "fingerprint": "34a918ce4a260b9394b48b5931ea57b79f596f6c2b98585d2143f23597e04798"
+    },
+    {
+      "nodeId": "324:1047",
+      "reason": "fixed-layout",
+      "fingerprint": "c239de67e350276cf4b1131f767fd8003dc6a2497302fef0c76cfb417ed3dc72"
+    },
+    {
+      "nodeId": "324:930",
+      "reason": "fixed-layout",
+      "fingerprint": "2db1429c0ef79cfb566c9203b8df57102987c5104e15995e52695e5db2ffcb5b"
+    },
+    {
+      "nodeId": "324:945",
+      "reason": "deferred-feature",
+      "fingerprint": "877d3a9067256ec490d45898ba52eb6fb8f3066200d180e9a6b849b361053983"
+    },
+    {
+      "nodeId": "395:1632",
+      "reason": "fixed-layout",
+      "fingerprint": "0093a36c2f6881ccd8c141593f9b62ccfdb4d052cb1c51be4ebebe34b55d0c8d"
+    },
+    {
+      "nodeId": "395:1648",
+      "reason": "fixed-layout",
+      "fingerprint": "0e9c8984b7c53cac8c15bff4c7862dc54c24d5c8bb69bd772b7e257483a04619"
+    },
+    {
+      "nodeId": "343:5090",
+      "reason": "fixed-layout",
+      "fingerprint": "3bdf0d7f70aaddca8c8348bedd615af947429a867c12eb3cfa23d3aad77f7395"
+    },
+    {
+      "nodeId": "395:1680",
+      "reason": "fixed-layout",
+      "fingerprint": "bd45bed991dd8a63b697ddfa4aa80d7433305599c513083762f64fb21db43970"
+    },
+    {
+      "nodeId": "395:1664",
+      "reason": "fixed-layout",
+      "fingerprint": "48f9deb82b01a1066bb6978bf74e9b0c3bca5aaef8a4b2002f185c2e693eb707"
+    },
+    {
+      "nodeId": "324:1077",
+      "reason": "fixed-layout",
+      "fingerprint": "0c7da2061f3f24c44bb8282d2442a77e9e0917239960c6067f35a10c13dca41b"
+    },
+    {
+      "nodeId": "324:1092",
+      "reason": "deferred-feature",
+      "fingerprint": "501bc4861a922acd6a2ffa6fab372e4801f00b69087b85fb16a94b34acb661aa"
+    },
+    {
+      "nodeId": "324:1194",
+      "reason": "fixed-layout",
+      "fingerprint": "4be0c83c1b9e68daf6fd610a11d74f6718f8d07f27a9505b1caeefdfc1db53af"
+    },
+    {
+      "nodeId": "395:1728",
+      "reason": "fixed-layout",
+      "fingerprint": "6beab30109ca88629edcddb9f2ceffee817c9fe6d5da07ca1f5f31de60696183"
+    },
+    {
+      "nodeId": "395:1744",
+      "reason": "fixed-layout",
+      "fingerprint": "e887fad0dffa4dceb8e07e7eeaba9d3b0332197ec0f08ab314afe8315622ece0"
+    },
+    {
+      "nodeId": "395:1696",
+      "reason": "fixed-layout",
+      "fingerprint": "830f168309c92ea74e83832f1899c21d2d936f18be2a0c169d34f9617c475e3e"
+    },
+    {
+      "nodeId": "395:1712",
+      "reason": "fixed-layout",
+      "fingerprint": "edb52723964e52f11724322724e55edca2f13c1b3fb67c03c3954bd33e508b61"
+    },
+    {
+      "nodeId": "343:4601",
+      "reason": "fixed-layout",
+      "fingerprint": "b9a873fb23496a042856a42e4060d5492d0938626a6ae425ba447386bb7d04bf"
+    },
+    {
+      "nodeId": "343:4613",
+      "reason": "fixed-layout",
+      "fingerprint": "b289415bbada097f2532db27de91aab0822025bfab1e608dc090694ff3140686"
+    },
+    {
+      "nodeId": "324:1580",
+      "reason": "fixed-layout",
+      "fingerprint": "33258ec4abe99e48849b4f9fad98688b0b9b520b96a24bc9a9de87c82ef542c5"
+    },
+    {
+      "nodeId": "324:1592",
+      "reason": "fixed-layout",
+      "fingerprint": "77d6e3cda3b7360730bfe725d58330e8c6c5c97501c6f2593374b8c0b2e5fb33"
+    },
+    {
+      "nodeId": "413:1709",
+      "reason": "fixed-layout",
+      "fingerprint": "dd77e760a9d2177623d8fa9bff5a8ec395afcc6a41e924571c98b008d92634eb"
+    },
+    {
+      "nodeId": "413:1712",
+      "reason": "fixed-layout",
+      "fingerprint": "5bf864f0391dae5a64966d4922a96d54b093cccd0e1ac5bc4a102d3d445e9951"
+    },
+    {
+      "nodeId": "413:1718",
+      "reason": "fixed-layout",
+      "fingerprint": "e4e99f59d13374fb5f4fa8378b3bd2d3c81d0633d2ea152a0562740eba7fc3f5"
+    },
+    {
+      "nodeId": "413:1730",
+      "reason": "fixed-layout",
+      "fingerprint": "43525038b1beb4006c6364e79f6c038372fdef3432785bd0c3979e40e511aad7"
+    },
+    {
+      "nodeId": "413:1797",
+      "reason": "fixed-layout",
+      "fingerprint": "4b2831f76d33eb2cae2dfccebacd4794f64ad6bf63be0a31663c17a2f18e4c90"
+    },
+    {
+      "nodeId": "413:1800",
+      "reason": "fixed-layout",
+      "fingerprint": "63dca53d41b3588327ee1f96292c4c8bd103cb3692088088f704d8acf8185896"
+    },
+    {
+      "nodeId": "413:1806",
+      "reason": "fixed-layout",
+      "fingerprint": "634a6b69ef514f9c1a409de38bd46eccd19732625eae6b96785520c589c6bad3"
+    },
+    {
+      "nodeId": "413:1818",
+      "reason": "fixed-layout",
+      "fingerprint": "d7e9250d0fb967ac1c860344812610c010855c2adb1a2faf80d3de4ad1c7be8b"
+    },
+    {
+      "nodeId": "413:1734",
+      "reason": "fixed-layout",
+      "fingerprint": "cc0e2ac2ac6937d1eb7a1435c25253eb8c9f5e11ee575a925be84d8751f5da57"
+    },
+    {
+      "nodeId": "413:1737",
+      "reason": "fixed-layout",
+      "fingerprint": "ccf7cf9d5b482ac9dee628fd4bbe8277e9606bde91a64c20064871a027e001c6"
+    },
+    {
+      "nodeId": "413:1743",
+      "reason": "fixed-layout",
+      "fingerprint": "d906780460fc8d6608370859f5619b1b7d6cb76fca1383bdcc9a7b116947ab99"
+    },
+    {
+      "nodeId": "413:1755",
+      "reason": "fixed-layout",
+      "fingerprint": "4b081cd76190b5870d05bf6b3ef4a858b7d3246f36eb6ce77008c50c4c15b828"
+    },
+    {
+      "nodeId": "324:1199",
+      "reason": "fixed-layout",
+      "fingerprint": "563d06ff73b859a990bddf4faaf73780f0c5308db0c22e0144d9163e2cf71fe8"
+    },
+    {
+      "nodeId": "324:1322",
+      "reason": "fixed-layout",
+      "fingerprint": "65a494ebede671eb38db8a861495a2ec414d3cd34c2f02fac86ac68752e4ff2f"
+    },
+    {
+      "nodeId": "413:1981",
+      "reason": "fixed-layout",
+      "fingerprint": "3e4e9e7e9d84f787b6c29d624012f3fa8ece2c5ae9bf2ad71394e1fe2f5e8c4a"
+    },
+    {
+      "nodeId": "413:1984",
+      "reason": "fixed-layout",
+      "fingerprint": "f1bd29acc8e8fa5b2acba8116cb8332611a269895e899e2079aa63965052da80"
+    },
+    {
+      "nodeId": "413:1989",
+      "reason": "fixed-layout",
+      "fingerprint": "fc31243699b74fba8d2cdfd5ff228b97f9cb0bccbc725723e30a14579de17d14"
+    },
+    {
+      "nodeId": "413:2007",
+      "reason": "fixed-layout",
+      "fingerprint": "c90d7b213669a65be069c2f003ff522e81256ae10fccf147499d50e8f7fffe18"
+    },
+    {
+      "nodeId": "413:2010",
+      "reason": "fixed-layout",
+      "fingerprint": "886cb9a3958c87724bf4b055ca7e9dcf64492bad5a9e61c1c2cd5f425c87b529"
+    },
+    {
+      "nodeId": "413:2015",
+      "reason": "fixed-layout",
+      "fingerprint": "a608550d79e4559dacd2a99669b8415dc3b51b49438841104f4f429c32ccd2e6"
+    },
+    {
+      "nodeId": "413:1994",
+      "reason": "fixed-layout",
+      "fingerprint": "731d5a8a5ce8a14e2128ac7fdd646acec2e0b5b6decb7a4e18d56fd31e73ff80"
+    },
+    {
+      "nodeId": "413:1997",
+      "reason": "fixed-layout",
+      "fingerprint": "7fafd0f98f6ed1cad7b5a0aada453680a87743031b382bbbf3dd63182fa88ae8"
+    },
+    {
+      "nodeId": "413:2002",
+      "reason": "fixed-layout",
+      "fingerprint": "2744e85c70a4759a1f0391db5fbbe0701735b8ee9ad8d026e3fecfc5a138dbaa"
+    },
+    {
+      "nodeId": "324:1613",
+      "reason": "fixed-layout",
+      "fingerprint": "94b0bd1ef29b96c8f0a697dcf6b373dadfc11aef2788ac1ba6d9accbcc1a42ec"
+    },
+    {
+      "nodeId": "324:905",
+      "reason": "fixed-layout",
+      "fingerprint": "852f19cfdaf8a718a85058f3b5fbe5bdf625209826c5d9cd496985a23ee90e53"
+    },
+    {
+      "nodeId": "324:1052",
+      "reason": "fixed-layout",
+      "fingerprint": "1041d1fff8001bf59943f88ceebc2625904813bf65d5a682e2e4a8c600e1ae9f"
+    },
+    {
+      "nodeId": "413:1729",
+      "reason": "parent-layout",
+      "fingerprint": "6007683aa977886582a5a54555e2deb2f09b9551f2274e23f6d234f8257fa2f6"
+    },
+    {
+      "nodeId": "413:1817",
+      "reason": "parent-layout",
+      "fingerprint": "7eb56e341e551d231269501ad36ca502deffc08a8991abb578166cc20363eb74"
+    },
+    {
+      "nodeId": "413:1754",
+      "reason": "parent-layout",
+      "fingerprint": "5bbc430bbeca0746db813cc92cc1480a35d138069f2a3e3ea82ce76616bd3763"
+    },
+    {
+      "nodeId": "324:1200",
+      "reason": "fixed-layout",
+      "fingerprint": "ab5d817c7eb2c90089846469b4b5ccf793af32bdaf1802a90f3480458588fd02"
+    },
+    {
+      "nodeId": "324:1221",
+      "reason": "parent-layout",
+      "fingerprint": "25b67ff0a72e8f389a3a447d15459e0a5c1296c1a781626a3b3819718afb92f9"
+    },
+    {
+      "nodeId": "324:1224",
+      "reason": "parent-layout",
+      "fingerprint": "37652989e804b03ec334d000eb577ad69ad3901b71a2e8409505be2bbfd4da34"
+    },
+    {
+      "nodeId": "324:1249",
+      "reason": "parent-layout",
+      "fingerprint": "552af690df158b9ceaeb69410d1bdca7a99fbd42f1dcc41809f5ee9bbc12975f"
+    },
+    {
+      "nodeId": "324:1260",
+      "reason": "parent-layout",
+      "fingerprint": "062c15f185039e97fffecb623fbc0189d91c7f96fb33ed83ea3f856a1985365b"
+    },
+    {
+      "nodeId": "324:1262",
+      "reason": "parent-layout",
+      "fingerprint": "7fa26a07b44dd8287ec61a52f7342c180c06a9f7af1a962f8e3c5a53f6c569f8"
+    },
+    {
+      "nodeId": "324:1265",
+      "reason": "parent-layout",
+      "fingerprint": "a987575fec6064277803b9c06e79f27ef1cf9fd60ced3a13d18ec3a68ff3ba5d"
+    },
+    {
+      "nodeId": "324:1267",
+      "reason": "parent-layout",
+      "fingerprint": "1c4160e7d462dc70383fa3897dc5e475f3f66d970dde1b5cee0d0b93f428012e"
+    },
+    {
+      "nodeId": "324:1272",
+      "reason": "parent-layout",
+      "fingerprint": "fdbe36e16bd3a4dca7f9bf9e39eaa932b33f9d328a35a6f4a470fa6549f0db2a"
+    },
+    {
+      "nodeId": "324:1274",
+      "reason": "parent-layout",
+      "fingerprint": "9d40677ff51aeef07b5c76a576ec2781f3e3669b7b56843a2725857d359c6769"
+    },
+    {
+      "nodeId": "324:1277",
+      "reason": "parent-layout",
+      "fingerprint": "9e01937ac0f846124b5dfbd3f7d45ad7e946166b09c09a73c6f5c944b2e3e6f6"
+    },
+    {
+      "nodeId": "324:1279",
+      "reason": "parent-layout",
+      "fingerprint": "44d35ed07fb1319e9c2b90bc0192fe77a9bbdc07dc78486efa55f503195ef685"
+    },
+    {
+      "nodeId": "324:1284",
+      "reason": "parent-layout",
+      "fingerprint": "fe67175c8836bfb6ab1581a255aceee665fa464e5d7ea28b0c164c1f6d1eb25b"
+    },
+    {
+      "nodeId": "324:1286",
+      "reason": "parent-layout",
+      "fingerprint": "61a0c46784cd383122e786c8c770aa84feb4bad71059ce1028a55cddf067eb29"
+    },
+    {
+      "nodeId": "324:1289",
+      "reason": "parent-layout",
+      "fingerprint": "6853ab05feaab5651260f6dbb69ef5ce84e07a9bd71f804d2d3908aafd668c3c"
+    },
+    {
+      "nodeId": "324:1291",
+      "reason": "parent-layout",
+      "fingerprint": "1c0bc72262e549be42acd5042635dede6e9ed8c204e42f5448c043b40cd00e1f"
+    },
+    {
+      "nodeId": "324:1299",
+      "reason": "parent-layout",
+      "fingerprint": "25c0143b0df91b14555d3db5803f5f5111fee350612b4adf22ccbecad2599f49"
+    },
+    {
+      "nodeId": "324:1306",
+      "reason": "parent-layout",
+      "fingerprint": "4c606403f272274e46ebd4621fb621b5745a3af77e22e14196bccd08a4a19518"
+    },
+    {
+      "nodeId": "324:1311",
+      "reason": "parent-layout",
+      "fingerprint": "7936a11cc452c55b13418e060b2cb9c685e78bbe7f28c6ef99b8c762b11e2f49"
+    },
+    {
+      "nodeId": "324:1320",
+      "reason": "fixed-layout",
+      "fingerprint": "b4c1bb8fa576921f86c3b584bc4f89a7ef29028ef259bcec79331cf110fbc621"
+    },
+    {
+      "nodeId": "395:1785",
+      "reason": "parent-layout",
+      "fingerprint": "913af415526d4f745c8a9fba2a04da19fd7a1ab02e051fb93d234e9f4e552d7e"
+    },
+    {
+      "nodeId": "395:1788",
+      "reason": "parent-layout",
+      "fingerprint": "a043e0ca52677b932f00edf2bb24f79fa3682d2d08c3773f568f54081c72ae22"
+    },
+    {
+      "nodeId": "395:1813",
+      "reason": "parent-layout",
+      "fingerprint": "3d93a5f17951d5387bd6e831895a2b32e073dfc338b41520872b48d3e1cbe290"
+    },
+    {
+      "nodeId": "395:1816",
+      "reason": "parent-layout",
+      "fingerprint": "6fb6728da57e6435acb498beb178445c8d3a21e61549ba40592a88921d4c1cdf"
+    },
+    {
+      "nodeId": "343:4568",
+      "reason": "parent-layout",
+      "fingerprint": "b45310e2fbc8eec63a7e242742f5568de39c0618587a7f1411ed3818310c41a3"
+    },
+    {
+      "nodeId": "343:4575",
+      "reason": "parent-layout",
+      "fingerprint": "3f745ae00d2700313b5f326899c6d1dd3c2a2a1082dd71a11a9ca35c66cba1ad"
+    },
+    {
+      "nodeId": "343:4580",
+      "reason": "parent-layout",
+      "fingerprint": "fa7fb423b7a2de05f78bbb422df01645148f7a13f72d20b5c2a8d53f72135d07"
+    },
+    {
+      "nodeId": "324:1446",
+      "reason": "parent-layout",
+      "fingerprint": "c908a182dc394f91a68a624b21198b4bd32180018ed8acfb73b724c0d0af08b5"
+    },
+    {
+      "nodeId": "324:1467",
+      "reason": "parent-layout",
+      "fingerprint": "6672698f3003785e3c966500bb9f302623ddf4d99a727a6796c55cbafb162859"
+    },
+    {
+      "nodeId": "324:1495",
+      "reason": "parent-layout",
+      "fingerprint": "aaa842714b84a1a0e90a5e1d4624983a5d61d412c1549b3c311b538613558e8f"
+    },
+    {
+      "nodeId": "324:1506",
+      "reason": "parent-layout",
+      "fingerprint": "20d147be01959d25ad3e410924513a802ad0305a8ab5d66dfc1d107e634a6b2b"
+    },
+    {
+      "nodeId": "324:1508",
+      "reason": "parent-layout",
+      "fingerprint": "5f96f2ed532956ab98c440f20342f8e9804952c334839769b3ca886bfc477325"
+    },
+    {
+      "nodeId": "324:1511",
+      "reason": "parent-layout",
+      "fingerprint": "be2733bf07043edbbf6e43ba8145a3c33381b679f25e916f02f003c0899404c0"
+    },
+    {
+      "nodeId": "324:1513",
+      "reason": "parent-layout",
+      "fingerprint": "7c7d13a8d024adf844ab6e1efe294237bf200a4cf93cf052da74f73a92b5d429"
+    },
+    {
+      "nodeId": "324:1518",
+      "reason": "parent-layout",
+      "fingerprint": "89f14bc60e7178cb39f42677e421a3a1c0eeec6516a34782053a97702d821b1c"
+    },
+    {
+      "nodeId": "324:1520",
+      "reason": "parent-layout",
+      "fingerprint": "6504ef64f56ccebd29fa5b16117f7a8337723b8cfa3942b64ef7616eb4502de2"
+    },
+    {
+      "nodeId": "324:1523",
+      "reason": "parent-layout",
+      "fingerprint": "1c94468735f3e1b91d5135fa40cd56b0b1a30e4bc63af26cb2ba449ff98b7bdc"
+    },
+    {
+      "nodeId": "324:1525",
+      "reason": "parent-layout",
+      "fingerprint": "782fcb8cf088caef027a6a10ba44d6f3a243c8a198605f63c130ae7c59eeddc0"
+    },
+    {
+      "nodeId": "324:1530",
+      "reason": "parent-layout",
+      "fingerprint": "eb065bbc73944d7be09209f166710442935c903c0b24955c77b4c16db215f0e1"
+    },
+    {
+      "nodeId": "324:1532",
+      "reason": "parent-layout",
+      "fingerprint": "05d90b09bebde9d714458398d23fe71adc87958da98e18ab9993f1ee868b2fc9"
+    },
+    {
+      "nodeId": "324:1535",
+      "reason": "parent-layout",
+      "fingerprint": "91487cf1022b06dc7eef6def96cb1f3379174c9d19e207a0eed1148866bc752e"
+    },
+    {
+      "nodeId": "324:1537",
+      "reason": "parent-layout",
+      "fingerprint": "346ba766f7986668846008a27b5a799d995f2205607239277c22a4bda074eb88"
+    },
+    {
+      "nodeId": "324:1545",
+      "reason": "parent-layout",
+      "fingerprint": "b3dea7266053533c3acc2ea581b853add9a2d52e30c5e0711a71380c4ff97e70"
+    },
+    {
+      "nodeId": "324:1552",
+      "reason": "parent-layout",
+      "fingerprint": "7886d364f53a9a9ccc8849805ab39b540d387abc01147e6f35a6e0b359c24a17"
+    },
+    {
+      "nodeId": "324:1557",
+      "reason": "parent-layout",
+      "fingerprint": "8b03b2993d20cdefbcd24eefcab56f2d491c3abea2a325f39f5ed7dedc9765cf"
+    },
+    {
+      "nodeId": "324:1566",
+      "reason": "fixed-layout",
+      "fingerprint": "e2b07bf8090105bb58976239a8de7f00b4252e823149bf601a82575a5c8eaaef"
+    },
+    {
+      "nodeId": "324:1567",
+      "reason": "fixed-layout",
+      "fingerprint": "bf5ba310dfcb6ebb75491f86493b1038725c162752eae552933bbc379ec5a31d"
+    },
+    {
+      "nodeId": "324:1570",
+      "reason": "parent-layout",
+      "fingerprint": "488e3cc4b102ccfcaeecd0bed2851630990c2d9c6b15aac6be1b1776b6c8e8a9"
+    },
+    {
+      "nodeId": "324:1577",
+      "reason": "parent-layout",
+      "fingerprint": "85dab84f9150f26b46de5ef02e740eafd3aab7d7de3a2e17bae44660aebe8948"
+    },
+    {
+      "nodeId": "324:1587",
+      "reason": "parent-layout",
+      "fingerprint": "6db5e2be0f0bef75f7c98ed7364a5b82e984c72adfb2795ff0501bc0b4160f57"
+    },
+    {
+      "nodeId": "324:1599",
+      "reason": "parent-layout",
+      "fingerprint": "3d571d6c514417869beae863513688c8d0c2f27f471b1f84c883fdc692ee8bcd"
+    },
+    {
+      "nodeId": "324:1611",
+      "reason": "fixed-layout",
+      "fingerprint": "59b776c6b12668ce7d29415090b47289d7910c9f5c53f43084c6f476d5bf0934"
+    },
+    {
+      "nodeId": "395:1757",
+      "reason": "parent-layout",
+      "fingerprint": "b4a2c17cf68d6754e843580f321746e3b1d537fbb30e5cb5653922e3c8a7b329"
+    },
+    {
+      "nodeId": "395:1760",
+      "reason": "parent-layout",
+      "fingerprint": "daadb53877f95f98203da2c50145a7f85b3ae10135acbc067f48de455a5bc5f6"
+    },
+    {
+      "nodeId": "395:1871",
+      "reason": "parent-layout",
+      "fingerprint": "64e198a54240c1bee1217bc9f746e721f25346290a92ea4586431c0423813c7e"
+    },
+    {
+      "nodeId": "395:1874",
+      "reason": "parent-layout",
+      "fingerprint": "1db1613129f3391db5ee28ccf5bf7d06625c0788d6a0a958ef78c02190e54f1c"
+    },
+    {
+      "nodeId": "395:1841",
+      "reason": "parent-layout",
+      "fingerprint": "ed66c6670d38b849bdca6745c3b72ce237a2c19ccbc011525f797d5154476393"
+    },
+    {
+      "nodeId": "395:1844",
+      "reason": "parent-layout",
+      "fingerprint": "cd1d4838810346d7efbb27581380b9c03aab0ddcd6c487badbc120f7934b3d4d"
+    },
+    {
+      "nodeId": "324:1323",
+      "reason": "fixed-layout",
+      "fingerprint": "30576404b197013bfca75739a352c35ff3c6a533fc2442ec0626b420a44e8a62"
+    },
+    {
+      "nodeId": "324:1344",
+      "reason": "parent-layout",
+      "fingerprint": "449092bc39dc5bbafe98d81543d2d7079ce194ac5789b8a5cd076406ca460ca8"
+    },
+    {
+      "nodeId": "324:1347",
+      "reason": "parent-layout",
+      "fingerprint": "d76dbe0d331b92fa528976e7ab92d6c2d4c8cfb0c44de6c8abbfce1c53c85cf0"
+    },
+    {
+      "nodeId": "324:1372",
+      "reason": "parent-layout",
+      "fingerprint": "7ee2c584d1d5c7c365df67386159b09ff8d6938f98efdf10b85b7eff3cf34039"
+    },
+    {
+      "nodeId": "324:1383",
+      "reason": "parent-layout",
+      "fingerprint": "f760c8ae65990fe13c6676dcf329a65bf3dfd518c25a9e68cdb7b4862db9b0bc"
+    },
+    {
+      "nodeId": "324:1385",
+      "reason": "parent-layout",
+      "fingerprint": "643dd6b2ba9364d71cacb2b6e832d948d278b0e528bda7dc43b12f7a3780695e"
+    },
+    {
+      "nodeId": "324:1388",
+      "reason": "parent-layout",
+      "fingerprint": "e34938d31ebb45a965290b5f8de539ce01f3ee1e99501df1a3401de7c836a319"
+    },
+    {
+      "nodeId": "324:1390",
+      "reason": "parent-layout",
+      "fingerprint": "2230c8c929a908dcb6d37cabc90a8979e88dd5a82f1dc3f092689a5453eab7cf"
+    },
+    {
+      "nodeId": "324:1395",
+      "reason": "parent-layout",
+      "fingerprint": "9e0acc04937bf0424800b071378b55d915b8affb5b2d6a222c493f373af50f00"
+    },
+    {
+      "nodeId": "324:1397",
+      "reason": "parent-layout",
+      "fingerprint": "99644f1094de8190f007ea91f9805b5d54519e4e2cde982efa5b6a210183a913"
+    },
+    {
+      "nodeId": "324:1400",
+      "reason": "parent-layout",
+      "fingerprint": "770406611de6e63d8e56fba02392888691c5c3658b3ed035fdd35afe3dab70fe"
+    },
+    {
+      "nodeId": "324:1402",
+      "reason": "parent-layout",
+      "fingerprint": "971856433ba7d04f1e227224c301e7caa2083b418ee6f89b38edde96843091c6"
+    },
+    {
+      "nodeId": "324:1407",
+      "reason": "parent-layout",
+      "fingerprint": "293740443d40268b1fbbcbb12ad6236d9650710887926a13034f519f4baf60b2"
+    },
+    {
+      "nodeId": "324:1409",
+      "reason": "parent-layout",
+      "fingerprint": "626dc486d5906069f45a8e6afed71cf4222491921a8cc35e17dc3957be296c8b"
+    },
+    {
+      "nodeId": "324:1412",
+      "reason": "parent-layout",
+      "fingerprint": "77646b949451e0f81326cd0b6ebaeddb21f0acddf225f8aa7da076333f72d146"
+    },
+    {
+      "nodeId": "324:1414",
+      "reason": "parent-layout",
+      "fingerprint": "c071308f51784271435be74361b034e2f006bffb29736432d8777c679d0f17af"
+    },
+    {
+      "nodeId": "324:1422",
+      "reason": "parent-layout",
+      "fingerprint": "9d861acd295bb7a2e2ea48d9c99081c4fdb615a30f34be6f1f66699f8e5062f9"
+    },
+    {
+      "nodeId": "324:1429",
+      "reason": "parent-layout",
+      "fingerprint": "e3ab7134f84fb3e79576388635ec1234d54bfb7c706369ab06c6226b96a7231c"
+    },
+    {
+      "nodeId": "324:1434",
+      "reason": "parent-layout",
+      "fingerprint": "ab3953b5116a901334889c05142d16fe1012b8304faff0bf36fb696c22690f03"
+    },
+    {
+      "nodeId": "324:1443",
+      "reason": "fixed-layout",
+      "fingerprint": "924d7451f0b5b3a6ce6ec01cd9759409eabfac27f75d442d035781cf0e0de238"
+    },
+    {
+      "nodeId": "395:1958",
+      "reason": "parent-layout",
+      "fingerprint": "0ecb11799702de9994a296291c716d1c1faea4540ac5b7a1f1d6e7706e3bc8c3"
+    },
+    {
+      "nodeId": "395:1961",
+      "reason": "parent-layout",
+      "fingerprint": "8bd6d0ba90d38f291e9c0f2c60b73dfd74624f5e94153ac2dfe02c1663ebb5e0"
+    },
+    {
+      "nodeId": "395:1986",
+      "reason": "parent-layout",
+      "fingerprint": "ad083173b3b8459f81bc29d351f3ebc8c8cb88d115b28c1379b075c98141143a"
+    },
+    {
+      "nodeId": "395:1989",
+      "reason": "parent-layout",
+      "fingerprint": "88b9e8357b5f4c2e287cabad5c6217b0d184bd62a4534033e8e3f65018d6e04f"
+    },
+    {
+      "nodeId": "395:1901",
+      "reason": "parent-layout",
+      "fingerprint": "e2fe3732be687f176f0890c41e757b9435462cfc3e9de236bc76d432ed12ec6c"
+    },
+    {
+      "nodeId": "395:1904",
+      "reason": "parent-layout",
+      "fingerprint": "752e10991984cca884170d385b058c17932c1d659846fb34894988ea1f48485b"
+    },
+    {
+      "nodeId": "395:1929",
+      "reason": "parent-layout",
+      "fingerprint": "ddf71635c46a8e386803abaeee105462fca6f4a8e6554b5dfcb697a750bfdd2b"
+    },
+    {
+      "nodeId": "395:1932",
+      "reason": "parent-layout",
+      "fingerprint": "0cac6fc73d0160bf8d1472d76d47e07f43dcfca1d9453d167f5e053dcf41a53a"
+    },
+    {
+      "nodeId": "324:1614",
+      "reason": "fixed-layout",
+      "fingerprint": "929fe0c6bfd1333b42e6a9217c9456e3131f07b2a97cc7be2be8ca4f5623eaf6"
+    },
+    {
+      "nodeId": "324:1639",
+      "reason": "parent-layout",
+      "fingerprint": "7d4b560bdebd954977a9029e10fc592bcaab3d13b3009d7311c1729cf0be7e33"
+    },
+    {
+      "nodeId": "324:1647",
+      "reason": "parent-layout",
+      "fingerprint": "66a43f13dbac19378fef125c4c2f998184453f4ff41af0c55afd911512cb53b6"
+    },
+    {
+      "nodeId": "324:1659",
+      "reason": "parent-layout",
+      "fingerprint": "dd43c048ba0bc69c34566a57ac514bfa0e9f1da6b39a2aa6cd1dbcfaeb5f65a9"
+    },
+    {
+      "nodeId": "324:1663",
+      "reason": "parent-layout",
+      "fingerprint": "debd4016a61edc7f1909f3ee325cbf66b812d6ea1baa412a064b70f357d176ba"
+    },
+    {
+      "nodeId": "324:1665",
+      "reason": "parent-layout",
+      "fingerprint": "d02562b8ef4709c9f4077691ca8a83d40cd2d5db89d8dec28bcd213fa605e0f0"
+    },
+    {
+      "nodeId": "324:1674",
+      "reason": "parent-layout",
+      "fingerprint": "0bd3e048f5bc5c9b53f3d602a67dc713c59163c5a8ba31c12f83b308e24ea66c"
+    },
+    {
+      "nodeId": "324:1676",
+      "reason": "parent-layout",
+      "fingerprint": "3dfc1c34bb34d7ce83c163ee951b3134bf788193ae9322e67dfb98443c1141cc"
+    },
+    {
+      "nodeId": "324:1684",
+      "reason": "parent-layout",
+      "fingerprint": "396d84809cecc01406e82ae97a279c23a469c7c24553025b505a339568625aa5"
+    },
+    {
+      "nodeId": "324:1686",
+      "reason": "parent-layout",
+      "fingerprint": "ae69ef8275fafe00944c7a0a24610247f10397fb9a35d843f7f5f0d41a936d90"
+    },
+    {
+      "nodeId": "324:1688",
+      "reason": "fixed-layout",
+      "fingerprint": "5ad55ea097f66cfa05dd4c1a934bc70c39bf504c73794b3e653f0c477c2123e8"
+    },
+    {
+      "nodeId": "324:1003",
+      "reason": "parent-layout",
+      "fingerprint": "cd37a3211094da0d459f5e870a2266e7ec4a03bd42437e68db56cfd111829325"
+    },
+    {
+      "nodeId": "324:1007",
+      "reason": "parent-layout",
+      "fingerprint": "71d08e677ff29bad077c999d89f1406afe29998b03da85e4ca965019d3446761"
+    },
+    {
+      "nodeId": "324:1009",
+      "reason": "parent-layout",
+      "fingerprint": "482352a18fe948b8726937be48bdf6fe1ad6772e78be14f5ea237dc4bd44a102"
+    },
+    {
+      "nodeId": "324:1012",
+      "reason": "parent-layout",
+      "fingerprint": "965b644d258733a85f439ea3e7bf55bf6105283822e2e51579b35aba42375c84"
+    },
+    {
+      "nodeId": "324:1014",
+      "reason": "parent-layout",
+      "fingerprint": "fce84d0a18e4e3066a0ac71d7ac193c773754f8d1f5aa6a3f56f42af271d1383"
+    },
+    {
+      "nodeId": "324:1016",
+      "reason": "parent-layout",
+      "fingerprint": "ed469c76173c5c7e9e6ae0e44dab15212059a11884d1169360217e93e1c8efa1"
+    },
+    {
+      "nodeId": "324:1021",
+      "reason": "parent-layout",
+      "fingerprint": "2a1f2e68315f206c414981b7695169ab38cc904f49963a7de1d0847b67c83012"
+    },
+    {
+      "nodeId": "324:1029",
+      "reason": "parent-layout",
+      "fingerprint": "f62b3a7712c8f8a5309014e3c01471de9be3f2f734742c8aa73763dafc9842dd"
+    },
+    {
+      "nodeId": "324:1036",
+      "reason": "parent-layout",
+      "fingerprint": "123b1c8c84f978c0d76aba20413cce48666146e96886e4e4a5b7061c7adfce17"
+    },
+    {
+      "nodeId": "324:1041",
+      "reason": "parent-layout",
+      "fingerprint": "563519fef1d74ea6b902094d86fad098df781f9bcc70140b602240a2e33f97b7"
+    },
+    {
+      "nodeId": "324:1050",
+      "reason": "fixed-layout",
+      "fingerprint": "a3611a1d7c91b28bae56fcc00c2966ab51f6c8d822d8e1af8d3270a1c908a5c2"
+    },
+    {
+      "nodeId": "324:906",
+      "reason": "fixed-layout",
+      "fingerprint": "9ce7ba7f11761c4331087318efb1be8f9e0e778fc7928fe62953be463d160474"
+    },
+    {
+      "nodeId": "324:927",
+      "reason": "parent-layout",
+      "fingerprint": "78d621ab17d7a5cdd6c792cd0ba5fe5c0d95a6654d9785fd8c8b6da27794e24f"
+    },
+    {
+      "nodeId": "324:934",
+      "reason": "parent-layout",
+      "fingerprint": "eed930ac3062ccd27bcfdbaf526cf2ef6e091dbd21c4fc31d6ce9d87de1fbab4"
+    },
+    {
+      "nodeId": "324:943",
+      "reason": "parent-layout",
+      "fingerprint": "0c76ea352698bfbcf85c90fd73b82d471888cc0b546b2b14243207038fed6e09"
+    },
+    {
+      "nodeId": "324:953",
+      "reason": "parent-layout",
+      "fingerprint": "b32fd0642417ebb96b76fffd515fa763d9c535812404b1bc0437c82f4ee449bf"
+    },
+    {
+      "nodeId": "324:955",
+      "reason": "parent-layout",
+      "fingerprint": "0540ea22219552260d05f5755774a939ea25260b84d2f8ae8f7d76cb8f33950b"
+    },
+    {
+      "nodeId": "324:958",
+      "reason": "parent-layout",
+      "fingerprint": "4da08d60a76bacecfee2d48ccf0d0c8784fa9ec5248992c25d0e101fa7db38d4"
+    },
+    {
+      "nodeId": "324:960",
+      "reason": "parent-layout",
+      "fingerprint": "6705dde2c3b3504fad2f322e27d8d846103b7da6071ff90130f4821c5499da1c"
+    },
+    {
+      "nodeId": "324:962",
+      "reason": "parent-layout",
+      "fingerprint": "2d9d4fdcb9f2d5b9eeba97a5ec64dd86cd8dff063ffc93e7f3570ebb03ce0628"
+    },
+    {
+      "nodeId": "324:967",
+      "reason": "parent-layout",
+      "fingerprint": "980919d7907baf171a339cca86770dca79e4e23455e0bc7a234070ce2d21ed7a"
+    },
+    {
+      "nodeId": "324:971",
+      "reason": "parent-layout",
+      "fingerprint": "bb8f8aa46bfd6b8a2e8fcbc0bf173ed6e8dbc8b1f55d674a44f68cd9cfbcf41e"
+    },
+    {
+      "nodeId": "324:973",
+      "reason": "parent-layout",
+      "fingerprint": "a3238b4229e394abcf5ad07a285147982387805738f5a3b7f4680a48284f1624"
+    },
+    {
+      "nodeId": "324:976",
+      "reason": "parent-layout",
+      "fingerprint": "b8604611e17a5cb1ae84cdd6692c76454befbf3c6198426c95fdce87efd7839f"
+    },
+    {
+      "nodeId": "324:978",
+      "reason": "parent-layout",
+      "fingerprint": "a1bbd625d4049ea4c1a96c8e1b6b86f83f9bf566679e66f1deebcb9c112b66dd"
+    },
+    {
+      "nodeId": "324:980",
+      "reason": "parent-layout",
+      "fingerprint": "50647be720d37964ab7ce3c82e6f37f196eb4c1047be9561c343c63ff2c456da"
+    },
+    {
+      "nodeId": "324:985",
+      "reason": "parent-layout",
+      "fingerprint": "614df4dda9ea774ed3002a5cd9d9e56c44cfaa502272c3a73f37ec1fece632ee"
+    },
+    {
+      "nodeId": "324:989",
+      "reason": "parent-layout",
+      "fingerprint": "ff64472713959744eca13d5e2d9ff3d4b218231c3f679e51d402ffe9a058a639"
+    },
+    {
+      "nodeId": "324:991",
+      "reason": "parent-layout",
+      "fingerprint": "e5eb0585e474cb9568e7d981ede67928896c0e847b0d80dc3f2a9a757e6ad721"
+    },
+    {
+      "nodeId": "324:994",
+      "reason": "parent-layout",
+      "fingerprint": "444ae108e28538306ba904a8ab684093e06cb958aad972ccf05b9391c134498e"
+    },
+    {
+      "nodeId": "324:996",
+      "reason": "parent-layout",
+      "fingerprint": "b4fdf79beefe3ff442036903447be7711a672bfc7f6bc0008066c00f46a4f9ee"
+    },
+    {
+      "nodeId": "324:998",
+      "reason": "parent-layout",
+      "fingerprint": "dec9481f22b973e7a3b725a02030abc395457c020a4c1e7034650e103607abab"
+    },
+    {
+      "nodeId": "395:1629",
+      "reason": "parent-layout",
+      "fingerprint": "72c9a74f400c4eac44b5a083d7dd16e8b8a8bc2f12fb5d30d73e4b3bafb4c0d8"
+    },
+    {
+      "nodeId": "395:1636",
+      "reason": "parent-layout",
+      "fingerprint": "66fd5e31608736e19679e852661cdc93c3212a01b56ad10e0a1e2338ab812855"
+    },
+    {
+      "nodeId": "395:1645",
+      "reason": "parent-layout",
+      "fingerprint": "ba16f90495116a09e67f72c2c82117a3a68f51f908ed5dc8b82022f0da5897ce"
+    },
+    {
+      "nodeId": "395:1652",
+      "reason": "parent-layout",
+      "fingerprint": "20dc8e9719afb5f01af6af321caf038598115eff4054aa881518f1dd664a63db"
+    },
+    {
+      "nodeId": "343:5087",
+      "reason": "parent-layout",
+      "fingerprint": "c568ee6164d53ce44fc1a6ff2010677cacd56657e9da66a4d7289d9f0861a562"
+    },
+    {
+      "nodeId": "343:5094",
+      "reason": "parent-layout",
+      "fingerprint": "40a9a72cfb7d5eaf0788d26d353aa3ebf0ecaf71c680e00e57869927be98bca6"
+    },
+    {
+      "nodeId": "395:1677",
+      "reason": "parent-layout",
+      "fingerprint": "28187f1f92092e33abd26cb28101b27b6dfa4408d0243d7e133c5c1ee53ae972"
+    },
+    {
+      "nodeId": "395:1684",
+      "reason": "parent-layout",
+      "fingerprint": "03c355eba5e79c3637b3baf70486b33dec2b48f6833a2f910aa7a0ffdbd1b941"
+    },
+    {
+      "nodeId": "395:1661",
+      "reason": "parent-layout",
+      "fingerprint": "d482248633092eee07f43ba38c2630793fabd0caba15a3b3dcc7cfcdccfdcc08"
+    },
+    {
+      "nodeId": "395:1668",
+      "reason": "parent-layout",
+      "fingerprint": "c743985b0316d1bb068b4b7f58abef7303cca06ec7f46c52f6ad29263321c640"
+    },
+    {
+      "nodeId": "324:1053",
+      "reason": "fixed-layout",
+      "fingerprint": "5ce7d4874039113b5e39a36e2d62621b84ba479a3370c6f5dd904465f6ce72f9"
+    },
+    {
+      "nodeId": "324:1074",
+      "reason": "parent-layout",
+      "fingerprint": "395be807cb87f9d3d88a57436d3566b25d7cfacd4f59bf3611720e96f9114d7d"
+    },
+    {
+      "nodeId": "324:1081",
+      "reason": "parent-layout",
+      "fingerprint": "3dbdbff2551e87d0e69dc40edd5b2dd45912052ab434a7ded8da1a2e0cd15656"
+    },
+    {
+      "nodeId": "324:1090",
+      "reason": "parent-layout",
+      "fingerprint": "1a83700fbd172cb5997cda83154d50576df52f5888ff7d074b906d75e09c9f44"
+    },
+    {
+      "nodeId": "324:1100",
+      "reason": "parent-layout",
+      "fingerprint": "9f1da3b501d337b86a5bce2d35b1e34ea289613654dd8885c5014ef9a01c0cd4"
+    },
+    {
+      "nodeId": "324:1102",
+      "reason": "parent-layout",
+      "fingerprint": "f803c1fc643fa824c6282d198f588cbe7dcdd9ce8134ab8a091fcd9551428c99"
+    },
+    {
+      "nodeId": "324:1105",
+      "reason": "parent-layout",
+      "fingerprint": "65df70fc2e326cfc7935d9ac148058eda9028232da6c71f5c16c78a1ea01f6aa"
+    },
+    {
+      "nodeId": "324:1107",
+      "reason": "parent-layout",
+      "fingerprint": "4a683d5265d24a5a6e01be45547d270815f9b10aaefc0ec939b9c762da318fc5"
+    },
+    {
+      "nodeId": "324:1109",
+      "reason": "parent-layout",
+      "fingerprint": "3bcda07b1b52b864dc2557deaf2ad9501f627e979be079f275f3ec0fd25b6928"
+    },
+    {
+      "nodeId": "324:1114",
+      "reason": "parent-layout",
+      "fingerprint": "66b1a5146159c9d5e3fa2f19de90e1fb95f351a0be0d1404f7ab3e746be40d02"
+    },
+    {
+      "nodeId": "324:1118",
+      "reason": "parent-layout",
+      "fingerprint": "b79ff56bd67eddde3b17b413bf4a34b06ffc9690e8881ee866dc624e3bea4cce"
+    },
+    {
+      "nodeId": "324:1120",
+      "reason": "parent-layout",
+      "fingerprint": "c48b908f226ab3ca0a5e420da63ccaeb507c9bbd8b5e77a1f1483eed145bb1cf"
+    },
+    {
+      "nodeId": "324:1123",
+      "reason": "parent-layout",
+      "fingerprint": "2d81f70f30bc92a0444e34e352b0615f8c6c1b703012b06aa435a8f14f4e0916"
+    },
+    {
+      "nodeId": "324:1125",
+      "reason": "parent-layout",
+      "fingerprint": "db9a75dddc41cc47b85db87c5abd4405313098f39277aadd1f77dad95a6d6473"
+    },
+    {
+      "nodeId": "324:1127",
+      "reason": "parent-layout",
+      "fingerprint": "b4e2b7e4fccf85d14ddf29489443d885fd216e9a716580f9fd59a88f5f76c3b7"
+    },
+    {
+      "nodeId": "324:1132",
+      "reason": "parent-layout",
+      "fingerprint": "588191f70fab56c6934f316e9ed6c4a3929cf4748aeaa5161b1744baed548aac"
+    },
+    {
+      "nodeId": "324:1136",
+      "reason": "parent-layout",
+      "fingerprint": "9781b12037dab986b5482158357081e48c7b9a43b473c017bcd3de1ccbcf83e4"
+    },
+    {
+      "nodeId": "324:1138",
+      "reason": "parent-layout",
+      "fingerprint": "3d0689873819b4686529fabef2f873f2ab49c787f400d372e24e146b9b51c48d"
+    },
+    {
+      "nodeId": "324:1141",
+      "reason": "parent-layout",
+      "fingerprint": "fbd4ae63cf715b3510767c3e6dca29fa8179a67385531bb085078c5ae31c3bcc"
+    },
+    {
+      "nodeId": "324:1143",
+      "reason": "parent-layout",
+      "fingerprint": "a964b8acf2b85fb2c7d57a0b92ddbcd7aeabae5f14cd01a0e1cb280467e0465d"
+    },
+    {
+      "nodeId": "324:1145",
+      "reason": "parent-layout",
+      "fingerprint": "1d74b69b658100b4535992fae035fc9331b8f72ae0506dae78cb37683bc9e2e5"
+    },
+    {
+      "nodeId": "324:1150",
+      "reason": "parent-layout",
+      "fingerprint": "d00991810805932c852ebc30e7c59eebb638459503bef279359c024578d0c451"
+    },
+    {
+      "nodeId": "324:1154",
+      "reason": "parent-layout",
+      "fingerprint": "1a1205c508514d3aa9291e454d358942c2e5b59a30a069860f718644fc52540c"
+    },
+    {
+      "nodeId": "324:1156",
+      "reason": "parent-layout",
+      "fingerprint": "8f931386e17cc25144f75ebd34d45cc4b21f30a195f73d00230a1c36172c838f"
+    },
+    {
+      "nodeId": "324:1159",
+      "reason": "parent-layout",
+      "fingerprint": "52a44bb44ca15314ad5537ed2ad0d1efe6d4edb3822874614f56a82d87b848a0"
+    },
+    {
+      "nodeId": "324:1161",
+      "reason": "parent-layout",
+      "fingerprint": "48627ea98291003d58d2e39705b9795e2034d3466f466edcb22f47e37ce97971"
+    },
+    {
+      "nodeId": "324:1163",
+      "reason": "parent-layout",
+      "fingerprint": "b5609b47c6ed231f50fa86179fba52d61ea039f6a53792780db48592e6dc07e2"
+    },
+    {
+      "nodeId": "324:1168",
+      "reason": "parent-layout",
+      "fingerprint": "56bebf0db02040cb225e08d235388c49517879d36edaee661a6df2f93ffbdb20"
+    },
+    {
+      "nodeId": "324:1176",
+      "reason": "parent-layout",
+      "fingerprint": "6027612d0edf1aeeecfc68ded4b7a2fba606f5ca857c744f0b89a71acbc5e758"
+    },
+    {
+      "nodeId": "324:1183",
+      "reason": "parent-layout",
+      "fingerprint": "e38425dc53382a49fd145aa0994a750c9e51ca9702d614d2c1da01fa2525b0db"
+    },
+    {
+      "nodeId": "324:1188",
+      "reason": "parent-layout",
+      "fingerprint": "cb0816363b5969a233ef1ece6df211719d9819532d907b7a2ba62406a5f9e374"
+    },
+    {
+      "nodeId": "324:1197",
+      "reason": "fixed-layout",
+      "fingerprint": "2df65c7ddb00b4bd53d7c7db32d6f8172adfd1e78bbc0b9609a0508fa2d966ac"
+    },
+    {
+      "nodeId": "395:1725",
+      "reason": "parent-layout",
+      "fingerprint": "979cb20a5a39f902d36217d2ce85117c3e6824e6228352122a809573fb0e9c17"
+    },
+    {
+      "nodeId": "395:1732",
+      "reason": "parent-layout",
+      "fingerprint": "3362b50b205cd8950ec1fee72f077a03a6c3f8f81422ed4be1415dc55a18fb8d"
+    },
+    {
+      "nodeId": "395:1741",
+      "reason": "parent-layout",
+      "fingerprint": "607b974c13616518b655f512053d9895d588be5b53ea0993810bb1dcddee8f9b"
+    },
+    {
+      "nodeId": "395:1748",
+      "reason": "parent-layout",
+      "fingerprint": "d2c616f113ed8b60ecb1bae8f4baf5229177a7e5ab9c78c083fbb8e3b59856ca"
+    },
+    {
+      "nodeId": "395:1693",
+      "reason": "parent-layout",
+      "fingerprint": "11c349b428e8e571dddd56433cee690fe7980f97e9ed08b43452c6d380aa6f84"
+    },
+    {
+      "nodeId": "395:1700",
+      "reason": "parent-layout",
+      "fingerprint": "e175b56045a70b0bdae37d8b483d9f4b8d53634d560d41b241922b0549fd1688"
+    },
+    {
+      "nodeId": "395:1709",
+      "reason": "parent-layout",
+      "fingerprint": "f8e439ce99e0f5aaa4f5e2862013fe84f3de160dc7ddd6ddbde44de0054d353c"
+    },
+    {
+      "nodeId": "395:1716",
+      "reason": "parent-layout",
+      "fingerprint": "4e3f57ebf86556e19f4c2693ce98b62dc2644db362cd6d58502daf7a95d81f9f"
+    }
+  ],
+  "deferredScreens": [
+    {
+      "screen": "free-detail",
+      "state": "author",
+      "nodeId": "334:2961"
+    },
+    {
+      "screen": "free-detail",
+      "state": "reply-input",
+      "nodeId": "334:3037"
+    },
+    {
+      "screen": "free-detail",
+      "state": "reply-sending",
+      "nodeId": "334:3065"
+    },
+    {
+      "screen": "free-detail",
+      "state": "reply-success",
+      "nodeId": "334:3085"
+    },
+    {
+      "screen": "free-detail",
+      "state": "reply-error",
+      "nodeId": "334:3114"
+    },
+    {
+      "screen": "free-detail",
+      "state": "reply-edit",
+      "nodeId": "334:3135"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "author",
+      "nodeId": "334:3212"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "author-reserved",
+      "nodeId": "334:3228"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "change-confirm",
+      "nodeId": "334:3244"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "change-loading",
+      "nodeId": "334:3262"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "change-error",
+      "nodeId": "334:3276"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "change-success",
+      "nodeId": "334:3291"
+    },
+    {
+      "screen": "free-editor",
+      "state": "initial",
+      "nodeId": "334:3304"
+    },
+    {
+      "screen": "free-editor",
+      "state": "edit",
+      "nodeId": "334:3317"
+    },
+    {
+      "screen": "free-editor",
+      "state": "keyboard",
+      "nodeId": "334:3330"
+    },
+    {
+      "screen": "free-editor",
+      "state": "required",
+      "nodeId": "334:3351"
+    },
+    {
+      "screen": "free-editor",
+      "state": "saving",
+      "nodeId": "334:3366"
+    },
+    {
+      "screen": "free-editor",
+      "state": "save-error",
+      "nodeId": "334:3379"
+    },
+    {
+      "screen": "free-editor",
+      "state": "save-success",
+      "nodeId": "334:3393"
+    },
+    {
+      "screen": "free-editor",
+      "state": "leave-confirm",
+      "nodeId": "334:3419"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "initial",
+      "nodeId": "334:3437"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "edit",
+      "nodeId": "334:3460"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "keyboard",
+      "nodeId": "324:1891"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "required",
+      "nodeId": "334:3487"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "saving",
+      "nodeId": "324:2011"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "save-error",
+      "nodeId": "334:3511"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "save-success",
+      "nodeId": "334:3539"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "leave-confirm",
+      "nodeId": "334:3557"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "paid",
+      "nodeId": "324:2214"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "price-error",
+      "nodeId": "324:1803"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "photos-maximum",
+      "nodeId": "324:2093"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "photo-picker",
+      "nodeId": "334:3589"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "photo-error",
+      "nodeId": "334:3615"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "photo-required",
+      "nodeId": "334:3645"
+    },
+    {
+      "screen": "chat-entry",
+      "state": "loading",
+      "nodeId": "334:3669"
+    },
+    {
+      "screen": "chat-entry",
+      "state": "error",
+      "nodeId": "334:3680"
+    },
+    {
+      "screen": "chat-entry",
+      "state": "new",
+      "nodeId": "334:3693"
+    },
+    {
+      "screen": "chat-entry",
+      "state": "existing",
+      "nodeId": "334:3704"
+    },
+    {
+      "screen": "chat-entry",
+      "state": "existing-complete",
+      "nodeId": "334:3717"
+    },
+    {
+      "screen": "chat-entry",
+      "state": "existing-deleted",
+      "nodeId": "334:3730"
+    },
+    {
+      "screen": "moderation",
+      "state": "owner-post-menu",
+      "nodeId": "334:3742"
+    },
+    {
+      "screen": "moderation",
+      "state": "owner-reply-menu",
+      "nodeId": "334:3755"
+    },
+    {
+      "screen": "moderation",
+      "state": "visitor-menu",
+      "nodeId": "334:3769"
+    },
+    {
+      "screen": "moderation",
+      "state": "visitor-reply-menu",
+      "nodeId": "334:3782"
+    },
+    {
+      "screen": "moderation",
+      "state": "delete-post",
+      "nodeId": "334:3796"
+    },
+    {
+      "screen": "moderation",
+      "state": "delete-reply",
+      "nodeId": "334:3809"
+    },
+    {
+      "screen": "moderation",
+      "state": "delete-error",
+      "nodeId": "334:3822"
+    },
+    {
+      "screen": "moderation",
+      "state": "delete-success",
+      "nodeId": "334:3838"
+    },
+    {
+      "screen": "moderation",
+      "state": "report-form",
+      "nodeId": "334:3849"
+    },
+    {
+      "screen": "moderation",
+      "state": "report-sending",
+      "nodeId": "334:3863"
+    },
+    {
+      "screen": "moderation",
+      "state": "report-success",
+      "nodeId": "334:3872"
+    },
+    {
+      "screen": "moderation",
+      "state": "report-error",
+      "nodeId": "334:3883"
+    },
+    {
+      "screen": "moderation",
+      "state": "block-confirm",
+      "nodeId": "334:3896"
+    },
+    {
+      "screen": "moderation",
+      "state": "block-success",
+      "nodeId": "334:3909"
+    },
+    {
+      "screen": "moderation",
+      "state": "block-error",
+      "nodeId": "334:3920"
+    },
+    {
+      "screen": "auth-return",
+      "state": "restored-reply",
+      "nodeId": "334:3994"
+    },
+    {
+      "screen": "auth-return",
+      "state": "restored-chat",
+      "nodeId": "334:4023"
+    }
+  ]
+}

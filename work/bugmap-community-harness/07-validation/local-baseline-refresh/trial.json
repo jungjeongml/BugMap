@@ -1,0 +1,91 @@
+{
+  "chrome": "Google Chrome 158.0.8127.108",
+  "rendererInputs": {
+    "tokens.json": "22f1999e8e5b715edc4907f36d969f3bccdc7bd55ac33d8b29ce6a4cf076f55a",
+    "components.json": "49e98b6461f984e4a59b6a5601d573cb2e7354db6da147bcf31d5e47bee63acd",
+    "copy.json": "cf38510c259990a1ec8512552b934e22ca99b1d024cb6ed173f4f02b90febf1f",
+    "preview.css": "321afb828ea6824c02d158eb0f486c96264a08c215be4c3835848b38418da670",
+    "render.mjs": "ac318c7d526989bf16330387ce7eaf0f29b0b46d647bd5d8fbff532477371ba1",
+    "icons.csv": "4c0eb3a1b1ddd664a6ae46fbc553362e80159e1243068adba4e0ee39cad1472f",
+    "preview.svg": "0b46f722fd821114ddab942f15c52ef06f1bb63929c75d116144a17f186ffa0f"
+  },
+  "rendererAssets": {
+    "Pretendard-Medium.woff2": "d03481330eeba0659ab5b87f25ceb504a35de377dd90a0d0aba2982eb2d05e2c",
+    "Pretendard-Bold.woff2": "4609c3356e536fafe38f4add0daeceb3d8595d3057bce13c428c33ddbd43d362",
+    "photos/stag-beetle.png": "193d736abd3b5ff8f7dac3e81d7c41060047bef995a7ad942837c2d28571f60f",
+    "photos/ladybird.png": "4179e6c92ea6fbeecb107589a3935074b7873b6be18106cd720d6490613716ed",
+    "photos/dragonfly.png": "45da6867e9161e646a0f32d71edcbc32f90482749f8a6564f797534f9e4395b5"
+  },
+  "candidates": [
+    {
+      "file": "390x844-adoption-list.png",
+      "approved": "05-design-system/captures/390x844-adoption-list.png",
+      "beforeSha256": "8c7f0a86757f1fbd19abf74a4527082b89972ffce9e7dfa9375d2d13bf616462",
+      "candidateSha256": "e4bf0fb63e8cd925fbf470d64a5a26d9a466af9999d8ae1575903516925121fd",
+      "previousDiff": 0.0238698505286183
+    },
+    {
+      "file": "360x800-adoption-list.png",
+      "approved": "05-design-system/captures/360x800-adoption-list.png",
+      "beforeSha256": "76958df91f1c1630cb3cd4feb95acc733a9c3ac9953d709e9217f52cb50f4812",
+      "candidateSha256": "448dc8ea1207aa9f8adb40f2a96b275034aef0c3ff31cd533621a22e627dfbda",
+      "previousDiff": 0.02661111111111111
+    },
+    {
+      "file": "390x844-free-list.png",
+      "approved": "05-design-system/captures/390x844-free-list.png",
+      "beforeSha256": "6d98d29dbfdf7918e1548cc92f0bfc7f9bb80b83e9e9cf8259e2cd3f7666c4b4",
+      "candidateSha256": "db4b581e72ad2bfdbe0f210238a04c0c386e15105bb7b0d8e871a486668562b4",
+      "previousDiff": 0.03338497994896099
+    },
+    {
+      "file": "360x800-free-list.png",
+      "approved": "05-design-system/captures/360x800-free-list.png",
+      "beforeSha256": "9611543e5b27e1076eb22dc55209182acfc336e6bc0edc0c09669fd91c3b1cb7",
+      "candidateSha256": "aad5d0fba047626ba1f29091c2aba2d69459baaa5d87b726255044c7a8054bc5",
+      "previousDiff": 0.038177083333333334
+    }
+  ],
+  "findings": [
+    {
+      "screen": "분양 게시판 목록",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "changed": 0,
+      "ratio": 0,
+      "issues": []
+    },
+    {
+      "screen": "분양 게시판 목록",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "changed": 0,
+      "ratio": 0,
+      "issues": []
+    },
+    {
+      "screen": "자유게시판 목록",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "changed": 0,
+      "ratio": 0,
+      "issues": []
+    },
+    {
+      "screen": "자유게시판 목록",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "changed": 0,
+      "ratio": 0,
+      "issues": []
+    }
+  ]
+}

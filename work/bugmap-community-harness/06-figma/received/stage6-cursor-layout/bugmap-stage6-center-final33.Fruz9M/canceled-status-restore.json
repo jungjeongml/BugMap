@@ -1,0 +1,43 @@
+{
+  "nodeId": "324:905",
+  "root": "324:904",
+  "acknowledgments": [
+    {
+      "content": [
+        {
+          "type": "text",
+          "text": "Set layout mode of frame \"statusbar\" to NONE"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "text": "Resized node \"statusbar\" to width 390 and height 41"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "text": "Moved node \"9:41\" to position (22, 10.339996337890625)"
+        }
+      ]
+    },
+    {
+      "content": [
+        {
+          "type": "text",
+          "text": "Moved node \"signal\" to position (307, 9)"
+        }
+      ]
+    }
+  ],
+  "proof": {
+    "native": true,
+    "geometry": true,
+    "png": true
+  }
+}

@@ -1,0 +1,1001 @@
+{
+  "id": "334:2811",
+  "name": "BugMap 상태 · adoption-list/search-empty",
+  "type": "FRAME",
+  "fills": [
+    {
+      "blendMode": "NORMAL",
+      "type": "SOLID",
+      "color": "#101c16"
+    }
+  ],
+  "absoluteBoundingBox": {
+    "x": 13240,
+    "y": 1704,
+    "width": 390,
+    "height": 844
+  },
+  "children": [
+    {
+      "id": "334:2812",
+      "name": "9:41",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 13256,
+        "y": 1713,
+        "width": 54,
+        "height": 20
+      },
+      "characters": "9:41",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 14,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 20
+      }
+    },
+    {
+      "id": "343:5196",
+      "name": "커뮤니티",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 13260,
+        "y": 1750,
+        "width": 83,
+        "height": 30
+      },
+      "characters": "커뮤니티",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 24,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 29.520000457763672
+      }
+    },
+    {
+      "id": "334:2814",
+      "name": "자유게시판",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#192b20"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#3b4d42"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 13256,
+        "y": 1796,
+        "width": 175,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:2815",
+      "name": "자유게시판",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 13264,
+        "y": 1808.5,
+        "width": 159,
+        "height": 23
+      },
+      "characters": "자유게시판",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "CENTER",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:2816",
+      "name": "● 분양 게시판",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#2f4433"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#52694a"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 13439,
+        "y": 1796,
+        "width": 175,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:2817",
+      "name": "● 분양 게시판",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#c5ee79"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 13447,
+        "y": 1808.5,
+        "width": 159,
+        "height": 23
+      },
+      "characters": "● 분양 게시판",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 15,
+        "textAlignHorizontal": "CENTER",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:2818",
+      "name": "장수풍뎅이",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#1c2c23"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#698172"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 13256,
+        "y": 1854,
+        "width": 280,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:2819",
+      "name": "장수풍뎅이",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 13264,
+        "y": 1866,
+        "width": 264,
+        "height": 24
+      },
+      "characters": "장수풍뎅이",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 16,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 24
+      }
+    },
+    {
+      "id": "334:2820",
+      "name": "필터 2",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#192b20"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#3b4d42"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 13544,
+        "y": 1854,
+        "width": 70,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:2821",
+      "name": "필터 2",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 13552,
+        "y": 1866.5,
+        "width": 54,
+        "height": 23
+      },
+      "characters": "필터 2",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "CENTER",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:2830",
+      "name": "최신순",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 13256,
+        "y": 1918.5,
+        "width": 358,
+        "height": 23
+      },
+      "characters": "최신순",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:2831",
+      "name": "글쓰기",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#c5ee79"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 13525,
+        "y": 1908,
+        "width": 89,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:2832",
+      "name": "글쓰기",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#202e13"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 13533,
+        "y": 1920.5,
+        "width": 73,
+        "height": 23
+      },
+      "characters": "글쓰기",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 15,
+        "textAlignHorizontal": "CENTER",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:2833",
+      "name": "서울 마포구 · 무료",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 13256,
+        "y": 1960.5,
+        "width": 358,
+        "height": 23
+      },
+      "characters": "서울 마포구 · 무료",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:2834",
+      "name": "조건 지우기",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#192b20"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#3b4d42"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 13498,
+        "y": 1958,
+        "width": 116,
+        "height": 44
+      }
+    },
+    {
+      "id": "334:2835",
+      "name": "조건 지우기",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 13506,
+        "y": 1968.5,
+        "width": 100,
+        "height": 23
+      },
+      "characters": "조건 지우기",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "CENTER",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:2836",
+      "name": "조건에 맞는 글이 없어요",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 13256,
+        "y": 2042.5,
+        "width": 358,
+        "height": 23
+      },
+      "characters": "조건에 맞는 글이 없어요",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:2837",
+      "name": "다른 검색어 또는 조건으로 찾아보세요.",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 13256,
+        "y": 2074.5,
+        "width": 358,
+        "height": 23
+      },
+      "characters": "다른 검색어 또는 조건으로 찾아보세요.",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:2838",
+      "name": "조건 바꾸기",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#192b20"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#3b4d42"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 13256,
+        "y": 2114,
+        "width": 175,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:2839",
+      "name": "조건 바꾸기",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 13264,
+        "y": 2126.5,
+        "width": 159,
+        "height": 23
+      },
+      "characters": "조건 바꾸기",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "CENTER",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:2840",
+      "name": "초기화",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#192b20"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#3b4d42"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 13439,
+        "y": 2114,
+        "width": 175,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:2841",
+      "name": "초기화",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 13447,
+        "y": 2126.5,
+        "width": 159,
+        "height": 23
+      },
+      "characters": "초기화",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "CENTER",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "343:5032",
+      "name": "주 메뉴",
+      "type": "FRAME",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#131e18"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#3b4d42"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 13240,
+        "y": 2455,
+        "width": 390,
+        "height": 93
+      },
+      "children": [
+        {
+          "id": "343:5033",
+          "name": "button",
+          "type": "FRAME",
+          "cornerRadius": 16,
+          "absoluteBoundingBox": {
+            "x": 13255,
+            "y": 2463,
+            "width": 76.55000305175781,
+            "height": 61
+          },
+          "children": [
+            {
+              "id": "343:5034",
+              "name": "svg",
+              "type": "FRAME",
+              "fills": [
+                {
+                  "blendMode": "NORMAL",
+                  "visible": false,
+                  "type": "SOLID",
+                  "color": "#ffffff"
+                }
+              ],
+              "absoluteBoundingBox": {
+                "x": 13282.775390625,
+                "y": 2475.169921875,
+                "width": 21,
+                "height": 21
+              },
+              "children": []
+            },
+            {
+              "id": "343:5038",
+              "name": "지도",
+              "type": "FRAME",
+              "absoluteBoundingBox": {
+                "x": 13283.7646484375,
+                "y": 2499.169921875,
+                "width": 19.020000457763672,
+                "height": 12.640000343322754
+              },
+              "children": [
+                {
+                  "id": "343:5039",
+                  "name": "지도",
+                  "type": "TEXT",
+                  "fills": [
+                    {
+                      "blendMode": "NORMAL",
+                      "type": "SOLID",
+                      "color": "#bdcdc2"
+                    }
+                  ],
+                  "absoluteBoundingBox": {
+                    "x": 13283.7646484375,
+                    "y": 2498.989990234375,
+                    "width": 20,
+                    "height": 13
+                  },
+                  "characters": "지도",
+                  "style": {
+                    "fontFamily": "Pretendard",
+                    "fontStyle": "Medium",
+                    "fontWeight": 500,
+                    "fontSize": 11,
+                    "textAlignHorizontal": "LEFT",
+                    "letterSpacing": 0,
+                    "lineHeightPx": 12.649999618530273
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "343:5040",
+          "name": "button",
+          "type": "FRAME",
+          "fills": [
+            {
+              "blendMode": "NORMAL",
+              "type": "SOLID",
+              "color": "#2f4433"
+            }
+          ],
+          "strokes": [
+            {
+              "blendMode": "NORMAL",
+              "type": "SOLID",
+              "color": "#52694a"
+            }
+          ],
+          "cornerRadius": 16,
+          "absoluteBoundingBox": {
+            "x": 13335.5498046875,
+            "y": 2463,
+            "width": 97.44999694824219,
+            "height": 61
+          },
+          "children": [
+            {
+              "id": "343:5041",
+              "name": "svg",
+              "type": "FRAME",
+              "fills": [
+                {
+                  "blendMode": "NORMAL",
+                  "visible": false,
+                  "type": "SOLID",
+                  "color": "#ffffff"
+                }
+              ],
+              "absoluteBoundingBox": {
+                "x": 13373.7744140625,
+                "y": 2475.169921875,
+                "width": 21,
+                "height": 21
+              },
+              "children": []
+            },
+            {
+              "id": "343:5045",
+              "name": "커뮤니티",
+              "type": "FRAME",
+              "absoluteBoundingBox": {
+                "x": 13365.259765625,
+                "y": 2499.169921875,
+                "width": 38.029998779296875,
+                "height": 12.640000343322754
+              },
+              "children": [
+                {
+                  "id": "343:5046",
+                  "name": "커뮤니티",
+                  "type": "TEXT",
+                  "fills": [
+                    {
+                      "blendMode": "NORMAL",
+                      "type": "SOLID",
+                      "color": "#c5ee79"
+                    }
+                  ],
+                  "absoluteBoundingBox": {
+                    "x": 13365.259765625,
+                    "y": 2498.989990234375,
+                    "width": 39,
+                    "height": 13
+                  },
+                  "characters": "커뮤니티",
+                  "style": {
+                    "fontFamily": "Pretendard",
+                    "fontStyle": "Medium",
+                    "fontWeight": 500,
+                    "fontSize": 11,
+                    "textAlignHorizontal": "LEFT",
+                    "letterSpacing": 0,
+                    "lineHeightPx": 12.649999618530273
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "343:5047",
+          "name": "button",
+          "type": "FRAME",
+          "cornerRadius": 16,
+          "absoluteBoundingBox": {
+            "x": 13437,
+            "y": 2463,
+            "width": 76.55000305175781,
+            "height": 61
+          },
+          "children": [
+            {
+              "id": "343:5048",
+              "name": "svg",
+              "type": "FRAME",
+              "fills": [
+                {
+                  "blendMode": "NORMAL",
+                  "visible": false,
+                  "type": "SOLID",
+                  "color": "#ffffff"
+                }
+              ],
+              "absoluteBoundingBox": {
+                "x": 13464.775390625,
+                "y": 2475.169921875,
+                "width": 21,
+                "height": 21
+              },
+              "children": []
+            },
+            {
+              "id": "343:5050",
+              "name": "채팅",
+              "type": "FRAME",
+              "absoluteBoundingBox": {
+                "x": 13465.7646484375,
+                "y": 2499.169921875,
+                "width": 19.020000457763672,
+                "height": 12.640000343322754
+              },
+              "children": [
+                {
+                  "id": "343:5051",
+                  "name": "채팅",
+                  "type": "TEXT",
+                  "fills": [
+                    {
+                      "blendMode": "NORMAL",
+                      "type": "SOLID",
+                      "color": "#bdcdc2"
+                    }
+                  ],
+                  "absoluteBoundingBox": {
+                    "x": 13465.7646484375,
+                    "y": 2498.989990234375,
+                    "width": 20,
+                    "height": 13
+                  },
+                  "characters": "채팅",
+                  "style": {
+                    "fontFamily": "Pretendard",
+                    "fontStyle": "Medium",
+                    "fontWeight": 500,
+                    "fontSize": 11,
+                    "textAlignHorizontal": "LEFT",
+                    "letterSpacing": 0,
+                    "lineHeightPx": 12.649999618530273
+                  }
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "343:5052",
+          "name": "button",
+          "type": "FRAME",
+          "cornerRadius": 16,
+          "absoluteBoundingBox": {
+            "x": 13517.5498046875,
+            "y": 2463,
+            "width": 97.44999694824219,
+            "height": 61
+          },
+          "children": [
+            {
+              "id": "343:5053",
+              "name": "svg",
+              "type": "FRAME",
+              "fills": [
+                {
+                  "blendMode": "NORMAL",
+                  "visible": false,
+                  "type": "SOLID",
+                  "color": "#ffffff"
+                }
+              ],
+              "absoluteBoundingBox": {
+                "x": 13555.7744140625,
+                "y": 2475.169921875,
+                "width": 21,
+                "height": 21
+              },
+              "children": []
+            },
+            {
+              "id": "343:5056",
+              "name": "마이 페이지",
+              "type": "FRAME",
+              "absoluteBoundingBox": {
+                "x": 13542.5,
+                "y": 2499.169921875,
+                "width": 47.54999923706055,
+                "height": 12.640000343322754
+              },
+              "children": [
+                {
+                  "id": "343:5057",
+                  "name": "마이",
+                  "type": "TEXT",
+                  "fills": [
+                    {
+                      "blendMode": "NORMAL",
+                      "type": "SOLID",
+                      "color": "#bdcdc2"
+                    }
+                  ],
+                  "absoluteBoundingBox": {
+                    "x": 13542.5,
+                    "y": 2498.989990234375,
+                    "width": 20,
+                    "height": 13
+                  },
+                  "characters": "마이",
+                  "style": {
+                    "fontFamily": "Pretendard",
+                    "fontStyle": "Medium",
+                    "fontWeight": 500,
+                    "fontSize": 11,
+                    "textAlignHorizontal": "LEFT",
+                    "letterSpacing": 0,
+                    "lineHeightPx": 12.649999618530273
+                  }
+                },
+                {
+                  "id": "343:5058",
+                  "name": "페이지",
+                  "type": "TEXT",
+                  "fills": [
+                    {
+                      "blendMode": "NORMAL",
+                      "type": "SOLID",
+                      "color": "#bdcdc2"
+                    }
+                  ],
+                  "absoluteBoundingBox": {
+                    "x": 13561.51953125,
+                    "y": 2498.989990234375,
+                    "width": 29,
+                    "height": 13
+                  },
+                  "characters": "페이지",
+                  "style": {
+                    "fontFamily": "Pretendard",
+                    "fontStyle": "Medium",
+                    "fontWeight": 500,
+                    "fontSize": 11,
+                    "textAlignHorizontal": "LEFT",
+                    "letterSpacing": 0,
+                    "lineHeightPx": 12.649999618530273
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "341:4098",
+      "name": "home-bar",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#bdcdc2"
+        }
+      ],
+      "cornerRadius": 2,
+      "absoluteBoundingBox": {
+        "x": 13379,
+        "y": 2536,
+        "width": 112,
+        "height": 4
+      }
+    }
+  ]
+}

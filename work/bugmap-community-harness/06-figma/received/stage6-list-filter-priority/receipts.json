@@ -1,0 +1,167 @@
+[
+  {
+    "root": "324:904",
+    "completed": [
+      "324:926"
+    ],
+    "added": [
+      "427:3450",
+      "427:3451",
+      "427:3453",
+      "427:3454"
+    ],
+    "before": "06-figma/captures/stage6-list-filter-priority/324-904-before.png",
+    "after": "06-figma/captures/stage6-list-filter-priority/324-904-after.png",
+    "tree": "06-figma/received/stage6-list-filter-priority/324-904-tree.json",
+    "pixels": {
+      "width": 390,
+      "height": 844,
+      "changedPixels": 0,
+      "over16": 0,
+      "maxChannelDelta": 0
+    },
+    "afterSha256": "2aeed90b4986e2ff7239dcf584c05ebd61e27fd160de84834a71896467527cb0"
+  },
+  {
+    "root": "324:1051",
+    "completed": [
+      "324:1073"
+    ],
+    "added": [
+      "427:3452",
+      "427:3455",
+      "427:3456",
+      "427:3457"
+    ],
+    "before": "06-figma/captures/stage6-list-filter-priority/324-1051-before.png",
+    "after": "06-figma/captures/stage6-list-filter-priority/324-1051-after.png",
+    "tree": "06-figma/received/stage6-list-filter-priority/324-1051-tree.json",
+    "pixels": {
+      "width": 360,
+      "height": 800,
+      "changedPixels": 0,
+      "over16": 0,
+      "maxChannelDelta": 0
+    },
+    "afterSha256": "ace351ffb2fddd6324e8eaf0390653a66419e3f65fddb68eb2e0e44a2857e631"
+  },
+  {
+    "root": "324:1321",
+    "completed": [
+      "324:1343",
+      "324:1359"
+    ],
+    "added": [
+      "427:3444",
+      "427:3458",
+      "427:3459",
+      "427:3460",
+      "427:3461"
+    ],
+    "before": "06-figma/captures/stage6-list-filter-priority/324-1321-before.png",
+    "after": "06-figma/captures/stage6-list-filter-priority/324-1321-after.png",
+    "tree": "06-figma/received/stage6-list-filter-priority/324-1321-tree.json",
+    "pixels": {
+      "width": 360,
+      "height": 800,
+      "changedPixels": 0,
+      "over16": 0,
+      "maxChannelDelta": 0
+    },
+    "afterSha256": "7c368660a49e486ecac30b9173534f032fd0c2c002b325e3aad7d05f3c6c17fa"
+  },
+  {
+    "root": "324:1198",
+    "completed": [
+      "324:1220",
+      "324:1236"
+    ],
+    "added": [
+      "427:3446",
+      "427:3462",
+      "427:3463",
+      "427:3517",
+      "427:3518"
+    ],
+    "before": "06-figma/captures/stage6-list-filter-priority/324-1198-before.png",
+    "after": "06-figma/captures/stage6-list-filter-priority/324-1198-after.png",
+    "tree": "06-figma/received/stage6-list-filter-priority/324-1198-tree.json",
+    "pixels": {
+      "width": 390,
+      "height": 844,
+      "changedPixels": 0,
+      "over16": 0,
+      "maxChannelDelta": 0
+    },
+    "afterSha256": "99d4641466626a201c9d2c182c2d42c4e9f9e348f7160306f020f88422f09dcf"
+  },
+  {
+    "root": "334:2871",
+    "completed": [
+      "343:4500",
+      "343:4505"
+    ],
+    "added": [
+      "427:3448",
+      "427:3529"
+    ],
+    "before": "06-figma/captures/stage6-list-filter-priority/334-2871-before.png",
+    "after": "06-figma/captures/stage6-list-filter-priority/334-2871-after.png",
+    "tree": "06-figma/received/stage6-list-filter-priority/334-2871-tree.json",
+    "pixels": {
+      "width": 390,
+      "height": 844,
+      "changedPixels": 0,
+      "over16": 0,
+      "maxChannelDelta": 0
+    },
+    "afterSha256": "164d89fdfc3cba31581a5f7b397b372a995d3e52a08ed5dd19e92a9549f3cdc3"
+  },
+  {
+    "root": "334:2351",
+    "completed": [
+      "343:5097"
+    ],
+    "added": [
+      "427:3527"
+    ],
+    "before": "06-figma/captures/stage6-list-filter-priority/334-2351-before.png",
+    "after": "06-figma/captures/stage6-list-filter-priority/334-2351-after.png",
+    "tree": "06-figma/received/stage6-list-filter-priority/334-2351-tree.json",
+    "pixels": {
+      "width": 390,
+      "height": 844,
+      "changedPixels": 0,
+      "over16": 0,
+      "maxChannelDelta": 0
+    },
+    "afterSha256": "bb3a3f2e2c84e21b4803622fec2a40c01453d977f94296266bf4b0a98075b45e"
+  },
+  {
+    "root": "324:1444",
+    "completed": [
+      "324:1466",
+      "324:1477",
+      "324:1482"
+    ],
+    "added": [
+      "427:3442",
+      "427:3525",
+      "427:3531",
+      "427:3532",
+      "427:3533",
+      "427:3534"
+    ],
+    "before": "06-figma/captures/stage6-list-filter-priority/324-1444-before.png",
+    "after": "06-figma/captures/stage6-list-filter-priority/324-1444-after.png",
+    "tree": "06-figma/received/stage6-list-filter-priority/324-1444-tree.json",
+    "pixels": {
+      "width": 360,
+      "height": 800,
+      "changedPixels": 0,
+      "over16": 0,
+      "maxChannelDelta": 0
+    },
+    "afterSha256": "68f9887c959ea9ef2d2ff92507ec669f092c6bf26c88218f2d72f79d937bcc9b"
+  }
+]

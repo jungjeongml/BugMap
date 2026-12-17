@@ -1,0 +1,163 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "path": "assets/photos/stag-beetle.png",
+      "bytes": 132257,
+      "sha256": "193d736abd3b5ff8f7dac3e81d7c41060047bef995a7ad942837c2d28571f60f",
+      "dimensions": {
+        "width": 264,
+        "height": 264
+      },
+      "provenance": {
+        "title": "Dorcus titanus castanicolor.JPG",
+        "author": "Bugman95",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dorcus_titanus_castanicolor.JPG",
+        "license": "Public domain dedication",
+        "sourceDesignAsset": "work/bugmap-my-page-harness/05-design-system/assets/photos/stag-beetle.png",
+        "modifications": {
+          "crop": {
+            "x": 0,
+            "y": 106,
+            "width": 576,
+            "height": 576
+          },
+          "resizing": "264 × 264 px PNG, sips"
+        }
+      }
+    },
+    {
+      "path": "assets/photos/ladybird.png",
+      "bytes": 124535,
+      "sha256": "4179e6c92ea6fbeecb107589a3935074b7873b6be18106cd720d6490613716ed",
+      "dimensions": {
+        "width": 264,
+        "height": 264
+      },
+      "provenance": {
+        "title": "Ladybird coccinella septempunctata.jpg",
+        "author": "Charles J. Sharp",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ladybird_coccinella_septempunctata.jpg",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "sourceDesignAsset": "work/bugmap-my-page-harness/05-design-system/assets/photos/ladybird.png",
+        "modifications": {
+          "crop": {
+            "x": 490,
+            "y": 25,
+            "width": 900,
+            "height": 900
+          },
+          "resizing": "264 × 264 px PNG, sips"
+        }
+      }
+    },
+    {
+      "path": "assets/photos/dragonfly.png",
+      "bytes": 152694,
+      "sha256": "45da6867e9161e646a0f32d71edcbc32f90482749f8a6564f797534f9e4395b5",
+      "dimensions": {
+        "width": 264,
+        "height": 264
+      },
+      "provenance": {
+        "title": "Anax parthenope julius(Couple,Japan,17.08.23).jpg",
+        "author": "TekuraDF",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anax_parthenope_julius%28Couple%2CJapan%2C17.08.23%29.jpg",
+        "license": "CC0 1.0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "sourceDesignAsset": "work/bugmap-my-page-harness/05-design-system/assets/photos/dragonfly.png",
+        "modifications": {
+          "crop": {
+            "x": 300,
+            "y": 0,
+            "width": 1800,
+            "height": 1800
+          },
+          "resizing": "264 × 264 px PNG, sips"
+        }
+      }
+    },
+    {
+      "path": "assets/photos/stag-beetle-editor.png",
+      "bytes": 104590,
+      "sha256": "ada474e29e848c55e2d537878b52f3c9dc457be0f068142cab891256f00502fa",
+      "dimensions": {
+        "width": 248,
+        "height": 224
+      },
+      "derivedFrom": "assets/photos/stag-beetle.png",
+      "provenance": {
+        "title": "Dorcus titanus castanicolor.JPG",
+        "author": "Bugman95",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dorcus_titanus_castanicolor.JPG",
+        "license": "Public domain dedication",
+        "sourceDesignAsset": "work/bugmap-my-page-harness/05-design-system/assets/photos/stag-beetle.png",
+        "modifications": {
+          "source": "264 × 264 px PNG",
+          "resizing": "248 × 248 px PNG, sips",
+          "crop": {
+            "x": 0,
+            "y": 12,
+            "width": 248,
+            "height": 224
+          }
+        }
+      }
+    },
+    {
+      "path": "assets/photos/stag-beetle-detail-358x196.png",
+      "bytes": 121908,
+      "sha256": "63346acb203901d26e42713a1a9b3f60a7fe5608798d477e71b1b11a1503a465",
+      "dimensions": {
+        "width": 358,
+        "height": 196
+      },
+      "derivedFrom": "assets/photos/stag-beetle.png",
+      "provenance": {
+        "title": "Dorcus titanus castanicolor.JPG",
+        "author": "Bugman95",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dorcus_titanus_castanicolor.JPG",
+        "license": "Public domain dedication",
+        "sourceDesignAsset": "work/bugmap-my-page-harness/05-design-system/assets/photos/stag-beetle.png",
+        "modifications": {
+          "source": "264 × 264 px PNG",
+          "resizing": "358 × 358 px PNG, sips",
+          "crop": {
+            "x": 0,
+            "y": 81,
+            "width": 358,
+            "height": 196
+          }
+        }
+      }
+    },
+    {
+      "path": "assets/photos/stag-beetle-detail-328x196.png",
+      "bytes": 114350,
+      "sha256": "fe8653cc6a1359bd6999d95fcc74ce27ee44e5a8c1f2eb784a87c0b923d5c76f",
+      "dimensions": {
+        "width": 328,
+        "height": 196
+      },
+      "derivedFrom": "assets/photos/stag-beetle.png",
+      "provenance": {
+        "title": "Dorcus titanus castanicolor.JPG",
+        "author": "Bugman95",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dorcus_titanus_castanicolor.JPG",
+        "license": "Public domain dedication",
+        "sourceDesignAsset": "work/bugmap-my-page-harness/05-design-system/assets/photos/stag-beetle.png",
+        "modifications": {
+          "source": "264 × 264 px PNG",
+          "resizing": "328 × 328 px PNG, sips",
+          "crop": {
+            "x": 0,
+            "y": 66,
+            "width": 328,
+            "height": 196
+          }
+        }
+      }
+    }
+  ]
+}

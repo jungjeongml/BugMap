@@ -1,0 +1,29 @@
+{
+  "width": 390,
+  "height": 844,
+  "channelDeltaThreshold": 16,
+  "changedPixels": 17372,
+  "meaningfulPixels": 10542,
+  "meaningfulFraction": 0.03202697776157492,
+  "maxChannelDelta": 239,
+  "changedPixelBounds": [
+    16,
+    194,
+    373,
+    270
+  ],
+  "meaningfulPixelBounds": [
+    16,
+    194,
+    373,
+    270
+  ],
+  "meaningfulOutsideTarget": 0,
+  "allChangedPixelsOutsideRegion": 0,
+  "region": [
+    12,
+    188,
+    378,
+    272
+  ]
+}

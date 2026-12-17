@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-labelledby="screen-title">
+<title id="screen-title">자유글 상세 · 원글 유지 및 댓글 로딩</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g id="block-0" data-type="text"><text x="24" y="27" font-family="sans-serif" font-size="14" fill="#222222">9:41</text></g>
+<g id="block-1" data-type="button"><rect x="16" y="38" width="62" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="24" y="60" font-family="sans-serif" font-size="14" fill="#222222">뒤로</text></g>
+<g id="block-2" data-type="text"><text x="96" y="70" font-family="sans-serif" font-size="14" fill="#222222">자유글</text></g>
+<g id="block-3" data-type="button"><rect x="306" y="38" width="68" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="314" y="60" font-family="sans-serif" font-size="14" fill="#222222">더보기</text></g>
+<g id="block-4" data-type="text"><text x="24" y="134" font-family="sans-serif" font-size="14" fill="#222222">장수풍뎅이 유충 먹이 질문</text></g>
+<g id="block-5" data-type="text"><text x="24" y="169" font-family="sans-serif" font-size="14" fill="#222222">숲산책 · 오늘 10:20</text></g>
+<g id="block-6" data-type="text"><text x="24" y="222" font-family="sans-serif" font-size="14" fill="#222222">지난주에 유충을 데려왔어요.</text></g>
+<g id="block-7" data-type="text"><text x="24" y="253" font-family="sans-serif" font-size="14" fill="#222222">먹이를 얼마나 자주 바꿔야 할까요?</text></g>
+<g id="block-8" data-type="text"><text x="24" y="307" font-family="sans-serif" font-size="14" fill="#222222">댓글</text></g>
+<g id="block-9" data-type="text"><text x="24" y="352" font-family="sans-serif" font-size="14" fill="#222222">댓글을 불러오는 중이에요.</text></g>
+<g id="block-10" data-type="input"><rect x="16" y="771" width="280" height="48" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="24" y="793" font-family="sans-serif" font-size="14" fill="#222222">댓글을 작성해 주세요</text></g>
+<g id="block-11" data-type="button"><rect x="304" y="771" width="70" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="312" y="793" font-family="sans-serif" font-size="14" fill="#222222">등록</text></g>
+</svg>

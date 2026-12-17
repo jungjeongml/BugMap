@@ -1,0 +1,27 @@
+{
+  "matched": {
+    "searchFilterPixelsDifferent": 27,
+    "listPixelsDifferent": 2092,
+    "trackedCardShift": [
+      {
+        "shift": 70,
+        "count": 589,
+        "error": 25904
+      },
+      {
+        "shift": 0,
+        "count": 371,
+        "error": 30046
+      },
+      {
+        "shift": 71,
+        "count": 709,
+        "error": 47124
+      }
+    ]
+  },
+  "excluded": {
+    "searchFilterPixelsDifferent": 0,
+    "listPixelsDifferent": 0
+  }
+}

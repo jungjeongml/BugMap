@@ -1,0 +1,311 @@
+{
+  "fileKey": null,
+  "documentName": "BugMapHarness",
+  "pageId": "0:1",
+  "exportedAt": "2026-12-10T13:17:42.466Z",
+  "node": {
+    "id": "334:2941",
+    "type": "FRAME",
+    "name": "BugMap 상태 · adoption-detail/error",
+    "width": 390,
+    "height": 844,
+    "opacity": 1,
+    "rotation": 0,
+    "visible": true,
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0.062745101749897,
+          "g": 0.10980392247438431,
+          "b": 0.08627451211214066
+        },
+        "boundVariables": {}
+      }
+    ],
+    "layoutMode": "NONE",
+    "children": [
+      {
+        "id": "334:2942",
+        "type": "TEXT",
+        "name": "9:41",
+        "width": 54,
+        "height": 20,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "9:41",
+        "fontSize": 14
+      },
+      {
+        "id": "334:2943",
+        "type": "RECTANGLE",
+        "name": "뒤로",
+        "width": 62,
+        "height": 48,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09803921729326248,
+              "g": 0.16862745583057404,
+              "b": 0.125490203499794
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "334:2944",
+        "type": "TEXT",
+        "name": "뒤로",
+        "width": 46,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "뒤로",
+        "fontSize": 15
+      },
+      {
+        "id": "334:2945",
+        "type": "TEXT",
+        "name": "분양글",
+        "width": 286,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "분양글",
+        "fontSize": 16
+      },
+      {
+        "id": "334:2946",
+        "type": "TEXT",
+        "name": "글을 불러오지 못했어요",
+        "width": 358,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9843137264251709,
+              "g": 0.6509804129600525,
+              "b": 0.6117647290229797
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "글을 불러오지 못했어요.",
+        "fontSize": 15
+      },
+      {
+        "id": "334:2947",
+        "type": "TEXT",
+        "name": "다시 시도하거나 이전 화면으로 돌아가세요.",
+        "width": 358,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.7411764860153198,
+              "g": 0.8039215803146362,
+              "b": 0.7607843279838562
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "다시 시도하거나 이전 화면으로 돌아가세요.",
+        "fontSize": 15
+      },
+      {
+        "id": "334:2948",
+        "type": "RECTANGLE",
+        "name": "다시 시도",
+        "width": 175,
+        "height": 48,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.772549033164978,
+              "g": 0.9333333373069763,
+              "b": 0.4745098054409027
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "334:2949",
+        "type": "TEXT",
+        "name": "다시 시도",
+        "width": 159,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.125490203499794,
+              "g": 0.18039216101169586,
+              "b": 0.07450980693101883
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "다시 시도",
+        "fontSize": 15
+      },
+      {
+        "id": "334:2950",
+        "type": "RECTANGLE",
+        "name": "이전으로",
+        "width": 175,
+        "height": 48,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09803921729326248,
+              "g": 0.16862745583057404,
+              "b": 0.125490203499794
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "334:2951",
+        "type": "TEXT",
+        "name": "이전으로",
+        "width": 159,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "이전으로",
+        "fontSize": 15
+      },
+      {
+        "id": "341:4166",
+        "type": "RECTANGLE",
+        "name": "home-bar",
+        "width": 112,
+        "height": 4,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.7411764860153198,
+              "g": 0.8039215803146362,
+              "b": 0.7607843279838562
+            },
+            "boundVariables": {}
+          }
+        ]
+      }
+    ]
+  }
+}

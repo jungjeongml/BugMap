@@ -1,0 +1,212 @@
+{
+  "root": "324:2093",
+  "viewportId": "324:2131",
+  "viewportName": "첨부 사진 가로 스크롤",
+  "viewportBounds": {
+    "x": 12680,
+    "y": 1862.60009765625,
+    "width": 350,
+    "height": 97
+  },
+  "rowExtent": 552,
+  "tiles": [
+    {
+      "id": "324:2132",
+      "x": 0,
+      "y": 0,
+      "w": 104,
+      "h": 81,
+      "overlayId": "349:5288",
+      "overlay": "사진 1 삭제"
+    },
+    {
+      "id": "324:2140",
+      "x": 112,
+      "y": 0,
+      "w": 104,
+      "h": 81,
+      "overlayId": "349:5294",
+      "overlay": "사진 2 삭제"
+    },
+    {
+      "id": "324:2148",
+      "x": 224,
+      "y": 0,
+      "w": 104,
+      "h": 81,
+      "overlayId": "349:5300",
+      "overlay": "사진 3 삭제"
+    },
+    {
+      "id": "324:2156",
+      "x": 336,
+      "y": 0,
+      "w": 104,
+      "h": 81,
+      "overlayId": "349:5306",
+      "overlay": "사진 4 삭제"
+    },
+    {
+      "id": "324:2164",
+      "x": 448,
+      "y": 0,
+      "w": 104,
+      "h": 81,
+      "overlayId": "349:5312",
+      "overlay": "사진 5 삭제"
+    }
+  ],
+  "sameOutside": {
+    "native": true,
+    "geometry": true
+  },
+  "retired": {
+    "success": true,
+    "nodesDeleted": 5,
+    "nodesFailed": 0,
+    "totalNodes": 5,
+    "results": [
+      {
+        "success": true,
+        "nodeId": "324:2138",
+        "nodeInfo": {
+          "id": "324:2138",
+          "name": "사진 1 제거",
+          "type": "FRAME"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "324:2146",
+        "nodeInfo": {
+          "id": "324:2146",
+          "name": "사진 2 제거",
+          "type": "FRAME"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "324:2154",
+        "nodeInfo": {
+          "id": "324:2154",
+          "name": "사진 3 제거",
+          "type": "FRAME"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "324:2162",
+        "nodeInfo": {
+          "id": "324:2162",
+          "name": "사진 4 제거",
+          "type": "FRAME"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "324:2170",
+        "nodeInfo": {
+          "id": "324:2170",
+          "name": "사진 5 제거",
+          "type": "FRAME"
+        }
+      }
+    ],
+    "completedInChunks": 1,
+    "commandId": "cmd_tg6wgsfapi06ibhdryk8xo"
+  },
+  "layout": [
+    "Set layout mode of frame \"attachments\" to HORIZONTAL with NO_WRAP",
+    "Updated spacing for frame \"attachments\": itemSpacing=8",
+    "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"attachments\"",
+    "Resized node \"attachments\" to width 350 and height 97",
+    "Renamed node from \"attachments\" to \"첨부 사진 가로 스크롤\""
+  ],
+  "instances": [
+    {
+      "index": 1,
+      "slotId": "324:2132",
+      "photoId": "324:2133",
+      "iconId": "324:2134",
+      "removeId": "324:2138",
+      "beforeImageRatio": 1.2877999877929687,
+      "overlayId": "349:5288",
+      "edits": [
+        "Resized node \"photo-slot\" to width 104 and height 81",
+        "Resized node \"사진 1\" to width 104 and height 81",
+        "Moved node \"svg\" to position (43, 31.5)",
+        "Cloned node \"사진 1 삭제\" with new ID: 349:5288",
+        "Moved node \"사진 1 삭제\" into \"photo-slot\" at (60, 0)"
+      ]
+    },
+    {
+      "index": 2,
+      "slotId": "324:2140",
+      "photoId": "324:2141",
+      "iconId": "324:2142",
+      "removeId": "324:2146",
+      "beforeImageRatio": 1.2882000732421874,
+      "overlayId": "349:5294",
+      "edits": [
+        "Resized node \"photo-slot\" to width 104 and height 81",
+        "Resized node \"사진 2\" to width 104 and height 81",
+        "Moved node \"svg\" to position (43, 31.5)",
+        "Cloned node \"사진 1 삭제\" with new ID: 349:5294",
+        "Moved node \"사진 1 삭제\" into \"photo-slot\" at (60, 0)",
+        "Renamed node from \"사진 1 삭제\" to \"사진 2 삭제\""
+      ]
+    },
+    {
+      "index": 3,
+      "slotId": "324:2148",
+      "photoId": "324:2149",
+      "iconId": "324:2150",
+      "removeId": "324:2154",
+      "beforeImageRatio": 1.2877999877929687,
+      "overlayId": "349:5300",
+      "edits": [
+        "Resized node \"photo-slot\" to width 104 and height 81",
+        "Resized node \"사진 3\" to width 104 and height 81",
+        "Moved node \"svg\" to position (43, 31.5)",
+        "Cloned node \"사진 1 삭제\" with new ID: 349:5300",
+        "Moved node \"사진 1 삭제\" into \"photo-slot\" at (60, 0)",
+        "Renamed node from \"사진 1 삭제\" to \"사진 3 삭제\""
+      ]
+    },
+    {
+      "index": 4,
+      "slotId": "324:2156",
+      "photoId": "324:2157",
+      "iconId": "324:2158",
+      "removeId": "324:2162",
+      "beforeImageRatio": 1.2882000732421874,
+      "overlayId": "349:5306",
+      "edits": [
+        "Resized node \"photo-slot\" to width 104 and height 81",
+        "Resized node \"사진 4\" to width 104 and height 81",
+        "Moved node \"svg\" to position (43, 31.5)",
+        "Cloned node \"사진 1 삭제\" with new ID: 349:5306",
+        "Moved node \"사진 1 삭제\" into \"photo-slot\" at (60, 0)",
+        "Renamed node from \"사진 1 삭제\" to \"사진 4 삭제\""
+      ]
+    },
+    {
+      "index": 5,
+      "slotId": "324:2164",
+      "photoId": "324:2165",
+      "iconId": "324:2166",
+      "removeId": "324:2170",
+      "beforeImageRatio": 1.2882000732421874,
+      "overlayId": "349:5312",
+      "edits": [
+        "Resized node \"photo-slot\" to width 104 and height 81",
+        "Resized node \"사진 5\" to width 104 and height 81",
+        "Moved node \"svg\" to position (43, 31.5)",
+        "Cloned node \"사진 1 삭제\" with new ID: 349:5312",
+        "Moved node \"사진 1 삭제\" into \"photo-slot\" at (60, 0)",
+        "Renamed node from \"사진 1 삭제\" to \"사진 5 삭제\""
+      ]
+    }
+  ],
+  "clippingAndOverflow": "Pending desktop Clip content and Horizontal; Cursor has no setter for this step."
+}

@@ -1,0 +1,78 @@
+{
+  "applied": [
+    "343:4533",
+    "343:4545",
+    "343:4557"
+  ],
+  "actions": [
+    {
+      "status": "fulfilled",
+      "value": {
+        "nodeId": "343:4533",
+        "record": [
+          "Set layout mode of frame \"offer-meta\" to HORIZONTAL with NO_WRAP",
+          "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"offer-meta\"",
+          "Updated spacing for frame \"offer-meta\": itemSpacing=7",
+          "Set axis alignment (primary: MIN, counter: CENTER) for frame \"offer-meta\""
+        ]
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "nodeId": "343:4545",
+        "record": [
+          "Set layout mode of frame \"offer-meta\" to HORIZONTAL with NO_WRAP",
+          "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"offer-meta\"",
+          "Updated spacing for frame \"offer-meta\": itemSpacing=7",
+          "Set axis alignment (primary: MIN, counter: CENTER) for frame \"offer-meta\""
+        ]
+      }
+    },
+    {
+      "status": "fulfilled",
+      "value": {
+        "nodeId": "343:4557",
+        "record": [
+          "Set layout mode of frame \"offer-meta\" to HORIZONTAL with NO_WRAP",
+          "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"offer-meta\"",
+          "Updated spacing for frame \"offer-meta\": itemSpacing=7",
+          "Set axis alignment (primary: MIN, counter: CENTER) for frame \"offer-meta\""
+        ]
+      }
+    }
+  ],
+  "visual": {
+    "changedPixels": 0,
+    "meaningfulPixels": 0,
+    "meaningfulFraction": 0,
+    "maxChannelDelta": 0
+  },
+  "maximumPositionChange": 0.005126953125,
+  "movedDescendants": [
+    {
+      "id": "343:4534",
+      "shift": 0.0050048828125
+    },
+    {
+      "id": "343:4535",
+      "shift": 0.0050048828125
+    },
+    {
+      "id": "343:4546",
+      "shift": 0.005126953125
+    },
+    {
+      "id": "343:4547",
+      "shift": 0.005126953125
+    },
+    {
+      "id": "343:4558",
+      "shift": 0.005126953125
+    },
+    {
+      "id": "343:4559",
+      "shift": 0.005126953125
+    }
+  ]
+}

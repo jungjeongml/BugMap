@@ -1,0 +1,357 @@
+{
+  "documentName": "BugMapHarness",
+  "pageId": "0:1",
+  "channel": "[redacted]",
+  "bridge": "Cursor Talk to Figma MCP",
+  "roots": [
+    {
+      "root": "334:3742",
+      "frameName": "BugMap 상태 · moderation/owner-post-menu",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3752"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3742-before-tree.json",
+      "after": "334-3742-after-tree.json",
+      "beforeGeometry": "334-3742-before-geometry.json",
+      "afterGeometry": "334-3742-after-geometry.json",
+      "beforePng": "334-3742-before.png",
+      "afterPng": "334-3742-after.png",
+      "beforePngSha256": "199f5aefb5f9b3f079aeb91902bab827689732b434080bb86fd88d799c448499",
+      "afterPngSha256": "c5fc6037509c6791146caec6b19b9457fefa2d60d1e7c200d3306ed7bb5bcc38",
+      "finding": "글 수정과 삭제를 각각 중립 색과 승인 위험 라벨·외곽선으로 구분했다."
+    },
+    {
+      "root": "334:3755",
+      "frameName": "BugMap 상태 · moderation/owner-reply-menu",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3762",
+        "334:3766"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3755-before-tree.json",
+      "after": "334-3755-after-tree.json",
+      "beforeGeometry": "334-3755-before-geometry.json",
+      "afterGeometry": "334-3755-after-geometry.json",
+      "beforePng": "334-3755-before.png",
+      "afterPng": "334-3755-after.png",
+      "beforePngSha256": "3e7e4d302a9137903d97cd5b9de77908a9779962a11c196edc6a7648734d8e50",
+      "afterPngSha256": "50030c13ea5903f6bdc88ca65e025dcf9fa441f8b6fe4973539fb2d3891afd40",
+      "finding": "삭제할 수 있는 내 댓글의 예시를 보여 주고 댓글 삭제에 위험 라벨·외곽선을 적용했다."
+    },
+    {
+      "root": "334:3769",
+      "frameName": "BugMap 상태 · moderation/visitor-menu",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3779"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3769-before-tree.json",
+      "after": "334-3769-after-tree.json",
+      "beforeGeometry": "334-3769-before-geometry.json",
+      "afterGeometry": "334-3769-after-geometry.json",
+      "beforePng": "334-3769-before.png",
+      "afterPng": "334-3769-after.png",
+      "beforePngSha256": "006abc5772d51531a0dd99fed24e6b46d20ffde16576989c22f74027201a966c",
+      "afterPngSha256": "d7e5b9a5a2ca465526efc5f6fb479e0a505a6da100cfbd91325c05579ce70130",
+      "finding": "글 신고와 구분되도록 작성자 차단에 위험 라벨 색을 적용했다."
+    },
+    {
+      "root": "334:3782",
+      "frameName": "BugMap 상태 · moderation/visitor-reply-menu",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3789",
+        "334:3793"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3782-before-tree.json",
+      "after": "334-3782-after-tree.json",
+      "beforeGeometry": "334-3782-before-geometry.json",
+      "afterGeometry": "334-3782-after-geometry.json",
+      "beforePng": "334-3782-before.png",
+      "afterPng": "334-3782-after.png",
+      "beforePngSha256": "5c80c82bb91f9279c93fdfc4bc2ff8408ffb3b01d368485ce0bc6c9ac275b72a",
+      "afterPngSha256": "76279c7b41d24ec064b8b7b01038e83be88bf4af6dbb309f17bfc28a5201edfa",
+      "finding": "신고·차단 대상 댓글의 작성자와 승인된 예시 본문을 표시하고 차단 라벨을 구분했다."
+    },
+    {
+      "root": "334:3796",
+      "frameName": "BugMap 상태 · moderation/delete-post",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3808"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3796-before-tree.json",
+      "after": "334-3796-after-tree.json",
+      "beforeGeometry": "334-3796-before-geometry.json",
+      "afterGeometry": "334-3796-after-geometry.json",
+      "beforePng": "334-3796-before.png",
+      "afterPng": "334-3796-after.png",
+      "beforePngSha256": "3ee81ef94b9f045e4bb8a9eb9748b6da9c10dbed3407bf99f220a321e034ddf1",
+      "afterPngSha256": "1aa8a947621f1044bc51b6eda641927edc0c24aca3b260dbfbfbec44c967c7e5",
+      "finding": "취소와 글 삭제를 구분하는 위험 라벨·외곽선을 적용했다."
+    },
+    {
+      "root": "334:3809",
+      "frameName": "BugMap 상태 · moderation/delete-reply",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3821"
+      ],
+      "added": [
+        "341:4466"
+      ],
+      "removed": [],
+      "before": "334-3809-before-tree.json",
+      "after": "334-3809-after-tree.json",
+      "beforeGeometry": "334-3809-before-geometry.json",
+      "afterGeometry": "334-3809-after-geometry.json",
+      "beforePng": "334-3809-before.png",
+      "afterPng": "334-3809-after.png",
+      "beforePngSha256": "0a0b283b856c64c5d18be4b71fa460aec61babf9500afb9db08fcd13dd0262b6",
+      "afterPngSha256": "dd05de8d677ceaefd2565f7c1815371ea47ed1b75768f6abf8473f4c3a8dfcf8",
+      "finding": "삭제할 본인 댓글의 내용이 확인 문구 바로 위에 보이도록 별도 라벨을 추가하고 삭제 액션에 위험 스타일을 적용했다."
+    },
+    {
+      "root": "334:3822",
+      "frameName": "BugMap 상태 · moderation/delete-error",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3831",
+        "334:3832"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3822-before-tree.json",
+      "after": "334-3822-after-tree.json",
+      "beforeGeometry": "334-3822-before-geometry.json",
+      "afterGeometry": "334-3822-after-geometry.json",
+      "beforePng": "334-3822-before.png",
+      "afterPng": "334-3822-after.png",
+      "beforePngSha256": "fa2c2ece96ca68626afb5833c06b592de28145a402887581d78edce0ab561bff",
+      "afterPngSha256": "a2200c5933bd9681a30b1a723c4699693c479e8ed741d0d997102426db45607c",
+      "finding": "남아 있는 기존 본문을 카드 안쪽에 맞추고 승인 삭제 실패 문구와 위험색을 적용했다."
+    },
+    {
+      "root": "334:3838",
+      "frameName": "BugMap 상태 · moderation/delete-success",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3845",
+        "334:3847",
+        "334:3848"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3838-before-tree.json",
+      "after": "334-3838-after-tree.json",
+      "beforeGeometry": "334-3838-before-geometry.json",
+      "afterGeometry": "334-3838-after-geometry.json",
+      "beforePng": "334-3838-before.png",
+      "afterPng": "334-3838-after.png",
+      "beforePngSha256": "b37257f33c5307b4be993a570c8b852d7ff162ae6c6faab8efa68440b71071da",
+      "afterPngSha256": "4b476373c2fb140a823a4b1d068446a06fa397af5e2985d0d93a904b6da664fa",
+      "finding": "삭제 완료 메시지와 확인 액션을 승인 강조색으로 표시했다."
+    },
+    {
+      "root": "334:3849",
+      "frameName": "BugMap 상태 · moderation/report-form",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3858",
+        "334:3861",
+        "334:3862"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3849-before-tree.json",
+      "after": "334-3849-after-tree.json",
+      "beforeGeometry": "334-3849-before-geometry.json",
+      "afterGeometry": "334-3849-after-geometry.json",
+      "beforePng": "334-3849-before.png",
+      "afterPng": "334-3849-after.png",
+      "beforePngSha256": "f7c259fd6ecbaafa16bd6c801057058e94dbddb3a89475d312837ed35e3aaffa",
+      "afterPngSha256": "46b9ebfe850131cdcf5d63a019e4108d6922a2d6c1cab88b20d3fe85efee6fcf",
+      "finding": "신고 입력 안내를 입력칸 상단에 정렬하고 비어 있는 제출 버튼에 낮은 강조를 적용했다."
+    },
+    {
+      "root": "334:3863",
+      "frameName": "BugMap 상태 · moderation/report-sending",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3870",
+        "334:3871"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3863-before-tree.json",
+      "after": "334-3863-after-tree.json",
+      "beforeGeometry": "334-3863-before-geometry.json",
+      "afterGeometry": "334-3863-after-geometry.json",
+      "beforePng": "334-3863-before.png",
+      "afterPng": "334-3863-after.png",
+      "beforePngSha256": "b0875ced2e70afdc4d44af10625fd86732425170ae06b172fe827875b5af3736",
+      "afterPngSha256": "3248b6d7ce3bc838ae6fd37620645a15b6fb66d7a256459d812bbbfcc1ae3b5e",
+      "finding": "신고 제출 중 표시를 구분하고 비활성 표면·보조 색을 적용했다."
+    },
+    {
+      "root": "334:3872",
+      "frameName": "BugMap 상태 · moderation/report-success",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3879",
+        "334:3881",
+        "334:3882"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3872-before-tree.json",
+      "after": "334-3872-after-tree.json",
+      "beforeGeometry": "334-3872-before-geometry.json",
+      "afterGeometry": "334-3872-after-geometry.json",
+      "beforePng": "334-3872-before.png",
+      "afterPng": "334-3872-after.png",
+      "beforePngSha256": "2ce2e44df332ec4c74bc28d784c169421e43be523f2aaafb4104b7df3fc7a7e3",
+      "afterPngSha256": "2c223396665c4184941a07b178d801b2e9712d6434eedd8f03e4be6503143893",
+      "finding": "신고 접수 메시지와 확인 액션을 승인 강조색으로 표시했다."
+    },
+    {
+      "root": "334:3883",
+      "frameName": "BugMap 상태 · moderation/report-error",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3890"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3883-before-tree.json",
+      "after": "334-3883-after-tree.json",
+      "beforeGeometry": "334-3883-before-geometry.json",
+      "afterGeometry": "334-3883-after-geometry.json",
+      "beforePng": "334-3883-before.png",
+      "afterPng": "334-3883-after.png",
+      "beforePngSha256": "f9d77ee334e3a4c808f36de5850dbd9b9d0bc524fbd88432f4b66ddecc3e0751",
+      "afterPngSha256": "860de51e88a59c27e070de2e6c4053c3ad842d0b458119e00295b279e3ae49f0",
+      "finding": "신고 접수 실패 문구를 위험색으로 구분하고 입력 유지·재시도 안내를 보존했다."
+    },
+    {
+      "root": "334:3896",
+      "frameName": "BugMap 상태 · moderation/block-confirm",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3908"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3896-before-tree.json",
+      "after": "334-3896-after-tree.json",
+      "beforeGeometry": "334-3896-before-geometry.json",
+      "afterGeometry": "334-3896-after-geometry.json",
+      "beforePng": "334-3896-before.png",
+      "afterPng": "334-3896-after.png",
+      "beforePngSha256": "b54871bf4ad312664cf258298b772e41a7c775b5002504ebda24ede298109ef4",
+      "afterPngSha256": "7def74dd702f52ec478decbf6302aa449198d892cbb60257e1fc4f44baabf8d7",
+      "finding": "선택한 차단 대상 정보를 유지하고 차단과 취소에 구분되는 시각 위계를 적용했다."
+    },
+    {
+      "root": "334:3909",
+      "frameName": "BugMap 상태 · moderation/block-success",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3916",
+        "334:3918",
+        "334:3919"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3909-before-tree.json",
+      "after": "334-3909-after-tree.json",
+      "beforeGeometry": "334-3909-before-geometry.json",
+      "afterGeometry": "334-3909-after-geometry.json",
+      "beforePng": "334-3909-before.png",
+      "afterPng": "334-3909-after.png",
+      "beforePngSha256": "7561277a9074f598074f45963612cdaf9b5e2e05a3b8d454d49b61a9ac20c764",
+      "afterPngSha256": "feba8bc10f61da031e5a6f3952fd83e9c1f64e91e1ef8f43c068332a5e9e6494",
+      "finding": "작성자 차단 완료와 확인 액션을 승인 강조색으로 표시했다."
+    },
+    {
+      "root": "334:3920",
+      "frameName": "BugMap 상태 · moderation/block-error",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3927"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3920-before-tree.json",
+      "after": "334-3920-after-tree.json",
+      "beforeGeometry": "334-3920-before-geometry.json",
+      "afterGeometry": "334-3920-after-geometry.json",
+      "beforePng": "334-3920-before.png",
+      "afterPng": "334-3920-after.png",
+      "beforePngSha256": "19424df51acc0dc7c6931de446d798c642c11ade859f8dfe0ecf034dbfeaf312",
+      "afterPngSha256": "3e72947895a759ee5e20f55ec98f71095ef9856aacbd0a8449a49d50cbe00d3a",
+      "finding": "차단 실패 메시지를 위험색으로 구분하고 재시도·취소를 보존했다."
+    }
+  ],
+  "limitations": [
+    "승인 와이어프레임은 신고 값 예시를 지정하지 않아 신고 오류에 임의 신고 내용을 추가하지 않았다. 재시도와 입력 유지 안내는 보존했다.",
+    "기존 조작 및 프로토타입 링크를 변경하지 않았으며 실제 신고·차단·삭제나 복귀 동작을 실행하지 않았다.",
+    "이 비교는 시각 증거이며 전체 디자인 시스템 이식 또는 루트 Auto Layout 완료를 보장하지 않는다."
+  ]
+}

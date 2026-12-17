@@ -1,0 +1,76 @@
+{
+  "images": [
+    {
+      "nodeId": "324:1258",
+      "fillIndex": 0,
+      "asset": "assets/photos/ladybird.png",
+      "imageHash": "e870689269fe61525d01165dc58d439bde332c38"
+    },
+    {
+      "nodeId": "324:1270",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle.png",
+      "imageHash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec"
+    },
+    {
+      "nodeId": "324:1282",
+      "fillIndex": 0,
+      "asset": "assets/photos/dragonfly.png",
+      "imageHash": "584fcb6e2e3f342f7a19eb6816cc7ee548efc5db"
+    },
+    {
+      "nodeId": "324:1381",
+      "fillIndex": 0,
+      "asset": "assets/photos/ladybird.png",
+      "imageHash": "e870689269fe61525d01165dc58d439bde332c38"
+    },
+    {
+      "nodeId": "324:1393",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle.png",
+      "imageHash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec"
+    },
+    {
+      "nodeId": "324:1405",
+      "fillIndex": 0,
+      "asset": "assets/photos/dragonfly.png",
+      "imageHash": "584fcb6e2e3f342f7a19eb6816cc7ee548efc5db"
+    },
+    {
+      "nodeId": "324:1504",
+      "fillIndex": 0,
+      "asset": "assets/photos/ladybird.png",
+      "imageHash": "e870689269fe61525d01165dc58d439bde332c38"
+    },
+    {
+      "nodeId": "324:1516",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle.png",
+      "imageHash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec"
+    },
+    {
+      "nodeId": "324:1528",
+      "fillIndex": 0,
+      "asset": "assets/photos/dragonfly.png",
+      "imageHash": "584fcb6e2e3f342f7a19eb6816cc7ee548efc5db"
+    },
+    {
+      "nodeId": "324:1843",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-editor.png",
+      "imageHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+    },
+    {
+      "nodeId": "324:2051",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-editor.png",
+      "imageHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+    },
+    {
+      "nodeId": "324:2254",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-editor.png",
+      "imageHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "root": "334:3615",
+  "sourceInstance": "61:1630",
+  "overlayId": "348:5242",
+  "removed": [
+    "334:3628",
+    "334:3629"
+  ],
+  "photoId": "334:3626",
+  "cloned": "Cloned node \"사진 1 삭제\" with new ID: 348:5242",
+  "parent": "Moved node \"사진 1 삭제\" into \"BugMap 상태 · adoption-editor/photo-error\" at (218, 215)",
+  "removal": {
+    "success": true,
+    "nodesDeleted": 2,
+    "nodesFailed": 0,
+    "totalNodes": 2,
+    "results": [
+      {
+        "success": true,
+        "nodeId": "334:3628",
+        "nodeInfo": {
+          "id": "334:3628",
+          "name": "제거",
+          "type": "RECTANGLE"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:3629",
+        "nodeInfo": {
+          "id": "334:3629",
+          "name": "제거",
+          "type": "TEXT"
+        }
+      }
+    ],
+    "completedInChunks": 1,
+    "commandId": "cmd_idj5zcugr7h05mkjldgobqt"
+  },
+  "proof": {
+    "unchangedNative": true,
+    "unchangedGeometry": true,
+    "instance": true,
+    "prototypeReactionCount": 0,
+    "photoFillHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3",
+    "localOverlay": {
+      "x": 218,
+      "y": 215,
+      "width": 44,
+      "height": 44
+    }
+  },
+  "pixels": {
+    "width": 390,
+    "height": 844,
+    "channelDeltaThreshold": 16,
+    "changedPixels": 3600,
+    "meaningfulPixels": 1072,
+    "meaningfulFraction": 0.0032567748207558635,
+    "maxChannelDelta": 239,
+    "changedPixelBounds": [
+      226,
+      217,
+      331,
+      268
+    ],
+    "meaningfulPixelBounds": [
+      226,
+      217,
+      331,
+      268
+    ],
+    "meaningfulOutsideTarget": 0,
+    "allChangedPixelsOutsideRegion": 0,
+    "region": [
+      196,
+      212,
+      336,
+      272
+    ]
+  }
+}

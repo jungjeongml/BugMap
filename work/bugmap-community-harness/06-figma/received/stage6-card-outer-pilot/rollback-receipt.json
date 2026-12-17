@@ -1,0 +1,27 @@
+{
+  "attempt": {
+    "nodeId": "324:1257",
+    "rootId": "324:1198",
+    "error": "Error: {\"mode\":\"HORIZONTAL\",\"sameGeometry\":false,\"sameImage\":false,\"sameTrees\":true}",
+    "logs": [
+      "Set layout mode of frame \"card\" to HORIZONTAL with NO_WRAP",
+      "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card\"",
+      "Set padding (top: 12, right: 13, bottom: 12, left: 13) for frame \"card\"",
+      "Set axis alignment (primary: MIN, counter: CENTER) for frame \"card\"",
+      "Updated spacing for frame \"card\": itemSpacing=11",
+      "Resized node \"card\" to width 350 and height 94"
+    ]
+  },
+  "rollback": {
+    "restored": "324:1257",
+    "mode": "NONE",
+    "rootGeometryIdentical": true,
+    "pngIdentical": true
+  },
+  "finalChecks": {
+    "nativeNodes": true,
+    "rootGeometry": true,
+    "rootPng": true,
+    "nativeMode": "NONE"
+  }
+}

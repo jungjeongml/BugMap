@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-labelledby="screen-title">
+<title id="screen-title">자유게시판 목록 · 검색어 입력과 키보드</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g id="block-0" data-type="text"><text x="24" y="27" font-family="sans-serif" font-size="14" fill="#222222">9:41</text></g>
+<g id="block-1" data-type="text"><text x="24" y="70" font-family="sans-serif" font-size="14" fill="#222222">커뮤니티</text></g>
+<g id="block-2" data-type="button"><rect x="16" y="92" width="175" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="24" y="114" font-family="sans-serif" font-size="14" fill="#222222">● 자유게시판</text></g>
+<g id="block-3" data-type="button"><rect x="199" y="92" width="175" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="207" y="114" font-family="sans-serif" font-size="14" fill="#222222">분양 게시판</text></g>
+<g id="block-4" data-type="input"><rect x="16" y="150" width="358" height="48" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="24" y="172" font-family="sans-serif" font-size="14" fill="#222222">장수풍뎅이</text></g>
+<g id="block-5" data-type="button"><rect x="16" y="210" width="175" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="24" y="232" font-family="sans-serif" font-size="14" fill="#222222">취소</text></g>
+<g id="block-6" data-type="button"><rect x="199" y="210" width="175" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="207" y="232" font-family="sans-serif" font-size="14" fill="#222222">검색</text></g>
+<g id="block-7" data-type="box"><rect x="16" y="604" width="358" height="216" rx="4" fill="#f7f7f7" stroke="#888888"/></g>
+<g id="block-8" data-type="text"><text x="24" y="644" font-family="sans-serif" font-size="14" fill="#222222">키보드 영역</text></g>
+<g id="block-9" data-type="box"><rect x="28" y="654" width="334" height="36" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="36" y="676" font-family="sans-serif" font-size="14" fill="#222222">ㅂ  ㅈ  ㄷ  ㄱ  ㅅ  ㅛ  ㅕ  ㅑ</text></g>
+<g id="block-10" data-type="box"><rect x="28" y="696" width="334" height="36" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="36" y="718" font-family="sans-serif" font-size="14" fill="#222222">ㅁ  ㄴ  ㅇ  ㄹ  ㅎ  ㅗ  ㅓ  ㅏ</text></g>
+<g id="block-11" data-type="box"><rect x="28" y="738" width="334" height="36" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="36" y="760" font-family="sans-serif" font-size="14" fill="#222222">ㅋ  ㅌ  ㅊ  ㅍ  ㅠ  ㅜ  ㅡ</text></g>
+</svg>

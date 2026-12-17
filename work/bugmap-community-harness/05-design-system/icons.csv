@@ -1,0 +1,20 @@
+name,purpose,source
+map,지도 탭,https://lucide.dev/icons/map
+users-round,커뮤니티 탭,https://lucide.dev/icons/users-round
+message-circle,채팅 탭·댓글·문의,https://lucide.dev/icons/message-circle
+user-round,마이페이지 탭·프로필,https://lucide.dev/icons/user-round
+search,게시판 검색,https://lucide.dev/icons/search
+sliders-horizontal,분양 조건 열기,https://lucide.dev/icons/sliders-horizontal
+square-pen,글쓰기,https://lucide.dev/icons/square-pen
+arrow-left,뒤로,https://lucide.dev/icons/arrow-left
+ellipsis,글·댓글별 관리 메뉴,https://lucide.dev/icons/ellipsis
+chevron-right,글 상세 열기,https://lucide.dev/icons/chevron-right
+check,선택 상태,https://lucide.dev/icons/check
+x,닫기·첨부 제거,https://lucide.dev/icons/x
+plus,사진 추가,https://lucide.dev/icons/plus
+image,첨부 대체 표시,https://lucide.dev/icons/image
+map-pin,공개 지역,https://lucide.dev/icons/map-pin
+circle-exclamation-point,조회·입력 오류,https://lucide.dev/icons/circle-exclamation-point
+wifi,상태 표시줄 연결,https://lucide.dev/icons/wifi
+signal,상태 표시줄 수신,https://lucide.dev/icons/signal
+battery-full,상태 표시줄 배터리,https://lucide.dev/icons/battery-full

@@ -1,0 +1,381 @@
+{
+  "fileKey": "Dan8qlRM20XPkk7Mtd5riw",
+  "pageId": "0:1",
+  "sourceChannel": "[redacted]",
+  "start": "363:2881",
+  "full": "324:2093",
+  "pickerCases": [
+    {
+      "missing": 5,
+      "editor": "363:2881",
+      "attachment": "373:1434",
+      "unselected": "373:1443",
+      "selectButton": "373:1610",
+      "selected": "373:1620",
+      "selectedTile": "373:1787",
+      "confirm": "373:1795",
+      "cancel": "373:1614"
+    },
+    {
+      "missing": 4,
+      "editor": "363:3925",
+      "attachment": "373:1803",
+      "unselected": "373:1812",
+      "selectButton": "373:1974",
+      "selected": "373:1989",
+      "selectedTile": "373:2151",
+      "confirm": "373:2164",
+      "cancel": "373:1983"
+    },
+    {
+      "missing": 3,
+      "editor": "363:4457",
+      "attachment": "373:2172",
+      "unselected": "373:2181",
+      "selectButton": "373:2338",
+      "selected": "373:2358",
+      "selectedTile": "373:2515",
+      "confirm": "373:2533",
+      "cancel": "373:2352"
+    },
+    {
+      "missing": 2,
+      "editor": "363:4728",
+      "attachment": "373:2541",
+      "unselected": "373:2550",
+      "selectButton": "373:2702",
+      "selected": "373:2727",
+      "selectedTile": "373:2879",
+      "confirm": "373:2902",
+      "cancel": "373:2721"
+    },
+    {
+      "missing": 1,
+      "editor": "363:4866",
+      "attachment": "373:2910",
+      "unselected": "373:2919",
+      "selectButton": "373:3066",
+      "selected": "373:3096",
+      "selectedTile": "373:3243",
+      "confirm": "373:3271",
+      "cancel": "373:3090"
+    }
+  ],
+  "nativeRoutes": [
+    {
+      "source": "373:1586",
+      "target": "363:2881",
+      "action": "취소"
+    },
+    {
+      "source": "373:1614",
+      "target": "363:2881",
+      "action": "취소"
+    },
+    {
+      "source": "373:1763",
+      "target": "363:2881",
+      "action": "취소"
+    },
+    {
+      "source": "373:1793",
+      "target": "363:2881",
+      "action": "취소"
+    },
+    {
+      "source": "373:1795",
+      "target": "324:2093",
+      "action": "첨부 완료"
+    },
+    {
+      "source": "373:1434",
+      "target": "373:1443",
+      "action": "사진 첨부"
+    },
+    {
+      "source": "373:1610",
+      "target": "373:1620",
+      "action": "사진 선택"
+    },
+    {
+      "source": "373:1787",
+      "target": "373:1443",
+      "action": "선택 취소"
+    },
+    {
+      "source": "373:1955",
+      "target": "363:3925",
+      "action": "취소"
+    },
+    {
+      "source": "373:1983",
+      "target": "363:3925",
+      "action": "취소"
+    },
+    {
+      "source": "373:2132",
+      "target": "363:3925",
+      "action": "취소"
+    },
+    {
+      "source": "373:2162",
+      "target": "363:3925",
+      "action": "취소"
+    },
+    {
+      "source": "373:2164",
+      "target": "324:2093",
+      "action": "첨부 완료"
+    },
+    {
+      "source": "373:1803",
+      "target": "373:1812",
+      "action": "사진 첨부"
+    },
+    {
+      "source": "373:1974",
+      "target": "373:1989",
+      "action": "사진 선택"
+    },
+    {
+      "source": "373:2151",
+      "target": "373:1812",
+      "action": "선택 취소"
+    },
+    {
+      "source": "373:2324",
+      "target": "363:4457",
+      "action": "취소"
+    },
+    {
+      "source": "373:2352",
+      "target": "363:4457",
+      "action": "취소"
+    },
+    {
+      "source": "373:2501",
+      "target": "363:4457",
+      "action": "취소"
+    },
+    {
+      "source": "373:2531",
+      "target": "363:4457",
+      "action": "취소"
+    },
+    {
+      "source": "373:2533",
+      "target": "324:2093",
+      "action": "첨부 완료"
+    },
+    {
+      "source": "373:2172",
+      "target": "373:2181",
+      "action": "사진 첨부"
+    },
+    {
+      "source": "373:2338",
+      "target": "373:2358",
+      "action": "사진 선택"
+    },
+    {
+      "source": "373:2515",
+      "target": "373:2181",
+      "action": "선택 취소"
+    },
+    {
+      "source": "373:2693",
+      "target": "363:4728",
+      "action": "취소"
+    },
+    {
+      "source": "373:2721",
+      "target": "363:4728",
+      "action": "취소"
+    },
+    {
+      "source": "373:2870",
+      "target": "363:4728",
+      "action": "취소"
+    },
+    {
+      "source": "373:2900",
+      "target": "363:4728",
+      "action": "취소"
+    },
+    {
+      "source": "373:2902",
+      "target": "324:2093",
+      "action": "첨부 완료"
+    },
+    {
+      "source": "373:2541",
+      "target": "373:2550",
+      "action": "사진 첨부"
+    },
+    {
+      "source": "373:2702",
+      "target": "373:2727",
+      "action": "사진 선택"
+    },
+    {
+      "source": "373:2879",
+      "target": "373:2550",
+      "action": "선택 취소"
+    },
+    {
+      "source": "373:3062",
+      "target": "363:4866",
+      "action": "취소"
+    },
+    {
+      "source": "373:3090",
+      "target": "363:4866",
+      "action": "취소"
+    },
+    {
+      "source": "373:3239",
+      "target": "363:4866",
+      "action": "취소"
+    },
+    {
+      "source": "373:3269",
+      "target": "363:4866",
+      "action": "취소"
+    },
+    {
+      "source": "373:3271",
+      "target": "324:2093",
+      "action": "첨부 완료"
+    },
+    {
+      "source": "373:2910",
+      "target": "373:2919",
+      "action": "사진 첨부"
+    },
+    {
+      "source": "373:3066",
+      "target": "373:3096",
+      "action": "사진 선택"
+    },
+    {
+      "source": "373:3243",
+      "target": "373:2919",
+      "action": "선택 취소"
+    }
+  ],
+  "verification": {
+    "verifiedRoutes": 40,
+    "verifiedFourPhotoCases": 5,
+    "fullState": "324:2093",
+    "disabledAtFive": true,
+    "disabledUntilSelection": true,
+    "realHorizontalScroll": true,
+    "cases": [
+      {
+        "missing": 5,
+        "kept": [
+          1,
+          2,
+          3,
+          4
+        ],
+        "picker": "373:1443",
+        "selected": "373:1620"
+      },
+      {
+        "missing": 4,
+        "kept": [
+          1,
+          2,
+          3,
+          5
+        ],
+        "picker": "373:1812",
+        "selected": "373:1989"
+      },
+      {
+        "missing": 3,
+        "kept": [
+          1,
+          2,
+          4,
+          5
+        ],
+        "picker": "373:2181",
+        "selected": "373:2358"
+      },
+      {
+        "missing": 2,
+        "kept": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "picker": "373:2550",
+        "selected": "373:2727"
+      },
+      {
+        "missing": 1,
+        "kept": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "picker": "373:2919",
+        "selected": "373:3096"
+      }
+    ]
+  },
+  "browserReplay": [
+    {
+      "id": "363:2881",
+      "count": 4,
+      "capture": "01-editor-four.png"
+    },
+    {
+      "id": "373:1443",
+      "selectable": 5,
+      "capture": "02-picker.png"
+    },
+    {
+      "id": "373:1620",
+      "selected": 5,
+      "capture": "03-photo-selected.png"
+    },
+    {
+      "id": "324:2093",
+      "count": 5,
+      "capture": "04-editor-five.png"
+    },
+    {
+      "id": "324:2093",
+      "count": 5,
+      "scroll": "right",
+      "capture": "04b-five-scrolled.png"
+    },
+    {
+      "id": "363:4728",
+      "removed": 2,
+      "count": 4,
+      "capture": "05-editor-after-x.png"
+    },
+    {
+      "id": "373:2550",
+      "selectable": 2,
+      "capture": "06-picker-after-x.png"
+    },
+    {
+      "id": "373:2727",
+      "selected": 2,
+      "capture": "07-reattach-selected.png"
+    },
+    {
+      "id": "324:2093",
+      "reattached": 2,
+      "count": 5,
+      "capture": "08-editor-reattached.png"
+    }
+  ]
+}

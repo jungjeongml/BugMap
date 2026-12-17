@@ -1,0 +1,182 @@
+[
+  {
+    "id": "324:1843",
+    "setter": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Set image fill of node \"넓적사슴벌레\" (248x224) with scale mode FILL, imageHash: c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+        }
+      ]
+    },
+    "after": {
+      "fileKey": null,
+      "documentName": "BugMapHarness",
+      "pageId": "0:1",
+      "exportedAt": "2026-12-10T12:29:03.108Z",
+      "node": {
+        "id": "324:1843",
+        "type": "RECTANGLE",
+        "name": "넓적사슴벌레",
+        "width": 62,
+        "height": 56,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "IMAGE",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "scaleMode": "FILL",
+            "scalingFactor": 1,
+            "rotation": 0,
+            "filters": {
+              "exposure": 0,
+              "contrast": 0,
+              "saturation": 0,
+              "temperature": 0,
+              "tint": 0,
+              "highlights": 0,
+              "shadows": 0
+            },
+            "imageTransform": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "imageHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "324:2051",
+    "setter": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Set image fill of node \"넓적사슴벌레\" (248x224) with scale mode FILL, imageHash: c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+        }
+      ]
+    },
+    "after": {
+      "fileKey": null,
+      "documentName": "BugMapHarness",
+      "pageId": "0:1",
+      "exportedAt": "2026-12-10T12:29:06.499Z",
+      "node": {
+        "id": "324:2051",
+        "type": "RECTANGLE",
+        "name": "넓적사슴벌레",
+        "width": 62,
+        "height": 56,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "IMAGE",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "scaleMode": "FILL",
+            "scalingFactor": 1,
+            "rotation": 0,
+            "filters": {
+              "exposure": 0,
+              "contrast": 0,
+              "saturation": 0,
+              "temperature": 0,
+              "tint": 0,
+              "highlights": 0,
+              "shadows": 0
+            },
+            "imageTransform": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "imageHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "id": "324:2254",
+    "setter": {
+      "content": [
+        {
+          "type": "text",
+          "text": "Set image fill of node \"넓적사슴벌레\" (248x224) with scale mode FILL, imageHash: c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+        }
+      ]
+    },
+    "after": {
+      "fileKey": null,
+      "documentName": "BugMapHarness",
+      "pageId": "0:1",
+      "exportedAt": "2026-12-10T12:29:10.628Z",
+      "node": {
+        "id": "324:2254",
+        "type": "RECTANGLE",
+        "name": "넓적사슴벌레",
+        "width": 62,
+        "height": 56,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "IMAGE",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "scaleMode": "FILL",
+            "scalingFactor": 1,
+            "rotation": 0,
+            "filters": {
+              "exposure": 0,
+              "contrast": 0,
+              "saturation": 0,
+              "temperature": 0,
+              "tint": 0,
+              "highlights": 0,
+              "shadows": 0
+            },
+            "imageTransform": [
+              [
+                1,
+                0,
+                0
+              ],
+              [
+                0,
+                1,
+                0
+              ]
+            ],
+            "imageHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+          }
+        ]
+      }
+    }
+  }
+]

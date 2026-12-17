@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-labelledby="screen-title">
+<title id="screen-title">분양글 작성·수정 · 사진 5장과 추가 선택 제한</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g id="block-0" data-type="text"><text x="24" y="27" font-family="sans-serif" font-size="14" fill="#222222">9:41</text></g>
+<g id="block-1" data-type="button"><rect x="16" y="38" width="62" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="24" y="60" font-family="sans-serif" font-size="14" fill="#222222">뒤로</text></g>
+<g id="block-2" data-type="text"><text x="96" y="70" font-family="sans-serif" font-size="14" fill="#222222">분양글 작성</text></g>
+<g id="block-3" data-type="text"><text x="24" y="121" font-family="sans-serif" font-size="14" fill="#222222">제목</text></g>
+<g id="block-4" data-type="input"><rect x="16" y="129" width="358" height="48" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="24" y="151" font-family="sans-serif" font-size="14" fill="#222222">넓적사슴벌레 분양</text></g>
+<g id="block-5" data-type="text"><text x="24" y="210" font-family="sans-serif" font-size="14" fill="#222222">사진 5 / 5 · 1장 이상</text></g>
+<g id="block-6" data-type="image"><rect x="16" y="217" width="66" height="53" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="24" y="239" font-family="sans-serif" font-size="14" fill="#222222">사진 1</text></g>
+<g id="block-7" data-type="button"><rect x="16" y="274" width="66" height="44" rx="12" fill="#dddddd" stroke="#888888"/><text x="24" y="296" font-family="sans-serif" font-size="14" fill="#222222">제거</text></g>
+<g id="block-8" data-type="image"><rect x="88" y="217" width="66" height="53" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="96" y="239" font-family="sans-serif" font-size="14" fill="#222222">사진 2</text></g>
+<g id="block-9" data-type="button"><rect x="88" y="274" width="66" height="44" rx="12" fill="#dddddd" stroke="#888888"/><text x="96" y="296" font-family="sans-serif" font-size="14" fill="#222222">제거</text></g>
+<g id="block-10" data-type="image"><rect x="160" y="217" width="66" height="53" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="168" y="239" font-family="sans-serif" font-size="14" fill="#222222">사진 3</text></g>
+<g id="block-11" data-type="button"><rect x="160" y="274" width="66" height="44" rx="12" fill="#dddddd" stroke="#888888"/><text x="168" y="296" font-family="sans-serif" font-size="14" fill="#222222">제거</text></g>
+<g id="block-12" data-type="image"><rect x="232" y="217" width="66" height="53" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="240" y="239" font-family="sans-serif" font-size="14" fill="#222222">사진 4</text></g>
+<g id="block-13" data-type="button"><rect x="232" y="274" width="66" height="44" rx="12" fill="#dddddd" stroke="#888888"/><text x="240" y="296" font-family="sans-serif" font-size="14" fill="#222222">제거</text></g>
+<g id="block-14" data-type="image"><rect x="304" y="217" width="66" height="53" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="312" y="239" font-family="sans-serif" font-size="14" fill="#222222">사진 5</text></g>
+<g id="block-15" data-type="button"><rect x="304" y="274" width="66" height="44" rx="12" fill="#dddddd" stroke="#888888"/><text x="312" y="296" font-family="sans-serif" font-size="14" fill="#222222">제거</text></g>
+<g id="block-16" data-type="text"><text x="24" y="342" font-family="sans-serif" font-size="14" fill="#222222">최대 5장까지 추가할 수 있어요.</text></g>
+<g id="block-17" data-type="input"><rect x="16" y="352" width="358" height="48" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="24" y="374" font-family="sans-serif" font-size="14" fill="#222222">곤충 이름 · 넓적사슴벌레</text></g>
+<g id="block-18" data-type="input"><rect x="16" y="405" width="358" height="48" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="24" y="427" font-family="sans-serif" font-size="14" fill="#222222">지역 · 경기 고양시</text></g>
+<g id="block-19" data-type="button"><rect x="16" y="458" width="175" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="24" y="480" font-family="sans-serif" font-size="14" fill="#222222">● 무료</text></g>
+<g id="block-20" data-type="button"><rect x="199" y="458" width="175" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="207" y="480" font-family="sans-serif" font-size="14" fill="#222222">유료</text></g>
+<g id="block-21" data-type="input"><rect x="16" y="511" width="358" height="48" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="24" y="533" font-family="sans-serif" font-size="14" fill="#222222">설명 · 사육 중인 두 개체입니다.</text></g>
+<g id="block-22" data-type="button"><rect x="16" y="772" width="358" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="24" y="794" font-family="sans-serif" font-size="14" fill="#222222">저장</text></g>
+</svg>

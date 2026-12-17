@@ -1,0 +1,1226 @@
+{
+  "nodes": [
+    {
+      "screen": "free-list",
+      "state": "default",
+      "nodeId": "324:904",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=324-904",
+      "width": 390,
+      "height": 844,
+      "source": "representative",
+      "capture": "06-figma/captures/stage6-list-filter-priority/324-904-after.png"
+    },
+    {
+      "screen": "free-list",
+      "state": "loading",
+      "nodeId": "334:2351",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2351",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-list-filter-priority/334-2351-after.png"
+    },
+    {
+      "screen": "free-list",
+      "state": "empty",
+      "nodeId": "334:2375",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2375",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-visual-finish/334-2375-after.png"
+    },
+    {
+      "screen": "free-list",
+      "state": "error",
+      "nodeId": "334:2399",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2399",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-visual-finish/334-2399-after.png"
+    },
+    {
+      "screen": "free-list",
+      "state": "more-loading",
+      "nodeId": "334:2423",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2423",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-visual-finish/334-2423-after.png"
+    },
+    {
+      "screen": "free-list",
+      "state": "more-error",
+      "nodeId": "334:2456",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2456",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-visual-finish/334-2456-after.png"
+    },
+    {
+      "screen": "free-list",
+      "state": "search-input",
+      "nodeId": "334:2491",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2491",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-visual-finish/334-2491-after.png"
+    },
+    {
+      "screen": "free-list",
+      "state": "search-result",
+      "nodeId": "334:2512",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2512",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-visual-finish/334-2512-after.png"
+    },
+    {
+      "screen": "free-list",
+      "state": "search-empty",
+      "nodeId": "334:2539",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2539",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-visual-finish/334-2539-after.png"
+    },
+    {
+      "screen": "free-list",
+      "state": "search-error",
+      "nodeId": "334:2568",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2568",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-visual-finish/334-2568-after.png"
+    },
+    {
+      "screen": "free-list",
+      "state": "narrow",
+      "nodeId": "324:1051",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=324-1051",
+      "width": 360,
+      "height": 800,
+      "source": "representative",
+      "capture": "06-figma/captures/stage6-list-filter-priority/324-1051-after.png"
+    },
+    {
+      "screen": "adoption-list",
+      "state": "default",
+      "nodeId": "324:1198",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=324-1198",
+      "width": 390,
+      "height": 844,
+      "source": "representative",
+      "capture": "06-figma/captures/stage6-list-filter-priority/324-1198-after.png"
+    },
+    {
+      "screen": "adoption-list",
+      "state": "loading",
+      "nodeId": "334:2595",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2595",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-visual-finish/334-2595-after.png"
+    },
+    {
+      "screen": "adoption-list",
+      "state": "empty",
+      "nodeId": "334:2621",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2621",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-visual-finish/334-2621-after.png"
+    },
+    {
+      "screen": "adoption-list",
+      "state": "error",
+      "nodeId": "334:2647",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2647",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-visual-finish/334-2647-after.png"
+    },
+    {
+      "screen": "adoption-list",
+      "state": "more-loading",
+      "nodeId": "334:2673",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2673",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-visual-finish/334-2673-after.png"
+    },
+    {
+      "screen": "adoption-list",
+      "state": "more-error",
+      "nodeId": "334:2714",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2714",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-visual-finish/334-2714-after.png"
+    },
+    {
+      "screen": "adoption-list",
+      "state": "search-input",
+      "nodeId": "334:2757",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2757",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-visual-finish/334-2757-after.png"
+    },
+    {
+      "screen": "adoption-list",
+      "state": "search-result",
+      "nodeId": "334:2780",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2780",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-visual-finish/334-2780-after.png"
+    },
+    {
+      "screen": "adoption-list",
+      "state": "search-empty",
+      "nodeId": "334:2811",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2811",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-visual-finish/334-2811-after.png"
+    },
+    {
+      "screen": "adoption-list",
+      "state": "search-error",
+      "nodeId": "334:2842",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2842",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-visual-finish/334-2842-after.png"
+    },
+    {
+      "screen": "adoption-list",
+      "state": "narrow",
+      "nodeId": "324:1321",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=324-1321",
+      "width": 360,
+      "height": 800,
+      "source": "representative",
+      "capture": "06-figma/captures/stage6-list-filter-priority/324-1321-after.png"
+    },
+    {
+      "screen": "adoption-list",
+      "state": "filter",
+      "nodeId": "334:2871",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2871",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-first-implementation-finish/334-2871-after.png"
+    },
+    {
+      "screen": "adoption-list",
+      "state": "filter-narrow",
+      "nodeId": "324:1444",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=324-1444",
+      "width": 360,
+      "height": 800,
+      "source": "representative",
+      "capture": "06-figma/captures/stage6-first-implementation-finish/324-1444-after.png"
+    },
+    {
+      "screen": "free-detail",
+      "state": "loading",
+      "nodeId": "334:2905",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2905",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/remaining/334-2905-after.png"
+    },
+    {
+      "screen": "free-detail",
+      "state": "error",
+      "nodeId": "334:2913",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2913",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/remaining/334-2913-after.png"
+    },
+    {
+      "screen": "free-detail",
+      "state": "unavailable",
+      "nodeId": "334:2924",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2924",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/remaining/334-2924-after.png"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "loading",
+      "nodeId": "334:2933",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2933",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/adoption-detail/334-2933-after.png"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "error",
+      "nodeId": "334:2941",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2941",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/adoption-detail/334-2941-after.png"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "unavailable",
+      "nodeId": "334:2952",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2952",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/adoption-detail/334-2952-after.png"
+    },
+    {
+      "screen": "free-detail",
+      "state": "visitor",
+      "nodeId": "324:1612",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=324-1612",
+      "width": 390,
+      "height": 844,
+      "source": "representative",
+      "capture": "06-figma/captures/stage6-first-implementation-finish/324-1612-after.png"
+    },
+    {
+      "screen": "free-detail",
+      "state": "author",
+      "nodeId": "334:2961",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2961",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-2961-after.png"
+    },
+    {
+      "screen": "free-detail",
+      "state": "comments-empty",
+      "nodeId": "334:2985",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-2985",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-2985-after.png"
+    },
+    {
+      "screen": "free-detail",
+      "state": "comments-loading",
+      "nodeId": "334:3002",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3002",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3002-after.png"
+    },
+    {
+      "screen": "free-detail",
+      "state": "comments-error",
+      "nodeId": "334:3019",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3019",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3019-after.png"
+    },
+    {
+      "screen": "free-detail",
+      "state": "reply-input",
+      "nodeId": "334:3037",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3037",
+      "width": 360,
+      "height": 800,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3037-after.png"
+    },
+    {
+      "screen": "free-detail",
+      "state": "reply-sending",
+      "nodeId": "334:3065",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3065",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3065-after.png"
+    },
+    {
+      "screen": "free-detail",
+      "state": "reply-success",
+      "nodeId": "334:3085",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3085",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3085-after.png"
+    },
+    {
+      "screen": "free-detail",
+      "state": "reply-error",
+      "nodeId": "334:3114",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3114",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3114-after.png"
+    },
+    {
+      "screen": "free-detail",
+      "state": "reply-edit",
+      "nodeId": "334:3135",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3135",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3135-after.png"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "available",
+      "nodeId": "334:3165",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3165",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3165-after.png"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "reserved",
+      "nodeId": "334:3181",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3181",
+      "width": 360,
+      "height": 800,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3181-after.png"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "complete",
+      "nodeId": "334:3197",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3197",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3197-after.png"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "author",
+      "nodeId": "334:3212",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3212",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3212-after.png"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "author-reserved",
+      "nodeId": "334:3228",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3228",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3228-after.png"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "change-confirm",
+      "nodeId": "334:3244",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3244",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3244-after.png"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "change-loading",
+      "nodeId": "334:3262",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3262",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3262-after.png"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "change-error",
+      "nodeId": "334:3276",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3276",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3276-after.png"
+    },
+    {
+      "screen": "adoption-detail",
+      "state": "change-success",
+      "nodeId": "334:3291",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3291",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3291-after.png"
+    },
+    {
+      "screen": "free-editor",
+      "state": "initial",
+      "nodeId": "334:3304",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3304",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/remaining/334-3304-after.png"
+    },
+    {
+      "screen": "free-editor",
+      "state": "edit",
+      "nodeId": "334:3317",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3317",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/remaining/334-3317-after.png"
+    },
+    {
+      "screen": "free-editor",
+      "state": "keyboard",
+      "nodeId": "334:3330",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3330",
+      "width": 360,
+      "height": 800,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/editor/334-3330-after.png"
+    },
+    {
+      "screen": "free-editor",
+      "state": "required",
+      "nodeId": "334:3351",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3351",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/editor/334-3351-after.png"
+    },
+    {
+      "screen": "free-editor",
+      "state": "saving",
+      "nodeId": "334:3366",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3366",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/remaining/334-3366-after.png"
+    },
+    {
+      "screen": "free-editor",
+      "state": "save-error",
+      "nodeId": "334:3379",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3379",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/editor/334-3379-after.png"
+    },
+    {
+      "screen": "free-editor",
+      "state": "save-success",
+      "nodeId": "334:3393",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3393",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/remaining/334-3393-after.png"
+    },
+    {
+      "screen": "free-editor",
+      "state": "leave-confirm",
+      "nodeId": "334:3419",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3419",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/remaining/334-3419-after.png"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "initial",
+      "nodeId": "334:3437",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3437",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-adoption-editor/334-3437-after.png"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "edit",
+      "nodeId": "334:3460",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3460",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-adoption-editor/334-3460-after.png"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "keyboard",
+      "nodeId": "324:1891",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=324-1891",
+      "width": 360,
+      "height": 800,
+      "source": "representative",
+      "capture": "06-figma/captures/stage6-cursor-layout/bugmap-stage6-center-final33.Fruz9M/324-1891-after.png"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "required",
+      "nodeId": "334:3487",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3487",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-adoption-editor/334-3487-after.png"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "saving",
+      "nodeId": "324:2011",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=324-2011",
+      "width": 390,
+      "height": 844,
+      "source": "representative",
+      "capture": "06-figma/captures/stage6-static-readiness/324-2011-after.png"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "save-error",
+      "nodeId": "334:3511",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3511",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-adoption-editor/334-3511-after.png"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "save-success",
+      "nodeId": "334:3539",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3539",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-hero-nav/hero/334-3539-after.png"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "leave-confirm",
+      "nodeId": "334:3557",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3557",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-adoption-editor/334-3557-after.png"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "paid",
+      "nodeId": "324:2214",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=324-2214",
+      "width": 390,
+      "height": 844,
+      "source": "representative",
+      "capture": "06-figma/captures/stage6-static-readiness/324-2214-after.png"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "price-error",
+      "nodeId": "324:1803",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=324-1803",
+      "width": 390,
+      "height": 844,
+      "source": "representative",
+      "capture": "06-figma/captures/stage6-static-readiness/324-1803-after.png"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "photos-maximum",
+      "nodeId": "324:2093",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=324-2093",
+      "width": 390,
+      "height": 844,
+      "source": "representative",
+      "capture": "06-figma/captures/stage6-static-readiness/324-2093-after.png"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "photo-picker",
+      "nodeId": "334:3589",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3589",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/remaining/334-3589-after.png"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "photo-error",
+      "nodeId": "334:3615",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3615",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-adoption-editor/334-3615-after.png"
+    },
+    {
+      "screen": "adoption-editor",
+      "state": "photo-required",
+      "nodeId": "334:3645",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3645",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-adoption-editor/334-3645-after.png"
+    },
+    {
+      "screen": "chat-entry",
+      "state": "loading",
+      "nodeId": "334:3669",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3669",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/auth-chat/334-3669-after.png"
+    },
+    {
+      "screen": "chat-entry",
+      "state": "error",
+      "nodeId": "334:3680",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3680",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/auth-chat/334-3680-after.png"
+    },
+    {
+      "screen": "chat-entry",
+      "state": "new",
+      "nodeId": "334:3693",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3693",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/auth-chat/334-3693-after.png"
+    },
+    {
+      "screen": "chat-entry",
+      "state": "existing",
+      "nodeId": "334:3704",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3704",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/auth-chat/334-3704-after.png"
+    },
+    {
+      "screen": "chat-entry",
+      "state": "existing-complete",
+      "nodeId": "334:3717",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3717",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/auth-chat/334-3717-after.png"
+    },
+    {
+      "screen": "chat-entry",
+      "state": "existing-deleted",
+      "nodeId": "334:3730",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3730",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/auth-chat/334-3730-after.png"
+    },
+    {
+      "screen": "moderation",
+      "state": "owner-post-menu",
+      "nodeId": "334:3742",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3742",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/moderation/334-3742-after.png"
+    },
+    {
+      "screen": "moderation",
+      "state": "owner-reply-menu",
+      "nodeId": "334:3755",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3755",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/moderation/334-3755-after.png"
+    },
+    {
+      "screen": "moderation",
+      "state": "visitor-menu",
+      "nodeId": "334:3769",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3769",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/moderation/334-3769-after.png"
+    },
+    {
+      "screen": "moderation",
+      "state": "visitor-reply-menu",
+      "nodeId": "334:3782",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3782",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/moderation/334-3782-after.png"
+    },
+    {
+      "screen": "moderation",
+      "state": "delete-post",
+      "nodeId": "334:3796",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3796",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/moderation/334-3796-after.png"
+    },
+    {
+      "screen": "moderation",
+      "state": "delete-reply",
+      "nodeId": "334:3809",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3809",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/moderation/334-3809-after.png"
+    },
+    {
+      "screen": "moderation",
+      "state": "delete-error",
+      "nodeId": "334:3822",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3822",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/moderation/334-3822-after.png"
+    },
+    {
+      "screen": "moderation",
+      "state": "delete-success",
+      "nodeId": "334:3838",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3838",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/moderation/334-3838-after.png"
+    },
+    {
+      "screen": "moderation",
+      "state": "report-form",
+      "nodeId": "334:3849",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3849",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/moderation/334-3849-after.png"
+    },
+    {
+      "screen": "moderation",
+      "state": "report-sending",
+      "nodeId": "334:3863",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3863",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/moderation/334-3863-after.png"
+    },
+    {
+      "screen": "moderation",
+      "state": "report-success",
+      "nodeId": "334:3872",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3872",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/moderation/334-3872-after.png"
+    },
+    {
+      "screen": "moderation",
+      "state": "report-error",
+      "nodeId": "334:3883",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3883",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-report-failure/334-3883-after.png"
+    },
+    {
+      "screen": "moderation",
+      "state": "block-confirm",
+      "nodeId": "334:3896",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3896",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/moderation/334-3896-after.png"
+    },
+    {
+      "screen": "moderation",
+      "state": "block-success",
+      "nodeId": "334:3909",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3909",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/moderation/334-3909-after.png"
+    },
+    {
+      "screen": "moderation",
+      "state": "block-error",
+      "nodeId": "334:3920",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3920",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/moderation/334-3920-after.png"
+    },
+    {
+      "screen": "auth-return",
+      "state": "required",
+      "nodeId": "334:3933",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3933",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/auth-chat/334-3933-after.png"
+    },
+    {
+      "screen": "auth-return",
+      "state": "expired",
+      "nodeId": "334:3944",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3944",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-expiry-copy/334-3944-after.png"
+    },
+    {
+      "screen": "auth-return",
+      "state": "cancelled",
+      "nodeId": "334:3955",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3955",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/auth-chat/334-3955-after.png"
+    },
+    {
+      "screen": "auth-return",
+      "state": "restored-reply",
+      "nodeId": "334:3994",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3994",
+      "width": 360,
+      "height": 800,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/reply-keyboards/334-3994-after.png"
+    },
+    {
+      "screen": "auth-return",
+      "state": "restored-chat",
+      "nodeId": "334:4023",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-4023",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-hero-nav/hero/334-4023-after.png"
+    }
+  ],
+  "images": [
+    {
+      "nodeId": "324:1258",
+      "fillIndex": 0,
+      "asset": "assets/photos/ladybird.png",
+      "imageHash": "e870689269fe61525d01165dc58d439bde332c38"
+    },
+    {
+      "nodeId": "324:1270",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle.png",
+      "imageHash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec"
+    },
+    {
+      "nodeId": "324:1282",
+      "fillIndex": 0,
+      "asset": "assets/photos/dragonfly.png",
+      "imageHash": "584fcb6e2e3f342f7a19eb6816cc7ee548efc5db"
+    },
+    {
+      "nodeId": "334:2701",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle.png",
+      "imageHash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec"
+    },
+    {
+      "nodeId": "334:2742",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle.png",
+      "imageHash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec"
+    },
+    {
+      "nodeId": "324:1381",
+      "fillIndex": 0,
+      "asset": "assets/photos/ladybird.png",
+      "imageHash": "e870689269fe61525d01165dc58d439bde332c38"
+    },
+    {
+      "nodeId": "324:1393",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle.png",
+      "imageHash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec"
+    },
+    {
+      "nodeId": "324:1405",
+      "fillIndex": 0,
+      "asset": "assets/photos/dragonfly.png",
+      "imageHash": "584fcb6e2e3f342f7a19eb6816cc7ee548efc5db"
+    },
+    {
+      "nodeId": "343:4527",
+      "fillIndex": 0,
+      "asset": "assets/photos/ladybird.png",
+      "imageHash": "e870689269fe61525d01165dc58d439bde332c38"
+    },
+    {
+      "nodeId": "343:4539",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle.png",
+      "imageHash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec"
+    },
+    {
+      "nodeId": "343:4551",
+      "fillIndex": 0,
+      "asset": "assets/photos/dragonfly.png",
+      "imageHash": "584fcb6e2e3f342f7a19eb6816cc7ee548efc5db"
+    },
+    {
+      "nodeId": "324:1504",
+      "fillIndex": 0,
+      "asset": "assets/photos/ladybird.png",
+      "imageHash": "e870689269fe61525d01165dc58d439bde332c38"
+    },
+    {
+      "nodeId": "324:1516",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle.png",
+      "imageHash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec"
+    },
+    {
+      "nodeId": "324:1528",
+      "fillIndex": 0,
+      "asset": "assets/photos/dragonfly.png",
+      "imageHash": "584fcb6e2e3f342f7a19eb6816cc7ee548efc5db"
+    },
+    {
+      "nodeId": "334:3172",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:3188",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-328x196.png",
+      "imageHash": "7b5ed5b1fcd1e9e94bc42b88e53a2d4ea37e06ba"
+    },
+    {
+      "nodeId": "334:3204",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:3219",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:3235",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:3249",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:3267",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:3281",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:3296",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:3471",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-editor.png",
+      "imageHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+    },
+    {
+      "nodeId": "324:2051",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-editor.png",
+      "imageHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+    },
+    {
+      "nodeId": "334:3522",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-editor.png",
+      "imageHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+    },
+    {
+      "nodeId": "334:3546",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:3568",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-editor.png",
+      "imageHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+    },
+    {
+      "nodeId": "324:2254",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-editor.png",
+      "imageHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+    },
+    {
+      "nodeId": "324:1843",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-editor.png",
+      "imageHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+    },
+    {
+      "nodeId": "334:3600",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-editor.png",
+      "imageHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+    },
+    {
+      "nodeId": "334:3626",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-editor.png",
+      "imageHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+    },
+    {
+      "nodeId": "334:4030",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "373:1429",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle.png",
+      "imageHash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec"
+    },
+    {
+      "nodeId": "373:1430",
+      "fillIndex": 0,
+      "asset": "assets/photos/ladybird.png",
+      "imageHash": "e870689269fe61525d01165dc58d439bde332c38"
+    },
+    {
+      "nodeId": "373:1431",
+      "fillIndex": 0,
+      "asset": "assets/photos/dragonfly.png",
+      "imageHash": "584fcb6e2e3f342f7a19eb6816cc7ee548efc5db"
+    },
+    {
+      "nodeId": "373:1432",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "373:1433",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-328x196.png",
+      "imageHash": "7b5ed5b1fcd1e9e94bc42b88e53a2d4ea37e06ba"
+    }
+  ],
+  "archivedNodes": [
+    {
+      "screen": "auth-return",
+      "state": "restored-editor",
+      "nodeId": "334:3966",
+      "url": "https://www.figma.com/design/Dan8qlRM20XPkk7Mtd5riw/BugMapHarness?node-id=334-3966",
+      "width": 390,
+      "height": 844,
+      "source": "approved-wireframe-draft",
+      "capture": "06-figma/captures/stage6-draft-repairs/auth-chat/334-3966-after.png",
+      "designStatus": "archived",
+      "archiveReason": "분양글 작성·수정은 로그인 후 진입하며 작성 복귀 화면은 현행 시안에서 제외함"
+    }
+  ],
+  "archivedImages": [
+    {
+      "nodeId": "334:3977",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-editor.png",
+      "imageHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+    }
+  ]
+}

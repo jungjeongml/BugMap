@@ -1,0 +1,6002 @@
+{
+  "accepted": [
+    {
+      "nodeId": "324:964",
+      "root": "324:904",
+      "name": "comment",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 4,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "width": 26.270000457763672,
+        "height": 17.549999237060547,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "changes": [
+        "Set layout mode of frame \"comment\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"comment\": itemSpacing=4",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"comment\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"comment\""
+      ],
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:965",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:965",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 1,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 9,
+          "changedPixelBounds": [
+            340,
+            342,
+            340,
+            342
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 1,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 9,
+          "changedPixelBounds": [
+            340,
+            342,
+            340,
+            342
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-964-crop-pair.png",
+      "capture": "324-964-after.png"
+    },
+    {
+      "nodeId": "324:982",
+      "root": "324:904",
+      "name": "comment",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 4,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "width": 25.729999542236328,
+        "height": 17.549999237060547,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "changes": [
+        "Set layout mode of frame \"comment\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"comment\": itemSpacing=4",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"comment\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"comment\""
+      ],
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0049896240234375,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:983",
+            "x": 0,
+            "y": 0.0049896240234375,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:965",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:983",
+            "x": 0,
+            "y": 0.0049896240234375,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 5,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 9,
+          "changedPixelBounds": [
+            339,
+            430,
+            343,
+            440
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 6,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 9,
+          "changedPixelBounds": [
+            339,
+            342,
+            343,
+            440
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-982-crop-pair.png",
+      "capture": "324-982-after.png"
+    },
+    {
+      "nodeId": "324:1000",
+      "root": "324:904",
+      "name": "comment",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 4,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "width": 25.280000686645508,
+        "height": 17.549999237060547,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "changes": [
+        "Set layout mode of frame \"comment\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"comment\": itemSpacing=4",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"comment\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"comment\""
+      ],
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1001",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:965",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:983",
+            "x": 0,
+            "y": 0.0049896240234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1001",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 1,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 9,
+          "changedPixelBounds": [
+            342,
+            529,
+            342,
+            529
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 7,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 9,
+          "changedPixelBounds": [
+            339,
+            342,
+            343,
+            529
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1000-crop-pair.png",
+      "capture": "324-1000-after.png"
+    },
+    {
+      "nodeId": "324:1018",
+      "root": "324:904",
+      "name": "comment",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 4,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "width": 23.829999923706055,
+        "height": 17.549999237060547,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "changes": [
+        "Set layout mode of frame \"comment\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"comment\": itemSpacing=4",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"comment\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"comment\""
+      ],
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1019",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:965",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:983",
+            "x": 0,
+            "y": 0.0049896240234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1001",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1019",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 5,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 9,
+          "changedPixelBounds": [
+            334,
+            625,
+            342,
+            637
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 12,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 9,
+          "changedPixelBounds": [
+            334,
+            342,
+            343,
+            637
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1018-crop-pair.png",
+      "capture": "324-1018-after.png"
+    },
+    {
+      "nodeId": "324:1111",
+      "root": "324:1051",
+      "name": "comment",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 4,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "width": 26.270000457763672,
+        "height": 17.549999237060547,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "changes": [
+        "Set layout mode of frame \"comment\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"comment\": itemSpacing=4",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"comment\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"comment\""
+      ],
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1112",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1112",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 1,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 9,
+          "changedPixelBounds": [
+            316,
+            338,
+            316,
+            338
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 1,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 9,
+          "changedPixelBounds": [
+            316,
+            338,
+            316,
+            338
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1111-crop-pair.png",
+      "capture": "324-1111-after.png"
+    },
+    {
+      "nodeId": "324:1129",
+      "root": "324:1051",
+      "name": "comment",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 4,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "width": 25.729999542236328,
+        "height": 17.549999237060547,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "changes": [
+        "Set layout mode of frame \"comment\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"comment\": itemSpacing=4",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"comment\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"comment\""
+      ],
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0049896240234375,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1130",
+            "x": 0,
+            "y": 0.0049896240234375,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1112",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1130",
+            "x": 0,
+            "y": 0.0049896240234375,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 5,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 9,
+          "changedPixelBounds": [
+            315,
+            424,
+            319,
+            434
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 6,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 9,
+          "changedPixelBounds": [
+            315,
+            338,
+            319,
+            434
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1129-crop-pair.png",
+      "capture": "324-1129-after.png"
+    },
+    {
+      "nodeId": "324:1147",
+      "name": "comment",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 25.280000686645508,
+        "height": 17.549999237060547,
+        "itemSpacing": 4,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "changes": [
+        "Set layout mode of frame \"comment\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"comment\": itemSpacing=4",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"comment\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"comment\""
+      ],
+      "root": "324:1051",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1148",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1166",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1112",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1130",
+            "x": 0,
+            "y": 0.0049896240234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1148",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1166",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 6,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 9,
+          "changedPixelBounds": [
+            310,
+            521,
+            318,
+            627
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 12,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 9,
+          "changedPixelBounds": [
+            310,
+            338,
+            319,
+            627
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1147-batch2-crop-pair.png",
+      "capture": "324-1147-batch2-after.png",
+      "batchNodeIds": [
+        "324:1147",
+        "324:1165"
+      ]
+    },
+    {
+      "nodeId": "324:1165",
+      "name": "comment",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 23.829999923706055,
+        "height": 17.549999237060547,
+        "itemSpacing": 4,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "changes": [
+        "Set layout mode of frame \"comment\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"comment\": itemSpacing=4",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"comment\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"comment\""
+      ],
+      "root": "324:1051",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1148",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1166",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1112",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1130",
+            "x": 0,
+            "y": 0.0049896240234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1148",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1166",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 6,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 9,
+          "changedPixelBounds": [
+            310,
+            521,
+            318,
+            627
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 12,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 9,
+          "changedPixelBounds": [
+            310,
+            338,
+            319,
+            627
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1147-batch2-crop-pair.png",
+      "capture": "324-1147-batch2-after.png",
+      "batchNodeIds": [
+        "324:1147",
+        "324:1165"
+      ]
+    },
+    {
+      "nodeId": "324:1264",
+      "name": "offer-meta",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 243,
+        "height": 22.84000015258789,
+        "itemSpacing": 7,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "changes": [
+        "Set layout mode of frame \"offer-meta\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"offer-meta\": itemSpacing=7",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"offer-meta\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"offer-meta\"",
+        "Resized node \"offer-meta\" to width 243 and height 22.84000015258789"
+      ],
+      "root": "324:1198",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1265",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1266",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1277",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1278",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1289",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1290",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1265",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1266",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1277",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1278",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1289",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1290",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 10,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 14,
+          "changedPixelBounds": [
+            115,
+            437,
+            171,
+            446
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 10,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 14,
+          "changedPixelBounds": [
+            115,
+            437,
+            171,
+            446
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1264-batch3-crop-pair.png",
+      "capture": "324-1264-batch3-after.png",
+      "batchNodeIds": [
+        "324:1264",
+        "324:1276",
+        "324:1288"
+      ]
+    },
+    {
+      "nodeId": "324:1276",
+      "name": "offer-meta",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 243,
+        "height": 22.84000015258789,
+        "itemSpacing": 7,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "changes": [
+        "Set layout mode of frame \"offer-meta\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"offer-meta\": itemSpacing=7",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"offer-meta\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"offer-meta\"",
+        "Resized node \"offer-meta\" to width 243 and height 22.84000015258789"
+      ],
+      "root": "324:1198",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1265",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1266",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1277",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1278",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1289",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1290",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1265",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1266",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1277",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1278",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1289",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1290",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 10,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 14,
+          "changedPixelBounds": [
+            115,
+            437,
+            171,
+            446
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 10,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 14,
+          "changedPixelBounds": [
+            115,
+            437,
+            171,
+            446
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1264-batch3-crop-pair.png",
+      "capture": "324-1264-batch3-after.png",
+      "batchNodeIds": [
+        "324:1264",
+        "324:1276",
+        "324:1288"
+      ]
+    },
+    {
+      "nodeId": "324:1288",
+      "name": "offer-meta",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 243,
+        "height": 22.84000015258789,
+        "itemSpacing": 7,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "changes": [
+        "Set layout mode of frame \"offer-meta\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"offer-meta\": itemSpacing=7",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"offer-meta\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"offer-meta\"",
+        "Resized node \"offer-meta\" to width 243 and height 22.84000015258789"
+      ],
+      "root": "324:1198",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1265",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1266",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1277",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1278",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1289",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1290",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1265",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1266",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1277",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1278",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1289",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1290",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 10,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 14,
+          "changedPixelBounds": [
+            115,
+            437,
+            171,
+            446
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 10,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 14,
+          "changedPixelBounds": [
+            115,
+            437,
+            171,
+            446
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1264-batch3-crop-pair.png",
+      "capture": "324-1264-batch3-after.png",
+      "batchNodeIds": [
+        "324:1264",
+        "324:1276",
+        "324:1288"
+      ]
+    },
+    {
+      "nodeId": "324:1387",
+      "name": "offer-meta",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 230,
+        "height": 22.84000015258789,
+        "itemSpacing": 7,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "changes": [
+        "Set layout mode of frame \"offer-meta\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"offer-meta\": itemSpacing=7",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"offer-meta\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"offer-meta\"",
+        "Resized node \"offer-meta\" to width 230 and height 22.84000015258789"
+      ],
+      "root": "324:1321",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1388",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1389",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1400",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1401",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1412",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1413",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1388",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1389",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1400",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1401",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1412",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1413",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 10,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 14,
+          "changedPixelBounds": [
+            104,
+            434,
+            160,
+            443
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 10,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 14,
+          "changedPixelBounds": [
+            104,
+            434,
+            160,
+            443
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1387-batch3-crop-pair.png",
+      "capture": "324-1387-batch3-after.png",
+      "batchNodeIds": [
+        "324:1387",
+        "324:1399",
+        "324:1411"
+      ]
+    },
+    {
+      "nodeId": "324:1399",
+      "name": "offer-meta",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 230,
+        "height": 22.84000015258789,
+        "itemSpacing": 7,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "changes": [
+        "Set layout mode of frame \"offer-meta\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"offer-meta\": itemSpacing=7",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"offer-meta\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"offer-meta\"",
+        "Resized node \"offer-meta\" to width 230 and height 22.84000015258789"
+      ],
+      "root": "324:1321",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1388",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1389",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1400",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1401",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1412",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1413",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1388",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1389",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1400",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1401",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1412",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1413",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 10,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 14,
+          "changedPixelBounds": [
+            104,
+            434,
+            160,
+            443
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 10,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 14,
+          "changedPixelBounds": [
+            104,
+            434,
+            160,
+            443
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1387-batch3-crop-pair.png",
+      "capture": "324-1387-batch3-after.png",
+      "batchNodeIds": [
+        "324:1387",
+        "324:1399",
+        "324:1411"
+      ]
+    },
+    {
+      "nodeId": "324:1411",
+      "name": "offer-meta",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 230,
+        "height": 22.84000015258789,
+        "itemSpacing": 7,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "changes": [
+        "Set layout mode of frame \"offer-meta\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"offer-meta\": itemSpacing=7",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"offer-meta\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"offer-meta\"",
+        "Resized node \"offer-meta\" to width 230 and height 22.84000015258789"
+      ],
+      "root": "324:1321",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1388",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1389",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1400",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1401",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1412",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1413",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1388",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1389",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1400",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1401",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1412",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1413",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 10,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 14,
+          "changedPixelBounds": [
+            104,
+            434,
+            160,
+            443
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 10,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 14,
+          "changedPixelBounds": [
+            104,
+            434,
+            160,
+            443
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1387-batch3-crop-pair.png",
+      "capture": "324-1387-batch3-after.png",
+      "batchNodeIds": [
+        "324:1387",
+        "324:1399",
+        "324:1411"
+      ]
+    },
+    {
+      "nodeId": "324:1634",
+      "name": "detail-header",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 350,
+        "height": 44,
+        "itemSpacing": 10,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "changes": [
+        "Set layout mode of frame \"detail-header\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"detail-header\": itemSpacing=10",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"detail-header\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"detail-header\""
+      ],
+      "root": "324:1612",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1639",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1640",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.0050048828125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1639",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1640",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 1,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 14,
+          "changedPixelBounds": [
+            76,
+            65,
+            76,
+            65
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 1,
+          "meaningfulPixels": 0,
+          "meaningfulFraction": 0,
+          "maxChannelDelta": 14,
+          "changedPixelBounds": [
+            76,
+            65,
+            76,
+            65
+          ],
+          "meaningfulPixelBounds": null,
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1634-batch1-crop-pair.png",
+      "capture": "324-1634-batch1-after.png",
+      "batchNodeIds": [
+        "324:1634"
+      ]
+    },
+    {
+      "nodeId": "324:1913",
+      "name": "detail-header",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 328,
+        "height": 44,
+        "itemSpacing": 10,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "changes": [
+        "Set layout mode of frame \"detail-header\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"detail-header\": itemSpacing=10",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"detail-header\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"detail-header\""
+      ],
+      "root": "324:1891",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.01953125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1918",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1919",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1969",
+            "x": -0.0107421875,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1970",
+            "x": -0.0107421875,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1971",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1972",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1973",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1974",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1975",
+            "x": -0.01953125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1976",
+            "x": -0.01953125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.01953125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1918",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1919",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1969",
+            "x": -0.0107421875,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1970",
+            "x": -0.0107421875,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1971",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1972",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1973",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1974",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1975",
+            "x": -0.01953125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1976",
+            "x": -0.01953125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 54,
+          "meaningfulPixels": 11,
+          "meaningfulFraction": 0.000038194444444444444,
+          "maxChannelDelta": 29,
+          "changedPixelBounds": [
+            86,
+            62,
+            343,
+            716
+          ],
+          "meaningfulPixelBounds": [
+            122,
+            65,
+            329,
+            710
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 54,
+          "meaningfulPixels": 11,
+          "meaningfulFraction": 0.000038194444444444444,
+          "maxChannelDelta": 29,
+          "changedPixelBounds": [
+            86,
+            62,
+            343,
+            716
+          ],
+          "meaningfulPixelBounds": [
+            122,
+            65,
+            329,
+            710
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1913-batch2-crop-pair.png",
+      "capture": "324-1913-batch2-after.png",
+      "batchNodeIds": [
+        "324:1913",
+        "324:1956"
+      ]
+    },
+    {
+      "nodeId": "324:1956",
+      "name": "key-row",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 328,
+        "height": 26,
+        "itemSpacing": 4,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "changes": [
+        "Set layout mode of frame \"key-row\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"key-row\": itemSpacing=4",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"key-row\""
+      ],
+      "root": "324:1891",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.01953125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1918",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1919",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1969",
+            "x": -0.0107421875,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1970",
+            "x": -0.0107421875,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1971",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1972",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1973",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1974",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1975",
+            "x": -0.01953125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1976",
+            "x": -0.01953125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.01953125,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1918",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1919",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1969",
+            "x": -0.0107421875,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1970",
+            "x": -0.0107421875,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1971",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1972",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1973",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1974",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1975",
+            "x": -0.01953125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1976",
+            "x": -0.01953125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 54,
+          "meaningfulPixels": 11,
+          "meaningfulFraction": 0.000038194444444444444,
+          "maxChannelDelta": 29,
+          "changedPixelBounds": [
+            86,
+            62,
+            343,
+            716
+          ],
+          "meaningfulPixelBounds": [
+            122,
+            65,
+            329,
+            710
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 54,
+          "meaningfulPixels": 11,
+          "meaningfulFraction": 0.000038194444444444444,
+          "maxChannelDelta": 29,
+          "changedPixelBounds": [
+            86,
+            62,
+            343,
+            716
+          ],
+          "meaningfulPixelBounds": [
+            122,
+            65,
+            329,
+            710
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1913-batch2-crop-pair.png",
+      "capture": "324-1913-batch2-after.png",
+      "batchNodeIds": [
+        "324:1913",
+        "324:1956"
+      ]
+    },
+    {
+      "nodeId": "324:1024",
+      "name": "button",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 76.55000305175781,
+        "height": 61,
+        "itemSpacing": 3,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 12.17,
+        "paddingRight": 27.78,
+        "paddingBottom": 12.19,
+        "paddingLeft": 27.77
+      },
+      "changes": [
+        "Set layout mode of frame \"button\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"button\": itemSpacing=3",
+        "Set padding (top: 12.17, right: 27.78, bottom: 12.19, left: 27.77) for frame \"button\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"button\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"button\""
+      ],
+      "root": "324:904",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1029",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1030",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1032",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1041",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1042",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1044",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:965",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:983",
+            "x": 0,
+            "y": 0.0049896240234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1001",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1019",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1029",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1030",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1032",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1041",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1042",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1044",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 32,
+          "meaningfulPixels": 10,
+          "meaningfulFraction": 0.000030380362133916635,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            44,
+            773,
+            333,
+            804
+          ],
+          "meaningfulPixelBounds": [
+            62,
+            796,
+            234,
+            804
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 44,
+          "meaningfulPixels": 10,
+          "meaningfulFraction": 0.000030380362133916635,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            44,
+            342,
+            343,
+            804
+          ],
+          "meaningfulPixelBounds": [
+            62,
+            796,
+            234,
+            804
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1024-batch4-crop-pair.png",
+      "capture": "324-1024-batch4-after.png",
+      "batchNodeIds": [
+        "324:1024",
+        "324:1031",
+        "324:1038",
+        "324:1043"
+      ]
+    },
+    {
+      "nodeId": "324:1031",
+      "name": "button",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 97.44999694824219,
+        "height": 61,
+        "itemSpacing": 3,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 11.17,
+        "paddingRight": 28.72,
+        "paddingBottom": 11.19,
+        "paddingLeft": 28.7
+      },
+      "changes": [
+        "Set layout mode of frame \"button\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"button\": itemSpacing=3",
+        "Set padding (top: 11.17, right: 28.72, bottom: 11.19, left: 28.7) for frame \"button\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"button\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"button\""
+      ],
+      "root": "324:904",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1029",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1030",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1032",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1041",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1042",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1044",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:965",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:983",
+            "x": 0,
+            "y": 0.0049896240234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1001",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1019",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1029",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1030",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1032",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1041",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1042",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1044",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 32,
+          "meaningfulPixels": 10,
+          "meaningfulFraction": 0.000030380362133916635,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            44,
+            773,
+            333,
+            804
+          ],
+          "meaningfulPixelBounds": [
+            62,
+            796,
+            234,
+            804
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 44,
+          "meaningfulPixels": 10,
+          "meaningfulFraction": 0.000030380362133916635,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            44,
+            342,
+            343,
+            804
+          ],
+          "meaningfulPixelBounds": [
+            62,
+            796,
+            234,
+            804
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1024-batch4-crop-pair.png",
+      "capture": "324-1024-batch4-after.png",
+      "batchNodeIds": [
+        "324:1024",
+        "324:1031",
+        "324:1038",
+        "324:1043"
+      ]
+    },
+    {
+      "nodeId": "324:1038",
+      "name": "button",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 76.55000305175781,
+        "height": 61,
+        "itemSpacing": 3,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 12.17,
+        "paddingRight": 27.78,
+        "paddingBottom": 12.19,
+        "paddingLeft": 27.77
+      },
+      "changes": [
+        "Set layout mode of frame \"button\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"button\": itemSpacing=3",
+        "Set padding (top: 12.17, right: 27.78, bottom: 12.19, left: 27.77) for frame \"button\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"button\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"button\""
+      ],
+      "root": "324:904",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1029",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1030",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1032",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1041",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1042",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1044",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:965",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:983",
+            "x": 0,
+            "y": 0.0049896240234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1001",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1019",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1029",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1030",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1032",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1041",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1042",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1044",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 32,
+          "meaningfulPixels": 10,
+          "meaningfulFraction": 0.000030380362133916635,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            44,
+            773,
+            333,
+            804
+          ],
+          "meaningfulPixelBounds": [
+            62,
+            796,
+            234,
+            804
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 44,
+          "meaningfulPixels": 10,
+          "meaningfulFraction": 0.000030380362133916635,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            44,
+            342,
+            343,
+            804
+          ],
+          "meaningfulPixelBounds": [
+            62,
+            796,
+            234,
+            804
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1024-batch4-crop-pair.png",
+      "capture": "324-1024-batch4-after.png",
+      "batchNodeIds": [
+        "324:1024",
+        "324:1031",
+        "324:1038",
+        "324:1043"
+      ]
+    },
+    {
+      "nodeId": "324:1043",
+      "name": "button",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 97.44999694824219,
+        "height": 61,
+        "itemSpacing": 3,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 12.17,
+        "paddingRight": 24.95,
+        "paddingBottom": 12.19,
+        "paddingLeft": 24.95
+      },
+      "changes": [
+        "Set layout mode of frame \"button\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"button\": itemSpacing=3",
+        "Set padding (top: 12.17, right: 24.95, bottom: 12.19, left: 24.95) for frame \"button\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"button\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"button\""
+      ],
+      "root": "324:904",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1029",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1030",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1032",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1041",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1042",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1044",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:965",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:983",
+            "x": 0,
+            "y": 0.0049896240234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1001",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1019",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1029",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1030",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1032",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1041",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1042",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1044",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 32,
+          "meaningfulPixels": 10,
+          "meaningfulFraction": 0.000030380362133916635,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            44,
+            773,
+            333,
+            804
+          ],
+          "meaningfulPixelBounds": [
+            62,
+            796,
+            234,
+            804
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 44,
+          "meaningfulPixels": 10,
+          "meaningfulFraction": 0.000030380362133916635,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            44,
+            342,
+            343,
+            804
+          ],
+          "meaningfulPixelBounds": [
+            62,
+            796,
+            234,
+            804
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1024-batch4-crop-pair.png",
+      "capture": "324-1024-batch4-after.png",
+      "batchNodeIds": [
+        "324:1024",
+        "324:1031",
+        "324:1038",
+        "324:1043"
+      ]
+    },
+    {
+      "nodeId": "324:1171",
+      "name": "button",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 71.72000122070312,
+        "height": 61,
+        "itemSpacing": 3,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 12.17,
+        "paddingRight": 25.36,
+        "paddingBottom": 12.19,
+        "paddingLeft": 25.36
+      },
+      "changes": [
+        "Set layout mode of frame \"button\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"button\": itemSpacing=3",
+        "Set padding (top: 12.17, right: 25.36, bottom: 12.19, left: 25.36) for frame \"button\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"button\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"button\""
+      ],
+      "root": "324:1051",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1176",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1177",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1179",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1188",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1189",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1191",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1112",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1130",
+            "x": 0,
+            "y": 0.0049896240234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1148",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1166",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1176",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1177",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1179",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1188",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1189",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1191",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 28,
+          "meaningfulPixels": 5,
+          "meaningfulFraction": 0.00001736111111111111,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            39,
+            729,
+            309,
+            760
+          ],
+          "meaningfulPixelBounds": [
+            226,
+            752,
+            226,
+            756
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 40,
+          "meaningfulPixels": 5,
+          "meaningfulFraction": 0.00001736111111111111,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            39,
+            338,
+            319,
+            760
+          ],
+          "meaningfulPixelBounds": [
+            226,
+            752,
+            226,
+            756
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1171-batch4-crop-pair.png",
+      "capture": "324-1171-batch4-after.png",
+      "batchNodeIds": [
+        "324:1171",
+        "324:1178",
+        "324:1185",
+        "324:1190"
+      ]
+    },
+    {
+      "nodeId": "324:1178",
+      "name": "button",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 91.27999877929688,
+        "height": 61,
+        "itemSpacing": 3,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 11.17,
+        "paddingRight": 25.62,
+        "paddingBottom": 11.19,
+        "paddingLeft": 25.63
+      },
+      "changes": [
+        "Set layout mode of frame \"button\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"button\": itemSpacing=3",
+        "Set padding (top: 11.17, right: 25.62, bottom: 11.19, left: 25.63) for frame \"button\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"button\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"button\""
+      ],
+      "root": "324:1051",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1176",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1177",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1179",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1188",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1189",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1191",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1112",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1130",
+            "x": 0,
+            "y": 0.0049896240234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1148",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1166",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1176",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1177",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1179",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1188",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1189",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1191",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 28,
+          "meaningfulPixels": 5,
+          "meaningfulFraction": 0.00001736111111111111,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            39,
+            729,
+            309,
+            760
+          ],
+          "meaningfulPixelBounds": [
+            226,
+            752,
+            226,
+            756
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 40,
+          "meaningfulPixels": 5,
+          "meaningfulFraction": 0.00001736111111111111,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            39,
+            338,
+            319,
+            760
+          ],
+          "meaningfulPixelBounds": [
+            226,
+            752,
+            226,
+            756
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1171-batch4-crop-pair.png",
+      "capture": "324-1171-batch4-after.png",
+      "batchNodeIds": [
+        "324:1171",
+        "324:1178",
+        "324:1185",
+        "324:1190"
+      ]
+    },
+    {
+      "nodeId": "324:1185",
+      "name": "button",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 71.72000122070312,
+        "height": 61,
+        "itemSpacing": 3,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 12.17,
+        "paddingRight": 25.36,
+        "paddingBottom": 12.19,
+        "paddingLeft": 25.36
+      },
+      "changes": [
+        "Set layout mode of frame \"button\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"button\": itemSpacing=3",
+        "Set padding (top: 12.17, right: 25.36, bottom: 12.19, left: 25.36) for frame \"button\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"button\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"button\""
+      ],
+      "root": "324:1051",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1176",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1177",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1179",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1188",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1189",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1191",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1112",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1130",
+            "x": 0,
+            "y": 0.0049896240234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1148",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1166",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1176",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1177",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1179",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1188",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1189",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1191",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 28,
+          "meaningfulPixels": 5,
+          "meaningfulFraction": 0.00001736111111111111,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            39,
+            729,
+            309,
+            760
+          ],
+          "meaningfulPixelBounds": [
+            226,
+            752,
+            226,
+            756
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 40,
+          "meaningfulPixels": 5,
+          "meaningfulFraction": 0.00001736111111111111,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            39,
+            338,
+            319,
+            760
+          ],
+          "meaningfulPixelBounds": [
+            226,
+            752,
+            226,
+            756
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1171-batch4-crop-pair.png",
+      "capture": "324-1171-batch4-after.png",
+      "batchNodeIds": [
+        "324:1171",
+        "324:1178",
+        "324:1185",
+        "324:1190"
+      ]
+    },
+    {
+      "nodeId": "324:1190",
+      "name": "button",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 91.27999877929688,
+        "height": 61,
+        "itemSpacing": 3,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 12.17,
+        "paddingRight": 21.87,
+        "paddingBottom": 12.19,
+        "paddingLeft": 21.86
+      },
+      "changes": [
+        "Set layout mode of frame \"button\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"button\": itemSpacing=3",
+        "Set padding (top: 12.17, right: 21.87, bottom: 12.19, left: 21.86) for frame \"button\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"button\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"button\""
+      ],
+      "root": "324:1051",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1176",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1177",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1179",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1188",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1189",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1191",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1112",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1130",
+            "x": 0,
+            "y": 0.0049896240234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1148",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1166",
+            "x": 0,
+            "y": 0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1176",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1177",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1179",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1188",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1189",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1191",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 28,
+          "meaningfulPixels": 5,
+          "meaningfulFraction": 0.00001736111111111111,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            39,
+            729,
+            309,
+            760
+          ],
+          "meaningfulPixelBounds": [
+            226,
+            752,
+            226,
+            756
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 40,
+          "meaningfulPixels": 5,
+          "meaningfulFraction": 0.00001736111111111111,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            39,
+            338,
+            319,
+            760
+          ],
+          "meaningfulPixelBounds": [
+            226,
+            752,
+            226,
+            756
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1171-batch4-crop-pair.png",
+      "capture": "324-1171-batch4-after.png",
+      "batchNodeIds": [
+        "324:1171",
+        "324:1178",
+        "324:1185",
+        "324:1190"
+      ]
+    },
+    {
+      "nodeId": "324:1294",
+      "name": "button",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 76.55000305175781,
+        "height": 61,
+        "itemSpacing": 3,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 12.17,
+        "paddingRight": 27.78,
+        "paddingBottom": 12.19,
+        "paddingLeft": 27.77
+      },
+      "changes": [
+        "Set layout mode of frame \"button\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"button\": itemSpacing=3",
+        "Set padding (top: 12.17, right: 27.78, bottom: 12.19, left: 27.77) for frame \"button\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"button\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"button\""
+      ],
+      "root": "324:1198",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1299",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1300",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1302",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1311",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1312",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1314",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1265",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1266",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1277",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1278",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1289",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1290",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1299",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1300",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1302",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1311",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1312",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1314",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 32,
+          "meaningfulPixels": 10,
+          "meaningfulFraction": 0.000030380362133916635,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            44,
+            773,
+            333,
+            804
+          ],
+          "meaningfulPixelBounds": [
+            62,
+            796,
+            234,
+            804
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 42,
+          "meaningfulPixels": 10,
+          "meaningfulFraction": 0.000030380362133916635,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            44,
+            437,
+            333,
+            804
+          ],
+          "meaningfulPixelBounds": [
+            62,
+            796,
+            234,
+            804
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1294-batch4-crop-pair.png",
+      "capture": "324-1294-batch4-after.png",
+      "batchNodeIds": [
+        "324:1294",
+        "324:1301",
+        "324:1308",
+        "324:1313"
+      ]
+    },
+    {
+      "nodeId": "324:1301",
+      "name": "button",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 97.44999694824219,
+        "height": 61,
+        "itemSpacing": 3,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 11.17,
+        "paddingRight": 28.72,
+        "paddingBottom": 11.19,
+        "paddingLeft": 28.7
+      },
+      "changes": [
+        "Set layout mode of frame \"button\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"button\": itemSpacing=3",
+        "Set padding (top: 11.17, right: 28.72, bottom: 11.19, left: 28.7) for frame \"button\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"button\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"button\""
+      ],
+      "root": "324:1198",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1299",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1300",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1302",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1311",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1312",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1314",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1265",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1266",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1277",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1278",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1289",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1290",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1299",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1300",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1302",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1311",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1312",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1314",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 32,
+          "meaningfulPixels": 10,
+          "meaningfulFraction": 0.000030380362133916635,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            44,
+            773,
+            333,
+            804
+          ],
+          "meaningfulPixelBounds": [
+            62,
+            796,
+            234,
+            804
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 42,
+          "meaningfulPixels": 10,
+          "meaningfulFraction": 0.000030380362133916635,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            44,
+            437,
+            333,
+            804
+          ],
+          "meaningfulPixelBounds": [
+            62,
+            796,
+            234,
+            804
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1294-batch4-crop-pair.png",
+      "capture": "324-1294-batch4-after.png",
+      "batchNodeIds": [
+        "324:1294",
+        "324:1301",
+        "324:1308",
+        "324:1313"
+      ]
+    },
+    {
+      "nodeId": "324:1308",
+      "name": "button",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 76.55000305175781,
+        "height": 61,
+        "itemSpacing": 3,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 12.17,
+        "paddingRight": 27.78,
+        "paddingBottom": 12.19,
+        "paddingLeft": 27.77
+      },
+      "changes": [
+        "Set layout mode of frame \"button\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"button\": itemSpacing=3",
+        "Set padding (top: 12.17, right: 27.78, bottom: 12.19, left: 27.77) for frame \"button\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"button\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"button\""
+      ],
+      "root": "324:1198",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1299",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1300",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1302",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1311",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1312",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1314",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1265",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1266",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1277",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1278",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1289",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1290",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1299",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1300",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1302",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1311",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1312",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1314",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 32,
+          "meaningfulPixels": 10,
+          "meaningfulFraction": 0.000030380362133916635,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            44,
+            773,
+            333,
+            804
+          ],
+          "meaningfulPixelBounds": [
+            62,
+            796,
+            234,
+            804
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 42,
+          "meaningfulPixels": 10,
+          "meaningfulFraction": 0.000030380362133916635,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            44,
+            437,
+            333,
+            804
+          ],
+          "meaningfulPixelBounds": [
+            62,
+            796,
+            234,
+            804
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1294-batch4-crop-pair.png",
+      "capture": "324-1294-batch4-after.png",
+      "batchNodeIds": [
+        "324:1294",
+        "324:1301",
+        "324:1308",
+        "324:1313"
+      ]
+    },
+    {
+      "nodeId": "324:1313",
+      "name": "button",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 97.44999694824219,
+        "height": 61,
+        "itemSpacing": 3,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 12.17,
+        "paddingRight": 24.95,
+        "paddingBottom": 12.19,
+        "paddingLeft": 24.95
+      },
+      "changes": [
+        "Set layout mode of frame \"button\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"button\": itemSpacing=3",
+        "Set padding (top: 12.17, right: 24.95, bottom: 12.19, left: 24.95) for frame \"button\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"button\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"button\""
+      ],
+      "root": "324:1198",
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1299",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1300",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1302",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1311",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1312",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1314",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1265",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1266",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1277",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1278",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1289",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1290",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1299",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1300",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1302",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1311",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1312",
+            "x": -0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1314",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 32,
+          "meaningfulPixels": 10,
+          "meaningfulFraction": 0.000030380362133916635,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            44,
+            773,
+            333,
+            804
+          ],
+          "meaningfulPixelBounds": [
+            62,
+            796,
+            234,
+            804
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 390,
+          "height": 844,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 42,
+          "meaningfulPixels": 10,
+          "meaningfulFraction": 0.000030380362133916635,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            44,
+            437,
+            333,
+            804
+          ],
+          "meaningfulPixelBounds": [
+            62,
+            796,
+            234,
+            804
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "crop": "324-1294-batch4-crop-pair.png",
+      "capture": "324-1294-batch4-after.png",
+      "batchNodeIds": [
+        "324:1294",
+        "324:1301",
+        "324:1308",
+        "324:1313"
+      ]
+    },
+    {
+      "nodeId": "324:1417",
+      "root": "324:1321",
+      "name": "button",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 71.72000122070312,
+        "height": 61,
+        "itemSpacing": 3,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 12.17,
+        "paddingRight": 25.36,
+        "paddingBottom": 12.19,
+        "paddingLeft": 25.36
+      },
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1422",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1423",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1425",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1434",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1435",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1437",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1388",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1389",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1400",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1401",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1412",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1413",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1422",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1423",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1425",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1434",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1435",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1437",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 28,
+          "meaningfulPixels": 5,
+          "meaningfulFraction": 0.00001736111111111111,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            39,
+            729,
+            309,
+            760
+          ],
+          "meaningfulPixelBounds": [
+            226,
+            752,
+            226,
+            756
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 38,
+          "meaningfulPixels": 5,
+          "meaningfulFraction": 0.00001736111111111111,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            39,
+            434,
+            309,
+            760
+          ],
+          "meaningfulPixelBounds": [
+            226,
+            752,
+            226,
+            756
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "batchNodeIds": [
+        "324:1417",
+        "324:1424",
+        "324:1431",
+        "324:1436"
+      ],
+      "crop": "324-1417-batch4-final-crop-pair.png",
+      "capture": "324-1417-batch4-final-after.png",
+      "reverifiedAfterStop": true
+    },
+    {
+      "nodeId": "324:1424",
+      "root": "324:1321",
+      "name": "button",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 91.27999877929688,
+        "height": 61,
+        "itemSpacing": 3,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 11.17,
+        "paddingRight": 25.62,
+        "paddingBottom": 11.19,
+        "paddingLeft": 25.63
+      },
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1422",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1423",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1425",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1434",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1435",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1437",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1388",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1389",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1400",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1401",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1412",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1413",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1422",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1423",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1425",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1434",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1435",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1437",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 28,
+          "meaningfulPixels": 5,
+          "meaningfulFraction": 0.00001736111111111111,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            39,
+            729,
+            309,
+            760
+          ],
+          "meaningfulPixelBounds": [
+            226,
+            752,
+            226,
+            756
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 38,
+          "meaningfulPixels": 5,
+          "meaningfulFraction": 0.00001736111111111111,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            39,
+            434,
+            309,
+            760
+          ],
+          "meaningfulPixelBounds": [
+            226,
+            752,
+            226,
+            756
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "batchNodeIds": [
+        "324:1417",
+        "324:1424",
+        "324:1431",
+        "324:1436"
+      ],
+      "crop": "324-1417-batch4-final-crop-pair.png",
+      "capture": "324-1417-batch4-final-after.png",
+      "reverifiedAfterStop": true
+    },
+    {
+      "nodeId": "324:1431",
+      "root": "324:1321",
+      "name": "button",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 71.72000122070312,
+        "height": 61,
+        "itemSpacing": 3,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 12.17,
+        "paddingRight": 25.36,
+        "paddingBottom": 12.19,
+        "paddingLeft": 25.36
+      },
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1422",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1423",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1425",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1434",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1435",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1437",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1388",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1389",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1400",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1401",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1412",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1413",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1422",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1423",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1425",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1434",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1435",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1437",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 28,
+          "meaningfulPixels": 5,
+          "meaningfulFraction": 0.00001736111111111111,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            39,
+            729,
+            309,
+            760
+          ],
+          "meaningfulPixelBounds": [
+            226,
+            752,
+            226,
+            756
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 38,
+          "meaningfulPixels": 5,
+          "meaningfulFraction": 0.00001736111111111111,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            39,
+            434,
+            309,
+            760
+          ],
+          "meaningfulPixelBounds": [
+            226,
+            752,
+            226,
+            756
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "batchNodeIds": [
+        "324:1417",
+        "324:1424",
+        "324:1431",
+        "324:1436"
+      ],
+      "crop": "324-1417-batch4-final-crop-pair.png",
+      "capture": "324-1417-batch4-final-after.png",
+      "reverifiedAfterStop": true
+    },
+    {
+      "nodeId": "324:1436",
+      "root": "324:1321",
+      "name": "button",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 91.27999877929688,
+        "height": 61,
+        "itemSpacing": 3,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 12.17,
+        "paddingRight": 21.87,
+        "paddingBottom": 12.19,
+        "paddingLeft": 21.86
+      },
+      "exactNative": true,
+      "geometryLocal": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1422",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1423",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1425",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1434",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1435",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1437",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "geometryCumulative": {
+        "originalNodes": true,
+        "maxPositionDelta": 0.009765625,
+        "maxDimensionDelta": 0,
+        "drift": [
+          {
+            "nodeId": "324:1388",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1389",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1400",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1401",
+            "x": 0,
+            "y": -0.0050048828125,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1412",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1413",
+            "x": 0,
+            "y": -0.004974365234375,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1422",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1423",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1425",
+            "x": 0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1434",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1435",
+            "x": 0.009765625,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          },
+          {
+            "nodeId": "324:1437",
+            "x": -0.0048828125,
+            "y": 0,
+            "width": 0,
+            "height": 0
+          }
+        ]
+      },
+      "pixels": {
+        "local": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 28,
+          "meaningfulPixels": 5,
+          "meaningfulFraction": 0.00001736111111111111,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            39,
+            729,
+            309,
+            760
+          ],
+          "meaningfulPixelBounds": [
+            226,
+            752,
+            226,
+            756
+          ],
+          "meaningfulOutsideTarget": 0
+        },
+        "cumulative": {
+          "width": 360,
+          "height": 800,
+          "channelDeltaThreshold": 16,
+          "changedPixels": 38,
+          "meaningfulPixels": 5,
+          "meaningfulFraction": 0.00001736111111111111,
+          "maxChannelDelta": 22,
+          "changedPixelBounds": [
+            39,
+            434,
+            309,
+            760
+          ],
+          "meaningfulPixelBounds": [
+            226,
+            752,
+            226,
+            756
+          ],
+          "meaningfulOutsideTarget": 0
+        }
+      },
+      "localPngExact": false,
+      "cumulativePngExact": false,
+      "batchNodeIds": [
+        "324:1417",
+        "324:1424",
+        "324:1431",
+        "324:1436"
+      ],
+      "crop": "324-1417-batch4-final-crop-pair.png",
+      "capture": "324-1417-batch4-final-after.png",
+      "reverifiedAfterStop": true
+    }
+  ],
+  "rejected": [],
+  "summary": [
+    {
+      "id": "324:904",
+      "count": 8,
+      "maxPositionDelta": 0.009765625,
+      "maxDimensionDelta": 0,
+      "meaningfulPixels": 10,
+      "meaningfulFraction": 0.000030380362133916635,
+      "rawPixelDifference": 44,
+      "pngExact": false
+    },
+    {
+      "id": "324:1051",
+      "count": 8,
+      "maxPositionDelta": 0.009765625,
+      "maxDimensionDelta": 0,
+      "meaningfulPixels": 5,
+      "meaningfulFraction": 0.00001736111111111111,
+      "rawPixelDifference": 40,
+      "pngExact": false
+    },
+    {
+      "id": "324:1198",
+      "count": 7,
+      "maxPositionDelta": 0.009765625,
+      "maxDimensionDelta": 0,
+      "meaningfulPixels": 10,
+      "meaningfulFraction": 0.000030380362133916635,
+      "rawPixelDifference": 42,
+      "pngExact": false
+    },
+    {
+      "id": "324:1321",
+      "count": 7,
+      "maxPositionDelta": 0.009765625,
+      "maxDimensionDelta": 0,
+      "meaningfulPixels": 5,
+      "meaningfulFraction": 0.00001736111111111111,
+      "rawPixelDifference": 38,
+      "pngExact": false
+    },
+    {
+      "id": "324:1612",
+      "count": 1,
+      "maxPositionDelta": 0.0050048828125,
+      "maxDimensionDelta": 0,
+      "meaningfulPixels": 0,
+      "meaningfulFraction": 0,
+      "rawPixelDifference": 1,
+      "pngExact": false
+    },
+    {
+      "id": "324:1891",
+      "count": 2,
+      "maxPositionDelta": 0.01953125,
+      "maxDimensionDelta": 0,
+      "meaningfulPixels": 11,
+      "meaningfulFraction": 0.000038194444444444444,
+      "rawPixelDifference": 54,
+      "pngExact": false
+    }
+  ],
+  "rules": {
+    "maxAbsolutePositionDelta": 0.125,
+    "maxDimensionDelta": 0,
+    "visualChannelDelta": 16,
+    "visualMaxDiffRatio": 0.0005
+  },
+  "source": "/tmp/bugmap-stage6-center-flow.m1kv2u"
+}

@@ -1,0 +1,150 @@
+{
+  "fileKey": null,
+  "documentName": "BugMapHarness",
+  "pageId": "0:1",
+  "exportedAt": "2026-12-10T14:22:27.180Z",
+  "node": {
+    "id": "61:1360",
+    "type": "INSTANCE",
+    "name": "사진 첨부",
+    "width": 172,
+    "height": 48,
+    "opacity": 1,
+    "rotation": 0,
+    "visible": true,
+    "fills": [],
+    "children": [
+      {
+        "id": "I61:1360;61:1351",
+        "type": "RECTANGLE",
+        "name": "gallery-detail-0",
+        "width": 172,
+        "height": 48,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.14901961386203766,
+              "g": 0.21960784494876862,
+              "b": 0.1725490242242813
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:61:1335"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "I61:1360;61:1357",
+        "type": "FRAME",
+        "name": "gallery-icon",
+        "width": 20,
+        "height": 20,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [],
+        "layoutMode": "VERTICAL",
+        "children": [
+          {
+            "id": "I61:1360;61:1358",
+            "type": "GROUP",
+            "name": "gallery-icon · 벡터",
+            "width": 16.66666603088379,
+            "height": 16.66666603088379,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "children": [
+              {
+                "id": "I61:1360;61:1353",
+                "type": "VECTOR",
+                "name": "Vector",
+                "width": 9.166666030883789,
+                "height": 5.838263034820557,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": []
+              },
+              {
+                "id": "I61:1360;61:1354",
+                "type": "VECTOR",
+                "name": "Vector",
+                "width": 11.666666030883789,
+                "height": 11.666666030883789,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": []
+              },
+              {
+                "id": "I61:1360;61:1355",
+                "type": "VECTOR",
+                "name": "Vector",
+                "width": 1.6666666269302368,
+                "height": 1.6666666269302368,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": []
+              },
+              {
+                "id": "I61:1360;61:1356",
+                "type": "VECTOR",
+                "name": "Vector",
+                "width": 11.666666030883789,
+                "height": 11.666666030883789,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": []
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "I61:1360;61:1359",
+        "type": "TEXT",
+        "name": "사진 첨부",
+        "width": 55,
+        "height": 20,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:41:389"
+              }
+            }
+          }
+        ],
+        "characters": "사진 첨부",
+        "fontSize": 14
+      }
+    ]
+  }
+}

@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="844" viewBox="0 0 390 844" role="img" aria-labelledby="screen-title">
+<title id="screen-title">자유글 상세 · 댓글 기존 값과 수정 저장</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g id="block-0" data-type="text"><text x="24" y="27" font-family="sans-serif" font-size="14" fill="#222222">9:41</text></g>
+<g id="block-1" data-type="button"><rect x="16" y="38" width="62" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="24" y="60" font-family="sans-serif" font-size="14" fill="#222222">뒤로</text></g>
+<g id="block-2" data-type="text"><text x="96" y="70" font-family="sans-serif" font-size="14" fill="#222222">자유글</text></g>
+<g id="block-3" data-type="button"><rect x="306" y="38" width="68" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="314" y="60" font-family="sans-serif" font-size="14" fill="#222222">더보기</text></g>
+<g id="block-4" data-type="text"><text x="24" y="134" font-family="sans-serif" font-size="14" fill="#222222">장수풍뎅이 유충 먹이 질문</text></g>
+<g id="block-5" data-type="text"><text x="24" y="169" font-family="sans-serif" font-size="14" fill="#222222">숲산책 · 오늘 10:20</text></g>
+<g id="block-6" data-type="text"><text x="24" y="222" font-family="sans-serif" font-size="14" fill="#222222">지난주에 유충을 데려왔어요.</text></g>
+<g id="block-7" data-type="text"><text x="24" y="253" font-family="sans-serif" font-size="14" fill="#222222">먹이를 얼마나 자주 바꿔야 할까요?</text></g>
+<g id="block-8" data-type="text"><text x="24" y="307" font-family="sans-serif" font-size="14" fill="#222222">댓글 4</text></g>
+<g id="block-9" data-type="text"><text x="24" y="349" font-family="sans-serif" font-size="14" fill="#222222">나뭇잎 · 오늘 11:08</text></g>
+<g id="block-10" data-type="text"><text x="24" y="380" font-family="sans-serif" font-size="14" fill="#222222">바닥재 상태부터 확인해 보세요.</text></g>
+<g id="block-11" data-type="text"><text x="24" y="429" font-family="sans-serif" font-size="14" fill="#222222">밤길 · 오늘 11:35</text></g>
+<g id="block-12" data-type="text"><text x="24" y="460" font-family="sans-serif" font-size="14" fill="#222222">통풍도 함께 확인하면 좋아요.</text></g>
+<g id="block-13" data-type="input"><rect x="16" y="494" width="358" height="48" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="24" y="516" font-family="sans-serif" font-size="14" fill="#222222">고맙습니다. 통풍도 확인해 볼게요.</text></g>
+<g id="block-14" data-type="button"><rect x="16" y="545" width="175" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="24" y="567" font-family="sans-serif" font-size="14" fill="#222222">취소</text></g>
+<g id="block-15" data-type="button"><rect x="199" y="545" width="175" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="207" y="567" font-family="sans-serif" font-size="14" fill="#222222">수정 저장</text></g>
+<g id="block-16" data-type="box"><rect x="16" y="604" width="358" height="216" rx="4" fill="#f7f7f7" stroke="#888888"/></g>
+<g id="block-17" data-type="text"><text x="24" y="644" font-family="sans-serif" font-size="14" fill="#222222">키보드 영역</text></g>
+<g id="block-18" data-type="box"><rect x="28" y="654" width="334" height="36" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="36" y="676" font-family="sans-serif" font-size="14" fill="#222222">ㅂ  ㅈ  ㄷ  ㄱ  ㅅ  ㅛ  ㅕ  ㅑ</text></g>
+<g id="block-19" data-type="box"><rect x="28" y="696" width="334" height="36" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="36" y="718" font-family="sans-serif" font-size="14" fill="#222222">ㅁ  ㄴ  ㅇ  ㄹ  ㅎ  ㅗ  ㅓ  ㅏ</text></g>
+<g id="block-20" data-type="box"><rect x="28" y="738" width="334" height="36" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="36" y="760" font-family="sans-serif" font-size="14" fill="#222222">ㅋ  ㅌ  ㅊ  ㅍ  ㅠ  ㅜ  ㅡ</text></g>
+</svg>

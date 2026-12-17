@@ -1,0 +1,504 @@
+{
+  "root": "334:2871",
+  "cloneOperations": [
+    {
+      "source": "324:1199",
+      "part": "status",
+      "id": "343:4468",
+      "clone": "Cloned node \"statusbar\" with new ID: 343:4468",
+      "reparent": "Moved node \"statusbar\" into \"BugMap 상태 · adoption-list/filter\" at (0, 0)"
+    },
+    {
+      "source": "324:1220",
+      "part": "board",
+      "id": "343:4489",
+      "clone": "Cloned node \"board-content\" with new ID: 343:4489",
+      "reparent": "Moved node \"board-content\" into \"BugMap 상태 · adoption-list/filter\" at (0, 41)"
+    },
+    {
+      "source": "324:1293",
+      "part": "nav",
+      "id": "343:4562",
+      "clone": "Cloned node \"주 메뉴\" with new ID: 343:4562",
+      "reparent": "Moved node \"주 메뉴\" into \"BugMap 상태 · adoption-list/filter\" at (0, 751)"
+    },
+    {
+      "source": "324:1568",
+      "part": "sheet",
+      "id": "343:4589",
+      "clone": "Cloned node \"분양 필터\" with new ID: 343:4589",
+      "reparent": "Moved node \"분양 필터\" into \"BugMap 상태 · adoption-list/filter\" at (0, 442.1099853515625)"
+    }
+  ],
+  "replaced": {
+    "success": true,
+    "nodesDeleted": 33,
+    "nodesFailed": 0,
+    "totalNodes": 33,
+    "results": [
+      {
+        "success": true,
+        "nodeId": "334:2872",
+        "nodeInfo": {
+          "id": "334:2872",
+          "name": "9:41",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2873",
+        "nodeInfo": {
+          "id": "334:2873",
+          "name": "커뮤니티",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2874",
+        "nodeInfo": {
+          "id": "334:2874",
+          "name": "자유게시판",
+          "type": "RECTANGLE"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2875",
+        "nodeInfo": {
+          "id": "334:2875",
+          "name": "자유게시판",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2876",
+        "nodeInfo": {
+          "id": "334:2876",
+          "name": "● 분양 게시판",
+          "type": "RECTANGLE"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2877",
+        "nodeInfo": {
+          "id": "334:2877",
+          "name": "● 분양 게시판",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2878",
+        "nodeInfo": {
+          "id": "334:2878",
+          "name": "곤충 이름이나 제목 검색",
+          "type": "RECTANGLE"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2879",
+        "nodeInfo": {
+          "id": "334:2879",
+          "name": "곤충 이름이나 제목 검색",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2880",
+        "nodeInfo": {
+          "id": "334:2880",
+          "name": "필터",
+          "type": "RECTANGLE"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2881",
+        "nodeInfo": {
+          "id": "334:2881",
+          "name": "필터",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2882",
+        "nodeInfo": {
+          "id": "334:2882",
+          "name": "분양 필터",
+          "type": "RECTANGLE"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2883",
+        "nodeInfo": {
+          "id": "334:2883",
+          "name": "분양 필터",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2884",
+        "nodeInfo": {
+          "id": "334:2884",
+          "name": "닫기",
+          "type": "RECTANGLE"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2885",
+        "nodeInfo": {
+          "id": "334:2885",
+          "name": "닫기",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2886",
+        "nodeInfo": {
+          "id": "334:2886",
+          "name": "가격 유형",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2887",
+        "nodeInfo": {
+          "id": "334:2887",
+          "name": "● 무료",
+          "type": "RECTANGLE"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2888",
+        "nodeInfo": {
+          "id": "334:2888",
+          "name": "● 무료",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2889",
+        "nodeInfo": {
+          "id": "334:2889",
+          "name": "유료",
+          "type": "RECTANGLE"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2890",
+        "nodeInfo": {
+          "id": "334:2890",
+          "name": "유료",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2891",
+        "nodeInfo": {
+          "id": "334:2891",
+          "name": "진행 상태",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2892",
+        "nodeInfo": {
+          "id": "334:2892",
+          "name": "분양 중",
+          "type": "RECTANGLE"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2893",
+        "nodeInfo": {
+          "id": "334:2893",
+          "name": "분양 중",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2894",
+        "nodeInfo": {
+          "id": "334:2894",
+          "name": "● 예약 중",
+          "type": "RECTANGLE"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2895",
+        "nodeInfo": {
+          "id": "334:2895",
+          "name": "● 예약 중",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2896",
+        "nodeInfo": {
+          "id": "334:2896",
+          "name": "분양 완료",
+          "type": "RECTANGLE"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2897",
+        "nodeInfo": {
+          "id": "334:2897",
+          "name": "분양 완료",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2898",
+        "nodeInfo": {
+          "id": "334:2898",
+          "name": "지역",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2899",
+        "nodeInfo": {
+          "id": "334:2899",
+          "name": "서울 마포구",
+          "type": "RECTANGLE"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2900",
+        "nodeInfo": {
+          "id": "334:2900",
+          "name": "서울 마포구",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2901",
+        "nodeInfo": {
+          "id": "334:2901",
+          "name": "초기화",
+          "type": "RECTANGLE"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2902",
+        "nodeInfo": {
+          "id": "334:2902",
+          "name": "초기화",
+          "type": "TEXT"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2903",
+        "nodeInfo": {
+          "id": "334:2903",
+          "name": "조건 적용",
+          "type": "RECTANGLE"
+        }
+      },
+      {
+        "success": true,
+        "nodeId": "334:2904",
+        "nodeInfo": {
+          "id": "334:2904",
+          "name": "조건 적용",
+          "type": "TEXT"
+        }
+      }
+    ],
+    "completedInChunks": 7,
+    "commandId": "cmd_96efekbx9pu8z73gdhy8uh"
+  },
+  "layoutPlans": [
+    {
+      "nodeId": "343:4489",
+      "layoutMode": "VERTICAL",
+      "width": 390,
+      "height": 710,
+      "paddingTop": 5,
+      "paddingRight": 20,
+      "paddingBottom": 171.48,
+      "paddingLeft": 20,
+      "itemSpacing": 12,
+      "primaryAxisAlignItems": "MIN",
+      "counterAxisAlignItems": "MIN"
+    },
+    {
+      "nodeId": "343:4468",
+      "layoutMode": "HORIZONTAL",
+      "width": 390,
+      "height": 41,
+      "paddingTop": 0,
+      "paddingRight": 22,
+      "paddingBottom": 0,
+      "paddingLeft": 22,
+      "itemSpacing": 0,
+      "primaryAxisAlignItems": "SPACE_BETWEEN",
+      "counterAxisAlignItems": "CENTER"
+    }
+  ],
+  "layoutActions": [
+    [
+      "Set layout mode of frame \"board-content\" to VERTICAL with NO_WRAP",
+      "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"board-content\"",
+      "Set padding (top: 5, right: 20, bottom: 171.48, left: 20) for frame \"board-content\"",
+      "Updated spacing for frame \"board-content\": itemSpacing=12",
+      "Set axis alignment (primary: MIN, counter: MIN) for frame \"board-content\"",
+      "Resized node \"board-content\" to width 390 and height 710"
+    ],
+    [
+      "Set layout mode of frame \"statusbar\" to HORIZONTAL with NO_WRAP",
+      "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"statusbar\"",
+      "Set padding (top: 0, right: 22, bottom: 0, left: 22) for frame \"statusbar\"",
+      "Updated spacing for frame \"statusbar\": itemSpacing=0",
+      "Set axis alignment (primary: SPACE_BETWEEN, counter: CENTER) for frame \"statusbar\"",
+      "Resized node \"statusbar\" to width 390 and height 41"
+    ]
+  ],
+  "additionalLayouts": [
+    {
+      "id": "343:4493",
+      "name": "자유게시판",
+      "box": {
+        "x": 14263,
+        "y": 1794.52001953125,
+        "width": 171,
+        "height": 44
+      },
+      "child": "343:4494",
+      "paddingTop": 13.8399658203125,
+      "paddingRight": 54.75,
+      "paddingBottom": 9.1600341796875,
+      "paddingLeft": 55.25
+    },
+    {
+      "id": "343:4536",
+      "name": "분양 중",
+      "box": {
+        "x": 14386.9404296875,
+        "y": 2037.4300537109375,
+        "width": 52.70000076293945,
+        "height": 22.84000015258789
+      },
+      "child": "343:4537",
+      "paddingTop": 3,
+      "paddingRight": 7.700000762939453,
+      "paddingBottom": 0.8400001525878906,
+      "paddingLeft": 8
+    },
+    {
+      "id": "343:4548",
+      "name": "예약 중",
+      "box": {
+        "x": 14423.66015625,
+        "y": 2140.429931640625,
+        "width": 52.70000076293945,
+        "height": 22.84000015258789
+      },
+      "child": "343:4549",
+      "paddingTop": 3,
+      "paddingRight": 7.700000762939453,
+      "paddingBottom": 0.8400001525878906,
+      "paddingLeft": 8
+    },
+    {
+      "id": "343:4560",
+      "name": "분양 완료",
+      "box": {
+        "x": 14386.9404296875,
+        "y": 2243.429931640625,
+        "width": 63.939998626708984,
+        "height": 22.84000015258789
+      },
+      "child": "343:4561",
+      "paddingTop": 3,
+      "paddingRight": 7.939998626708984,
+      "paddingBottom": 0.8400001525878906,
+      "paddingLeft": 8
+    },
+    {
+      "id": "343:4630",
+      "name": "조건 적용",
+      "box": {
+        "x": 14440,
+        "y": 2473.009765625,
+        "width": 158,
+        "height": 48
+      },
+      "child": "343:4631",
+      "paddingTop": 14.1298828125,
+      "paddingRight": 50.66015625,
+      "paddingBottom": 11.8701171875,
+      "paddingLeft": 51.33984375
+    }
+  ],
+  "linearAck": [
+    [
+      "343:4493",
+      "Set layout mode of frame \"자유게시판\" to VERTICAL with NO_WRAP",
+      "Set padding (top: 13.8399658203125, right: 54.75, bottom: 9.1600341796875, left: 55.25) for frame \"자유게시판\"",
+      "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"자유게시판\"",
+      "Resized node \"자유게시판\" to width 171 and height 44"
+    ],
+    [
+      "343:4536",
+      "Set layout mode of frame \"분양 중\" to VERTICAL with NO_WRAP",
+      "Set padding (top: 3, right: 7.700000762939453, bottom: 0.8400001525878906, left: 8) for frame \"분양 중\"",
+      "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"분양 중\"",
+      "Resized node \"분양 중\" to width 52.70000076293945 and height 22.84000015258789"
+    ],
+    [
+      "343:4548",
+      "Set layout mode of frame \"예약 중\" to VERTICAL with NO_WRAP",
+      "Set padding (top: 3, right: 7.700000762939453, bottom: 0.8400001525878906, left: 8) for frame \"예약 중\"",
+      "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"예약 중\"",
+      "Resized node \"예약 중\" to width 52.70000076293945 and height 22.84000015258789"
+    ],
+    [
+      "343:4560",
+      "Set layout mode of frame \"분양 완료\" to VERTICAL with NO_WRAP",
+      "Set padding (top: 3, right: 7.939998626708984, bottom: 0.8400001525878906, left: 8) for frame \"분양 완료\"",
+      "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"분양 완료\"",
+      "Resized node \"분양 완료\" to width 63.939998626708984 and height 22.84000015258789"
+    ],
+    [
+      "343:4630",
+      "Set layout mode of frame \"조건 적용\" to VERTICAL with NO_WRAP",
+      "Set padding (top: 14.1298828125, right: 50.66015625, bottom: 11.8701171875, left: 51.33984375) for frame \"조건 적용\"",
+      "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"조건 적용\"",
+      "Resized node \"조건 적용\" to width 158 and height 48"
+    ]
+  ],
+  "viewport": {
+    "width": 390,
+    "height": 844
+  }
+}

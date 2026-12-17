@@ -1,0 +1,27 @@
+{
+  "root": "324:1612",
+  "completed": [
+    "324:1646",
+    "324:1658"
+  ],
+  "added": [
+    "427:2688",
+    "427:2689",
+    "427:2690",
+    "427:2691",
+    "427:2692"
+  ],
+  "before": "06-figma/captures/stage6-free-detail-layout/324-1612-before.png",
+  "after": "06-figma/captures/stage6-free-detail-layout/324-1612-after.png",
+  "tree": "06-figma/received/stage6-free-detail-layout/324-1612-tree.json",
+  "previousCapture": "06-figma/captures/stage6-first-layout-continuation/324-1612-after.png",
+  "afterSha256": "eea57a5f1f6c6e51f9e062182970f850900f7b543a228ef134863d09db469c1b",
+  "beforeSha256": "eea57a5f1f6c6e51f9e062182970f850900f7b543a228ef134863d09db469c1b",
+  "proof": {
+    "width": 390,
+    "height": 844,
+    "changedPixels": 0,
+    "over16": 0,
+    "maxChannelDelta": 0
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "documentName": "BugMapHarness",
+  "pageId": "0:1",
+  "channel": "[redacted]",
+  "bridge": "Cursor Talk to Figma MCP",
+  "roots": [
+    {
+      "root": "334:3669",
+      "frameName": "BugMap 상태 · chat-entry/loading",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3676"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3669-before-tree.json",
+      "after": "334-3669-after-tree.json",
+      "afterGeometry": "334-3669-after-geometry.json",
+      "beforePng": "334-3669-before.png",
+      "afterPng": "334-3669-after.png",
+      "beforePngSha256": "b788f5bf48897b08896e521bbad54211e65c6b0760f4b2e6d8ab2b873f3b9601",
+      "afterPngSha256": "ec2e2d817921472da10ae9775db8c21035799d4ea7a32ed1140c61e93538d839",
+      "finding": "채팅방 연결 중 문구에 승인 강조색을 적용했다."
+    },
+    {
+      "root": "334:3680",
+      "frameName": "BugMap 상태 · chat-entry/error",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3687",
+        "334:3688"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3680-before-tree.json",
+      "after": "334-3680-after-tree.json",
+      "afterGeometry": "334-3680-after-geometry.json",
+      "beforePng": "334-3680-before.png",
+      "afterPng": "334-3680-after.png",
+      "beforePngSha256": "503aecf2a781602c1da5c65a32096156f0af08c53fc2a2c715ee9cec377060ba",
+      "afterPngSha256": "fde179b08daefeb7b3eda3804d15f5950b0c2d7fb70d5457dd6398059a8e812d",
+      "finding": "승인 채팅 연결 실패 제목·재시도 안내와 오류 색을 적용했다."
+    },
+    {
+      "root": "334:3693",
+      "frameName": "BugMap 상태 · chat-entry/new",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3700",
+        "334:3703"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3693-before-tree.json",
+      "after": "334-3693-after-tree.json",
+      "afterGeometry": "334-3693-after-geometry.json",
+      "beforePng": "334-3693-before.png",
+      "afterPng": "334-3693-after.png",
+      "beforePngSha256": "8629cef48a99712624eaf15e1157a8d52b2d518ca0418473a22acf2d67eb76f7",
+      "afterPngSha256": "7928347e59057ba974e8df68b02cf2ddc070264d529b0c931ec5e9e119da7cde",
+      "finding": "문의 카드 상대방 줄의 안쪽 여백과 보조색을 맞추고 입력 자리표시자를 자연스러운 사용자 문구로 교체했다."
+    },
+    {
+      "root": "334:3704",
+      "frameName": "BugMap 상태 · chat-entry/existing",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3711",
+        "334:3716"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3704-before-tree.json",
+      "after": "334-3704-after-tree.json",
+      "afterGeometry": "334-3704-after-geometry.json",
+      "beforePng": "334-3704-before.png",
+      "afterPng": "334-3704-after.png",
+      "beforePngSha256": "95c10d004344904be73140386decb97854bd515e0ab9a0ee9c601800f2fd146b",
+      "afterPngSha256": "13fc5c168fcfdc4eb5d3c9a7c7385a26f0f364586cb735bba9f96ad2604c3760",
+      "finding": "기존 대화와 대상 글을 보존하고 문의 카드 여백과 입력 자리표시자를 정리했다."
+    },
+    {
+      "root": "334:3717",
+      "frameName": "BugMap 상태 · chat-entry/existing-complete",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3724",
+        "334:3729"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3717-before-tree.json",
+      "after": "334-3717-after-tree.json",
+      "afterGeometry": "334-3717-after-geometry.json",
+      "beforePng": "334-3717-before.png",
+      "afterPng": "334-3717-after.png",
+      "beforePngSha256": "1aba94c2e375a59d58bece91c4c8725d49ae63f42fccadaaeacaf740d101df18",
+      "afterPngSha256": "0734c3baa725b119dabd7257323f0b42dd5f1793d4d840923fbd6479f4be6c87",
+      "finding": "완료 상태와 기존 메시지를 보존하고 문의 카드 여백과 입력 자리표시자를 정리했다."
+    },
+    {
+      "root": "334:3730",
+      "frameName": "BugMap 상태 · chat-entry/existing-deleted",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3737",
+        "334:3741"
+      ],
+      "added": [
+        "341:4081",
+        "341:4080"
+      ],
+      "removed": [],
+      "before": "334-3730-before-tree.json",
+      "after": "334-3730-after-tree.json",
+      "afterGeometry": "334-3730-after-geometry.json",
+      "beforePng": "334-3730-before.png",
+      "afterPng": "334-3730-after.png",
+      "beforePngSha256": "2e626ee35748f3ba4f92a8c65cf1d41fec8cd7573e548d816ccc79f78052ab57",
+      "afterPngSha256": "7ff1f2ca760ed21e14dee1d11b6045ee3287f6dbc1ac5424ddac9246b828582b",
+      "finding": "같은 글의 기존 방 예시 메시지를 복제해 삭제 글 상태에 표시하고 문의 카드 여백과 입력 자리표시자를 정리했다."
+    },
+    {
+      "root": "334:3933",
+      "frameName": "BugMap 상태 · auth-return/required",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3938",
+        "334:3939",
+        "334:3940",
+        "334:3941",
+        "334:3943"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3933-before-tree.json",
+      "after": "334-3933-after-tree.json",
+      "afterGeometry": "334-3933-after-geometry.json",
+      "beforePng": "334-3933-before.png",
+      "afterPng": "334-3933-after.png",
+      "beforePngSha256": "ee588fc87417af68c8f91d7733576654db4b9c02033ccc4967a1558bee3c51af",
+      "afterPngSha256": "1160230bddfed7da01a4280493e45a92e5061a87b6e7634c92d1a9641a99923c",
+      "finding": "로그인 필요 문구와 승인 게시판 설명을 적용하고 취소·로그인 순서 및 시각 강조를 반영했다."
+    },
+    {
+      "root": "334:3944",
+      "frameName": "BugMap 상태 · auth-return/expired",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3949",
+        "334:3950",
+        "334:3954"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3944-before-tree.json",
+      "after": "334-3944-after-tree.json",
+      "afterGeometry": "334-3944-after-geometry.json",
+      "beforePng": "334-3944-before.png",
+      "afterPng": "334-3944-after.png",
+      "beforePngSha256": "43ff9da8e9685413d343680f11bb74ee1f214c683bed0152a6f90d2f09f4e74a",
+      "afterPngSha256": "ed4a92ed1e910fb686037adbbdaa14528f667ccfa1d879445edaefab88ab8b47",
+      "finding": "승인 만료 제목, 같은 계정의 입력·사진 복원 안내, 취소·다시 로그인 순서를 반영했다."
+    },
+    {
+      "root": "334:3955",
+      "frameName": "BugMap 상태 · auth-return/cancelled",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3960",
+        "334:3961"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3955-before-tree.json",
+      "after": "334-3955-after-tree.json",
+      "afterGeometry": "334-3955-after-geometry.json",
+      "beforePng": "334-3955-before.png",
+      "afterPng": "334-3955-after.png",
+      "beforePngSha256": "5057466866a2f85e84bb13b25a682b88bd7a9289af39c2ec065bfb611a44770d",
+      "afterPngSha256": "72cab7ac0ac9dddd9895037dfcc2cff18672c6e72fe4b7ac7736a2a53ebc5d31",
+      "finding": "취소 상태 전용 제목과 필요할 때 재로그인할 수 있다는 안내를 반영했다."
+    },
+    {
+      "root": "334:3966",
+      "frameName": "BugMap 상태 · auth-return/restored-editor",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:3977",
+        "334:3978",
+        "334:3982",
+        "334:3984",
+        "334:3990",
+        "334:3993"
+      ],
+      "added": [
+        "341:4105",
+        "341:4104",
+        "341:4106",
+        "341:4103"
+      ],
+      "removed": [],
+      "before": "334-3966-before-tree.json",
+      "after": "334-3966-after-tree.json",
+      "afterGeometry": "334-3966-after-geometry.json",
+      "beforePng": "334-3966-before.png",
+      "afterPng": "334-3966-after.png",
+      "beforePngSha256": "2b1162682aae0c0e4cbb07a67b8d40bce0e916e3e6f8802859f633453a70b145",
+      "afterPngSha256": "dc3c398e9a325049d661e673d0bad6be3e26ae6a349a764269ec54d683dbd639",
+      "finding": "승인 62:56 썸네일을 표시하고 곤충 이름·지역·가격 유형·설명을 고정된 별도 라벨로 표시했다. 수동 저장 안내를 적용했다."
+    },
+    {
+      "root": "334:3994",
+      "frameName": "BugMap 상태 · auth-return/restored-reply",
+      "viewport": [
+        360,
+        800
+      ],
+      "changed": [
+        "334:4012",
+        "334:4013",
+        "334:4022"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-3994-before-tree.json",
+      "after": "334-3994-after-tree.json",
+      "afterGeometry": "334-3994-after-geometry.json",
+      "beforePng": "334-3994-before.png",
+      "afterPng": "334-3994-after.png",
+      "beforePngSha256": "f99ef3b39030f6b1de62c27d74dd6bba0fcff40c5855bf83e69349e4db1cc4ea",
+      "afterPngSha256": "bb8587d99233d76cb5912bd73e530e2d5571e205fec79e974ca4b4f3e8e6a4db",
+      "finding": "댓글 입력의 승인 포커스 스트로크, 등록 버튼 강조 및 수동 재등록 안내를 반영했다."
+    },
+    {
+      "root": "334:4023",
+      "frameName": "BugMap 상태 · auth-return/restored-chat",
+      "viewport": [
+        390,
+        844
+      ],
+      "changed": [
+        "334:4039"
+      ],
+      "added": [],
+      "removed": [],
+      "before": "334-4023-before-tree.json",
+      "after": "334-4023-after-tree.json",
+      "afterGeometry": "334-4023-after-geometry.json",
+      "beforePng": "334-4023-before.png",
+      "afterPng": "334-4023-after.png",
+      "beforePngSha256": "5749db1273203b0c91816328a86953a24d68d6a5205b74976412bc94cb0ded55",
+      "afterPngSha256": "c7fef7b94ecfc2acc269e834cbd7b5af0da31cd7939370f7f4fafe2a4819bd14",
+      "finding": "문의 대상 글을 확인한 뒤 직접 다시 문의하라는 복원 안내를 반영했다."
+    }
+  ],
+  "imageBindings": [
+    {
+      "nodeId": "334:3977",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-editor.png",
+      "imageHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+    }
+  ],
+  "limitations": [
+    "대표 공통 헤더·시스템 표시·완료 상태 칩, 모든 문의 카드 썸네일, 실제 기존 채팅 입력과 전송 조작 미구현",
+    "복원 댓글의 시각 키보드·커서 및 복원 문의 대표 사진 미반영",
+    "흐름의 기존 인터랙션은 변경하지 않았으며 실제 프로토타입 클릭 미검증",
+    "루트 FRAME의 기존 Auto Layout 상태는 변경하지 않았다."
+  ]
+}

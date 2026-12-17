@@ -1,0 +1,20 @@
+{
+  "id": "bugmap-community-harness",
+  "purpose": "BugMap 자유게시판과 분양 게시판 모바일 디자인",
+  "platform": "mobile",
+  "language": "ko",
+  "viewports": [
+    { "width": 390, "height": 844 },
+    { "width": 360, "height": 800 }
+  ],
+  "sourceDocuments": {
+    "AGENTS.md": "b63ee6bd1235ca4dd28c916b0b46233fbe82824775c9458f5ce181701c9a7b9e",
+    "docs/PRD.md": "a67c1f2f696a2d0fc420fda5e566d4d64289c77b36ff2f7a8ca7dc0991916acb",
+    "docs/TDD.md": "fb44357baf79f16d24c388e7e6c5c8af43e6967146d09a001cab160fa0096243",
+    "docs/DESIGN.md": "2f6579e5340b4a16c4469d185d61cc409786f573f90238e37fe4bfa3724b408e",
+    "docs/design-harness.md": "12fdfce91455ead826c433eca55fe467938f580457cf3590dedd771e0de8fd11",
+    "docs/screens/main-map.md": "f947437c1d7b780161fd602918f94f198c1f58a89d0e785716ec519745fe2b65",
+    "work/bugmap-my-page-harness/01-prd/requirements.csv": "3415512d85f9196c8e12d6a94c3644fc39bd6adaf4058308f49bdb40880f4b74",
+    "work/bugmap-my-page-harness/06-figma/captures/my-posts--default.png": "57718bef70311c397c9cd9b2cbe03c2484c7a75c8aeb58c823c763927e32af4d"
+  }
+}

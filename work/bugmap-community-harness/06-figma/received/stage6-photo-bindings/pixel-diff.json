@@ -1,0 +1,80 @@
+[
+  {
+    "name": "price-error",
+    "rootId": "324:1803",
+    "nodeId": "324:1843",
+    "unchangedGeometry": true,
+    "rectangle": {
+      "x": 20,
+      "y": 201.60009765625,
+      "width": 62,
+      "height": 56
+    },
+    "dimensions": {
+      "width": 390,
+      "height": 844
+    },
+    "differencePixels": 2770,
+    "outsideImagePixels": 0,
+    "differenceBounds": {
+      "left": 20,
+      "top": 201,
+      "rightInclusive": 81,
+      "bottomInclusive": 257
+    },
+    "beforePngSha256": "7cdcfb2a8e378062bda3a3a4fa1a3b6a30b7e4bf47d713d6353ebb66837e231c",
+    "afterPngSha256": "8f5902854a9146f8e4b0647d4ad8e125f725d574c5a8ff2748ecefa06edf58e1"
+  },
+  {
+    "name": "saving",
+    "rootId": "324:2011",
+    "nodeId": "324:2051",
+    "unchangedGeometry": true,
+    "rectangle": {
+      "x": 20,
+      "y": 201.60009765625,
+      "width": 62,
+      "height": 56
+    },
+    "dimensions": {
+      "width": 390,
+      "height": 844
+    },
+    "differencePixels": 2770,
+    "outsideImagePixels": 0,
+    "differenceBounds": {
+      "left": 20,
+      "top": 201,
+      "rightInclusive": 81,
+      "bottomInclusive": 257
+    },
+    "beforePngSha256": "aa705fac4c6307dfca17a2be3aeeccd53cc290e0772e9a5d13ed143797139fa9",
+    "afterPngSha256": "f49ac40d554de08bcc0019db254f5caadb3e5325a98bab75884b58fdc6dd815e"
+  },
+  {
+    "name": "default",
+    "rootId": "324:2214",
+    "nodeId": "324:2254",
+    "unchangedGeometry": true,
+    "rectangle": {
+      "x": 20,
+      "y": 201.60009765625,
+      "width": 62,
+      "height": 56
+    },
+    "dimensions": {
+      "width": 390,
+      "height": 844
+    },
+    "differencePixels": 2770,
+    "outsideImagePixels": 0,
+    "differenceBounds": {
+      "left": 20,
+      "top": 201,
+      "rightInclusive": 81,
+      "bottomInclusive": 257
+    },
+    "beforePngSha256": "c0129bc77a847da7b2dab9ccbf9b57c21b75004248f27d44aaaca59f83097857",
+    "afterPngSha256": "9c7da20fb308864844842882c19f26ab11330919f616dae16ab6e13a87ed318e"
+  }
+]

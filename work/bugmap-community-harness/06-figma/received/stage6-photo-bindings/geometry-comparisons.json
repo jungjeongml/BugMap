@@ -1,0 +1,38 @@
+[
+  {
+    "name": "price-error",
+    "rootId": "324:1803",
+    "nodeId": "324:1843",
+    "unchangedGeometry": true,
+    "rectangle": {
+      "x": 20,
+      "y": 201.60009765625,
+      "width": 62,
+      "height": 56
+    }
+  },
+  {
+    "name": "saving",
+    "rootId": "324:2011",
+    "nodeId": "324:2051",
+    "unchangedGeometry": true,
+    "rectangle": {
+      "x": 20,
+      "y": 201.60009765625,
+      "width": 62,
+      "height": 56
+    }
+  },
+  {
+    "name": "default",
+    "rootId": "324:2214",
+    "nodeId": "324:2254",
+    "unchangedGeometry": true,
+    "rectangle": {
+      "x": 20,
+      "y": 201.60009765625,
+      "width": 62,
+      "height": 56
+    }
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "references": [
+    {
+      "id": "apple-hig-sheets",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/sheets",
+      "viewport": {
+        "width": 1280,
+        "height": 1060
+      },
+      "reason": "COM-02·06에서 목록에 돌아오는 조건 상세 시트의 범위를 검토한다."
+    },
+    {
+      "id": "inaturalist-evidence",
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/151100266970/original/GTIlaw7hO9EWmh83Kxy1OoqAj5l4m7SnEw.jpeg?1725892852=",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "reason": "COM-06·10에서 사진 선택 요소와 기존 사진의 배치를 확인한다."
+    }
+  ]
+}

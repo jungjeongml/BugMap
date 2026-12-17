@@ -1,0 +1,186 @@
+{
+  "sourcesMatched": true,
+  "assetsMatched": true,
+  "runs": [
+    {
+      "screen": "분양 게시판 목록",
+      "width": 390,
+      "height": 844,
+      "approvedCapture": "05-design-system/captures/390x844-adoption-list.png",
+      "currentCapture": "07-validation/captures/b5c3ccfb8859-390x844.png",
+      "approvedHash": "8c7f0a86757f1fbd19abf74a4527082b89972ffce9e7dfa9375d2d13bf616462",
+      "currentHash": "344cefd66a3e1b16e2c6b577e8495d6556727b57bc50c8d1f35f8e188183c63e",
+      "replicaHash": "e4bf0fb63e8cd925fbf470d64a5a26d9a466af9999d8ae1575903516925121fd",
+      "currentVsApproved": {
+        "reference": "05-design-system/captures/390x844-adoption-list.png",
+        "width": 390,
+        "height": 844,
+        "changed": 7854,
+        "ratio": 0.023860736419978126,
+        "box": {
+          "x": 20,
+          "y": 13,
+          "width": 350,
+          "height": 823
+        }
+      },
+      "replicaVsApproved": {
+        "reference": "05-design-system/captures/390x844-adoption-list.png",
+        "width": 390,
+        "height": 844,
+        "changed": 7857,
+        "ratio": 0.0238698505286183,
+        "box": {
+          "x": 20,
+          "y": 13,
+          "width": 350,
+          "height": 823
+        }
+      },
+      "controlLocal": {
+        "exact": 194,
+        "over16": 0,
+        "width": 390,
+        "height": 844
+      },
+      "issues": [
+        "visual-diff"
+      ]
+    },
+    {
+      "screen": "분양 게시판 목록",
+      "width": 360,
+      "height": 800,
+      "approvedCapture": "05-design-system/captures/360x800-adoption-list.png",
+      "currentCapture": "07-validation/captures/b5c3ccfb8859-360x800.png",
+      "approvedHash": "76958df91f1c1630cb3cd4feb95acc733a9c3ac9953d709e9217f52cb50f4812",
+      "currentHash": "448dc8ea1207aa9f8adb40f2a96b275034aef0c3ff31cd533621a22e627dfbda",
+      "replicaHash": "448dc8ea1207aa9f8adb40f2a96b275034aef0c3ff31cd533621a22e627dfbda",
+      "currentVsApproved": {
+        "reference": "05-design-system/captures/360x800-adoption-list.png",
+        "width": 360,
+        "height": 800,
+        "changed": 7664,
+        "ratio": 0.02661111111111111,
+        "box": {
+          "x": 16,
+          "y": 13,
+          "width": 328,
+          "height": 779
+        }
+      },
+      "replicaVsApproved": {
+        "reference": "05-design-system/captures/360x800-adoption-list.png",
+        "width": 360,
+        "height": 800,
+        "changed": 7664,
+        "ratio": 0.02661111111111111,
+        "box": {
+          "x": 16,
+          "y": 13,
+          "width": 328,
+          "height": 779
+        }
+      },
+      "controlLocal": {
+        "exact": 0,
+        "over16": 0,
+        "width": 360,
+        "height": 800
+      },
+      "issues": [
+        "visual-diff"
+      ]
+    },
+    {
+      "screen": "자유게시판 목록",
+      "width": 390,
+      "height": 844,
+      "approvedCapture": "05-design-system/captures/390x844-free-list.png",
+      "currentCapture": "07-validation/captures/cce84b735936-390x844.png",
+      "approvedHash": "6d98d29dbfdf7918e1548cc92f0bfc7f9bb80b83e9e9cf8259e2cd3f7666c4b4",
+      "currentHash": "db4b581e72ad2bfdbe0f210238a04c0c386e15105bb7b0d8e871a486668562b4",
+      "replicaHash": "db4b581e72ad2bfdbe0f210238a04c0c386e15105bb7b0d8e871a486668562b4",
+      "currentVsApproved": {
+        "reference": "05-design-system/captures/390x844-free-list.png",
+        "width": 390,
+        "height": 844,
+        "changed": 10989,
+        "ratio": 0.03338497994896099,
+        "box": {
+          "x": 20,
+          "y": 13,
+          "width": 350,
+          "height": 823
+        }
+      },
+      "replicaVsApproved": {
+        "reference": "05-design-system/captures/390x844-free-list.png",
+        "width": 390,
+        "height": 844,
+        "changed": 10989,
+        "ratio": 0.03338497994896099,
+        "box": {
+          "x": 20,
+          "y": 13,
+          "width": 350,
+          "height": 823
+        }
+      },
+      "controlLocal": {
+        "exact": 0,
+        "over16": 0,
+        "width": 390,
+        "height": 844
+      },
+      "issues": [
+        "visual-diff"
+      ]
+    },
+    {
+      "screen": "자유게시판 목록",
+      "width": 360,
+      "height": 800,
+      "approvedCapture": "05-design-system/captures/360x800-free-list.png",
+      "currentCapture": "07-validation/captures/cce84b735936-360x800.png",
+      "approvedHash": "9611543e5b27e1076eb22dc55209182acfc336e6bc0edc0c09669fd91c3b1cb7",
+      "currentHash": "aad5d0fba047626ba1f29091c2aba2d69459baaa5d87b726255044c7a8054bc5",
+      "replicaHash": "aad5d0fba047626ba1f29091c2aba2d69459baaa5d87b726255044c7a8054bc5",
+      "currentVsApproved": {
+        "reference": "05-design-system/captures/360x800-free-list.png",
+        "width": 360,
+        "height": 800,
+        "changed": 10995,
+        "ratio": 0.038177083333333334,
+        "box": {
+          "x": 16,
+          "y": 13,
+          "width": 328,
+          "height": 779
+        }
+      },
+      "replicaVsApproved": {
+        "reference": "05-design-system/captures/360x800-free-list.png",
+        "width": 360,
+        "height": 800,
+        "changed": 10995,
+        "ratio": 0.038177083333333334,
+        "box": {
+          "x": 16,
+          "y": 13,
+          "width": 328,
+          "height": 779
+        }
+      },
+      "controlLocal": {
+        "exact": 0,
+        "over16": 0,
+        "width": 360,
+        "height": 800
+      },
+      "issues": [
+        "visual-diff"
+      ]
+    }
+  ]
+}

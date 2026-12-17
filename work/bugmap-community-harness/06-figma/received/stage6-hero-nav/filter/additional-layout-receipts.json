@@ -1,0 +1,950 @@
+{
+  "rootId": "334:2871",
+  "fiveAccepted": [
+    {
+      "id": "343:4493",
+      "name": "자유게시판",
+      "box": {
+        "x": 14263,
+        "y": 1794.52001953125,
+        "width": 171,
+        "height": 44
+      },
+      "child": "343:4494",
+      "paddingTop": 13.8399658203125,
+      "paddingRight": 54.75,
+      "paddingBottom": 9.1600341796875,
+      "paddingLeft": 55.25
+    },
+    {
+      "id": "343:4536",
+      "name": "분양 중",
+      "box": {
+        "x": 14386.9404296875,
+        "y": 2037.4300537109375,
+        "width": 52.70000076293945,
+        "height": 22.84000015258789
+      },
+      "child": "343:4537",
+      "paddingTop": 3,
+      "paddingRight": 7.700000762939453,
+      "paddingBottom": 0.8400001525878906,
+      "paddingLeft": 8
+    },
+    {
+      "id": "343:4548",
+      "name": "예약 중",
+      "box": {
+        "x": 14423.66015625,
+        "y": 2140.429931640625,
+        "width": 52.70000076293945,
+        "height": 22.84000015258789
+      },
+      "child": "343:4549",
+      "paddingTop": 3,
+      "paddingRight": 7.700000762939453,
+      "paddingBottom": 0.8400001525878906,
+      "paddingLeft": 8
+    },
+    {
+      "id": "343:4560",
+      "name": "분양 완료",
+      "box": {
+        "x": 14386.9404296875,
+        "y": 2243.429931640625,
+        "width": 63.939998626708984,
+        "height": 22.84000015258789
+      },
+      "child": "343:4561",
+      "paddingTop": 3,
+      "paddingRight": 7.939998626708984,
+      "paddingBottom": 0.8400001525878906,
+      "paddingLeft": 8
+    },
+    {
+      "id": "343:4630",
+      "name": "조건 적용",
+      "box": {
+        "x": 14440,
+        "y": 2473.009765625,
+        "width": 158,
+        "height": 48
+      },
+      "child": "343:4631",
+      "paddingTop": 14.1298828125,
+      "paddingRight": 50.66015625,
+      "paddingBottom": 11.8701171875,
+      "paddingLeft": 51.33984375
+    }
+  ],
+  "additionalValidated": [
+    {
+      "id": "343:4471",
+      "name": "signal",
+      "width": 61,
+      "height": 23,
+      "childPositions": [
+        {
+          "id": "343:4472",
+          "x": 0,
+          "y": 4,
+          "width": 15,
+          "height": 15
+        },
+        {
+          "id": "343:4478",
+          "x": 19,
+          "y": 4,
+          "width": 15,
+          "height": 15
+        },
+        {
+          "id": "343:4483",
+          "x": 38,
+          "y": 0,
+          "width": 23,
+          "height": 23
+        }
+      ],
+      "plan": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 61,
+        "height": 23,
+        "itemSpacing": 4,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      }
+    },
+    {
+      "id": "343:4517",
+      "name": "list-head",
+      "width": 350,
+      "height": 54,
+      "childPositions": [
+        {
+          "id": "343:4518",
+          "x": 0,
+          "y": 17.5799560546875,
+          "width": 33.720001220703125,
+          "height": 18.84000015258789
+        },
+        {
+          "id": "343:4520",
+          "x": 261.08984375,
+          "y": 5,
+          "width": 88.91000366210938,
+          "height": 44
+        }
+      ],
+      "plan": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 350,
+        "height": 54,
+        "itemSpacing": 0,
+        "primaryAxisAlignItems": "SPACE_BETWEEN",
+        "counterAxisAlignItems": "CENTER",
+        "paddingTop": 5,
+        "paddingRight": 0,
+        "paddingBottom": 5,
+        "paddingLeft": 0
+      }
+    },
+    {
+      "id": "343:4562",
+      "name": "주 메뉴",
+      "width": 390,
+      "height": 93,
+      "childPositions": [
+        {
+          "id": "343:4563",
+          "x": 15,
+          "y": 8,
+          "width": 76.55000305175781,
+          "height": 61
+        },
+        {
+          "id": "343:4570",
+          "x": 95.5498046875,
+          "y": 8,
+          "width": 97.44999694824219,
+          "height": 61
+        },
+        {
+          "id": "343:4577",
+          "x": 197,
+          "y": 8,
+          "width": 76.55000305175781,
+          "height": 61
+        },
+        {
+          "id": "343:4582",
+          "x": 277.5498046875,
+          "y": 8,
+          "width": 97.44999694824219,
+          "height": 61
+        }
+      ],
+      "plan": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 390,
+        "height": 93,
+        "itemSpacing": 4,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN",
+        "paddingTop": 7,
+        "paddingRight": 14,
+        "paddingBottom": 23,
+        "paddingLeft": 14
+      }
+    },
+    {
+      "id": "343:4590",
+      "name": "sheet-title",
+      "width": 326,
+      "height": 44,
+      "childPositions": [
+        {
+          "id": "343:4591",
+          "x": 0,
+          "y": 7,
+          "width": 84.30999755859375,
+          "height": 30
+        },
+        {
+          "id": "343:4593",
+          "x": 282,
+          "y": 0,
+          "width": 44,
+          "height": 44
+        }
+      ],
+      "plan": {
+        "layoutMode": "HORIZONTAL",
+        "itemSpacing": 197.69000244140625,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "counterAxisAlignItems": "CENTER"
+      }
+    },
+    {
+      "id": "343:4593",
+      "name": "닫기",
+      "width": 44,
+      "height": 44,
+      "childPositions": [
+        {
+          "id": "343:4594",
+          "x": 12,
+          "y": 12,
+          "width": 20,
+          "height": 20
+        }
+      ],
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 11,
+        "paddingRight": 11,
+        "paddingTop": 11,
+        "paddingBottom": 11,
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4605",
+      "name": "유료",
+      "width": 159,
+      "height": 44,
+      "childPositions": [
+        {
+          "id": "343:4606",
+          "x": 67.3896484375,
+          "y": 13.840087890625,
+          "width": 25,
+          "height": 21
+        }
+      ],
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 66.3896484375,
+        "paddingRight": 65.6103515625,
+        "paddingTop": 12.840087890625,
+        "paddingBottom": 8.159912109375,
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4611",
+      "name": "분양 중",
+      "width": 103.33000183105469,
+      "height": 44,
+      "childPositions": [
+        {
+          "id": "343:4612",
+          "x": 31.7998046875,
+          "y": 13.840087890625,
+          "width": 40,
+          "height": 21
+        }
+      ],
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 30.7998046875,
+        "paddingRight": 30.530197143554688,
+        "paddingTop": 12.840087890625,
+        "paddingBottom": 8.159912109375,
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4617",
+      "name": "분양 완료",
+      "width": 103.33000183105469,
+      "height": 44,
+      "childPositions": [
+        {
+          "id": "343:4618",
+          "x": 25.75,
+          "y": 13.840087890625,
+          "width": 52,
+          "height": 21
+        }
+      ],
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 24.75,
+        "paddingRight": 24.580001831054688,
+        "paddingTop": 12.840087890625,
+        "paddingBottom": 8.159912109375,
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4628",
+      "name": "초기화",
+      "width": 160,
+      "height": 48,
+      "childPositions": [
+        {
+          "id": "343:4629",
+          "x": 60.5498046875,
+          "y": 14.1298828125,
+          "width": 39,
+          "height": 22
+        }
+      ],
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 59.5498046875,
+        "paddingRight": 59.4501953125,
+        "paddingTop": 13.1298828125,
+        "paddingBottom": 10.8701171875,
+        "counterAxisAlignItems": "MIN"
+      }
+    }
+  ],
+  "additionalProof": {
+    "geometryDelta": 0,
+    "overTolerance": [],
+    "samePng": true
+  },
+  "additionalWrites": [
+    {
+      "nodeId": "343:4593",
+      "acks": [
+        "Set layout mode of frame \"닫기\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"닫기\"",
+        "Set padding (top: 11, right: 11, bottom: 11, left: 11) for frame \"닫기\"",
+        "Set axis alignment (primary: MIN, counter: MIN) for frame \"닫기\"",
+        "Resized node \"닫기\" to width 44 and height 44"
+      ]
+    },
+    {
+      "nodeId": "343:4471",
+      "acks": [
+        "Set layout mode of frame \"signal\" to HORIZONTAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"signal\"",
+        "Set padding (top: 0, right: 0, bottom: 0, left: 0) for frame \"signal\"",
+        "Updated spacing for frame \"signal\": itemSpacing=4",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"signal\"",
+        "Resized node \"signal\" to width 61 and height 23"
+      ]
+    },
+    {
+      "nodeId": "343:4517",
+      "acks": [
+        "Set layout mode of frame \"list-head\" to HORIZONTAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"list-head\"",
+        "Set padding (top: 5, right: 0, bottom: 5, left: 0) for frame \"list-head\"",
+        "Set axis alignment (primary: SPACE_BETWEEN, counter: CENTER) for frame \"list-head\"",
+        "Resized node \"list-head\" to width 350 and height 54"
+      ]
+    },
+    {
+      "nodeId": "343:4562",
+      "acks": [
+        "Set layout mode of frame \"주 메뉴\" to HORIZONTAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"주 메뉴\"",
+        "Set padding (top: 7, right: 14, bottom: 23, left: 14) for frame \"주 메뉴\"",
+        "Updated spacing for frame \"주 메뉴\": itemSpacing=4",
+        "Set axis alignment (primary: MIN, counter: MIN) for frame \"주 메뉴\"",
+        "Resized node \"주 메뉴\" to width 390 and height 93"
+      ]
+    },
+    {
+      "nodeId": "343:4590",
+      "acks": [
+        "Set layout mode of frame \"sheet-title\" to HORIZONTAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"sheet-title\"",
+        "Set padding (top: 0, right: 0, bottom: 0, left: 0) for frame \"sheet-title\"",
+        "Updated spacing for frame \"sheet-title\": itemSpacing=197.69000244140625",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"sheet-title\"",
+        "Resized node \"sheet-title\" to width 326 and height 44"
+      ]
+    },
+    {
+      "nodeId": "343:4605",
+      "acks": [
+        "Set layout mode of frame \"유료\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"유료\"",
+        "Set padding (top: 12.840087890625, right: 65.6103515625, bottom: 8.159912109375, left: 66.3896484375) for frame \"유료\"",
+        "Set axis alignment (primary: MIN, counter: MIN) for frame \"유료\"",
+        "Resized node \"유료\" to width 159 and height 44"
+      ]
+    },
+    {
+      "nodeId": "343:4611",
+      "acks": [
+        "Set layout mode of frame \"분양 중\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"분양 중\"",
+        "Set padding (top: 12.840087890625, right: 30.530197143554688, bottom: 8.159912109375, left: 30.7998046875) for frame \"분양 중\"",
+        "Set axis alignment (primary: MIN, counter: MIN) for frame \"분양 중\"",
+        "Resized node \"분양 중\" to width 103.33000183105469 and height 44"
+      ]
+    },
+    {
+      "nodeId": "343:4617",
+      "acks": [
+        "Set layout mode of frame \"분양 완료\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"분양 완료\"",
+        "Set padding (top: 12.840087890625, right: 24.580001831054688, bottom: 8.159912109375, left: 24.75) for frame \"분양 완료\"",
+        "Set axis alignment (primary: MIN, counter: MIN) for frame \"분양 완료\"",
+        "Resized node \"분양 완료\" to width 103.33000183105469 and height 44"
+      ]
+    },
+    {
+      "nodeId": "343:4628",
+      "acks": [
+        "Set layout mode of frame \"초기화\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"초기화\"",
+        "Set padding (top: 13.1298828125, right: 59.4501953125, bottom: 10.8701171875, left: 59.5498046875) for frame \"초기화\"",
+        "Set axis alignment (primary: MIN, counter: MIN) for frame \"초기화\"",
+        "Resized node \"초기화\" to width 160 and height 48"
+      ]
+    }
+  ],
+  "textWrappers": [
+    {
+      "id": "343:4469",
+      "child": "343:4470",
+      "name": "9:41",
+      "w": 28.579999923706055,
+      "h": 20.299999237060547,
+      "l": 0,
+      "t": 2,
+      "r": -0.4200000762939453,
+      "b": -2.700000762939453,
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 2,
+        "paddingBottom": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4490",
+      "child": "343:4491",
+      "name": "커뮤니티",
+      "w": 350,
+      "h": 29.520000457763672,
+      "l": 0,
+      "t": 0,
+      "r": 267,
+      "b": -0.4799995422363281,
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 267,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4518",
+      "child": "343:4519",
+      "name": "최신순",
+      "w": 33.720001220703125,
+      "h": 18.84000015258789,
+      "l": 0,
+      "t": 1,
+      "r": -0.279998779296875,
+      "b": -1.1599998474121094,
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 1,
+        "paddingBottom": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4529",
+      "child": "343:4530",
+      "name": "칠성무당벌레 분양",
+      "w": 243,
+      "h": 21.110000610351562,
+      "l": 0,
+      "t": 1,
+      "r": 128,
+      "b": -1.8899993896484375,
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 128,
+        "paddingTop": 1,
+        "paddingBottom": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4531",
+      "child": "343:4532",
+      "name": "칠성무당벌레 · 서울 마포구",
+      "w": 243,
+      "h": 17.549999237060547,
+      "l": 0,
+      "t": 1,
+      "r": 106,
+      "b": -1.4500007629394531,
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 106,
+        "paddingTop": 1,
+        "paddingBottom": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4534",
+      "child": "343:4535",
+      "name": "무료",
+      "w": 25.940000534057617,
+      "h": 21.75,
+      "l": 0,
+      "t": 1,
+      "r": -0.05999946594238281,
+      "b": -1.25,
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 1,
+        "paddingBottom": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4541",
+      "child": "343:4542",
+      "name": "넓적사슴벌레 분양",
+      "w": 243,
+      "h": 21.110000610351562,
+      "l": 0,
+      "t": 1,
+      "r": 128,
+      "b": -1.8899993896484375,
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 128,
+        "paddingTop": 1,
+        "paddingBottom": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4543",
+      "child": "343:4544",
+      "name": "넓적사슴벌레 · 경기 고양시",
+      "w": 243,
+      "h": 17.549999237060547,
+      "l": 0,
+      "t": 1,
+      "r": 106,
+      "b": -1.4500007629394531,
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 106,
+        "paddingTop": 1,
+        "paddingBottom": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4546",
+      "child": "343:4547",
+      "name": "15,000원",
+      "w": 62.65999984741211,
+      "h": 21.75,
+      "l": 0,
+      "t": 1,
+      "r": -0.3400001525878906,
+      "b": -1.25,
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 1,
+        "paddingBottom": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4553",
+      "child": "343:4554",
+      "name": "왕잠자리 분양",
+      "w": 243,
+      "h": 21.110000610351562,
+      "l": 0,
+      "t": 1,
+      "r": 156,
+      "b": -1.8899993896484375,
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 156,
+        "paddingTop": 1,
+        "paddingBottom": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4555",
+      "child": "343:4556",
+      "name": "왕잠자리 · 인천 연수구",
+      "w": 243,
+      "h": 17.549999237060547,
+      "l": 0,
+      "t": 1,
+      "r": 128,
+      "b": -1.4500007629394531,
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 128,
+        "paddingTop": 1,
+        "paddingBottom": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4558",
+      "child": "343:4559",
+      "name": "무료",
+      "w": 25.940000534057617,
+      "h": 21.75,
+      "l": 0,
+      "t": 1,
+      "r": -0.05999946594238281,
+      "b": -1.25,
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 1,
+        "paddingBottom": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4591",
+      "child": "343:4592",
+      "name": "분양 필터",
+      "w": 84.30999755859375,
+      "h": 30,
+      "l": 0,
+      "t": 0,
+      "r": -4.69000244140625,
+      "b": 0,
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 0,
+        "paddingTop": 0,
+        "paddingBottom": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4598",
+      "child": "343:4599",
+      "name": "가격 유형",
+      "w": 326,
+      "h": 20.299999237060547,
+      "l": 0,
+      "t": 2,
+      "r": 274,
+      "b": -2.700000762939453,
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 274,
+        "paddingTop": 2,
+        "paddingBottom": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4608",
+      "child": "343:4609",
+      "name": "진행 상태",
+      "w": 326,
+      "h": 20.299999237060547,
+      "l": 0,
+      "t": 2,
+      "r": 274,
+      "b": -2.700000762939453,
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 274,
+        "paddingTop": 2,
+        "paddingBottom": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      }
+    },
+    {
+      "id": "343:4620",
+      "child": "343:4621",
+      "name": "지역",
+      "w": 326,
+      "h": 20.299999237060547,
+      "l": 0,
+      "t": 2,
+      "r": 301,
+      "b": -2.700000762939453,
+      "plan": {
+        "layoutMode": "VERTICAL",
+        "itemSpacing": 0,
+        "paddingLeft": 0,
+        "paddingRight": 301,
+        "paddingTop": 2,
+        "paddingBottom": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      }
+    }
+  ],
+  "textWrapperWrites": [
+    {
+      "id": "343:4469",
+      "acks": [
+        "Set layout mode of frame \"9:41\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"9:41\"",
+        "Set padding (top: 2, right: 0, bottom: 0, left: 0) for frame \"9:41\"",
+        "Resized node \"9:41\" to width 28.579999923706055 and height 20.299999237060547"
+      ]
+    },
+    {
+      "id": "343:4490",
+      "acks": [
+        "Set layout mode of frame \"커뮤니티\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"커뮤니티\"",
+        "Set padding (top: 0, right: 267, bottom: 0, left: 0) for frame \"커뮤니티\"",
+        "Resized node \"커뮤니티\" to width 350 and height 29.520000457763672"
+      ]
+    },
+    {
+      "id": "343:4518",
+      "acks": [
+        "Set layout mode of frame \"최신순\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"최신순\"",
+        "Set padding (top: 1, right: 0, bottom: 0, left: 0) for frame \"최신순\"",
+        "Resized node \"최신순\" to width 33.720001220703125 and height 18.84000015258789"
+      ]
+    },
+    {
+      "id": "343:4529",
+      "acks": [
+        "Set layout mode of frame \"칠성무당벌레 분양\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"칠성무당벌레 분양\"",
+        "Set padding (top: 1, right: 128, bottom: 0, left: 0) for frame \"칠성무당벌레 분양\"",
+        "Resized node \"칠성무당벌레 분양\" to width 243 and height 21.110000610351562"
+      ]
+    },
+    {
+      "id": "343:4531",
+      "acks": [
+        "Set layout mode of frame \"칠성무당벌레 · 서울 마포구\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"칠성무당벌레 · 서울 마포구\"",
+        "Set padding (top: 1, right: 106, bottom: 0, left: 0) for frame \"칠성무당벌레 · 서울 마포구\"",
+        "Resized node \"칠성무당벌레 · 서울 마포구\" to width 243 and height 17.549999237060547"
+      ]
+    },
+    {
+      "id": "343:4534",
+      "acks": [
+        "Set layout mode of frame \"무료\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"무료\"",
+        "Set padding (top: 1, right: 0, bottom: 0, left: 0) for frame \"무료\"",
+        "Resized node \"무료\" to width 25.940000534057617 and height 21.75"
+      ]
+    },
+    {
+      "id": "343:4541",
+      "acks": [
+        "Set layout mode of frame \"넓적사슴벌레 분양\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"넓적사슴벌레 분양\"",
+        "Set padding (top: 1, right: 128, bottom: 0, left: 0) for frame \"넓적사슴벌레 분양\"",
+        "Resized node \"넓적사슴벌레 분양\" to width 243 and height 21.110000610351562"
+      ]
+    },
+    {
+      "id": "343:4543",
+      "acks": [
+        "Set layout mode of frame \"넓적사슴벌레 · 경기 고양시\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"넓적사슴벌레 · 경기 고양시\"",
+        "Set padding (top: 1, right: 106, bottom: 0, left: 0) for frame \"넓적사슴벌레 · 경기 고양시\"",
+        "Resized node \"넓적사슴벌레 · 경기 고양시\" to width 243 and height 17.549999237060547"
+      ]
+    },
+    {
+      "id": "343:4546",
+      "acks": [
+        "Set layout mode of frame \"15,000원\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"15,000원\"",
+        "Set padding (top: 1, right: 0, bottom: 0, left: 0) for frame \"15,000원\"",
+        "Resized node \"15,000원\" to width 62.65999984741211 and height 21.75"
+      ]
+    },
+    {
+      "id": "343:4553",
+      "acks": [
+        "Set layout mode of frame \"왕잠자리 분양\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"왕잠자리 분양\"",
+        "Set padding (top: 1, right: 156, bottom: 0, left: 0) for frame \"왕잠자리 분양\"",
+        "Resized node \"왕잠자리 분양\" to width 243 and height 21.110000610351562"
+      ]
+    },
+    {
+      "id": "343:4555",
+      "acks": [
+        "Set layout mode of frame \"왕잠자리 · 인천 연수구\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"왕잠자리 · 인천 연수구\"",
+        "Set padding (top: 1, right: 128, bottom: 0, left: 0) for frame \"왕잠자리 · 인천 연수구\"",
+        "Resized node \"왕잠자리 · 인천 연수구\" to width 243 and height 17.549999237060547"
+      ]
+    },
+    {
+      "id": "343:4558",
+      "acks": [
+        "Set layout mode of frame \"무료\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"무료\"",
+        "Set padding (top: 1, right: 0, bottom: 0, left: 0) for frame \"무료\"",
+        "Resized node \"무료\" to width 25.940000534057617 and height 21.75"
+      ]
+    },
+    {
+      "id": "343:4591",
+      "acks": [
+        "Set layout mode of frame \"분양 필터\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"분양 필터\"",
+        "Set padding (top: 0, right: 0, bottom: 0, left: 0) for frame \"분양 필터\"",
+        "Resized node \"분양 필터\" to width 84.30999755859375 and height 30"
+      ]
+    },
+    {
+      "id": "343:4598",
+      "acks": [
+        "Set layout mode of frame \"가격 유형\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"가격 유형\"",
+        "Set padding (top: 2, right: 274, bottom: 0, left: 0) for frame \"가격 유형\"",
+        "Resized node \"가격 유형\" to width 326 and height 20.299999237060547"
+      ]
+    },
+    {
+      "id": "343:4608",
+      "acks": [
+        "Set layout mode of frame \"진행 상태\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"진행 상태\"",
+        "Set padding (top: 2, right: 274, bottom: 0, left: 0) for frame \"진행 상태\"",
+        "Resized node \"진행 상태\" to width 326 and height 20.299999237060547"
+      ]
+    },
+    {
+      "id": "343:4620",
+      "acks": [
+        "Set layout mode of frame \"지역\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"지역\"",
+        "Set padding (top: 2, right: 301, bottom: 0, left: 0) for frame \"지역\"",
+        "Resized node \"지역\" to width 326 and height 20.299999237060547"
+      ]
+    }
+  ],
+  "exactPngRequired": true
+}

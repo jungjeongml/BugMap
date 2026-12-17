@@ -1,0 +1,1659 @@
+{
+  "accepted": [
+    {
+      "nodeId": "324:1833",
+      "root": "324:1803",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 71.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2041",
+      "root": "324:2011",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 71.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2123",
+      "root": "324:2093",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 71.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2244",
+      "root": "324:2214",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 71.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1842",
+      "root": "324:1803",
+      "name": "photo-slot",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 62,
+        "height": 103,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"photo-slot\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"photo-slot\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"photo-slot\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2050",
+      "root": "324:2011",
+      "name": "photo-slot",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 62,
+        "height": 103,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"photo-slot\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"photo-slot\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"photo-slot\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2253",
+      "root": "324:2214",
+      "name": "photo-slot",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 62,
+        "height": 103,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"photo-slot\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"photo-slot\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"photo-slot\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1576",
+      "root": "324:1444",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 326,
+        "height": 71.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 7,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=7",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1851",
+      "root": "324:1803",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 71.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1856",
+      "root": "324:1803",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 71.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2059",
+      "root": "324:2011",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 71.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2064",
+      "root": "324:2011",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 71.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2180",
+      "root": "324:2093",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 71.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2185",
+      "root": "324:2093",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 71.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2262",
+      "root": "324:2214",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 71.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2267",
+      "root": "324:2214",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 71.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1864",
+      "root": "324:1803",
+      "name": "chips",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 44,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 8,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"chips\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"chips\": itemSpacing=8",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"chips\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2072",
+      "root": "324:2011",
+      "name": "chips",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 44,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 8,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"chips\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"chips\": itemSpacing=8",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"chips\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2193",
+      "root": "324:2093",
+      "name": "chips",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 44,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 8,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"chips\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"chips\": itemSpacing=8",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"chips\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2275",
+      "root": "324:2214",
+      "name": "chips",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 44,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 8,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"chips\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"chips\": itemSpacing=8",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"chips\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1861",
+      "root": "324:1803",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 67.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2069",
+      "root": "324:2011",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 67.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2190",
+      "root": "324:2093",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 67.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2272",
+      "root": "324:2214",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 67.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1841",
+      "root": "324:1803",
+      "name": "attachments",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 103,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 7,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"attachments\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"attachments\": itemSpacing=7",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"attachments\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2049",
+      "root": "324:2011",
+      "name": "attachments",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 103,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 7,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"attachments\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"attachments\": itemSpacing=7",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"attachments\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2252",
+      "root": "324:2214",
+      "name": "attachments",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 103,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 7,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"attachments\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"attachments\": itemSpacing=7",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"attachments\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1838",
+      "root": "324:1803",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 126.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2046",
+      "root": "324:2011",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 126.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1579",
+      "root": "324:1444",
+      "name": "chips",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 326,
+        "height": 44,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 8,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"chips\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"chips\": itemSpacing=8",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"chips\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1589",
+      "root": "324:1444",
+      "name": "chips",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 326,
+        "height": 44,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 8,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"chips\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"chips\": itemSpacing=8",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"chips\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2249",
+      "root": "324:2214",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 126.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1871",
+      "root": "324:1803",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 93.13999938964844,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2079",
+      "root": "324:2011",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 71.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2200",
+      "root": "324:2093",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 71.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2282",
+      "root": "324:2214",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 71.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1882",
+      "root": "324:1803",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 85.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2084",
+      "root": "324:2011",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 85.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2205",
+      "root": "324:2093",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 85.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:2287",
+      "root": "324:2214",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 85.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1586",
+      "root": "324:1444",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 326,
+        "height": 71.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 7,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=7",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1598",
+      "root": "324:1444",
+      "name": "group",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 326,
+        "height": 75.30000305175781,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 7,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=7",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1606",
+      "root": "324:1444",
+      "name": "actions",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 326,
+        "height": 48,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 8,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"actions\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"actions\": itemSpacing=8",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"actions\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1469",
+      "root": "324:1444",
+      "name": "게시판",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 328,
+        "height": 50,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 2,
+        "paddingTop": 2,
+        "paddingRight": 2,
+        "paddingBottom": 2,
+        "paddingLeft": 2,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"게시판\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"게시판\": itemSpacing=2",
+        "Set padding (top: 2, right: 2, bottom: 2, left: 2) for frame \"게시판\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"게시판\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1476",
+      "root": "324:1444",
+      "name": "search-line",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 328,
+        "height": 48,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 8,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"search-line\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"search-line\": itemSpacing=8",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"search-line\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1502",
+      "root": "324:1444",
+      "name": "rows",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 328,
+        "height": 304,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 9,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 4,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"rows\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"rows\": itemSpacing=9",
+        "Set padding (top: 0, right: 0, bottom: 4, left: 0) for frame \"rows\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"rows\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1503",
+      "root": "324:1444",
+      "name": "card",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 328,
+        "height": 94,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 11,
+        "paddingTop": 12.25,
+        "paddingRight": 10,
+        "paddingBottom": 12.25,
+        "paddingLeft": 10,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER"
+      },
+      "logs": [
+        "Set layout mode of frame \"card\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"card\": itemSpacing=11",
+        "Set padding (top: 12.25, right: 10, bottom: 12.25, left: 10) for frame \"card\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"card\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1515",
+      "root": "324:1444",
+      "name": "card",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 328,
+        "height": 94,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 11,
+        "paddingTop": 12.25,
+        "paddingRight": 10,
+        "paddingBottom": 12.25,
+        "paddingLeft": 10,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER"
+      },
+      "logs": [
+        "Set layout mode of frame \"card\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"card\": itemSpacing=11",
+        "Set padding (top: 12.25, right: 10, bottom: 12.25, left: 10) for frame \"card\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"card\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1527",
+      "root": "324:1444",
+      "name": "card",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 328,
+        "height": 94,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 11,
+        "paddingTop": 12.25,
+        "paddingRight": 10,
+        "paddingBottom": 12.25,
+        "paddingLeft": 10,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER"
+      },
+      "logs": [
+        "Set layout mode of frame \"card\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"card\": itemSpacing=11",
+        "Set padding (top: 12.25, right: 10, bottom: 12.25, left: 10) for frame \"card\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"card\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1505",
+      "root": "324:1444",
+      "name": "card-main",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 230,
+        "height": 67.5,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"card-main\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"card-main\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card-main\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1517",
+      "root": "324:1444",
+      "name": "card-main",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 230,
+        "height": 67.5,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"card-main\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"card-main\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card-main\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    },
+    {
+      "nodeId": "324:1529",
+      "root": "324:1444",
+      "name": "card-main",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 230,
+        "height": 67.5,
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 3,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "MIN"
+      },
+      "logs": [
+        "Set layout mode of frame \"card-main\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"card-main\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card-main\""
+      ],
+      "exactNative": true,
+      "exactGeometry": true,
+      "exactImage": true
+    }
+  ],
+  "rejected": [
+    {
+      "nodeId": "324:2243",
+      "error": "Error: {\"nodeId\":\"324:2243\",\"root\":\"324:2214\",\"exactNative\":true,\"exactGeometry\":false,\"exactImage\":false,\"diffs\":[[\"324:2262\",\"y\",0.010009765625],[\"324:2263\",\"y\",0.010009765625],[\"324:2264\",\"y\",0.010009765625],[\"324:2265\",\"y\",0.010009765625],[\"324:2266\",\"y\",0.010009765625],[\"324:2267\",\"y\",0.009765625],[\"324:2268\",\"y\",0.009765625],[\"324:2269\",\"y\",0.009765625],[\"324:2270\",\"y\",0.009765625],[\"324:2271\",\"y\",0.009765625],[\"324:2272\",\"y\",0.010009765625],[\"324:2273\",\"y\",0.010009765625],[\"324:2274\",\"y\",0.010009765625],[\"324:2275\",\"y\",0.010009765625],[\"324:2276\",\"y\",0.010009765625],[\"324:2277\",\"y\",0.010009765625],[\"324:2278\",\"y\",0.010009765625],[\"324:2279\",\"y\",0.010009765625],[\"324:2281\",\"y\",0.010009765625],[\"324:2282\",\"y\",0.02001953125],[\"324:2283\",\"y\",0.02001953125],[\"324:2284\",\"y\",0.02001953125],[\"324:2285\",\"y\",0.02001953125],[\"324:2286\",\"y\",0.02001953125],[\"324:2287\",\"y\",0.02001953125]],\"totalDeltas\":29}",
+      "logs": [
+        "Set layout mode of frame \"editor\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"editor\": itemSpacing=9",
+        "Set padding (top: 0, right: 20, bottom: 46.92, left: 20) for frame \"editor\"",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"editor\"",
+        "Resized node \"editor\" to width 390 and height 665"
+      ],
+      "rollback": [
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Updated spacing for frame \"editor\": itemSpacing=0"
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Set padding (top: 0, right: 0, bottom: 0, left: 0) for frame \"editor\""
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Set layout mode of frame \"editor\" to NONE"
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Resized node \"editor\" to width 390 and height 665"
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Moved node \"group\" to position (20, 0)"
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Moved node \"group\" to position (20, 80.300048828125)"
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Moved node \"group\" to position (20, 215.590087890625)"
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Moved node \"group\" to position (20, 295.89013671875)"
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Moved node \"group\" to position (20, 376.18994140625)"
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Moved node \"group\" to position (20, 452.47998046875)"
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Moved node \"group\" to position (20, 532.780029296875)"
+            }
+          ]
+        }
+      ],
+      "restored": {
+        "native": true,
+        "geometry": true,
+        "image": true
+      }
+    },
+    {
+      "nodeId": "324:2249",
+      "error": "Error: {\"nodeId\":\"324:2249\",\"root\":\"324:2214\",\"exactNative\":false,\"exactGeometry\":false,\"exactImage\":true,\"diffs\":[[\"341:4103\",\"x\",null],[\"341:4103\",\"y\",null],[\"341:4103\",\"width\",null],[\"341:4103\",\"height\",null]],\"totalDeltas\":4}",
+      "logs": [
+        "Set layout mode of frame \"group\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"group\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"group\""
+      ],
+      "rollback": [
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Updated spacing for frame \"group\": itemSpacing=0"
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Set layout mode of frame \"group\" to NONE"
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Resized node \"group\" to width 350 and height 126.30000305175781"
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Moved node \"사진 1 / 5 · 1장 이상\" to position (0, 0)"
+            }
+          ]
+        },
+        {
+          "content": [
+            {
+              "type": "text",
+              "text": "Moved node \"attachments\" to position (0, 23.300048828125)"
+            }
+          ]
+        }
+      ],
+      "restored": {
+        "native": true,
+        "geometry": true,
+        "image": true
+      }
+    }
+  ],
+  "statuses": [
+    {
+      "rootId": "324:1444",
+      "geometryIdentical": true,
+      "pngIdentical": true
+    },
+    {
+      "rootId": "324:1803",
+      "geometryIdentical": true,
+      "pngIdentical": true
+    },
+    {
+      "rootId": "324:2011",
+      "geometryIdentical": true,
+      "pngIdentical": true
+    },
+    {
+      "rootId": "324:2093",
+      "geometryIdentical": true,
+      "pngIdentical": true
+    },
+    {
+      "rootId": "324:2214",
+      "geometryIdentical": true,
+      "pngIdentical": true
+    }
+  ]
+}

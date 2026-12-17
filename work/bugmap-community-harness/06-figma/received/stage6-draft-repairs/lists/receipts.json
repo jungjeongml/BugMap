@@ -1,0 +1,231 @@
+{
+  "target": "BugMapHarness",
+  "pageId": "0:1",
+  "metadata": "After tree and geometry are live Figma; before/after PNGs are live Figma exports.",
+  "changes": [
+    {
+      "root": "334:2351",
+      "state": "loading",
+      "screen": "free-list",
+      "homeBar": "341:4084",
+      "modified": [],
+      "created": [
+        "341:4084"
+      ]
+    },
+    {
+      "root": "334:2375",
+      "state": "empty",
+      "screen": "free-list",
+      "homeBar": "341:4086",
+      "modified": [],
+      "created": [
+        "341:4086"
+      ]
+    },
+    {
+      "root": "334:2399",
+      "state": "error",
+      "screen": "free-list",
+      "homeBar": "341:4089",
+      "modified": [],
+      "created": [
+        "341:4089"
+      ]
+    },
+    {
+      "root": "334:2423",
+      "state": "more-loading",
+      "screen": "free-list",
+      "homeBar": "341:4085",
+      "modified": [],
+      "created": [
+        "341:4085"
+      ]
+    },
+    {
+      "root": "334:2456",
+      "state": "more-error",
+      "screen": "free-list",
+      "homeBar": "341:4090",
+      "modified": [],
+      "created": [
+        "341:4090"
+      ]
+    },
+    {
+      "root": "334:2491",
+      "state": "search-input",
+      "screen": "free-list",
+      "homeBar": "341:4087",
+      "modified": [
+        "334:2498",
+        "334:2502",
+        "334:2503"
+      ],
+      "created": [
+        "341:4087"
+      ],
+      "description": "검색 입력 포커스와 검색 버튼 강조"
+    },
+    {
+      "root": "334:2512",
+      "state": "search-result",
+      "screen": "free-list",
+      "homeBar": "341:4088",
+      "modified": [],
+      "created": [
+        "341:4088"
+      ]
+    },
+    {
+      "root": "334:2539",
+      "state": "search-empty",
+      "screen": "free-list",
+      "homeBar": "341:4094",
+      "modified": [],
+      "created": [
+        "341:4094"
+      ]
+    },
+    {
+      "root": "334:2568",
+      "state": "search-error",
+      "screen": "free-list",
+      "homeBar": "341:4095",
+      "modified": [],
+      "created": [
+        "341:4095"
+      ]
+    },
+    {
+      "root": "334:2595",
+      "state": "loading",
+      "screen": "adoption-list",
+      "homeBar": "341:4096",
+      "modified": [],
+      "created": [
+        "341:4096"
+      ]
+    },
+    {
+      "root": "334:2621",
+      "state": "empty",
+      "screen": "adoption-list",
+      "homeBar": "341:4092",
+      "modified": [],
+      "created": [
+        "341:4092"
+      ]
+    },
+    {
+      "root": "334:2647",
+      "state": "error",
+      "screen": "adoption-list",
+      "homeBar": "341:4091",
+      "modified": [],
+      "created": [
+        "341:4091"
+      ]
+    },
+    {
+      "root": "334:2673",
+      "state": "more-loading",
+      "screen": "adoption-list",
+      "homeBar": "341:4093",
+      "modified": [
+        "334:2701",
+        "334:2702"
+      ],
+      "created": [
+        "341:4093"
+      ],
+      "imageBinding": {
+        "nodeId": "334:2701",
+        "assetPath": "assets/photos/stag-beetle.png",
+        "hash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec"
+      },
+      "description": "넓적사슴벌레 자리표시자 사진 적용"
+    },
+    {
+      "root": "334:2714",
+      "state": "more-error",
+      "screen": "adoption-list",
+      "homeBar": "341:4101",
+      "modified": [
+        "334:2742",
+        "334:2743"
+      ],
+      "created": [
+        "341:4101"
+      ],
+      "imageBinding": {
+        "nodeId": "334:2742",
+        "assetPath": "assets/photos/stag-beetle.png",
+        "hash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec"
+      },
+      "description": "넓적사슴벌레 자리표시자 사진 적용"
+    },
+    {
+      "root": "334:2757",
+      "state": "search-input",
+      "screen": "adoption-list",
+      "homeBar": "341:4097",
+      "modified": [
+        "334:2764",
+        "334:2770",
+        "334:2771"
+      ],
+      "created": [
+        "341:4097"
+      ],
+      "description": "검색 입력 포커스와 검색 버튼 강조"
+    },
+    {
+      "root": "334:2780",
+      "state": "search-result",
+      "screen": "adoption-list",
+      "homeBar": "341:4099",
+      "modified": [],
+      "created": [
+        "341:4099"
+      ]
+    },
+    {
+      "root": "334:2811",
+      "state": "search-empty",
+      "screen": "adoption-list",
+      "homeBar": "341:4098",
+      "modified": [],
+      "created": [
+        "341:4098"
+      ]
+    },
+    {
+      "root": "334:2842",
+      "state": "search-error",
+      "screen": "adoption-list",
+      "homeBar": "341:4100",
+      "modified": [],
+      "created": [
+        "341:4100"
+      ]
+    },
+    {
+      "root": "334:2871",
+      "state": "filter",
+      "screen": "adoption-list",
+      "homeBar": "341:4102",
+      "modified": [
+        "334:2903",
+        "334:2904"
+      ],
+      "created": [
+        "341:4102",
+        "341:4082"
+      ],
+      "description": "모달 스크림과 조건 적용 강조"
+    }
+  ],
+  "errors": []
+}

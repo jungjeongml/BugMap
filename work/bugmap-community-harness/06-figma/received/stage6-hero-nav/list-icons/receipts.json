@@ -1,0 +1,1122 @@
+{
+  "target": "BugMapHarness",
+  "pageId": "0:1",
+  "description": "16 navigation roots: chat and profile vector wrapper real Auto Layout, snapshot bytes and geometry unchanged",
+  "changes": [
+    {
+      "root": "334:2351",
+      "screen": "free-list",
+      "state": "loading",
+      "created": [],
+      "deleted": [],
+      "modified": [
+        "343:4648",
+        "343:4653"
+      ],
+      "geometryUnchanged": true,
+      "pngUnchanged": true,
+      "ops": [
+        {
+          "id": "343:4648",
+          "ops": [
+            "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+            "Set padding (top: 1.7502670288085938, right: 1.749708890914917, bottom: 1.7496013641357422, left: 1.750270128250122) for frame \"svg\"",
+            "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+            "Resized node \"svg\" to width 21 and height 21"
+          ]
+        },
+        {
+          "id": "343:4653",
+          "ops": [
+            "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+            "Set padding (top: 2.625, right: 0, bottom: 2.625, left: 0) for frame \"svg\"",
+            "Set axis alignment (primary: MIN, counter: CENTER) for frame \"svg\"",
+            "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+            "Resized node \"svg\" to width 21 and height 21"
+          ]
+        }
+      ],
+      "layout": [
+        {
+          "id": "343:4648",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 1.7502670288085938,
+          "paddingRight": 1.749708890914917,
+          "paddingBottom": 1.7496013641357422,
+          "paddingLeft": 1.750270128250122,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0
+        },
+        {
+          "id": "343:4653",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 2.625,
+          "paddingRight": 0,
+          "paddingBottom": 2.625,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": 0
+        }
+      ]
+    },
+    {
+      "root": "334:2375",
+      "screen": "free-list",
+      "state": "empty",
+      "created": [],
+      "deleted": [],
+      "modified": [
+        "343:4697",
+        "343:4702"
+      ],
+      "geometryUnchanged": true,
+      "pngUnchanged": true,
+      "ops": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4697",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 1.7502670288085938, right: 1.749708890914917, bottom: 1.7496013641357422, left: 1.750270128250122) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4702",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 2.625, right: 0, bottom: 2.625, left: 0) for frame \"svg\"",
+              "Set axis alignment (primary: MIN, counter: CENTER) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        }
+      ],
+      "layout": [
+        {
+          "id": "343:4697",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 1.7502670288085938,
+          "paddingRight": 1.749708890914917,
+          "paddingBottom": 1.7496013641357422,
+          "paddingLeft": 1.750270128250122,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0
+        },
+        {
+          "id": "343:4702",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 2.625,
+          "paddingRight": 0,
+          "paddingBottom": 2.625,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": 0
+        }
+      ]
+    },
+    {
+      "root": "334:2399",
+      "screen": "free-list",
+      "state": "error",
+      "created": [],
+      "deleted": [],
+      "modified": [
+        "343:4724",
+        "343:4729"
+      ],
+      "geometryUnchanged": true,
+      "pngUnchanged": true,
+      "ops": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4724",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 1.7502670288085938, right: 1.749708890914917, bottom: 1.7496013641357422, left: 1.750270128250122) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4729",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 2.625, right: 0, bottom: 2.625, left: 0) for frame \"svg\"",
+              "Set axis alignment (primary: MIN, counter: CENTER) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        }
+      ],
+      "layout": [
+        {
+          "id": "343:4724",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 1.7502670288085938,
+          "paddingRight": 1.749708890914917,
+          "paddingBottom": 1.7496013641357422,
+          "paddingLeft": 1.750270128250122,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0
+        },
+        {
+          "id": "343:4729",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 2.625,
+          "paddingRight": 0,
+          "paddingBottom": 2.625,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": 0
+        }
+      ]
+    },
+    {
+      "root": "334:2423",
+      "screen": "free-list",
+      "state": "more-loading",
+      "created": [],
+      "deleted": [],
+      "modified": [
+        "343:4751",
+        "343:4756"
+      ],
+      "geometryUnchanged": true,
+      "pngUnchanged": true,
+      "ops": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4751",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 1.7502670288085938, right: 1.749708890914917, bottom: 1.7496013641357422, left: 1.750270128250122) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4756",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 2.625, right: 0, bottom: 2.625, left: 0) for frame \"svg\"",
+              "Set axis alignment (primary: MIN, counter: CENTER) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        }
+      ],
+      "layout": [
+        {
+          "id": "343:4751",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 1.7502670288085938,
+          "paddingRight": 1.749708890914917,
+          "paddingBottom": 1.7496013641357422,
+          "paddingLeft": 1.750270128250122,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0
+        },
+        {
+          "id": "343:4756",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 2.625,
+          "paddingRight": 0,
+          "paddingBottom": 2.625,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": 0
+        }
+      ]
+    },
+    {
+      "root": "334:2456",
+      "screen": "free-list",
+      "state": "more-error",
+      "created": [],
+      "deleted": [],
+      "modified": [
+        "343:4778",
+        "343:4783"
+      ],
+      "geometryUnchanged": true,
+      "pngUnchanged": true,
+      "ops": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4778",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 1.7502670288085938, right: 1.749708890914917, bottom: 1.7496013641357422, left: 1.750270128250122) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4783",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 2.625, right: 0, bottom: 2.625, left: 0) for frame \"svg\"",
+              "Set axis alignment (primary: MIN, counter: CENTER) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        }
+      ],
+      "layout": [
+        {
+          "id": "343:4778",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 1.7502670288085938,
+          "paddingRight": 1.749708890914917,
+          "paddingBottom": 1.7496013641357422,
+          "paddingLeft": 1.750270128250122,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0
+        },
+        {
+          "id": "343:4783",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 2.625,
+          "paddingRight": 0,
+          "paddingBottom": 2.625,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": 0
+        }
+      ]
+    },
+    {
+      "root": "334:2512",
+      "screen": "free-list",
+      "state": "search-result",
+      "created": [],
+      "deleted": [],
+      "modified": [
+        "343:4805",
+        "343:4810"
+      ],
+      "geometryUnchanged": true,
+      "pngUnchanged": true,
+      "ops": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4805",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 1.7502670288085938, right: 1.749708890914917, bottom: 1.7496013641357422, left: 1.750270128250122) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4810",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 2.625, right: 0, bottom: 2.625, left: 0) for frame \"svg\"",
+              "Set axis alignment (primary: MIN, counter: CENTER) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        }
+      ],
+      "layout": [
+        {
+          "id": "343:4805",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 1.7502670288085938,
+          "paddingRight": 1.749708890914917,
+          "paddingBottom": 1.7496013641357422,
+          "paddingLeft": 1.750270128250122,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0
+        },
+        {
+          "id": "343:4810",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 2.625,
+          "paddingRight": 0,
+          "paddingBottom": 2.625,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": 0
+        }
+      ]
+    },
+    {
+      "root": "334:2539",
+      "screen": "free-list",
+      "state": "search-empty",
+      "created": [],
+      "deleted": [],
+      "modified": [
+        "343:4832",
+        "343:4837"
+      ],
+      "geometryUnchanged": true,
+      "pngUnchanged": true,
+      "ops": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4832",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 1.7502670288085938, right: 1.749708890914917, bottom: 1.7496013641357422, left: 1.750270128250122) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4837",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 2.625, right: 0, bottom: 2.625, left: 0) for frame \"svg\"",
+              "Set axis alignment (primary: MIN, counter: CENTER) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        }
+      ],
+      "layout": [
+        {
+          "id": "343:4832",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 1.7502670288085938,
+          "paddingRight": 1.749708890914917,
+          "paddingBottom": 1.7496013641357422,
+          "paddingLeft": 1.750270128250122,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0
+        },
+        {
+          "id": "343:4837",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 2.625,
+          "paddingRight": 0,
+          "paddingBottom": 2.625,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": 0
+        }
+      ]
+    },
+    {
+      "root": "334:2568",
+      "screen": "free-list",
+      "state": "search-error",
+      "created": [],
+      "deleted": [],
+      "modified": [
+        "343:4859",
+        "343:4864"
+      ],
+      "geometryUnchanged": true,
+      "pngUnchanged": true,
+      "ops": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4859",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 1.7502670288085938, right: 1.749708890914917, bottom: 1.7496013641357422, left: 1.750270128250122) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4864",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 2.625, right: 0, bottom: 2.625, left: 0) for frame \"svg\"",
+              "Set axis alignment (primary: MIN, counter: CENTER) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        }
+      ],
+      "layout": [
+        {
+          "id": "343:4859",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 1.7502670288085938,
+          "paddingRight": 1.749708890914917,
+          "paddingBottom": 1.7496013641357422,
+          "paddingLeft": 1.750270128250122,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0
+        },
+        {
+          "id": "343:4864",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 2.625,
+          "paddingRight": 0,
+          "paddingBottom": 2.625,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": 0
+        }
+      ]
+    },
+    {
+      "root": "334:2595",
+      "screen": "adoption-list",
+      "state": "loading",
+      "created": [],
+      "deleted": [],
+      "modified": [
+        "343:4886",
+        "343:4891"
+      ],
+      "geometryUnchanged": true,
+      "pngUnchanged": true,
+      "ops": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4886",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 1.7502670288085938, right: 1.749708890914917, bottom: 1.7496013641357422, left: 1.750270128250122) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4891",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 2.625, right: 0, bottom: 2.625, left: 0) for frame \"svg\"",
+              "Set axis alignment (primary: MIN, counter: CENTER) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        }
+      ],
+      "layout": [
+        {
+          "id": "343:4886",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 1.7502670288085938,
+          "paddingRight": 1.749708890914917,
+          "paddingBottom": 1.7496013641357422,
+          "paddingLeft": 1.750270128250122,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0
+        },
+        {
+          "id": "343:4891",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 2.625,
+          "paddingRight": 0,
+          "paddingBottom": 2.625,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": 0
+        }
+      ]
+    },
+    {
+      "root": "334:2621",
+      "screen": "adoption-list",
+      "state": "empty",
+      "created": [],
+      "deleted": [],
+      "modified": [
+        "343:4913",
+        "343:4918"
+      ],
+      "geometryUnchanged": true,
+      "pngUnchanged": true,
+      "ops": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4913",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 1.7502670288085938, right: 1.749708890914917, bottom: 1.7496013641357422, left: 1.750270128250122) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4918",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 2.625, right: 0, bottom: 2.625, left: 0) for frame \"svg\"",
+              "Set axis alignment (primary: MIN, counter: CENTER) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        }
+      ],
+      "layout": [
+        {
+          "id": "343:4913",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 1.7502670288085938,
+          "paddingRight": 1.749708890914917,
+          "paddingBottom": 1.7496013641357422,
+          "paddingLeft": 1.750270128250122,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0
+        },
+        {
+          "id": "343:4918",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 2.625,
+          "paddingRight": 0,
+          "paddingBottom": 2.625,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": 0
+        }
+      ]
+    },
+    {
+      "root": "334:2647",
+      "screen": "adoption-list",
+      "state": "error",
+      "created": [],
+      "deleted": [],
+      "modified": [
+        "343:4940",
+        "343:4945"
+      ],
+      "geometryUnchanged": true,
+      "pngUnchanged": true,
+      "ops": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4940",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 1.7502670288085938, right: 1.749708890914917, bottom: 1.7496013641357422, left: 1.750270128250122) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4945",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 2.625, right: 0, bottom: 2.625, left: 0) for frame \"svg\"",
+              "Set axis alignment (primary: MIN, counter: CENTER) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        }
+      ],
+      "layout": [
+        {
+          "id": "343:4940",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 1.7502670288085938,
+          "paddingRight": 1.749708890914917,
+          "paddingBottom": 1.7496013641357422,
+          "paddingLeft": 1.750270128250122,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0
+        },
+        {
+          "id": "343:4945",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 2.625,
+          "paddingRight": 0,
+          "paddingBottom": 2.625,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": 0
+        }
+      ]
+    },
+    {
+      "root": "334:2673",
+      "screen": "adoption-list",
+      "state": "more-loading",
+      "created": [],
+      "deleted": [],
+      "modified": [
+        "343:4967",
+        "343:4972"
+      ],
+      "geometryUnchanged": true,
+      "pngUnchanged": true,
+      "ops": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4967",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 1.7502670288085938, right: 1.749708890914917, bottom: 1.7496013641357422, left: 1.750270128250122) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4972",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 2.625, right: 0, bottom: 2.625, left: 0) for frame \"svg\"",
+              "Set axis alignment (primary: MIN, counter: CENTER) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        }
+      ],
+      "layout": [
+        {
+          "id": "343:4967",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 1.7502670288085938,
+          "paddingRight": 1.749708890914917,
+          "paddingBottom": 1.7496013641357422,
+          "paddingLeft": 1.750270128250122,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0
+        },
+        {
+          "id": "343:4972",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 2.625,
+          "paddingRight": 0,
+          "paddingBottom": 2.625,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": 0
+        }
+      ]
+    },
+    {
+      "root": "334:2714",
+      "screen": "adoption-list",
+      "state": "more-error",
+      "created": [],
+      "deleted": [],
+      "modified": [
+        "343:4994",
+        "343:4999"
+      ],
+      "geometryUnchanged": true,
+      "pngUnchanged": true,
+      "ops": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4994",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 1.7502670288085938, right: 1.749708890914917, bottom: 1.7496013641357422, left: 1.750270128250122) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:4999",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 2.625, right: 0, bottom: 2.625, left: 0) for frame \"svg\"",
+              "Set axis alignment (primary: MIN, counter: CENTER) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        }
+      ],
+      "layout": [
+        {
+          "id": "343:4994",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 1.7502670288085938,
+          "paddingRight": 1.749708890914917,
+          "paddingBottom": 1.7496013641357422,
+          "paddingLeft": 1.750270128250122,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0
+        },
+        {
+          "id": "343:4999",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 2.625,
+          "paddingRight": 0,
+          "paddingBottom": 2.625,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": 0
+        }
+      ]
+    },
+    {
+      "root": "334:2780",
+      "screen": "adoption-list",
+      "state": "search-result",
+      "created": [],
+      "deleted": [],
+      "modified": [
+        "343:5021",
+        "343:5026"
+      ],
+      "geometryUnchanged": true,
+      "pngUnchanged": true,
+      "ops": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:5021",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 1.7502670288085938, right: 1.749708890914917, bottom: 1.7496013641357422, left: 1.750270128250122) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:5026",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 2.625, right: 0, bottom: 2.625, left: 0) for frame \"svg\"",
+              "Set axis alignment (primary: MIN, counter: CENTER) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        }
+      ],
+      "layout": [
+        {
+          "id": "343:5021",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 1.7502670288085938,
+          "paddingRight": 1.749708890914917,
+          "paddingBottom": 1.7496013641357422,
+          "paddingLeft": 1.750270128250122,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0
+        },
+        {
+          "id": "343:5026",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 2.625,
+          "paddingRight": 0,
+          "paddingBottom": 2.625,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": 0
+        }
+      ]
+    },
+    {
+      "root": "334:2811",
+      "screen": "adoption-list",
+      "state": "search-empty",
+      "created": [],
+      "deleted": [],
+      "modified": [
+        "343:5048",
+        "343:5053"
+      ],
+      "geometryUnchanged": true,
+      "pngUnchanged": true,
+      "ops": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:5048",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 1.7502670288085938, right: 1.749708890914917, bottom: 1.7496013641357422, left: 1.750270128250122) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:5053",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 2.625, right: 0, bottom: 2.625, left: 0) for frame \"svg\"",
+              "Set axis alignment (primary: MIN, counter: CENTER) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        }
+      ],
+      "layout": [
+        {
+          "id": "343:5048",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 1.7502670288085938,
+          "paddingRight": 1.749708890914917,
+          "paddingBottom": 1.7496013641357422,
+          "paddingLeft": 1.750270128250122,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0
+        },
+        {
+          "id": "343:5053",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 2.625,
+          "paddingRight": 0,
+          "paddingBottom": 2.625,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": 0
+        }
+      ]
+    },
+    {
+      "root": "334:2842",
+      "screen": "adoption-list",
+      "state": "search-error",
+      "created": [],
+      "deleted": [],
+      "modified": [
+        "343:5075",
+        "343:5080"
+      ],
+      "geometryUnchanged": true,
+      "pngUnchanged": true,
+      "ops": [
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:5075",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 1.7502670288085938, right: 1.749708890914917, bottom: 1.7496013641357422, left: 1.750270128250122) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        },
+        {
+          "status": "fulfilled",
+          "value": {
+            "nodeId": "343:5080",
+            "acks": [
+              "Set layout mode of frame \"svg\" to VERTICAL with NO_WRAP",
+              "Set padding (top: 2.625, right: 0, bottom: 2.625, left: 0) for frame \"svg\"",
+              "Set axis alignment (primary: MIN, counter: CENTER) for frame \"svg\"",
+              "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"svg\"",
+              "Resized node \"svg\" to width 21 and height 21"
+            ]
+          }
+        }
+      ],
+      "layout": [
+        {
+          "id": "343:5075",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 1.7502670288085938,
+          "paddingRight": 1.749708890914917,
+          "paddingBottom": 1.7496013641357422,
+          "paddingLeft": 1.750270128250122,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "MIN",
+          "itemSpacing": 0
+        },
+        {
+          "id": "343:5080",
+          "layoutMode": "VERTICAL",
+          "layoutWrap": "NO_WRAP",
+          "layoutSizingHorizontal": "FIXED",
+          "layoutSizingVertical": "FIXED",
+          "paddingTop": 2.625,
+          "paddingRight": 0,
+          "paddingBottom": 2.625,
+          "paddingLeft": 0,
+          "primaryAxisAlignItems": "MIN",
+          "counterAxisAlignItems": "CENTER",
+          "itemSpacing": 0
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

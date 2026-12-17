@@ -1,0 +1,79 @@
+{
+  "document": "BugMapHarness",
+  "page": "0:1",
+  "viewportNode": "324:1612",
+  "viewport": [
+    390,
+    844
+  ],
+  "layoutChanges": {
+    "324:1649": {
+      "layoutMode": [
+        "NONE",
+        "HORIZONTAL"
+      ]
+    },
+    "324:1655": {
+      "layoutMode": [
+        "NONE",
+        "VERTICAL"
+      ]
+    }
+  },
+  "newTransparentWrapper": "428:3972",
+  "retainedNodeCount": 82,
+  "geometryNodesCompared": 55,
+  "authorTextSubpixelDeltaY": -6.103515625e-05,
+  "unrelatedBackButtonChangeBeforeFreshBaseline": {
+    "324:1635": {
+      "strokes": [
+        [
+          {
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": "#3b4d42"
+          }
+        ],
+        [
+          {
+            "opacity": 0.800000011920929,
+            "blendMode": "NORMAL",
+            "type": "SOLID",
+            "color": "#ff8000"
+          }
+        ]
+      ]
+    },
+    "324:1636": {
+      "absoluteBoundingBox": [
+        {
+          "x": 11692,
+          "y": 758,
+          "width": 20,
+          "height": 20
+        },
+        {
+          "x": 11695,
+          "y": 761,
+          "width": 20,
+          "height": 20
+        }
+      ]
+    }
+  },
+  "originalReactionsMatch": true,
+  "byteExactPngSha256": "ffe6f0bc1b93459a719af4766aa8378fbc993bc14e0f4f7b1c5459bf4832f3db",
+  "changedPixels": 0,
+  "cloneWidthTest": {
+    "parentWidth": [
+      390,
+      360
+    ],
+    "authorAndBodyWidths": [
+      350,
+      320
+    ]
+  },
+  "prototypePlaybackPerformed": false,
+  "temporaryCloneDeleted": "428:3879"
+}

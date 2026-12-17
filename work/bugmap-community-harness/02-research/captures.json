@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "generator": "design-harness",
+  "command": "refs:capture",
+  "at": "2026-12-10T06:54:38.268Z",
+  "inputs": {
+    "02-research/refs.json": "35efcf73e36e6cbdb930faa004b910dd77a2a4b60ee53298f8f2d05e85e36224"
+  },
+  "outputs": {
+    "02-research/captures/apple-hig-sheets.png": "42984470aff14db6c4fe93bab337c0eec056bbbe429282bbbd4164086a85d313",
+    "02-research/captures/inaturalist-evidence.png": "626b9cb29f9d00c255c27319d6bf3c5ce4193f40a3886491e03988bc697d8a81"
+  },
+  "references": [
+    {
+      "id": "apple-hig-sheets",
+      "url": "https://developer.apple.com/design/human-interface-guidelines/sheets",
+      "viewport": {
+        "width": 1280,
+        "height": 1060
+      },
+      "finalUrl": "https://developer.apple.com/design/human-interface-guidelines/sheets",
+      "title": "Sheets | Apple Developer Documentation",
+      "capture": "02-research/captures/apple-hig-sheets.png"
+    },
+    {
+      "id": "inaturalist-evidence",
+      "url": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/151100266970/original/GTIlaw7hO9EWmh83Kxy1OoqAj5l4m7SnEw.jpeg?1725892852=",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "finalUrl": "https://s3.amazonaws.com/cdn.freshdesk.com/data/helpdesk/attachments/production/151100266970/original/GTIlaw7hO9EWmh83Kxy1OoqAj5l4m7SnEw.jpeg?1725892852=",
+      "title": "GTIlaw7hO9EWmh83Kxy1OoqAj5l4m7SnEw.jpeg (1170×598)",
+      "capture": "02-research/captures/inaturalist-evidence.png"
+    }
+  ],
+  "reusedFrom": [
+    {
+      "id": "apple-hig-sheets",
+      "report": "work/bugmap-nearby-discoveries-harness/02-research/captures.json",
+      "capturedAt": "2026-11-19T16:01:01.399Z",
+      "capture": "work/bugmap-nearby-discoveries-harness/02-research/captures/apple-hig-sheets.png",
+      "sha256": "42984470aff14db6c4fe93bab337c0eec056bbbe429282bbbd4164086a85d313"
+    },
+    {
+      "id": "inaturalist-evidence",
+      "report": "work/bugmap-record-entry-harness/02-research/captures.json",
+      "capturedAt": "2026-11-19T18:02:45.396Z",
+      "capture": "work/bugmap-record-entry-harness/02-research/captures/inaturalist-evidence.png",
+      "sha256": "626b9cb29f9d00c255c27319d6bf3c5ce4193f40a3886491e03988bc697d8a81"
+    }
+  ],
+  "assembly": {
+    "mode": "reused-original-captures",
+    "at": "2026-12-10T06:54:38.268Z",
+    "captureCommandCompletedForThisReport": false,
+    "actualCaptureDates": "reusedFrom[].capturedAt"
+  }
+}

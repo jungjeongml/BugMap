@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="360" height="800" viewBox="0 0 360 800" role="img" aria-labelledby="screen-title">
+<title id="screen-title">자유글 작성·수정 · 키보드와 보이는 저장 버튼</title>
+<rect width="100%" height="100%" fill="#ffffff"/>
+<g id="block-0" data-type="text"><text x="24" y="27" font-family="sans-serif" font-size="14" fill="#222222">9:41</text></g>
+<g id="block-1" data-type="button"><rect x="16" y="38" width="62" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="24" y="60" font-family="sans-serif" font-size="14" fill="#222222">뒤로</text></g>
+<g id="block-2" data-type="text"><text x="96" y="70" font-family="sans-serif" font-size="14" fill="#222222">자유글 작성</text></g>
+<g id="block-3" data-type="text"><text x="24" y="121" font-family="sans-serif" font-size="14" fill="#222222">제목</text></g>
+<g id="block-4" data-type="input"><rect x="16" y="129" width="328" height="48" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="24" y="151" font-family="sans-serif" font-size="14" fill="#222222">장수풍뎅이 유충 먹이 질문</text></g>
+<g id="block-5" data-type="text"><text x="24" y="210" font-family="sans-serif" font-size="14" fill="#222222">본문</text></g>
+<g id="block-6" data-type="input"><rect x="16" y="220" width="328" height="132" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="24" y="242" font-family="sans-serif" font-size="14" fill="#222222">먹이를 얼마나 자주 바꿔야 할까요?</text></g>
+<g id="block-7" data-type="button"><rect x="16" y="501" width="328" height="48" rx="12" fill="#dddddd" stroke="#888888"/><text x="24" y="523" font-family="sans-serif" font-size="14" fill="#222222">저장</text></g>
+<g id="block-8" data-type="box"><rect x="16" y="560" width="328" height="216" rx="4" fill="#f7f7f7" stroke="#888888"/></g>
+<g id="block-9" data-type="text"><text x="24" y="600" font-family="sans-serif" font-size="14" fill="#222222">키보드 영역</text></g>
+<g id="block-10" data-type="box"><rect x="28" y="610" width="304" height="36" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="36" y="632" font-family="sans-serif" font-size="14" fill="#222222">ㅂ  ㅈ  ㄷ  ㄱ  ㅅ  ㅛ  ㅕ  ㅑ</text></g>
+<g id="block-11" data-type="box"><rect x="28" y="652" width="304" height="36" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="36" y="674" font-family="sans-serif" font-size="14" fill="#222222">ㅁ  ㄴ  ㅇ  ㄹ  ㅎ  ㅗ  ㅓ  ㅏ</text></g>
+<g id="block-12" data-type="box"><rect x="28" y="694" width="304" height="36" rx="4" fill="#f7f7f7" stroke="#888888"/><text x="36" y="716" font-family="sans-serif" font-size="14" fill="#222222">ㅋ  ㅌ  ㅊ  ㅍ  ㅠ  ㅜ  ㅡ</text></g>
+</svg>

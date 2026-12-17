@@ -1,0 +1,5 @@
+# Preserve original bytes of the CSV inputs covered by the approved handoff manifest.
+/07-validation/coverage.csv -text whitespace=cr-at-eol
+/08-handoff/assets/figma-states.csv -text whitespace=cr-at-eol
+# Preserve whitespace from the upstream license notice.
+/06-figma/web/asset/pretendard-OFL.txt whitespace=-blank-at-eol
