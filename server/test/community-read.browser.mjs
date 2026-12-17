@@ -3,6 +3,7 @@ import { execFile } from 'node:child_process';
 import { mkdtemp, readFile, rm, writeFile } from 'node:fs/promises';
 import { createServer } from 'node:http';
 import { once } from 'node:events';
+import metroConfig from '../../metro.config.js';
 import { tmpdir } from 'node:os';
 import { extname, join, resolve, sep } from 'node:path';
 import { test } from 'node:test';
@@ -46,6 +47,13 @@ async function serveWeb(t) {
       EXPO_PUBLIC_BUGMAP_WEB_AUTH_ORIGIN: origin.origin,
     },
   });
+  const oldPort = process.env.BUGMAP_WEB_AUTH_LOCAL_PORT;
+  process.env.BUGMAP_WEB_AUTH_LOCAL_PORT = new URL(baseUrl).port;
+  t.after(() => {
+    if (oldPort === undefined) delete process.env.BUGMAP_WEB_AUTH_LOCAL_PORT;
+    else process.env.BUGMAP_WEB_AUTH_LOCAL_PORT = oldPort;
+  });
+  const proxy = metroConfig.server.enhanceMiddleware((req, res) => res.writeHead(404).end(), server);
   let failComments = true;
   let failMore = true;
   server.on('request', async (request, response) => {
@@ -61,18 +69,7 @@ async function serveWeb(t) {
           failMore = false;
           return response.writeHead(503).end();
         }
-        const headers = {};
-        for (const key of ['cookie', 'origin', 'content-type']) {
-          if (request.headers[key]) headers[key] = request.headers[key];
-        }
-        const chunks = [];
-        for await (const chunk of request) chunks.push(chunk);
-        const upstream = await fetch(baseUrl + url.pathname + url.search, {
-          method: request.method, headers, body: chunks.length ? Buffer.concat(chunks) : undefined,
-        });
-        response.writeHead(upstream.status, { 'Content-Type': upstream.headers.get('content-type') ?? 'application/json' });
-        response.end(Buffer.from(await upstream.arrayBuffer()));
-        return;
+        return proxy(request, response);
       }
       const path = resolve(output, '.' + (url.pathname === '/' ? '/index.html' : url.pathname));
       if (!path.startsWith(output + sep)) {
