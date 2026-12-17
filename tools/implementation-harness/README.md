@@ -47,6 +47,16 @@ CLI는 로컬 관찰 기록의 형식과 신선도, 핸드오프 및 요청 해�
 - 최초 도입은 아직 기준 가드가 없는 `main`에 관리자가 검증 기준을 리뷰해 올리는 단계다. 이후 샘플 PR에서 두 상태가 실제로 확인되면, `main` 보호에 PR 및 CODEOWNERS 리뷰, 최신 기준 브랜치 조건, `implementation/protected-verification`과 `Product tests` 필수 검사를 추가한다. GitHub의 `pull_request_target` 실행 정책이 해당 워크플로를 허용하고, PR 작성자와 별도로 리뷰할 권한이 있는 코드 소유자가 필요하다. 같은 저장소에서 워크플로를 바꿀 권한이 있는 기여자에 대해서는 CODEOWNERS 리뷰가 필수다. [GitHub Actions 실행 정책](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository#setting-the-permissions-of-the-github_token-for-your-repository)
 - 의도적인 검증 기준 갱신은 일반 기능 변경과 분리한다. 보호 경로를 포함한 PR은 로컬 훅과 원격 가드가 실패시키므로, 검증 근거를 검토한 관리자가 저장소 규칙에 허용된 별도의 우회 권한으로 기준 변경만 반영한다. 이 권한은 구현 에이전트에 부여하지 않는다.
 
+## 개발용 웹 프록시 경로 추가
+
+1. 서버에서 인증과 권한 검사를 구현하고 [OpenAPI](../../openapi/bugmap.json)에 반영한다. 프록시는 계약을 검사하며 서버 인증을 대신하지 않는다.
+2. 기능 브랜치에서 [경로 목록](../../openapi/web-proxy.routes)에 필요한 메서드와 경로를 한 줄씩 추가한다. 예를 들어 게시글 조회 계약을 추가했다면 `GET /v1/posts`와 `GET /v1/posts/{id}`를 각각 등록한다. 기존 항목의 삭제·교체와 중복은 허용하지 않는다.
+3. 두 파일을 함께 스테이징하고 `node tools/implementation-harness/guard.mjs --staged`와 `npm run test:implementation`을 실행한다. 실행 중인 Metro는 재시작한다. 커밋 훅은 인덱스를, CI는 PR 커밋을 기준 브랜치의 가드로 검사한다.
+
+- 허용 메서드는 GET, POST, PUT, PATCH, DELETE다. 경로는 `/v1/` 아래 소문자 영숫자와 하이픈으로 구성한다. `auth`, `admin`, `internal` 최상위 경로와 임의 정규식, 와일드카드, 쿼리 문자열은 등록할 수 없다. 실제 요청의 쿼리는 그대로 전달한다.
+- 경로 변수는 필수 UUID 문자열인 `{id}` 또는 `{postId}` 같은 이름만 허용한다. 기존 내 글 상세의 `{kind}`만 별도로 두 종류를 허용한다. 각 작업은 지정된 세션 쿠키 인증을 지원해야 하며 익명 접근을 허용할 수 없다.
+- 인증 경로, 대상 호스트·포트 규칙, 전달 헤더, 타임아웃, 경로 문법, 검사 코드 및 테스트 변경은 별도 검증 기준 검토가 필요하다. [Metro 설정](../../metro.config.js)과 [가드](guard.mjs)는 같은 검사 함수를 사용한다.
+
 ## 마이 페이지 첫 적용
 
 | 수용 조건 | 검사 |
