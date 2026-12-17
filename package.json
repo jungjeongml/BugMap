@@ -54,6 +54,20 @@
   "overrides": {
     "@rnmapbox/maps": {
       "mapbox-gl": "$mapbox-gl"
-    }
+    },
+    "@hey-api/shared": {
+      "cross-spawn": "7.1.2",
+      "semver": "7.8.6"
+    },
+    "@hey-api/json-schema-ref-parser": {
+      "js-yaml": "4.3.2"
+    },
+    "@expo/fingerprint": {
+      "minimatch": "11.0.15"
+    },
+    "css-select@5": {
+      "css-what": "8.1.0"
+    },
+    "glob@13": "14.0.9"
   }
 }
