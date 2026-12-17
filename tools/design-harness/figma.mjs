@@ -24,8 +24,8 @@ export function layoutReviewFingerprint(node, parent) {
 }
 
 function layoutPolicy(base, map, screens) {
-  if (!safeStat(within(base, layoutPolicyPath))) return null;
-  const policy = json(base, layoutPolicyPath);
+  const explicit = Boolean(safeStat(within(base, layoutPolicyPath)));
+  const policy = explicit ? json(base, layoutPolicyPath) : { version: 1, mode: 'content' };
   if (!object(policy) || policy.mode !== 'content'
     || (policy.version === 1 ? Object.keys(policy).length !== 2
       : policy.version !== 2 || Object.keys(policy).length !== 4
@@ -52,7 +52,7 @@ function layoutPolicy(base, map, screens) {
     }
     deferredRoots.add(entry.nodeId);
   }
-  return { viewports, reviews, deferredRoots };
+  return { explicit, viewports, reviews, deferredRoots };
 }
 
 function isVectorWrapper(node) {
@@ -67,6 +67,59 @@ function isVectorWrapper(node) {
   }
   return vectorOnly(node) && hasVector;
 }
+
+function classifyLayout(policy, node, parent, rootId) {
+  if (node.type !== 'FRAME' || ['HORIZONTAL', 'VERTICAL'].includes(node.layoutMode)) return;
+  const nodeId = node.id;
+  const viewport = !parent && policy.viewports.get(nodeId);
+  if (viewport && node.interactive !== true && node.width === viewport.width && node.height === viewport.height)
+    return { exempt: { nodeId, reason: 'approved-viewport' } };
+  if (parent && isVectorWrapper(node)) return { exempt: { nodeId, reason: 'vector-svg' } };
+  if (parent && policy.deferredRoots.has(rootId)) return { deferred: { nodeId, reason: 'deferred-screen', rootId } };
+  const review = policy.reviews.get(nodeId);
+  if (parent && review && review.fingerprint === layoutReviewFingerprint(node, parent)) {
+    const entry = { nodeId, reason: review.reason };
+    return review.reason === 'deferred-feature' ? { deferred: entry } : { exempt: entry };
+  }
+  return { candidate: nodeId };
+}
+
+export function previewLayout(base, screens, entries, roots) {
+  const policy = layoutPolicy(base, { nodes: entries }, screens);
+  const summary = { content: [], other: [], exempt: 0, deferred: 0 };
+  const pendingRoots = new Set();
+  function visit(node, parent, rootId) {
+    const layout = classifyLayout(policy, node, parent, rootId);
+    let content = node.type === 'TEXT' || node.interactive === true;
+    for (const child of node.children ?? []) content = visit(child, node, rootId) || content;
+    if (layout?.candidate) {
+      pendingRoots.add(rootId);
+      (content ? summary.content : summary.other).push(node.id);
+    }
+    if (layout?.exempt) summary.exempt++;
+    if (layout?.deferred) summary.deferred++;
+    return content;
+  }
+  for (const root of roots.values()) visit(root, null, root.id);
+  return { summary, pendingRoots };
+}
+
+export function scopedScreens(base, allScreens = wireframes(base)) {
+  const projectPath = 'control/project.json';
+  const { scope } = json(base, projectPath);
+  let screens = allScreens;
+  if (scope?.figmaRootCount !== undefined) {
+    const { screen, states, figmaRootCount } = scope;
+    if (!id(screen) || !Array.isArray(states) || !states.every(id) || !Number.isInteger(figmaRootCount)
+      || figmaRootCount < 1 || states.length !== figmaRootCount || new Set(states).size !== figmaRootCount) {
+      throw new Error('Invalid approved Figma scope');
+    }
+    screens = allScreens.filter(s => s.id === screen && states.includes(s.state));
+    if (screens.length !== figmaRootCount) throw new Error('Approved Figma scope does not match wireframes');
+  }
+  return screens;
+}
+
 export function inspectFigma(base) {
   const target = figmaTarget(base), exported = json(base, '06-figma/nodes.json'), map = json(base, '06-figma/node-map.json');
   if (!object(exported) || exported.version !== 1 || exported.fileKey !== target.fileKey || exported.pageId !== target.pageId
@@ -109,20 +162,10 @@ export function inspectFigma(base) {
       const hex = [...['r', 'g', 'b'].map(k => fill.color[k]), fill.opacity ?? 1].map(n => Math.round(n * 255).toString(16).padStart(2, '0')).join('');
       if (!logo && !colors.has(hex)) issue('color', `#${hex}`);
     }
-    if (node.type === 'FRAME' && !['HORIZONTAL', 'VERTICAL'].includes(node.layoutMode)) {
-      const viewport = !parent && policy?.viewports.get(node.id);
-      const fixedRoot = viewport && node.interactive !== true && node.width === viewport.width && node.height === viewport.height;
-      const review = policy?.reviews.get(node.id);
-      const reviewed = parent && review && review.fingerprint === layoutReviewFingerprint(node, parent);
-      if (fixedRoot) layoutExemptions.push({ nodeId: node.id, reason: 'approved-viewport' });
-      else if (policy && isVectorWrapper(node)) layoutExemptions.push({ nodeId: node.id, reason: 'vector-svg' });
-      else if (policy?.deferredRoots.has(rootId) && parent) {
-        layoutDeferred.push({ nodeId: node.id, reason: 'deferred-screen', rootId });
-      } else if (reviewed && review.reason === 'deferred-feature') {
-        layoutDeferred.push({ nodeId: node.id, reason: review.reason });
-      } else if (reviewed) layoutExemptions.push({ nodeId: node.id, reason: review.reason });
-      else issue('auto-layout', 'FRAME needs HORIZONTAL or VERTICAL');
-    }
+    const layout = classifyLayout(policy, node, parent, rootId);
+    if (layout?.exempt) layoutExemptions.push(layout.exempt);
+    if (layout?.deferred) layoutDeferred.push(layout.deferred);
+    if (layout?.candidate) issue('auto-layout', 'FRAME needs HORIZONTAL or VERTICAL');
     if (node.componentName !== undefined && !Object.hasOwn(components, node.componentName)) issue('component', node.componentName);
     if ((node.interactive === true || /button/i.test(node.name)) && (node.width < 44 || node.height < 44)) issue('touch-target', `${node.width}x${node.height}`);
     if (node.children !== undefined && !Array.isArray(node.children)) throw new Error('Invalid children');
@@ -130,23 +173,12 @@ export function inspectFigma(base) {
     for (const child of node.children ?? []) visit(child, effectiveOpacity, rotated, visible, logo, rootId, node);
   }
   exported.nodes.forEach(node => visit(node, 1, false, true, undefined, node.id));
-  for (const nodeId of policy?.reviews.keys() ?? []) {
+  for (const nodeId of policy.reviews.keys() ?? []) {
     if (!ids.has(nodeId)) throw new Error(`Reviewed Figma frame is missing: ${nodeId}`);
   }
   images.verifyUsed();
   const svgAssets = svgs.finish(issues);
-  const projectPath = 'control/project.json';
-  const { scope } = json(base, projectPath);
-  let screens = allScreens;
-  if (scope?.figmaRootCount !== undefined) {
-    const { screen, states, figmaRootCount } = scope;
-    if (!id(screen) || !Array.isArray(states) || !states.every(id) || !Number.isInteger(figmaRootCount)
-      || figmaRootCount < 1 || states.length !== figmaRootCount || new Set(states).size !== figmaRootCount) {
-      throw new Error('Invalid approved Figma scope');
-    }
-    screens = allScreens.filter(s => s.id === screen && states.includes(s.state));
-    if (screens.length !== figmaRootCount) throw new Error('Approved Figma scope does not match wireframes');
-  }
+  const screens = scopedScreens(base, allScreens);
   const roots = new Set(exported.nodes.map(n => n.id)), seen = new Set(), mapped = new Set();
   if (!object(map) || !Array.isArray(map.nodes) || !map.nodes.length) throw new Error('node-map.json requires nodes');
   for (const entry of map.nodes) {
@@ -155,10 +187,10 @@ export function inspectFigma(base) {
     seen.add(key); mapped.add(entry.nodeId);
   }
   if (seen.size !== screens.length || mapped.size !== roots.size) throw new Error('Incomplete node-map coverage');
-  const scopeInputs = screens.length === allScreens.length ? [] : [projectPath];
-  const layoutInputs = policy ? [layoutPolicyPath] : [];
+  const scopeInputs = screens.length === allScreens.length ? [] : ['control/project.json'];
+  const layoutInputs = policy.explicit ? [layoutPolicyPath] : [];
   return { version: 1, command: 'lint:figma', inputs: hashes(base, [...figmaFiles, ...designInputs, ...images.inputs, ...svgs.inputs, ...scopeInputs, ...layoutInputs, '04-wireframes/wireframes.json']), issues, nodeCount: ids.size,
-    ...(policy ? { layoutExemptions } : {}),
+    ...(policy.explicit || layoutExemptions.length ? { layoutExemptions } : {}),
     ...(layoutDeferred.length ? { layoutDeferred } : {}),
     ...(svgAssets.length ? { svgAssets } : {}) };
 }
@@ -167,8 +199,14 @@ export function lintFigma(base, options = {}) {
   writeBundle(base, { '07-validation/figma-lint.json': stringify(report) }, options.force);
   return report;
 }
-export function verifyFigma(base) {
-  const expected = inspectFigma(base), actual = json(base, '07-validation/figma-lint.json');
+export function verifyFigma(base, progress) {
+  const expected = inspectFigma(base);
+  if (progress) progress.layout = {
+    candidates: expected.issues.filter(i => i.rule === 'auto-layout').length,
+    exempt: expected.layoutExemptions?.length ?? 0, deferred: expected.layoutDeferred?.length ?? 0,
+    otherIssues: expected.issues.filter(i => i.rule !== 'auto-layout').length,
+  };
+  const actual = json(base, '07-validation/figma-lint.json');
   if (JSON.stringify(actual) !== JSON.stringify(expected)) throw new Error('Stale or invalid lint:figma report');
-  if (expected.issues.length) throw new Error(`Figma lint failed: ${expected.issues.map(i => i.rule).join(', ')}`);
+  if (expected.issues.length) throw new Error(`Figma lint failed: ${[...new Set(expected.issues.map(i => i.rule))].join(', ')}`);
 }

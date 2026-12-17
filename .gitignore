@@ -18,3 +18,6 @@ work/*/control/.approvals-*.tmp
 work/**/*.tmp
 
 /server/src/generated/prisma/
+
+# 디자인 하네스의 채팅별 연속 실행 신호
+/.design-harness-runs/

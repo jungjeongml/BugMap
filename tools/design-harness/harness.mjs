@@ -1,3 +1,4 @@
+import { progressFor, planBatch } from './flow.mjs';
 import { inspectStage } from './stage-checks.mjs';
 import { safeStat, isPlatformMetadata, sameRecordedHashes } from './io.mjs';
 import { readdirSync, readFileSync, openSync, closeSync, writeFileSync, renameSync, unlinkSync, realpathSync } from 'node:fs';
@@ -66,6 +67,7 @@ function loadApprovals(base) {
 export function check(base) {
   const log = loadApprovals(base);
   const common = {};
+  const details = {};
   const commonIssues = [];
   for (const file of ['README.md', 'control/project.json', 'control/decisions.md']) {
     inspectFile(base, join(base, file), common, commonIssues);
@@ -84,7 +86,7 @@ export function check(base) {
         if (!Object.keys(hashes).some(path => path.startsWith(key))) issues.push(`Empty or missing directory: ${key}`);
       } else if (!(key in hashes)) issues.push(`Missing file: ${key}`);
     }
-    issues.push(...inspectStage(base, stage, upstreamApprovals));
+    issues.push(...inspectStage(base, stage, upstreamApprovals, details));
     Object.assign(files, hashes);
     const structurallyReady = issues.length === 0;
     const latest = [...log.approvals].reverse().find(entry => entry.stage === stage.id);
@@ -106,7 +108,13 @@ export function check(base) {
     return { stage: stage.id, number: index + 1, status, issues, canApprove,
       files: { ...files }, upstreamApprovals: { ...upstreamApprovals } };
   });
-  return { currentStage: results.find(stage => stage.status !== 'passed')?.stage ?? null,
+  const currentStage = results.find(stage => stage.status !== 'passed')?.stage ?? null;
+  if (currentStage === 'figma' && !details.figma) {
+    try { details.figma = planBatch(base); }
+    catch (error) { details.batchError = error.message; }
+  }
+  if (currentStage !== 'figma' && details.figma) delete details.figma.batch;
+  return { currentStage, progress: progressFor(results, details),
     complete: results.every(stage => stage.status === 'passed'),
     scope: 'Artifact, capture, token, web lint and human-review checks; exported Figma node lint; product behavior and visual Figma verification remain manual.', stages: results };
 }

@@ -1,3 +1,4 @@
+import { consumeRun } from './continuation.mjs';
 import { dirname, join, resolve } from 'node:path';
 import { readdirSync } from 'node:fs';
 import { check, projectPath } from '../harness.mjs';
@@ -13,9 +14,13 @@ export function isFigmaWrite(name) {
   if (/__talk_to_figma__/.test(name) && cursorReads.has(operation)) return false;
   return !reads.has(operation);
 }
-export function locateProject(cwd) {
+export function locateProject(cwd, stopInput) {
   let root = resolve(cwd);
   while (true) {
+    if (stopInput) {
+      const project = consumeRun(root, stopInput);
+      if (project) return { root, project, base: projectPath(root, project), resume: true };
+    }
     const marker = join(root, '.design-harness.json');
     if (safeStat(marker)) {
       const config = json(root, '.design-harness.json');
@@ -54,15 +59,18 @@ export function runHook(event, input) {
   if (['PreToolUse', 'PostToolUse'].includes(event) && !writing) return {};
   if (event === 'PostToolUse') return { hookSpecificOutput: { hookEventName: event, additionalContext: 'Figma 호출 후 변경한 노드를 원격에서 다시 조회·내보내 06-figma/nodes.json과 node-map.json을 갱신하세요. 실제 캡처를 검수하고 lint:figma --force 및 check를 실행하세요. 실패한 호출은 부분 변경 여부를 확인하세요.' } };
   try {
-    const location = locateProject(input.cwd ?? process.cwd());
+    const location = locateProject(input.cwd ?? process.cwd(), event === 'Stop' ? input : undefined);
     if (!location) {
       if (event === 'PreToolUse') return deny('No harness project configured. Set .design-harness.json and control/figma.json before Figma writes.');
       return {};
     }
     const report = check(location.base);
     if (event === 'Stop') {
+      if (location.resume && report.progress.action === 'continue') {
+        return { decision: 'block', reason: `디자인 하네스 ${location.project} · ${report.currentStage} 작업이 남았습니다. next --json으로 확인하고 현재 단계 수정을 이어가세요. 승인 대행은 금지합니다. 사용자가 중단했거나 외부 의존성 때문에 진행할 수 없으면 남은 작업과 사유만 보고하세요.` };
+      }
       const current = report.stages.find(s => s.stage === report.currentStage);
-      return { systemMessage: `design-harness check (${location.project}): ${report.currentStage ?? 'complete'}${current ? ` [${current.status}]: ${current.issues.join('; ')}` : ''}. 사람 review/approve를 대행하지 말고 현재 상태와 남은 작업을 답변에 명시하세요.` };
+      return { systemMessage: `design-harness check (${location.project}): ${report.currentStage ?? 'complete'}${current ? ` [${current.status}]: ${current.issues.join('; ')}` : ''}. 다음 행동 ${report.progress.action}. 사람 review/approve를 대행하지 마세요.` };
     }
     if (report.stages.find(s => s.stage === 'design-system')?.status !== 'passed') return deny('Design system approval missing or stale. A human must approve the current inputs before Figma writes.');
     const target = figmaTarget(location.base), keys = targetKeys(input.tool_input);

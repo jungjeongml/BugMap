@@ -17,6 +17,13 @@ node-map.json에 화면/상태→실제 노드 ID·링크·치수·캡처 경로
 
 현재 파일·실제 캡처·해시·검증 범위를 새 비평가와 조정자에게 반환한다. 후속 validation·사람 review/approve·handoff는 이 역할이 대신 진행하지 않는다.
 
+## 대표 시안부터 상태 일괄 제작
+
+- 5단계 승인과 실제 파일·페이지·프레임을 확인한 뒤 next --json의 figma.components와 figma.batch를 사용한다. 먼저 승인된 공통 컴포넌트와 화면 ID별 대표 상태만 실제 Figma에 만든다. default가 없으면 첫 승인 상태가 대표다.
+- 부분 내보내기와 node-map.json을 갱신한다. capture는 프로젝트 기준 06-figma/captures/ 안의 원래 화면 크기 PNG로 지정한다. figma.layout.content를 먼저 검토한 뒤 other를 판정한다. 고정·상위 배치·후속은 FIGMA.md의 실제 근거와 지문을 사용한다. 임의 제외하지 않는다.
+- 대표 PNG를 직접 열고 공통 컴포넌트, 문구, 사진, 좁은 폭과 긴 텍스트를 확인한다. 새 비평가가 지적한 중요한 문제를 먼저 수정한다. 검수가 끝난 대표만 figma.batch의 screen, state, nodeId, capture, fingerprint와 실제 관찰 notes를 06-figma/representatives.json의 reviews 배열에 기록한다. 이는 AI의 시각 근거다. 사람 승인 기록과 구분한다.
+- phase가 states이면 sourceNodeId의 공통 컴포넌트를 재사용해 배치 전체를 이어서 만든다. nodeId가 이미 있으면 그 노드만 수정하거나 재캡처한다. 매 묶음마다 원격에서 다시 읽고 캡처를 확인하며 next를 갱신한다. 실패한 호출의 부분 변경을 먼저 확인한다. inspect에서 전체 lint:figma를 실행한다. 정적 모드에서는 프로토타입 연결과 재생을 요구하지 않는다.
+
 플러그인 설치본에서는 이 SKILL.md의 `skills/<skill>/` 상위 디렉터리를 `<plugin-root>`로 사용한다. 명령의 `<plugin-root>`를 실제 절대 경로로 치환한다. 산출물은 대상 저장소 work/<project>/에 둔다. 패키지 roles/는 등록된 역할이 없을 때 읽는 지침이며 사용자 설정을 자동 변경하지 않는다.
 
 Figma 작업 전에 [대상 설정·노드 내보내기·lint 계약](../../FIGMA.md)을 읽는다. 원격에서 다시 조회한 nodes.json과 node-map.json을 저장하고 lint:figma 및 check를 실행한다. 훅 신뢰는 사람이 직접 검토하며 우회하지 않는다.

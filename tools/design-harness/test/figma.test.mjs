@@ -310,7 +310,7 @@ test('official Mapbox SVG needs pinned bytes and exact scoped fills, strokes and
   }
 });
 
-test('opt-in layout policy exempts approved viewports and purely vector SVG wrappers', t => {
+test('default layout policy exempts approved viewports and purely vector SVG wrappers', t => {
   const f = fixture(t);
   const data = JSON.parse(readFileSync(join(f.base, '06-figma/nodes.json')));
   const frame = (id, name, children = []) => ({ id, name, children, type: 'FRAME', width: 24, height: 24, layoutMode: 'NONE', fills: [] });
@@ -329,7 +329,7 @@ test('opt-in layout policy exempts approved viewports and purely vector SVG wrap
     assert.equal(r.status, 1, r.stderr);
     return JSON.parse(r.stdout);
   };
-  assert.equal(layoutIssues().issues.filter(i => i.rule === 'auto-layout').length, 7);
+  assert.deepEqual(layoutIssues().layoutExemptions.map(e => e.nodeId), ['1:1', '2:1', '2:11']);
   f.put('06-figma/layout-policy.json', { version: 1, mode: 'content' });
   const report = layoutIssues();
   assert.deepEqual(report.issues.filter(i => i.rule === 'auto-layout').map(i => i.nodeId), ['2:3', '2:7', '2:8', '2:10']);
@@ -399,4 +399,74 @@ test('reviewed frames and mapped later screens defer only Auto Layout and requir
     f.put('06-figma/layout-policy.json', { ...policy, ...patch });
     assert.equal(run().status, 2);
   }
+});
+
+test('batch plan requires reviewed representative capture before remaining states and resumes by mapping', async t => {
+  const f = fixture(t);
+  const { planBatch } = await import('../flow.mjs');
+  const screen = { id: 'map', title: '지도', width: 390, height: 844, blocks: [] };
+  f.put('04-wireframes/wireframes.json', { screens: ['loading','default','empty'].map(state => ({ ...screen, state })) });
+  const entry = { screen: 'map', state: 'default', nodeId: '1:1', capture: '06-figma/captures/map.png' };
+  f.put('06-figma/node-map.json', { nodes: [entry] });
+  let plan = planBatch(f.base);
+  assert.equal(plan.phase, 'representatives');
+  assert.deepEqual(plan.batch.map(x => x.state), ['default']);
+  assert.equal(plan.mapped, 1);
+  assert.equal(plan.total, 3);
+  const review = { ...entry, fingerprint: plan.batch[0].fingerprint, notes: '확인한 공통 버튼과 배치' };
+  f.put('06-figma/representatives.json', { reviews: [review] });
+  plan = planBatch(f.base);
+  assert.equal(plan.phase, 'states');
+  assert.deepEqual(plan.batch.map(x => x.state), ['loading', 'empty']);
+  assert.equal(plan.batch[0].sourceNodeId, '1:1');
+  f.put('06-figma/captures/map.png', 'invalid');
+  assert.equal(planBatch(f.base).phase, 'representatives');
+});
+
+test('Stop nudges only a matching active design run and never loops or blocks approval', t => {
+  const f = fixture(t);
+  const session = 'fixture-design-run';
+  const start = () => spawnSync(process.execPath, [cli, 'advance', '--root', f.root, '--project', 'demo', '--json'],
+    { env: { ...process.env, CODEX_THREAD_ID: session }, encoding: 'utf8' });
+  rmSync(join(f.base, '01-prd/PRD.md'));
+  assert.equal(start().status, 0);
+  assert.equal(f.invoke('Stop', { session_id: 'another' }).decision, undefined);
+  assert.equal(f.invoke('Stop', { session_id: session }).decision, 'block');
+  assert.equal(f.invoke('Stop', { session_id: session, stop_hook_active: true }).decision, undefined);
+  assert.equal(f.invoke('Stop', { session_id: session }).decision, undefined);
+  assert.equal(start().status, 0);
+  f.put('01-prd/PRD.md', 'Evidence');
+  assert.equal(f.invoke('Stop', { session_id: session }).decision, undefined);
+});
+
+test('v2 checks partial layout before expansion and rejects stale representative evidence', t => {
+  const f = fixture(t);
+  f.put('control/project.json', { designFlowVersion: 2 });
+  f.approve();
+  const get = () => JSON.parse(f.run('next', '--json').stdout);
+  const entry = { screen: 'map', state: 'default', nodeId: '1:1', capture: '06-figma/captures/map.png' };
+  f.put('06-figma/node-map.json', { nodes: [entry] });
+  const data = JSON.parse(readFileSync(join(f.base, '06-figma/nodes.json')));
+  data.nodes[0].layoutMode = 'NONE';
+  data.nodes[0].children = [{ id: '2:1', type: 'FRAME', name: 'title row', width: 300, height: 50, fills: [], children: [
+    { id: '2:2', type: 'TEXT', name: 'title', characters: '제목', fontSize: 14, width: 40, height: 20, fills: [] }
+  ] }];
+  f.put('06-figma/nodes.json', data);
+  let p = get();
+  assert.equal(p.stage, 'figma');
+  assert.equal(p.action, 'continue');
+  assert.equal(p.figma.layout.exempt, 1);
+  assert.deepEqual(p.figma.layout.content, ['2:1']);
+  assert.equal(p.figma.batch[0].fingerprint, undefined);
+  data.nodes[0].children[0].layoutMode = 'VERTICAL';
+  f.put('06-figma/nodes.json', data);
+  p = get();
+  assert.ok(p.figma.batch[0].fingerprint);
+  f.put('06-figma/representatives.json', { reviews: [{ ...p.figma.batch[0], notes: '제목 줄바꿈 확인' }] });
+  assert.equal(get().figma.phase, 'inspect');
+  assert.equal(f.run('advance', '--force', '--json').status, 0);
+  assert.equal(get().stage, 'validation');
+  data.nodes[0].name = 'changed';
+  f.put('06-figma/nodes.json', data);
+  assert.equal(get().figma.phase, 'representatives');
 });
