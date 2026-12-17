@@ -146,6 +146,7 @@ test('read boards, restore filtered scroll and return to My Page', { timeout: 19
       await fill('곤충 이름이나 제목 검색', '장수');
       await click('검색 실행');
       await click('분양 필터');
+      await waitFor(page, `document.activeElement?.getAttribute('aria-label') === '필터 닫기'`, 'filter focus');
       if (process.env.COMMUNITY_CAPTURES) {
         await page.evaluate('new Promise(resolve=>setTimeout(resolve,400))');
         await writeFile(join(process.env.COMMUNITY_CAPTURES,'filter'+width+'.png'),await page.screenshot());

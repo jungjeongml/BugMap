@@ -1,5 +1,5 @@
 import { Check, X } from 'lucide-react-native';
-import { useState } from 'react';
+import { type ComponentRef, useRef, useState } from 'react';
 import { KeyboardAvoidingView, Modal, Platform, Pressable, ScrollView, Text, TextInput, View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { mapFlowColors as c } from '../../theme/tokens';
@@ -25,15 +25,19 @@ function Choices<K extends string>({ label, values, value, change }: {
 export function FiltersSheet({ initial, close, apply }: { initial: Filters; close: () => void; apply: (value: Filters) => void }) {
   const [draft, set] = useState(initial);
   const insets = useSafeAreaInsets();
-  return <Modal transparent animationType="slide" onRequestClose={close}>
+  const closeButton = useRef<ComponentRef<typeof View>>(null);
+  function focusClose() {
+    if (Platform.OS === 'web' && closeButton.current instanceof HTMLElement) closeButton.current.focus();
+  }
+  return <Modal onShow={focusClose} transparent animationType="slide" onRequestClose={close}>
     <KeyboardAvoidingView behavior={Platform.OS === 'ios' ? 'padding' : undefined}
       style={{ flex: 1, backgroundColor: '#0009', justifyContent: 'flex-end', paddingTop: insets.top + 12 }}>
-      <Pressable accessible={false} tabIndex={-1} onPress={close} style={{ flex: 1 }} />
+      <View accessible={false} onStartShouldSetResponder={() => true} onResponderRelease={close} style={{ flex: 1 }} />
       <ScrollView keyboardShouldPersistTaps="handled" style={{ flexGrow: 0, maxHeight: '95%', backgroundColor: c.mapPanel,
         borderTopLeftRadius: 24, borderTopRightRadius: 24 }} contentContainerStyle={[s.content, { paddingBottom: insets.bottom + 16 }]}>
         <View style={[s.row, s.spread]}>
           <Text accessibilityRole="header" style={s.heading}>분양 필터</Text>
-          <Pressable accessibilityRole="button" accessibilityLabel="필터 닫기" onPress={close} style={s.action}><X color={c.text} size={20} /></Pressable>
+          <Pressable ref={closeButton} accessibilityRole="button" accessibilityLabel="필터 닫기" onPress={close} style={s.action}><X color={c.text} size={20} /></Pressable>
         </View>
         <Choices label="가격 유형" values={prices} value={draft.listingType} change={listingType => set({ ...draft, listingType })} />
         <Choices label="진행 상태" values={statuses} value={draft.status} change={status => set({ ...draft, status })} />
