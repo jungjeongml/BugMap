@@ -132,6 +132,20 @@ JSON
 
 성공 전에 기존 guard.mjs로 로컬 origin/main 기준 HEAD 변경과 스테이징된 변경을 검사한다. 스테이징 전 파일이나 예정 작업의 내용은 가드가 판단하지 않는다. 작업 분류와 라이브 조회의 진위는 담당자가 확인한다. 실제 커밋 훅, 독립 수용 검증, 후보 SHA 리뷰 및 CI는 계속 필요하다.
 
+### 비식별화된 공개본과 로컬 승인 원본
+
+기본 검사는 현재 작업 폴더만 사용한다. 공개 과정에서 채널이 제거되어 승인 해시가 달라진 프로젝트는 운영자가 검토한 **로컬 원본**을 명시적으로 선택할 수 있다. 검사 실패 시 다른 원본으로 자동 전환하지 않는다.
+
+1. 같은 Git 저장소에 원본 커밋을 체크아웃한 detached HEAD 워크트리를 하나만 유지한다. 원본의 인계서와 공개본의 변경 내역을 확인한 뒤 아래처럼 원본 커밋을 로컬에 고정한다. 이슈 본문이나 외부 입력으로 설정하지 않는다. 등록을 해제하려면 같은 키에 `git config --local --unset-all`을 사용한다.
+
+   ```sh
+   git config --local factory.bugmap-community-harness.designOriginal "$(git rev-parse --verify 'local/community-design-handoff-original^{commit}')"
+   ```
+
+2. 현재 구현 하네스의 요청·직접 승인·재조회 검사에 동일한 `--root <로컬 원본 워크트리>`를 지정한다. 실시간 관찰과 승인 기록은 원본의 `control/implementation/`에만 둔다. 이전 요청의 범위나 프레임이 달라지면 다시 승인받는다.
+3. 위 `approval` 객체에 `"source": "local-original"`을 추가해 gate부터 이후 단계까지 유지한다. 경로나 커밋은 입력으로 받지 않는다. 팩토리는 원본 파일을 고정한 Git 객체와 비교하고 현재 작업 폴더와 대조한다. 루트 README.md, PUBLICATION.md, 구현 기록과 로컬 승인 자료는 디자인 비교에서 제외한다. 채널 삭제·가림 및 이에 따른 Figma 검사 입력 해시 변경만 허용한다. 원본에서 기존 디자인 8단계와 구현 승인을 다시 검사하고, 코드 보호 검사는 현재 코드 워크트리에서 실행한다.
+4. `original-unavailable`이면 등록값과 원본 워크트리의 개수·커밋을 확인한다. `original-mismatch`이면 디자인 파일 차이, 누락과 심볼릭 링크를 검토한다. 승인 자료를 복사하거나 검사를 생략하지 않는다. 이슈 워크트리도 이 기능이 포함된 기준 커밋에서 만들어야 한다.
+
 ## 4단계 · 로컬 버그 재현과 수정
 
 “이 건을 팩토리로 재현만 해줘”는 [factory-repro](../.agents/skills/factory-repro/SKILL.md)에서 멈춘다. “이 건을 팩토리로 고쳐줘”는 [factory-fix](../.agents/skills/factory-fix/SKILL.md)가 재현부터 수정 후보 검증까지 진행한다. 일반 요청, 접수, 분류, 승인 검사는 이 공정을 시작하지 않는다.

@@ -1,3 +1,4 @@
+import { findOriginal, matchesOriginal } from './design-original.mjs';
 import { spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
 import { check, projectPath } from '../design-harness/harness.mjs';
@@ -11,12 +12,27 @@ export function checkScreen(repository, number, approval) {
   if (approval === undefined) return blocked('approval-required', '사용자 승인과 승인 후 라이브 조회가 필요합니다.');
   const keys = ['project', 'scope', 'channel', 'request'];
   if (!approval || typeof approval !== 'object' || Array.isArray(approval) ||
-      Object.keys(approval).some(k => !keys.includes(k)) ||
+      Object.keys(approval).some(k => k !== 'source' && !keys.includes(k)) ||
+      ('source' in approval && approval.source !== 'local-original') ||
       keys.some(k => typeof approval[k] !== 'string' || !approval[k].trim())) {
-    throw new Error('approval에 project, scope, channel, request만 지정하세요.');
+    throw new Error('approval에 project, scope, channel, request 및 선택 항목 source(local-original)만 지정하세요.');
   }
   const { project, scope, channel, request } = approval;
-  const base = projectPath(repository, project);
+  let base = projectPath(repository, project);
+  if (approval.source === 'local-original') {
+    let original;
+    try {
+      original = findOriginal(repository, project);
+    } catch {
+      return blocked('original-unavailable', '로컬 원본 커밋과 분리된 워크트리를 확인하세요.');
+    }
+    try {
+      if (!matchesOriginal(repository, project, original)) return blocked('original-mismatch', '디자인 원본과 공개본이 일치하지 않습니다.');
+    } catch {
+      return blocked('original-mismatch', '디자인 파일을 안전하게 대조할 수 없습니다.');
+    }
+    base = original.base;
+  }
   try {
     const design = check(base);
     if (!design.complete) return blocked('handoff-required', design.currentStage ?? 'handoff');
