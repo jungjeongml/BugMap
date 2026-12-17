@@ -8,6 +8,8 @@ import { useCurrentLocation } from '../current-location/useCurrentLocation';
 import { RecordRow } from '../records/RecordRow';
 import { RecordDetailScreen } from '../records/detail/RecordDetailScreen';
 import { RecordEntryScreen } from '../records/entry/RecordEntryScreen';
+import { CommunityScreen } from '../community/CommunityScreen';
+import { communityEnabled } from '../community/boardApi';
 import { MyRecordsScreen } from '../records/mine/MyRecordsScreen';
 import type { MapRecord, RecordsApi } from '../records/recordsApi';
 import type { Position } from '../records/entry/recordDraft';
@@ -35,7 +37,7 @@ const statusMessages = {
   failed: '지도를 불러오지 못했어요.',
 };
 
-type RecordView = 'map' | 'entry' | 'mine';
+type RecordView = 'map' | 'entry' | 'mine' | 'community';
 const emptyRecords: MapRecord[] = [];
 
 function webFocus() {
@@ -46,7 +48,7 @@ function restoreWebFocus(previous?: HTMLElement) {
   if (previous) requestAnimationFrame(() => { if (previous.isConnected) previous.focus(); });
 }
 
-type MyProfile = { displayName: string; onSaveNickname: (displayName: string) => Promise<void> };
+type MyProfile = { onLogin: () => void; displayName: string; onSaveNickname: (displayName: string) => Promise<void> };
 
 export function DiscoveryMapScreen({ sessionControls, recordsApi, myProfile }: {
   sessionControls?: ReactNode; recordsApi?: RecordsApi; myProfile?: MyProfile;
@@ -74,7 +76,7 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi, myProfile }: {
   const closeDetail = useCallback(() => { setDetailId(undefined); restoreWebFocus(detailFocus.current); }, []);
   const closeSelection = useCallback(() => setSelection(undefined), []);
 
-  function openScreen(screen: 'entry' | 'mine') {
+  function openScreen(screen: 'entry' | 'mine' | 'community') {
     screenFocus.current = webFocus();
     setView(screen);
   }
@@ -234,14 +236,14 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi, myProfile }: {
           <View accessibilityRole="tablist" style={styles.tabs}>
             {tabs.map(({ label, Icon, selected }) => {
               const color = selected ? colors.primary : colors.textSecondary;
-              const enabled = label === '마이' && !!recordsApi && !!myProfile;
+              const enabled = (label === '마이' || (label === '커뮤니티' && communityEnabled)) && !!recordsApi && !!myProfile;
               return (
                 <Pressable
                   key={label}
                   accessibilityRole="tab"
                   accessibilityState={{ disabled: !enabled, selected }}
                   disabled={!enabled}
-                  onPress={enabled ? () => openScreen('mine') : undefined}
+                  onPress={enabled ? () => openScreen(label === '커뮤니티' ? 'community' : 'mine') : undefined}
                   style={[styles.tab, selected && styles.selectedTab]}
                 >
                   <Icon color={color} size={24} />
@@ -259,8 +261,10 @@ export function DiscoveryMapScreen({ sessionControls, recordsApi, myProfile }: {
         setSaved(true);
         setRefresh(value => value + 1);
       }} />}
+      {recordsApi && myProfile && view === 'community' && <CommunityScreen api={recordsApi.board}
+        onMap={closeScreen} onMine={() => setView('mine')} onLogin={myProfile.onLogin} />}
       {recordsApi && myProfile && view === 'mine' && <View ref={mineLayer} style={StyleSheet.absoluteFill} aria-hidden={!!detailId} pointerEvents={detailId ? 'none' : 'auto'} accessibilityElementsHidden={!!detailId} importantForAccessibility={detailId ? 'no-hide-descendants' : 'auto'}>
-        <MyRecordsScreen api={recordsApi} {...myProfile} onClose={closeScreen} onOpenRecord={openDetail} active={!detailId} />
+        <MyRecordsScreen onCommunity={communityEnabled ? () => setView('community') : undefined} api={recordsApi} {...myProfile} onClose={closeScreen} onOpenRecord={openDetail} active={!detailId} />
       </View>}
       {recordsApi && detailId && <View style={StyleSheet.absoluteFill}><RecordDetailScreen key={detailId} id={detailId} api={recordsApi} onClose={closeDetail}
         onLocationSaved={() => setRefresh(value => value + 1)} /></View>}
