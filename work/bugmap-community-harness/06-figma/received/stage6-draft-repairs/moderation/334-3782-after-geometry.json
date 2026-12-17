@@ -1,0 +1,376 @@
+{
+  "id": "334:3782",
+  "name": "BugMap 상태 · moderation/visitor-reply-menu",
+  "type": "FRAME",
+  "fills": [
+    {
+      "blendMode": "NORMAL",
+      "type": "SOLID",
+      "color": "#101c16"
+    }
+  ],
+  "absoluteBoundingBox": {
+    "x": 15740,
+    "y": 7584,
+    "width": 390,
+    "height": 844
+  },
+  "children": [
+    {
+      "id": "334:3783",
+      "name": "9:41",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 15756,
+        "y": 7593,
+        "width": 54,
+        "height": 20
+      },
+      "characters": "9:41",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 14,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 20
+      }
+    },
+    {
+      "id": "334:3784",
+      "name": "뒤로",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#192b20"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#3b4d42"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 15756,
+        "y": 7622,
+        "width": 62,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:3785",
+      "name": "뒤로",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 15764,
+        "y": 7634.5,
+        "width": 46,
+        "height": 23
+      },
+      "characters": "뒤로",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 15,
+        "textAlignHorizontal": "CENTER",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3786",
+      "name": "더보기",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 15828,
+        "y": 7634.5,
+        "width": 286,
+        "height": 23
+      },
+      "characters": "더보기",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 16,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3787",
+      "name": "장수풍뎅이 유충 먹이 질문",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 15756,
+        "y": 7697.5,
+        "width": 358,
+        "height": 23
+      },
+      "characters": "장수풍뎅이 유충 먹이 질문",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3788",
+      "name": "숲산책",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 15756,
+        "y": 7728.5,
+        "width": 358,
+        "height": 23
+      },
+      "characters": "숲산책",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3789",
+      "name": "대상 · 다른 사용자의 댓글",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 15756,
+        "y": 7748.5,
+        "width": 358,
+        "height": 23
+      },
+      "characters": "나뭇잎 · 바닥재 상태부터 확인해 보세요.",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3790",
+      "name": "댓글 신고",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#192b20"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#3b4d42"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 15756,
+        "y": 7783,
+        "width": 358,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:3791",
+      "name": "댓글 신고",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 15764,
+        "y": 7795.5,
+        "width": 342,
+        "height": 23
+      },
+      "characters": "댓글 신고",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "CENTER",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3792",
+      "name": "댓글 작성자 차단",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#192b20"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#3b4d42"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 15756,
+        "y": 7838,
+        "width": 358,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:3793",
+      "name": "댓글 작성자 차단",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#fba69c"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 15764,
+        "y": 7850.5,
+        "width": 342,
+        "height": 23
+      },
+      "characters": "댓글 작성자 차단",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "CENTER",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3794",
+      "name": "닫기",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#192b20"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#3b4d42"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 15756,
+        "y": 8356,
+        "width": 358,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:3795",
+      "name": "닫기",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 15764,
+        "y": 8368.5,
+        "width": 342,
+        "height": 23
+      },
+      "characters": "닫기",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "CENTER",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    }
+  ]
+}

@@ -1,0 +1,484 @@
+{
+  "id": "334:3419",
+  "name": "BugMap 상태 · free-editor/leave-confirm",
+  "type": "FRAME",
+  "fills": [
+    {
+      "blendMode": "NORMAL",
+      "type": "SOLID",
+      "color": "#101c16"
+    }
+  ],
+  "absoluteBoundingBox": {
+    "x": 14240,
+    "y": 5624,
+    "width": 390,
+    "height": 844
+  },
+  "children": [
+    {
+      "id": "334:3420",
+      "name": "9:41",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14256,
+        "y": 5633,
+        "width": 54,
+        "height": 20
+      },
+      "characters": "9:41",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 14,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 20
+      }
+    },
+    {
+      "id": "334:3421",
+      "name": "뒤로",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#192b20"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#3b4d42"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 14256,
+        "y": 5662,
+        "width": 62,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:3422",
+      "name": "뒤로",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14264,
+        "y": 5674.5,
+        "width": 46,
+        "height": 23
+      },
+      "characters": "뒤로",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 15,
+        "textAlignHorizontal": "CENTER",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3423",
+      "name": "자유글 작성",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14328,
+        "y": 5674.5,
+        "width": 286,
+        "height": 23
+      },
+      "characters": "자유글 작성",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 16,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3424",
+      "name": "제목",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14256,
+        "y": 5725.5,
+        "width": 358,
+        "height": 23
+      },
+      "characters": "제목",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3425",
+      "name": "장수풍뎅이 유충 먹이 질문",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#1c2c23"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#698172"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 14256,
+        "y": 5753,
+        "width": 358,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:3426",
+      "name": "장수풍뎅이 유충 먹이 질문",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14264,
+        "y": 5765,
+        "width": 342,
+        "height": 24
+      },
+      "characters": "장수풍뎅이 유충 먹이 질문",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 16,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 24
+      }
+    },
+    {
+      "id": "334:3427",
+      "name": "본문",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14256,
+        "y": 5814.5,
+        "width": 358,
+        "height": 23
+      },
+      "characters": "본문",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3428",
+      "name": "먹이를 얼마나 자주 바꿔야 할까요?",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#1c2c23"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#698172"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 14256,
+        "y": 5844,
+        "width": 358,
+        "height": 132
+      }
+    },
+    {
+      "id": "334:3429",
+      "name": "먹이를 얼마나 자주 바꿔야 할까요?",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14264,
+        "y": 5898,
+        "width": 342,
+        "height": 24
+      },
+      "characters": "먹이를 얼마나 자주 바꿔야 할까요?",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 16,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 24
+      }
+    },
+    {
+      "id": "334:3430",
+      "name": "작성 중인 변경사항을 버릴까요?",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#192b20"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#3b4d42"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 14256,
+        "y": 6218,
+        "width": 358,
+        "height": 223
+      }
+    },
+    {
+      "id": "334:3431",
+      "name": "작성 중인 변경사항을 버릴까요?",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14264,
+        "y": 6225.5,
+        "width": 342,
+        "height": 23
+      },
+      "characters": "작성 중인 변경사항을 버릴까요?",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3432",
+      "name": "나가면 이 화면에서 입력한 내용이 사라져요.",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14256,
+        "y": 6279.5,
+        "width": 358,
+        "height": 23
+      },
+      "characters": "나가면 이 화면에서 입력한 내용이 사라져요.",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3433",
+      "name": "계속 작성",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#192b20"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#3b4d42"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 14256,
+        "y": 6359,
+        "width": 175,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:3434",
+      "name": "계속 작성",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14264,
+        "y": 6371.5,
+        "width": 159,
+        "height": 23
+      },
+      "characters": "계속 작성",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "CENTER",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3435",
+      "name": "저장 없이 나가기",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#192b20"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#3b4d42"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 14439,
+        "y": 6359,
+        "width": 175,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:3436",
+      "name": "저장 없이 나가기",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14447,
+        "y": 6371.5,
+        "width": 159,
+        "height": 23
+      },
+      "characters": "저장 없이 나가기",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "CENTER",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    }
+  ]
+}

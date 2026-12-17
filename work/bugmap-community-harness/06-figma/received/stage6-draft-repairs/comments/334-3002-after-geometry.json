@@ -1,0 +1,453 @@
+{
+  "id": "334:3002",
+  "name": "BugMap 상태 · free-detail/comments-loading",
+  "type": "FRAME",
+  "fills": [
+    {
+      "blendMode": "NORMAL",
+      "type": "SOLID",
+      "color": "#101c16"
+    }
+  ],
+  "absoluteBoundingBox": {
+    "x": 14740,
+    "y": 2684,
+    "width": 390,
+    "height": 844
+  },
+  "children": [
+    {
+      "id": "334:3003",
+      "name": "9:41",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14756,
+        "y": 2693,
+        "width": 54,
+        "height": 20
+      },
+      "characters": "9:41",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 14,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 20
+      }
+    },
+    {
+      "id": "334:3004",
+      "name": "뒤로",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#192b20"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#3b4d42"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 14756,
+        "y": 2722,
+        "width": 62,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:3005",
+      "name": "뒤로",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14764,
+        "y": 2734.5,
+        "width": 46,
+        "height": 23
+      },
+      "characters": "뒤로",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 15,
+        "textAlignHorizontal": "CENTER",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3006",
+      "name": "자유글",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14828,
+        "y": 2734.5,
+        "width": 238,
+        "height": 23
+      },
+      "characters": "자유글",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 16,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3007",
+      "name": "더보기",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#192b20"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#3b4d42"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 15046,
+        "y": 2722,
+        "width": 68,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:3008",
+      "name": "더보기",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 15054,
+        "y": 2734.5,
+        "width": 52,
+        "height": 23
+      },
+      "characters": "더보기",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 15,
+        "textAlignHorizontal": "CENTER",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3009",
+      "name": "장수풍뎅이 유충 먹이 질문",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14756,
+        "y": 2798.5,
+        "width": 358,
+        "height": 23
+      },
+      "characters": "장수풍뎅이 유충 먹이 질문",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3010",
+      "name": "숲산책 · 오늘 10:20",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14756,
+        "y": 2833.5,
+        "width": 358,
+        "height": 23
+      },
+      "characters": "숲산책 · 오늘 10:20",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3011",
+      "name": "지난주에 유충을 데려왔어요.",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14756,
+        "y": 2886.5,
+        "width": 358,
+        "height": 23
+      },
+      "characters": "지난주에 유충을 데려왔어요.",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3012",
+      "name": "먹이를 얼마나 자주 바꿔야 할까요?",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14756,
+        "y": 2917.5,
+        "width": 358,
+        "height": 23
+      },
+      "characters": "먹이를 얼마나 자주 바꿔야 할까요?",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3013",
+      "name": "댓글",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14756,
+        "y": 2971.5,
+        "width": 358,
+        "height": 23
+      },
+      "characters": "댓글",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3014",
+      "name": "댓글을 불러오는 중이에요.",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#f3f7ee"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14756,
+        "y": 3016.5,
+        "width": 358,
+        "height": 23
+      },
+      "characters": "댓글을 불러오는 중이에요.",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 15,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    },
+    {
+      "id": "334:3015",
+      "name": "댓글을 작성해 주세요",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#1c2c23"
+        }
+      ],
+      "strokes": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#698172"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 14756,
+        "y": 3455,
+        "width": 280,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:3016",
+      "name": "댓글을 작성해 주세요",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#a7bbad"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 14764,
+        "y": 3467,
+        "width": 264,
+        "height": 24
+      },
+      "characters": "댓글을 작성해 주세요",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Medium",
+        "fontWeight": 500,
+        "fontSize": 16,
+        "textAlignHorizontal": "LEFT",
+        "letterSpacing": 0,
+        "lineHeightPx": 24
+      }
+    },
+    {
+      "id": "334:3017",
+      "name": "등록",
+      "type": "RECTANGLE",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#26342d"
+        }
+      ],
+      "cornerRadius": 10,
+      "absoluteBoundingBox": {
+        "x": 15044,
+        "y": 3455,
+        "width": 70,
+        "height": 48
+      }
+    },
+    {
+      "id": "334:3018",
+      "name": "등록",
+      "type": "TEXT",
+      "fills": [
+        {
+          "blendMode": "NORMAL",
+          "type": "SOLID",
+          "color": "#a7bbad"
+        }
+      ],
+      "absoluteBoundingBox": {
+        "x": 15052,
+        "y": 3467.5,
+        "width": 54,
+        "height": 23
+      },
+      "characters": "등록",
+      "style": {
+        "fontFamily": "Pretendard",
+        "fontStyle": "Bold",
+        "fontWeight": 700,
+        "fontSize": 15,
+        "textAlignHorizontal": "CENTER",
+        "letterSpacing": 0,
+        "lineHeightPx": 23
+      }
+    }
+  ]
+}

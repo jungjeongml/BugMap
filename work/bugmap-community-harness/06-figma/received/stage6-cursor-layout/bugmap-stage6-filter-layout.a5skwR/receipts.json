@@ -1,0 +1,133 @@
+{
+  "documentName": "BugMapHarness",
+  "pageId": "0:1",
+  "fileKey": "Dan8qlRM20XPkk7Mtd5riw",
+  "channel": "[redacted]",
+  "root": "324:1444",
+  "before": "324-1444-before-tree.json",
+  "after": "324-1444-after-tree.json",
+  "beforeGeometry": "324-1444-before-geometry.json",
+  "afterGeometry": "324-1444-after-geometry.json",
+  "beforePng": "324-1444-before.png",
+  "afterPng": "324-1444-after.png",
+  "beforePngSha256": "3814c0f234711903261fffe9df3e2cf68e1ac4d2b61545654920dab0b4419464",
+  "afterPngSha256": "68f9887c959ea9ef2d2ff92507ec669f092c6bf26c88218f2d72f79d937bcc9b",
+  "viewport": [
+    360,
+    800
+  ],
+  "changes": [
+    {
+      "nodeId": "324:1445",
+      "name": "statusbar",
+      "before": "NONE",
+      "after": "HORIZONTAL"
+    },
+    {
+      "nodeId": "324:1448",
+      "name": "signal",
+      "before": "NONE",
+      "after": "HORIZONTAL"
+    },
+    {
+      "nodeId": "324:1470",
+      "name": "자유게시판",
+      "before": "NONE",
+      "after": "VERTICAL"
+    },
+    {
+      "nodeId": "324:1494",
+      "name": "list-head",
+      "before": "NONE",
+      "after": "HORIZONTAL"
+    },
+    {
+      "nodeId": "324:1539",
+      "name": "주 메뉴",
+      "before": "NONE",
+      "after": "HORIZONTAL"
+    },
+    {
+      "nodeId": "324:1540",
+      "name": "button",
+      "before": "NONE",
+      "after": "VERTICAL"
+    },
+    {
+      "nodeId": "324:1547",
+      "name": "button",
+      "before": "NONE",
+      "after": "VERTICAL"
+    },
+    {
+      "nodeId": "324:1554",
+      "name": "button",
+      "before": "NONE",
+      "after": "VERTICAL"
+    },
+    {
+      "nodeId": "324:1559",
+      "name": "button",
+      "before": "NONE",
+      "after": "VERTICAL"
+    },
+    {
+      "nodeId": "324:1569",
+      "name": "sheet-title",
+      "before": "NONE",
+      "after": "HORIZONTAL"
+    },
+    {
+      "nodeId": "324:1572",
+      "name": "닫기",
+      "before": "NONE",
+      "after": "HORIZONTAL"
+    },
+    {
+      "nodeId": "324:1584",
+      "name": "유료",
+      "before": "NONE",
+      "after": "VERTICAL"
+    },
+    {
+      "nodeId": "324:1590",
+      "name": "분양 중",
+      "before": "NONE",
+      "after": "VERTICAL"
+    },
+    {
+      "nodeId": "324:1596",
+      "name": "분양 완료",
+      "before": "NONE",
+      "after": "VERTICAL"
+    },
+    {
+      "nodeId": "324:1607",
+      "name": "초기화",
+      "before": "NONE",
+      "after": "VERTICAL"
+    },
+    {
+      "nodeId": "324:1609",
+      "name": "조건 적용",
+      "before": "NONE",
+      "after": "VERTICAL"
+    }
+  ],
+  "geometry": {
+    "maximumShiftPixels": 0.00994873046875,
+    "limitPixels": 0.125
+  },
+  "visual": {
+    "differentPixels": 16,
+    "channelThreshold": 16,
+    "pixelsAboveThreshold": 0,
+    "percentAboveThreshold": 0,
+    "limitPercent": 0.05,
+    "maximumChannelDelta": 8
+  },
+  "limitations": [
+    "대표 필터의 기존 래퍼에만 Auto Layout을 적용했다. 오버레이가 있는 루트 및 선형으로 처리할 수 없는 래퍼는 그대로 유지했다.",
+    "프로토타입 동작은 실행하지 않았다."
+  ]
+}

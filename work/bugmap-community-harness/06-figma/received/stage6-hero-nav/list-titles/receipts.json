@@ -1,0 +1,740 @@
+{
+  "target": "BugMapHarness",
+  "pageId": "0:1",
+  "source": "343:5088",
+  "description": "Draft-authored title styled with approved typography, list/search state content kept unchanged.",
+  "changes": [
+    {
+      "root": "334:2375",
+      "screen": "free-list",
+      "state": "empty",
+      "created": [
+        "343:5183"
+      ],
+      "deleted": [
+        "334:2377"
+      ],
+      "modified": [],
+      "font": {
+        "family": "Pretendard",
+        "style": "Bold",
+        "size": 24
+      },
+      "geometry": {
+        "x": 20,
+        "y": 46,
+        "width": 83,
+        "height": 30
+      },
+      "retainedLayersUnchanged": true,
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 1,
+        "nodesFailed": 0,
+        "totalNodes": 1,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2377",
+            "nodeInfo": {
+              "id": "334:2377",
+              "name": "커뮤니티",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 1,
+        "commandId": "cmd_14ny4jpm4jji4pwaxgmmmxw"
+      }
+    },
+    {
+      "root": "334:2399",
+      "screen": "free-list",
+      "state": "error",
+      "created": [
+        "343:5186"
+      ],
+      "deleted": [
+        "334:2401"
+      ],
+      "modified": [],
+      "font": {
+        "family": "Pretendard",
+        "style": "Bold",
+        "size": 24
+      },
+      "geometry": {
+        "x": 20,
+        "y": 46,
+        "width": 83,
+        "height": 30
+      },
+      "retainedLayersUnchanged": true,
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 1,
+        "nodesFailed": 0,
+        "totalNodes": 1,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2401",
+            "nodeInfo": {
+              "id": "334:2401",
+              "name": "커뮤니티",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 1,
+        "commandId": "cmd_gebeqy394pbh37bx6vj1a6"
+      }
+    },
+    {
+      "root": "334:2423",
+      "screen": "free-list",
+      "state": "more-loading",
+      "created": [
+        "343:5185"
+      ],
+      "deleted": [
+        "334:2425"
+      ],
+      "modified": [],
+      "font": {
+        "family": "Pretendard",
+        "style": "Bold",
+        "size": 24
+      },
+      "geometry": {
+        "x": 20,
+        "y": 46,
+        "width": 83,
+        "height": 30
+      },
+      "retainedLayersUnchanged": true,
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 1,
+        "nodesFailed": 0,
+        "totalNodes": 1,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2425",
+            "nodeInfo": {
+              "id": "334:2425",
+              "name": "커뮤니티",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 1,
+        "commandId": "cmd_s12nnzz8jsn6nbbpzj66i"
+      }
+    },
+    {
+      "root": "334:2456",
+      "screen": "free-list",
+      "state": "more-error",
+      "created": [
+        "343:5184"
+      ],
+      "deleted": [
+        "334:2458"
+      ],
+      "modified": [],
+      "font": {
+        "family": "Pretendard",
+        "style": "Bold",
+        "size": 24
+      },
+      "geometry": {
+        "x": 20,
+        "y": 46,
+        "width": 83,
+        "height": 30
+      },
+      "retainedLayersUnchanged": true,
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 1,
+        "nodesFailed": 0,
+        "totalNodes": 1,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2458",
+            "nodeInfo": {
+              "id": "334:2458",
+              "name": "커뮤니티",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 1,
+        "commandId": "cmd_1en8n13oknikfceitmx3hm"
+      }
+    },
+    {
+      "root": "334:2491",
+      "screen": "free-list",
+      "state": "search-input",
+      "created": [
+        "343:5190"
+      ],
+      "deleted": [
+        "334:2493"
+      ],
+      "modified": [],
+      "font": {
+        "family": "Pretendard",
+        "style": "Bold",
+        "size": 24
+      },
+      "geometry": {
+        "x": 20,
+        "y": 46,
+        "width": 83,
+        "height": 30
+      },
+      "retainedLayersUnchanged": true,
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 1,
+        "nodesFailed": 0,
+        "totalNodes": 1,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2493",
+            "nodeInfo": {
+              "id": "334:2493",
+              "name": "커뮤니티",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 1,
+        "commandId": "cmd_sdxklz05luo5cqyiwuthp8"
+      }
+    },
+    {
+      "root": "334:2512",
+      "screen": "free-list",
+      "state": "search-result",
+      "created": [
+        "343:5187"
+      ],
+      "deleted": [
+        "334:2514"
+      ],
+      "modified": [],
+      "font": {
+        "family": "Pretendard",
+        "style": "Bold",
+        "size": 24
+      },
+      "geometry": {
+        "x": 20,
+        "y": 46,
+        "width": 83,
+        "height": 30
+      },
+      "retainedLayersUnchanged": true,
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 1,
+        "nodesFailed": 0,
+        "totalNodes": 1,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2514",
+            "nodeInfo": {
+              "id": "334:2514",
+              "name": "커뮤니티",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 1,
+        "commandId": "cmd_45gkmxe1xo45fi47h40kag"
+      }
+    },
+    {
+      "root": "334:2539",
+      "screen": "free-list",
+      "state": "search-empty",
+      "created": [
+        "343:5189"
+      ],
+      "deleted": [
+        "334:2541"
+      ],
+      "modified": [],
+      "font": {
+        "family": "Pretendard",
+        "style": "Bold",
+        "size": 24
+      },
+      "geometry": {
+        "x": 20,
+        "y": 46,
+        "width": 83,
+        "height": 30
+      },
+      "retainedLayersUnchanged": true,
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 1,
+        "nodesFailed": 0,
+        "totalNodes": 1,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2541",
+            "nodeInfo": {
+              "id": "334:2541",
+              "name": "커뮤니티",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 1,
+        "commandId": "cmd_psek0eu47pfyd896xuz6e"
+      }
+    },
+    {
+      "root": "334:2568",
+      "screen": "free-list",
+      "state": "search-error",
+      "created": [
+        "343:5188"
+      ],
+      "deleted": [
+        "334:2570"
+      ],
+      "modified": [],
+      "font": {
+        "family": "Pretendard",
+        "style": "Bold",
+        "size": 24
+      },
+      "geometry": {
+        "x": 20,
+        "y": 46,
+        "width": 83,
+        "height": 30
+      },
+      "retainedLayersUnchanged": true,
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 1,
+        "nodesFailed": 0,
+        "totalNodes": 1,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2570",
+            "nodeInfo": {
+              "id": "334:2570",
+              "name": "커뮤니티",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 1,
+        "commandId": "cmd_4slmwutx9vd0a02smngxp"
+      }
+    },
+    {
+      "root": "334:2595",
+      "screen": "adoption-list",
+      "state": "loading",
+      "created": [
+        "343:5191"
+      ],
+      "deleted": [
+        "334:2597"
+      ],
+      "modified": [],
+      "font": {
+        "family": "Pretendard",
+        "style": "Bold",
+        "size": 24
+      },
+      "geometry": {
+        "x": 20,
+        "y": 46,
+        "width": 83,
+        "height": 30
+      },
+      "retainedLayersUnchanged": true,
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 1,
+        "nodesFailed": 0,
+        "totalNodes": 1,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2597",
+            "nodeInfo": {
+              "id": "334:2597",
+              "name": "커뮤니티",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 1,
+        "commandId": "cmd_udp5r5rsfkcpxi69snzw1n"
+      }
+    },
+    {
+      "root": "334:2621",
+      "screen": "adoption-list",
+      "state": "empty",
+      "created": [
+        "343:5193"
+      ],
+      "deleted": [
+        "334:2623"
+      ],
+      "modified": [],
+      "font": {
+        "family": "Pretendard",
+        "style": "Bold",
+        "size": 24
+      },
+      "geometry": {
+        "x": 20,
+        "y": 46,
+        "width": 83,
+        "height": 30
+      },
+      "retainedLayersUnchanged": true,
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 1,
+        "nodesFailed": 0,
+        "totalNodes": 1,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2623",
+            "nodeInfo": {
+              "id": "334:2623",
+              "name": "커뮤니티",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 1,
+        "commandId": "cmd_lzutxy1kenivkoivd1mgg"
+      }
+    },
+    {
+      "root": "334:2647",
+      "screen": "adoption-list",
+      "state": "error",
+      "created": [
+        "343:5194"
+      ],
+      "deleted": [
+        "334:2649"
+      ],
+      "modified": [],
+      "font": {
+        "family": "Pretendard",
+        "style": "Bold",
+        "size": 24
+      },
+      "geometry": {
+        "x": 20,
+        "y": 46,
+        "width": 83,
+        "height": 30
+      },
+      "retainedLayersUnchanged": true,
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 1,
+        "nodesFailed": 0,
+        "totalNodes": 1,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2649",
+            "nodeInfo": {
+              "id": "334:2649",
+              "name": "커뮤니티",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 1,
+        "commandId": "cmd_ys1g6bminw4kivyz42gb"
+      }
+    },
+    {
+      "root": "334:2673",
+      "screen": "adoption-list",
+      "state": "more-loading",
+      "created": [
+        "343:5192"
+      ],
+      "deleted": [
+        "334:2675"
+      ],
+      "modified": [],
+      "font": {
+        "family": "Pretendard",
+        "style": "Bold",
+        "size": 24
+      },
+      "geometry": {
+        "x": 20,
+        "y": 46,
+        "width": 83,
+        "height": 30
+      },
+      "retainedLayersUnchanged": true,
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 1,
+        "nodesFailed": 0,
+        "totalNodes": 1,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2675",
+            "nodeInfo": {
+              "id": "334:2675",
+              "name": "커뮤니티",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 1,
+        "commandId": "cmd_48n5428a2io1yxwh9wps7r"
+      }
+    },
+    {
+      "root": "334:2714",
+      "screen": "adoption-list",
+      "state": "more-error",
+      "created": [
+        "343:5197"
+      ],
+      "deleted": [
+        "334:2716"
+      ],
+      "modified": [],
+      "font": {
+        "family": "Pretendard",
+        "style": "Bold",
+        "size": 24
+      },
+      "geometry": {
+        "x": 20,
+        "y": 46,
+        "width": 83,
+        "height": 30
+      },
+      "retainedLayersUnchanged": true,
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 1,
+        "nodesFailed": 0,
+        "totalNodes": 1,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2716",
+            "nodeInfo": {
+              "id": "334:2716",
+              "name": "커뮤니티",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 1,
+        "commandId": "cmd_0ka50wngtb7orlf2hcom23"
+      }
+    },
+    {
+      "root": "334:2757",
+      "screen": "adoption-list",
+      "state": "search-input",
+      "created": [
+        "343:5195"
+      ],
+      "deleted": [
+        "334:2759"
+      ],
+      "modified": [],
+      "font": {
+        "family": "Pretendard",
+        "style": "Bold",
+        "size": 24
+      },
+      "geometry": {
+        "x": 20,
+        "y": 46,
+        "width": 83,
+        "height": 30
+      },
+      "retainedLayersUnchanged": true,
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 1,
+        "nodesFailed": 0,
+        "totalNodes": 1,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2759",
+            "nodeInfo": {
+              "id": "334:2759",
+              "name": "커뮤니티",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 1,
+        "commandId": "cmd_6cmm9w6oxg86mjmmoixtec"
+      }
+    },
+    {
+      "root": "334:2780",
+      "screen": "adoption-list",
+      "state": "search-result",
+      "created": [
+        "343:5198"
+      ],
+      "deleted": [
+        "334:2782"
+      ],
+      "modified": [],
+      "font": {
+        "family": "Pretendard",
+        "style": "Bold",
+        "size": 24
+      },
+      "geometry": {
+        "x": 20,
+        "y": 46,
+        "width": 83,
+        "height": 30
+      },
+      "retainedLayersUnchanged": true,
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 1,
+        "nodesFailed": 0,
+        "totalNodes": 1,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2782",
+            "nodeInfo": {
+              "id": "334:2782",
+              "name": "커뮤니티",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 1,
+        "commandId": "cmd_vwhlmuh1txa3zzm6v9l1mn"
+      }
+    },
+    {
+      "root": "334:2811",
+      "screen": "adoption-list",
+      "state": "search-empty",
+      "created": [
+        "343:5196"
+      ],
+      "deleted": [
+        "334:2813"
+      ],
+      "modified": [],
+      "font": {
+        "family": "Pretendard",
+        "style": "Bold",
+        "size": 24
+      },
+      "geometry": {
+        "x": 20,
+        "y": 46,
+        "width": 83,
+        "height": 30
+      },
+      "retainedLayersUnchanged": true,
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 1,
+        "nodesFailed": 0,
+        "totalNodes": 1,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2813",
+            "nodeInfo": {
+              "id": "334:2813",
+              "name": "커뮤니티",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 1,
+        "commandId": "cmd_rjx9uooomfk68ftezrvb9p"
+      }
+    },
+    {
+      "root": "334:2842",
+      "screen": "adoption-list",
+      "state": "search-error",
+      "created": [
+        "343:5199"
+      ],
+      "deleted": [
+        "334:2844"
+      ],
+      "modified": [],
+      "font": {
+        "family": "Pretendard",
+        "style": "Bold",
+        "size": 24
+      },
+      "geometry": {
+        "x": 20,
+        "y": 46,
+        "width": 83,
+        "height": 30
+      },
+      "retainedLayersUnchanged": true,
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 1,
+        "nodesFailed": 0,
+        "totalNodes": 1,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2844",
+            "nodeInfo": {
+              "id": "334:2844",
+              "name": "커뮤니티",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 1,
+        "commandId": "cmd_oql8r3ie6zpuj93d6rgdif"
+      }
+    }
+  ],
+  "errors": []
+}

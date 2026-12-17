@@ -1,0 +1,133 @@
+{
+  "rootId": "334:3437",
+  "sourceRootId": "61:1295",
+  "sourceGalleryId": "61:1360",
+  "target": {
+    "fileKey": "Dan8qlRM20XPkk7Mtd5riw",
+    "pageId": "0:1"
+  },
+  "proof": {
+    "exactNative": true,
+    "exactGeometry": true,
+    "sourceIntact": true,
+    "targetRoot": "334:3437",
+    "dimensions": [
+      390,
+      844
+    ],
+    "galleryIsInstance": true,
+    "newReactionCount": 0
+  },
+  "removedIds": [
+    "334:3445",
+    "334:3446",
+    "334:3447"
+  ],
+  "createdIds": [
+    "344:5200",
+    "344:5209",
+    "344:5210",
+    "344:5211"
+  ],
+  "removalAcknowledgment": {
+    "success": true,
+    "nodesDeleted": 3,
+    "nodesFailed": 0,
+    "commandId": "cmd_su3r0wceibd6q4x611so"
+  },
+  "staged": {
+    "button": "344:5200",
+    "title": "344:5209",
+    "tag": "344:5210",
+    "count": "344:5211",
+    "localized": [
+      {
+        "id": "344:5211",
+        "name": "0/3장",
+        "type": "TEXT",
+        "characters": "0/5장",
+        "style": {
+          "fontFamily": "Noto Sans KR",
+          "fontStyle": "Bold",
+          "fontWeight": 700,
+          "fontSize": 14,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": 0,
+          "lineHeightPx": 20
+        },
+        "local": [
+          339,
+          191.5,
+          35,
+          20
+        ]
+      },
+      {
+        "id": "344:5209",
+        "name": "사진",
+        "type": "TEXT",
+        "characters": "사진",
+        "style": {
+          "fontFamily": "Noto Sans KR",
+          "fontStyle": "Bold",
+          "fontWeight": 700,
+          "fontSize": 16,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": 0,
+          "lineHeightPx": 22
+        },
+        "local": [
+          16,
+          190.5,
+          30,
+          22
+        ]
+      },
+      {
+        "id": "344:5200",
+        "name": "사진 첨부",
+        "type": "INSTANCE",
+        "local": [
+          16,
+          219,
+          172,
+          48
+        ]
+      },
+      {
+        "id": "344:5210",
+        "name": "사진 필수 표시",
+        "type": "TEXT",
+        "characters": "· 필수",
+        "style": {
+          "fontFamily": "Inter",
+          "fontStyle": "Medium",
+          "fontWeight": 500,
+          "fontSize": 13,
+          "textAlignHorizontal": "LEFT",
+          "letterSpacing": 0,
+          "lineHeightPx": 15.732954025268555
+        },
+        "local": [
+          56,
+          192,
+          32,
+          16
+        ]
+      }
+    ]
+  },
+  "visualRegion": {
+    "left": 12,
+    "top": 188,
+    "right": 378,
+    "bottom": 271
+  },
+  "sourceGalleryCopy": "Cloned node \"사진 첨부\" with new ID: 344:5200",
+  "baselineReactionCount": 0,
+  "sourceStyleNotes": [
+    "Native gallery label and title/count use source Noto Sans KR in approved 14px and 16px sizes.",
+    "Meta annotation uses bridge-created Inter Medium 13px in approved muted color, instead of source 12px Noto Sans KR.",
+    "Gallery background #26382C is an approved token; original source stroke #6D8677 remains on the shared editable component."
+  ]
+}

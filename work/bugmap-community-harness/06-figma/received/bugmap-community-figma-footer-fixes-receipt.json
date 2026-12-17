@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "kind": "bugmap-community-native-footer-fixes",
+  "sourceSha": "754868232e785e4d00db522b33626862a90adc5da0e558f54b7df5b6de51efe8",
+  "designSystemApproval": "3c138cd2-64e7-4fba-ac0f-33e975757f0b",
+  "baselineNativeReadbackSha": "2ad47fb10d4916291053984143d49710ff55d8330f05c2a220228bdf2d8bcb17",
+  "baselineVisualFixesReceiptSha": "606ff7f1f31477d41574b7fa6d37e8f3cd6b9600b325b8dbb80ed5431ec68db0",
+  "expectedFileKey": "Dan8qlRM20XPkk7Mtd5riw",
+  "reportedFileKey": null,
+  "fileKeyVerification": "url-entered",
+  "manualCurrentTabConfirmation": true,
+  "pageId": "0:1",
+  "pageName": "Page 1",
+  "anchorId": "41:81",
+  "capturedAt": "2026-12-10T11:53:19.424Z",
+  "results": [
+    {
+      "key": "390x844-free-detail",
+      "rootId": "324:1612",
+      "status": "reused",
+      "beforeSha": "197816e92c21e8b0835bf197ce4da2a4321f2ca242f998dd713cabfb537f2a20",
+      "afterSha": "197816e92c21e8b0835bf197ce4da2a4321f2ca242f998dd713cabfb537f2a20",
+      "operations": [
+        {
+          "nodeId": "324:1683",
+          "parentId": "324:1612",
+          "kind": "edge",
+          "name": "reply-action",
+          "after": {
+            "strokeAlign": "INSIDE",
+            "strokes": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.23137255012989044,
+                  "g": 0.3019607961177826,
+                  "b": 0.25882354378700256
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokeTopWeight": 1,
+            "strokeRightWeight": 0,
+            "strokeBottomWeight": 0,
+            "strokeLeftWeight": 0
+          }
+        }
+      ],
+      "createdIds": [],
+      "modifiedIds": []
+    },
+    {
+      "key": "390x844-reserved-detail",
+      "rootId": "324:1689",
+      "status": "skipped",
+      "reason": "previously-fixed-node-edited",
+      "beforeSha": "79d120eee3af8c29368fff0678369af5d4c3693e83a3cdf1ae00fff392013221"
+    },
+    {
+      "key": "360x800-editor-keyboard",
+      "rootId": "324:1891",
+      "status": "reused",
+      "beforeSha": "1d32c4d5d4b554916c3aced504de7371e2934cbace83c5135221bffef3cc5c7a",
+      "afterSha": "1d32c4d5d4b554916c3aced504de7371e2934cbace83c5135221bffef3cc5c7a",
+      "operations": [
+        {
+          "nodeId": "324:1952",
+          "parentId": "324:1891",
+          "kind": "edge",
+          "name": "bottom-action",
+          "after": {
+            "strokeAlign": "INSIDE",
+            "strokes": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.23137255012989044,
+                  "g": 0.3019607961177826,
+                  "b": 0.25882354378700256
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokeTopWeight": 1,
+            "strokeRightWeight": 0,
+            "strokeBottomWeight": 0,
+            "strokeLeftWeight": 0
+          }
+        },
+        {
+          "nodeId": "324:1955",
+          "parentId": "324:1891",
+          "kind": "edge",
+          "name": "keyboard-keys",
+          "after": {
+            "strokeAlign": "INSIDE",
+            "strokes": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.23137255012989044,
+                  "g": 0.3019607961177826,
+                  "b": 0.25882354378700256
+                },
+                "boundVariables": {}
+              }
+            ],
+            "strokeTopWeight": 1,
+            "strokeRightWeight": 0,
+            "strokeBottomWeight": 0,
+            "strokeLeftWeight": 0
+          }
+        }
+      ],
+      "createdIds": [],
+      "modifiedIds": []
+    }
+  ],
+  "evidence": []
+}

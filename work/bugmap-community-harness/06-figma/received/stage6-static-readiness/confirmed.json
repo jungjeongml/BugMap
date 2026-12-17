@@ -1,0 +1,56 @@
+[
+  {
+    "root": "324:1444",
+    "stem": "324-1444",
+    "modes": {
+      "324:1510": "HORIZONTAL",
+      "324:1522": "HORIZONTAL",
+      "324:1534": "HORIZONTAL"
+    },
+    "sha256": "68f9887c959ea9ef2d2ff92507ec669f092c6bf26c88218f2d72f79d937bcc9b"
+  },
+  {
+    "root": "324:1803",
+    "stem": "324-1803",
+    "modes": {
+      "324:1807": "HORIZONTAL"
+    },
+    "sha256": "6ab3ca03334b8b79e208366831caa904bb5a3737ed192a9c891e5562cc15383e"
+  },
+  {
+    "root": "324:2011",
+    "stem": "324-2011",
+    "modes": {
+      "324:2015": "HORIZONTAL"
+    },
+    "sha256": "658b59ff57e03ce4d2a8106363cbb9d8b24eaab4d3923cd46fc5421a80e22ad1"
+  },
+  {
+    "root": "324:2093",
+    "stem": "324-2093",
+    "modes": {
+      "324:2097": "HORIZONTAL",
+      "324:2128": "VERTICAL"
+    },
+    "sha256": "f2f7228980d0c7852382c9cb0604453a8998e2900c86c498e9a5bbc81ebbfd44"
+  },
+  {
+    "root": "324:2214",
+    "stem": "324-2214",
+    "modes": {
+      "324:2218": "HORIZONTAL"
+    },
+    "sha256": "dc70023c864a44e28016d0ed0c7b630e90af2dde6e31fd70e540dcd943b9ba39"
+  },
+  {
+    "root": "334:2871",
+    "stem": "334-2871",
+    "modes": {
+      "343:4563": "VERTICAL",
+      "343:4570": "VERTICAL",
+      "343:4577": "VERTICAL",
+      "343:4582": "VERTICAL"
+    },
+    "sha256": "164d89fdfc3cba31581a5f7b397b372a995d3e52a08ed5dd19e92a9549f3cdc3"
+  }
+]

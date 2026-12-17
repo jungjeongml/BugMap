@@ -1,0 +1,1052 @@
+{
+  "fileKey": null,
+  "documentName": "BugMapHarness",
+  "pageId": "0:1",
+  "exportedAt": "2026-12-10T13:59:47.872Z",
+  "node": {
+    "id": "334:2842",
+    "type": "FRAME",
+    "name": "BugMap 상태 · adoption-list/search-error",
+    "width": 390,
+    "height": 844,
+    "opacity": 1,
+    "rotation": 0,
+    "visible": true,
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0.062745101749897,
+          "g": 0.10980392247438431,
+          "b": 0.08627451211214066
+        },
+        "boundVariables": {}
+      }
+    ],
+    "layoutMode": "NONE",
+    "children": [
+      {
+        "id": "334:2843",
+        "type": "TEXT",
+        "name": "9:41",
+        "width": 54,
+        "height": 20,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "9:41",
+        "fontSize": 14
+      },
+      {
+        "id": "334:2844",
+        "type": "TEXT",
+        "name": "커뮤니티",
+        "width": 358,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "커뮤니티",
+        "fontSize": 16
+      },
+      {
+        "id": "334:2845",
+        "type": "RECTANGLE",
+        "name": "자유게시판",
+        "width": 175,
+        "height": 48,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09803921729326248,
+              "g": 0.16862745583057404,
+              "b": 0.125490203499794
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "334:2846",
+        "type": "TEXT",
+        "name": "자유게시판",
+        "width": 159,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "자유게시판",
+        "fontSize": 15
+      },
+      {
+        "id": "334:2847",
+        "type": "RECTANGLE",
+        "name": "● 분양 게시판",
+        "width": 175,
+        "height": 48,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.18431372940540314,
+              "g": 0.2666666805744171,
+              "b": 0.20000000298023224
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "334:2848",
+        "type": "TEXT",
+        "name": "● 분양 게시판",
+        "width": 159,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.772549033164978,
+              "g": 0.9333333373069763,
+              "b": 0.4745098054409027
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "● 분양 게시판",
+        "fontSize": 15
+      },
+      {
+        "id": "334:2849",
+        "type": "RECTANGLE",
+        "name": "장수풍뎅이",
+        "width": 280,
+        "height": 48,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.10980392247438431,
+              "g": 0.1725490242242813,
+              "b": 0.13725490868091583
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "334:2850",
+        "type": "TEXT",
+        "name": "장수풍뎅이",
+        "width": 264,
+        "height": 24,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "장수풍뎅이",
+        "fontSize": 16
+      },
+      {
+        "id": "334:2851",
+        "type": "RECTANGLE",
+        "name": "필터 2",
+        "width": 70,
+        "height": 48,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09803921729326248,
+              "g": 0.16862745583057404,
+              "b": 0.125490203499794
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "334:2852",
+        "type": "TEXT",
+        "name": "필터 2",
+        "width": 54,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "필터 2",
+        "fontSize": 15
+      },
+      {
+        "id": "334:2861",
+        "type": "TEXT",
+        "name": "최신순",
+        "width": 358,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "최신순",
+        "fontSize": 15
+      },
+      {
+        "id": "334:2862",
+        "type": "RECTANGLE",
+        "name": "글쓰기",
+        "width": 89,
+        "height": 48,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.772549033164978,
+              "g": 0.9333333373069763,
+              "b": 0.4745098054409027
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "334:2863",
+        "type": "TEXT",
+        "name": "글쓰기",
+        "width": 73,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.125490203499794,
+              "g": 0.18039216101169586,
+              "b": 0.07450980693101883
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "글쓰기",
+        "fontSize": 15
+      },
+      {
+        "id": "334:2864",
+        "type": "TEXT",
+        "name": "서울 마포구 · 무료",
+        "width": 358,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "서울 마포구 · 무료",
+        "fontSize": 15
+      },
+      {
+        "id": "334:2865",
+        "type": "RECTANGLE",
+        "name": "조건 지우기",
+        "width": 116,
+        "height": 44,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09803921729326248,
+              "g": 0.16862745583057404,
+              "b": 0.125490203499794
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "334:2866",
+        "type": "TEXT",
+        "name": "조건 지우기",
+        "width": 100,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "조건 지우기",
+        "fontSize": 15
+      },
+      {
+        "id": "334:2867",
+        "type": "TEXT",
+        "name": "검색 결과를 불러오지 못했어요",
+        "width": 358,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "검색 결과를 불러오지 못했어요",
+        "fontSize": 15
+      },
+      {
+        "id": "334:2868",
+        "type": "TEXT",
+        "name": "현재 검색 조건은 그대로예요.",
+        "width": 358,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "현재 검색 조건은 그대로예요.",
+        "fontSize": 15
+      },
+      {
+        "id": "334:2869",
+        "type": "RECTANGLE",
+        "name": "다시 시도",
+        "width": 358,
+        "height": 48,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.772549033164978,
+              "g": 0.9333333373069763,
+              "b": 0.4745098054409027
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "334:2870",
+        "type": "TEXT",
+        "name": "다시 시도",
+        "width": 342,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.125490203499794,
+              "g": 0.18039216101169586,
+              "b": 0.07450980693101883
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "다시 시도",
+        "fontSize": 15
+      },
+      {
+        "id": "343:5059",
+        "type": "FRAME",
+        "name": "주 메뉴",
+        "width": 390,
+        "height": 93,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.07450980693101883,
+              "g": 0.11764705926179886,
+              "b": 0.0941176488995552
+            },
+            "boundVariables": {}
+          }
+        ],
+        "layoutMode": "HORIZONTAL",
+        "children": [
+          {
+            "id": "343:5060",
+            "type": "FRAME",
+            "name": "button",
+            "width": 76.55000305175781,
+            "height": 61,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "VERTICAL",
+            "children": [
+              {
+                "id": "343:5061",
+                "type": "FRAME",
+                "name": "svg",
+                "width": 21,
+                "height": 21,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": false,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "343:5062",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 15.750003814697266,
+                    "height": 15.337756156921387,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  },
+                  {
+                    "id": "343:5063",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 0,
+                    "height": 13.125,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  },
+                  {
+                    "id": "343:5064",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 0,
+                    "height": 13.125,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  }
+                ]
+              },
+              {
+                "id": "343:5065",
+                "type": "FRAME",
+                "name": "지도",
+                "width": 19.020000457763672,
+                "height": 12.640000343322754,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "HORIZONTAL",
+                "children": [
+                  {
+                    "id": "343:5066",
+                    "type": "TEXT",
+                    "name": "지도",
+                    "width": 20,
+                    "height": 13,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.7411764860153198,
+                          "g": 0.8039215803146362,
+                          "b": 0.7607843279838562
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "지도",
+                    "fontSize": 11
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "343:5067",
+            "type": "FRAME",
+            "name": "button",
+            "width": 97.44999694824219,
+            "height": 61,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.18431372940540314,
+                  "g": 0.2666666805744171,
+                  "b": 0.20000000298023224
+                },
+                "boundVariables": {}
+              }
+            ],
+            "layoutMode": "VERTICAL",
+            "children": [
+              {
+                "id": "343:5068",
+                "type": "FRAME",
+                "name": "svg",
+                "width": 21,
+                "height": 21,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": false,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "343:5069",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 14,
+                    "height": 7,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  },
+                  {
+                    "id": "343:5070",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 8.75,
+                    "height": 8.75,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  },
+                  {
+                    "id": "343:5071",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 3.8937506675720215,
+                    "height": 14.26249885559082,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  }
+                ]
+              },
+              {
+                "id": "343:5072",
+                "type": "FRAME",
+                "name": "커뮤니티",
+                "width": 38.029998779296875,
+                "height": 12.640000343322754,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "HORIZONTAL",
+                "children": [
+                  {
+                    "id": "343:5073",
+                    "type": "TEXT",
+                    "name": "커뮤니티",
+                    "width": 39,
+                    "height": 13,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.772549033164978,
+                          "g": 0.9333333373069763,
+                          "b": 0.4745098054409027
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "커뮤니티",
+                    "fontSize": 11
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "343:5074",
+            "type": "FRAME",
+            "name": "button",
+            "width": 76.55000305175781,
+            "height": 61,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "VERTICAL",
+            "children": [
+              {
+                "id": "343:5075",
+                "type": "FRAME",
+                "name": "svg",
+                "width": 21,
+                "height": 21,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": false,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "343:5076",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 17.50002098083496,
+                    "height": 17.500131607055664,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  }
+                ]
+              },
+              {
+                "id": "343:5077",
+                "type": "FRAME",
+                "name": "채팅",
+                "width": 19.020000457763672,
+                "height": 12.640000343322754,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "HORIZONTAL",
+                "children": [
+                  {
+                    "id": "343:5078",
+                    "type": "TEXT",
+                    "name": "채팅",
+                    "width": 20,
+                    "height": 13,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.7411764860153198,
+                          "g": 0.8039215803146362,
+                          "b": 0.7607843279838562
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "채팅",
+                    "fontSize": 11
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "343:5079",
+            "type": "FRAME",
+            "name": "button",
+            "width": 97.44999694824219,
+            "height": 61,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "VERTICAL",
+            "children": [
+              {
+                "id": "343:5080",
+                "type": "FRAME",
+                "name": "svg",
+                "width": 21,
+                "height": 21,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": false,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "343:5081",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 8.75,
+                    "height": 8.75,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  },
+                  {
+                    "id": "343:5082",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 14,
+                    "height": 7,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  }
+                ]
+              },
+              {
+                "id": "343:5083",
+                "type": "FRAME",
+                "name": "마이 페이지",
+                "width": 47.54999923706055,
+                "height": 12.640000343322754,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "HORIZONTAL",
+                "children": [
+                  {
+                    "id": "343:5084",
+                    "type": "TEXT",
+                    "name": "마이",
+                    "width": 20,
+                    "height": 13,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.7411764860153198,
+                          "g": 0.8039215803146362,
+                          "b": 0.7607843279838562
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "마이",
+                    "fontSize": 11
+                  },
+                  {
+                    "id": "343:5085",
+                    "type": "TEXT",
+                    "name": "페이지",
+                    "width": 29,
+                    "height": 13,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.7411764860153198,
+                          "g": 0.8039215803146362,
+                          "b": 0.7607843279838562
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "페이지",
+                    "fontSize": 11
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "341:4100",
+        "type": "RECTANGLE",
+        "name": "home-bar",
+        "width": 112,
+        "height": 4,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.7411764860153198,
+              "g": 0.8039215803146362,
+              "b": 0.7607843279838562
+            },
+            "boundVariables": {}
+          }
+        ]
+      }
+    ]
+  }
+}

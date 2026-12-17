@@ -1,0 +1,1808 @@
+{
+  "fileKey": null,
+  "documentName": "BugMapHarness",
+  "pageId": "0:1",
+  "exportedAt": "2026-12-10T13:13:57.379Z",
+  "node": {
+    "id": "334:3330",
+    "type": "FRAME",
+    "name": "BugMap 상태 · free-editor/keyboard",
+    "width": 360,
+    "height": 800,
+    "opacity": 1,
+    "rotation": 0,
+    "visible": true,
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0.062745101749897,
+          "g": 0.10980392247438431,
+          "b": 0.08627451211214066
+        },
+        "boundVariables": {}
+      }
+    ],
+    "layoutMode": "NONE",
+    "children": [
+      {
+        "id": "334:3331",
+        "type": "TEXT",
+        "name": "9:41",
+        "width": 54,
+        "height": 20,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "9:41",
+        "fontSize": 14
+      },
+      {
+        "id": "334:3332",
+        "type": "RECTANGLE",
+        "name": "뒤로",
+        "width": 62,
+        "height": 48,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.09803921729326248,
+              "g": 0.16862745583057404,
+              "b": 0.125490203499794
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "334:3333",
+        "type": "TEXT",
+        "name": "뒤로",
+        "width": 46,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "뒤로",
+        "fontSize": 15
+      },
+      {
+        "id": "334:3334",
+        "type": "TEXT",
+        "name": "자유글 작성",
+        "width": 256,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "자유글 작성",
+        "fontSize": 16
+      },
+      {
+        "id": "334:3335",
+        "type": "TEXT",
+        "name": "제목",
+        "width": 328,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "제목",
+        "fontSize": 15
+      },
+      {
+        "id": "334:3336",
+        "type": "RECTANGLE",
+        "name": "장수풍뎅이 유충 먹이 질문",
+        "width": 328,
+        "height": 48,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.10980392247438431,
+              "g": 0.1725490242242813,
+              "b": 0.13725490868091583
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "334:3337",
+        "type": "TEXT",
+        "name": "장수풍뎅이 유충 먹이 질문",
+        "width": 312,
+        "height": 24,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "장수풍뎅이 유충 먹이 질문",
+        "fontSize": 16
+      },
+      {
+        "id": "334:3338",
+        "type": "TEXT",
+        "name": "본문",
+        "width": 328,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "본문",
+        "fontSize": 15
+      },
+      {
+        "id": "334:3339",
+        "type": "RECTANGLE",
+        "name": "먹이를 얼마나 자주 바꿔야 할까요?",
+        "width": 328,
+        "height": 132,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.10980392247438431,
+              "g": 0.1725490242242813,
+              "b": 0.13725490868091583
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "334:3340",
+        "type": "TEXT",
+        "name": "먹이를 얼마나 자주 바꿔야 할까요?",
+        "width": 312,
+        "height": 24,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.9529411792755127,
+              "g": 0.9686274528503418,
+              "b": 0.9333333373069763
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "먹이를 얼마나 자주 바꿔야 할까요?",
+        "fontSize": 16
+      },
+      {
+        "id": "334:3341",
+        "type": "RECTANGLE",
+        "name": "저장",
+        "width": 328,
+        "height": 48,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.772549033164978,
+              "g": 0.9333333373069763,
+              "b": 0.4745098054409027
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "334:3342",
+        "type": "TEXT",
+        "name": "저장",
+        "width": 312,
+        "height": 23,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.125490203499794,
+              "g": 0.18039216101169586,
+              "b": 0.07450980693101883
+            },
+            "boundVariables": {}
+          }
+        ],
+        "characters": "저장",
+        "fontSize": 15
+      },
+      {
+        "id": "341:4083",
+        "type": "RECTANGLE",
+        "name": "입력 커서",
+        "width": 1,
+        "height": 16,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.6549019813537598,
+              "g": 0.7333333492279053,
+              "b": 0.6784313917160034
+            },
+            "boundVariables": {}
+          }
+        ]
+      },
+      {
+        "id": "341:4107",
+        "type": "FRAME",
+        "name": "keyboard-keys",
+        "width": 360,
+        "height": 116,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.14901961386203766,
+              "g": 0.20392157137393951,
+              "b": 0.1764705926179886
+            },
+            "boundVariables": {}
+          }
+        ],
+        "layoutMode": "VERTICAL",
+        "children": [
+          {
+            "id": "341:4108",
+            "type": "FRAME",
+            "name": "key-row",
+            "width": 328,
+            "height": 26,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "HORIZONTAL",
+            "children": [
+              {
+                "id": "341:4109",
+                "type": "FRAME",
+                "name": "ㅂ",
+                "width": 29.190000534057617,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4110",
+                    "type": "TEXT",
+                    "name": "ㅂ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅂ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4111",
+                "type": "FRAME",
+                "name": "ㅈ",
+                "width": 29.200000762939453,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4112",
+                    "type": "TEXT",
+                    "name": "ㅈ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅈ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4113",
+                "type": "FRAME",
+                "name": "ㄷ",
+                "width": 29.190000534057617,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4114",
+                    "type": "TEXT",
+                    "name": "ㄷ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㄷ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4115",
+                "type": "FRAME",
+                "name": "ㄱ",
+                "width": 29.200000762939453,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4116",
+                    "type": "TEXT",
+                    "name": "ㄱ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㄱ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4117",
+                "type": "FRAME",
+                "name": "ㅅ",
+                "width": 29.200000762939453,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4118",
+                    "type": "TEXT",
+                    "name": "ㅅ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅅ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4119",
+                "type": "FRAME",
+                "name": "ㅛ",
+                "width": 29.200000762939453,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4120",
+                    "type": "TEXT",
+                    "name": "ㅛ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅛ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4121",
+                "type": "FRAME",
+                "name": "ㅕ",
+                "width": 29.200000762939453,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4122",
+                    "type": "TEXT",
+                    "name": "ㅕ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅕ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4123",
+                "type": "FRAME",
+                "name": "ㅑ",
+                "width": 29.200000762939453,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4124",
+                    "type": "TEXT",
+                    "name": "ㅑ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅑ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4125",
+                "type": "FRAME",
+                "name": "ㅐ",
+                "width": 29.200000762939453,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4126",
+                    "type": "TEXT",
+                    "name": "ㅐ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅐ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4127",
+                "type": "FRAME",
+                "name": "ㅔ",
+                "width": 29.200000762939453,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4128",
+                    "type": "TEXT",
+                    "name": "ㅔ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅔ",
+                    "fontSize": 13
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "341:4129",
+            "type": "FRAME",
+            "name": "key-row",
+            "width": 328,
+            "height": 26,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "HORIZONTAL",
+            "children": [
+              {
+                "id": "341:4130",
+                "type": "FRAME",
+                "name": "ㅁ",
+                "width": 32.880001068115234,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4131",
+                    "type": "TEXT",
+                    "name": "ㅁ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅁ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4132",
+                "type": "FRAME",
+                "name": "ㄴ",
+                "width": 32.88999938964844,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4133",
+                    "type": "TEXT",
+                    "name": "ㄴ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㄴ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4134",
+                "type": "FRAME",
+                "name": "ㅇ",
+                "width": 32.88999938964844,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4135",
+                    "type": "TEXT",
+                    "name": "ㅇ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅇ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4136",
+                "type": "FRAME",
+                "name": "ㄹ",
+                "width": 32.88999938964844,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4137",
+                    "type": "TEXT",
+                    "name": "ㄹ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㄹ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4138",
+                "type": "FRAME",
+                "name": "ㅎ",
+                "width": 32.88999938964844,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4139",
+                    "type": "TEXT",
+                    "name": "ㅎ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅎ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4140",
+                "type": "FRAME",
+                "name": "ㅗ",
+                "width": 32.88999938964844,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4141",
+                    "type": "TEXT",
+                    "name": "ㅗ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅗ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4142",
+                "type": "FRAME",
+                "name": "ㅓ",
+                "width": 32.88999938964844,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4143",
+                    "type": "TEXT",
+                    "name": "ㅓ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅓ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4144",
+                "type": "FRAME",
+                "name": "ㅏ",
+                "width": 32.88999938964844,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4145",
+                    "type": "TEXT",
+                    "name": "ㅏ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅏ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4146",
+                "type": "FRAME",
+                "name": "ㅣ",
+                "width": 32.88999938964844,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4147",
+                    "type": "TEXT",
+                    "name": "ㅣ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅣ",
+                    "fontSize": 13
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "341:4148",
+            "type": "FRAME",
+            "name": "key-row",
+            "width": 328,
+            "height": 26,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "HORIZONTAL",
+            "children": [
+              {
+                "id": "341:4149",
+                "type": "FRAME",
+                "name": "ㅋ",
+                "width": 43.41999816894531,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4150",
+                    "type": "TEXT",
+                    "name": "ㅋ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅋ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4151",
+                "type": "FRAME",
+                "name": "ㅌ",
+                "width": 43.439998626708984,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4152",
+                    "type": "TEXT",
+                    "name": "ㅌ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅌ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4153",
+                "type": "FRAME",
+                "name": "ㅊ",
+                "width": 43.41999816894531,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4154",
+                    "type": "TEXT",
+                    "name": "ㅊ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅊ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4155",
+                "type": "FRAME",
+                "name": "ㅍ",
+                "width": 43.439998626708984,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4156",
+                    "type": "TEXT",
+                    "name": "ㅍ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅍ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4157",
+                "type": "FRAME",
+                "name": "ㅠ",
+                "width": 43.41999816894531,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4158",
+                    "type": "TEXT",
+                    "name": "ㅠ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅠ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4159",
+                "type": "FRAME",
+                "name": "ㅜ",
+                "width": 43.439998626708984,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4160",
+                    "type": "TEXT",
+                    "name": "ㅜ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅜ",
+                    "fontSize": 13
+                  }
+                ]
+              },
+              {
+                "id": "341:4161",
+                "type": "FRAME",
+                "name": "ㅡ",
+                "width": 43.41999816894531,
+                "height": 26,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.18431372940540314,
+                      "g": 0.2666666805744171,
+                      "b": 0.20000000298023224
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "341:4162",
+                    "type": "TEXT",
+                    "name": "ㅡ",
+                    "width": 12,
+                    "height": 19,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "ㅡ",
+                    "fontSize": 13
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

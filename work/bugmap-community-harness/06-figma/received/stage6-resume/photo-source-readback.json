@@ -1,0 +1,127 @@
+{
+  "source": "Cursor Talk to Figma get_node_tree",
+  "file": "BugMapHarness",
+  "pageId": "0:1",
+  "nodes": [
+    {
+      "document": "BugMapHarness",
+      "page": "0:1",
+      "id": "324:1258",
+      "name": "칠성무당벌레",
+      "width": 70,
+      "height": 70,
+      "hash": "e870689269fe61525d01165dc58d439bde332c38",
+      "mode": "FILL"
+    },
+    {
+      "document": "BugMapHarness",
+      "page": "0:1",
+      "id": "324:1270",
+      "name": "넓적사슴벌레",
+      "width": 70,
+      "height": 70,
+      "hash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec",
+      "mode": "FILL"
+    },
+    {
+      "document": "BugMapHarness",
+      "page": "0:1",
+      "id": "324:1282",
+      "name": "왕잠자리",
+      "width": 70,
+      "height": 70,
+      "hash": "584fcb6e2e3f342f7a19eb6816cc7ee548efc5db",
+      "mode": "FILL"
+    },
+    {
+      "document": "BugMapHarness",
+      "page": "0:1",
+      "id": "324:1843",
+      "name": "넓적사슴벌레",
+      "width": 62,
+      "height": 56,
+      "hash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec",
+      "mode": "FILL"
+    },
+    {
+      "document": "BugMapHarness",
+      "page": "0:1",
+      "id": "324:2051",
+      "name": "넓적사슴벌레",
+      "width": 62,
+      "height": 56,
+      "hash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec",
+      "mode": "FILL"
+    },
+    {
+      "document": "BugMapHarness",
+      "page": "0:1",
+      "id": "324:2254",
+      "name": "넓적사슴벌레",
+      "width": 62,
+      "height": 56,
+      "hash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec",
+      "mode": "FILL"
+    },
+    {
+      "document": "BugMapHarness",
+      "page": "0:1",
+      "id": "324:1381",
+      "name": "칠성무당벌레",
+      "width": 65,
+      "height": 65,
+      "hash": "e870689269fe61525d01165dc58d439bde332c38",
+      "mode": "FILL"
+    },
+    {
+      "document": "BugMapHarness",
+      "page": "0:1",
+      "id": "324:1393",
+      "name": "넓적사슴벌레",
+      "width": 65,
+      "height": 65,
+      "hash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec",
+      "mode": "FILL"
+    },
+    {
+      "document": "BugMapHarness",
+      "page": "0:1",
+      "id": "324:1405",
+      "name": "왕잠자리",
+      "width": 65,
+      "height": 65,
+      "hash": "584fcb6e2e3f342f7a19eb6816cc7ee548efc5db",
+      "mode": "FILL"
+    },
+    {
+      "document": "BugMapHarness",
+      "page": "0:1",
+      "id": "324:1504",
+      "name": "칠성무당벌레",
+      "width": 65,
+      "height": 65,
+      "hash": "e870689269fe61525d01165dc58d439bde332c38",
+      "mode": "FILL"
+    },
+    {
+      "document": "BugMapHarness",
+      "page": "0:1",
+      "id": "324:1516",
+      "name": "넓적사슴벌레",
+      "width": 65,
+      "height": 65,
+      "hash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec",
+      "mode": "FILL"
+    },
+    {
+      "document": "BugMapHarness",
+      "page": "0:1",
+      "id": "324:1528",
+      "name": "왕잠자리",
+      "width": 65,
+      "height": 65,
+      "hash": "584fcb6e2e3f342f7a19eb6816cc7ee548efc5db",
+      "mode": "FILL"
+    }
+  ]
+}

@@ -1,0 +1,264 @@
+{
+  "accepted": [
+    {
+      "name": "edit",
+      "root": "334:3460",
+      "count": "1/5장",
+      "created": {
+        "title": "345:5212",
+        "required": "345:5213",
+        "count": "345:5214",
+        "gallery": "345:5215"
+      },
+      "removed": [
+        "334:3468",
+        "334:3469",
+        "334:3470"
+      ],
+      "moved": [
+        [
+          "334:3471",
+          200,
+          215
+        ],
+        [
+          "334:3472",
+          191.5,
+          231.5
+        ],
+        [
+          "334:3473",
+          274,
+          217
+        ],
+        [
+          "334:3474",
+          282,
+          231.5
+        ]
+      ],
+      "stable": {
+        "nativeOutside": true,
+        "exactOutsideGeometry": true,
+        "newReactions": 0,
+        "file": "BugMapHarness",
+        "pageId": "0:1",
+        "rootId": "334:3460"
+      },
+      "pixels": {
+        "width": 390,
+        "height": 844,
+        "channelDeltaThreshold": 16,
+        "changedPixels": 17372,
+        "meaningfulPixels": 10542,
+        "meaningfulFraction": 0.03202697776157492,
+        "maxChannelDelta": 239,
+        "changedPixelBounds": [
+          16,
+          194,
+          373,
+          270
+        ],
+        "meaningfulPixelBounds": [
+          16,
+          194,
+          373,
+          270
+        ],
+        "meaningfulOutsideTarget": 0,
+        "allChangedPixelsOutsideRegion": 0,
+        "region": [
+          12,
+          188,
+          378,
+          272
+        ]
+      },
+      "logs": [
+        "Cloned node \"사진\" with new ID: 345:5212",
+        "Moved node \"사진\" into \"BugMap 상태 · adoption-editor/edit\" at (16, 190.5)",
+        "Cloned node \"사진 필수 표시\" with new ID: 345:5213",
+        "Moved node \"사진 필수 표시\" into \"BugMap 상태 · adoption-editor/edit\" at (56, 192)",
+        "Cloned node \"사진 첨부 수\" with new ID: 345:5214",
+        "Moved node \"사진 첨부 수\" into \"BugMap 상태 · adoption-editor/edit\" at (339, 191.5)",
+        "Updated text content of node \"사진 첨부 수\" to \"1/5장\"",
+        "Cloned node \"사진 첨부\" with new ID: 345:5215",
+        "Moved node \"사진 첨부\" into \"BugMap 상태 · adoption-editor/edit\" at (16, 219)",
+        "Moved node \"사진 1\" to position (200, 215)",
+        "Moved node \"사진 1\" to position (191.5, 231.5)",
+        "Moved node \"제거\" to position (274, 217)",
+        "Moved node \"제거\" to position (282, 231.5)",
+        {
+          "deletion": {
+            "success": true,
+            "nodesDeleted": 3,
+            "nodesFailed": 0,
+            "totalNodes": 3,
+            "results": [
+              {
+                "success": true,
+                "nodeId": "334:3468",
+                "nodeInfo": {
+                  "id": "334:3468",
+                  "name": "사진 1 / 5 · 1장 이상",
+                  "type": "TEXT"
+                }
+              },
+              {
+                "success": true,
+                "nodeId": "334:3469",
+                "nodeInfo": {
+                  "id": "334:3469",
+                  "name": "사진 추가",
+                  "type": "RECTANGLE"
+                }
+              },
+              {
+                "success": true,
+                "nodeId": "334:3470",
+                "nodeInfo": {
+                  "id": "334:3470",
+                  "name": "사진 추가",
+                  "type": "TEXT"
+                }
+              }
+            ],
+            "completedInChunks": 1,
+            "commandId": "cmd_ddhvpoqaxk9z31r6oy6tme"
+          }
+        }
+      ],
+      "crop": "334-3460-photo-crop-pair.png"
+    },
+    {
+      "name": "photo-error",
+      "root": "334:3615",
+      "count": "1/5장",
+      "created": {
+        "title": "345:5224",
+        "required": "345:5225",
+        "count": "345:5226",
+        "gallery": "345:5227"
+      },
+      "removed": [
+        "334:3623",
+        "334:3624",
+        "334:3625"
+      ],
+      "moved": [
+        [
+          "334:3626",
+          200,
+          215
+        ],
+        [
+          "334:3627",
+          191.5,
+          231.5
+        ],
+        [
+          "334:3628",
+          274,
+          217
+        ],
+        [
+          "334:3629",
+          282,
+          231.5
+        ]
+      ],
+      "stable": {
+        "nativeOutside": true,
+        "exactOutsideGeometry": true,
+        "newReactions": 0,
+        "file": "BugMapHarness",
+        "pageId": "0:1",
+        "rootId": "334:3615"
+      },
+      "pixels": {
+        "width": 390,
+        "height": 844,
+        "channelDeltaThreshold": 16,
+        "changedPixels": 17372,
+        "meaningfulPixels": 10542,
+        "meaningfulFraction": 0.03202697776157492,
+        "maxChannelDelta": 239,
+        "changedPixelBounds": [
+          16,
+          194,
+          373,
+          270
+        ],
+        "meaningfulPixelBounds": [
+          16,
+          194,
+          373,
+          270
+        ],
+        "meaningfulOutsideTarget": 0,
+        "allChangedPixelsOutsideRegion": 0,
+        "region": [
+          12,
+          188,
+          378,
+          272
+        ]
+      },
+      "logs": [
+        "Cloned node \"사진\" with new ID: 345:5224",
+        "Moved node \"사진\" into \"BugMap 상태 · adoption-editor/photo-error\" at (16, 190.5)",
+        "Cloned node \"사진 필수 표시\" with new ID: 345:5225",
+        "Moved node \"사진 필수 표시\" into \"BugMap 상태 · adoption-editor/photo-error\" at (56, 192)",
+        "Cloned node \"사진 첨부 수\" with new ID: 345:5226",
+        "Moved node \"사진 첨부 수\" into \"BugMap 상태 · adoption-editor/photo-error\" at (339, 191.5)",
+        "Updated text content of node \"사진 첨부 수\" to \"1/5장\"",
+        "Cloned node \"사진 첨부\" with new ID: 345:5227",
+        "Moved node \"사진 첨부\" into \"BugMap 상태 · adoption-editor/photo-error\" at (16, 219)",
+        "Moved node \"사진 1\" to position (200, 215)",
+        "Moved node \"사진 1\" to position (191.5, 231.5)",
+        "Moved node \"제거\" to position (274, 217)",
+        "Moved node \"제거\" to position (282, 231.5)",
+        {
+          "deletion": {
+            "success": true,
+            "nodesDeleted": 3,
+            "nodesFailed": 0,
+            "totalNodes": 3,
+            "results": [
+              {
+                "success": true,
+                "nodeId": "334:3623",
+                "nodeInfo": {
+                  "id": "334:3623",
+                  "name": "사진 1 / 5 · 1장 이상",
+                  "type": "TEXT"
+                }
+              },
+              {
+                "success": true,
+                "nodeId": "334:3624",
+                "nodeInfo": {
+                  "id": "334:3624",
+                  "name": "사진 추가",
+                  "type": "RECTANGLE"
+                }
+              },
+              {
+                "success": true,
+                "nodeId": "334:3625",
+                "nodeInfo": {
+                  "id": "334:3625",
+                  "name": "사진 추가",
+                  "type": "TEXT"
+                }
+              }
+            ],
+            "completedInChunks": 1,
+            "commandId": "cmd_nurwqjd4yitog8exdcme"
+          }
+        }
+      ],
+      "crop": "334-3615-photo-crop-pair.png"
+    }
+  ]
+}

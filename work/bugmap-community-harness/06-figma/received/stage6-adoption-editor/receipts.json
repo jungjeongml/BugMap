@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-12",
+  "page": "0:1",
+  "fileKey": "Dan8qlRM20XPkk7Mtd5riw",
+  "captures": {
+    "334:3437": {
+      "name": "334-3437-after.png",
+      "sha256": "b98d3c91b930d50efcebf29aa6289e2b6daa5abd91d0fad2a1a5fd73e72f19df"
+    },
+    "334:3460": {
+      "name": "334-3460-after.png",
+      "sha256": "eca1dcd9a300ad8592ab2c795bd853afe32e6c3252615be3d88fca1c183fe89a"
+    },
+    "334:3487": {
+      "name": "334-3487-after.png",
+      "sha256": "0a7339ebcdfaea558776aa109dec11bb6ac54099bbe204cb45b588ee8dcacc81"
+    },
+    "334:3511": {
+      "name": "334-3511-after.png",
+      "sha256": "521fe551d7f5e555d44ec3cfffbb5f9f3b3548e21ed7c16eac0b0450e3d0f7f5"
+    },
+    "334:3557": {
+      "name": "334-3557-after.png",
+      "sha256": "1ac1ae2b366a5d95db34e891add69a37ce353f852e4f0f5a803695caf527e6ab"
+    },
+    "334:3615": {
+      "name": "334-3615-after.png",
+      "sha256": "397898b31a3fe656e9feb405b2e0af2e6e393e44a982ef6b24e68529f5c8d704"
+    },
+    "334:3645": {
+      "name": "334-3645-after.png",
+      "sha256": "0e84a686c76140b0eecbd96e8a754a15bc604446ebaf36fc299cff785fd70894"
+    },
+    "324:2214": {
+      "name": "324-2214-after.png",
+      "sha256": "db364bfbe79b1a4e821428b1cdae453996be9ce32de38a95d15c1da00c80fa2b"
+    },
+    "324:1803": {
+      "name": "324-1803-after.png",
+      "sha256": "943e7e87b500157e816ab3898b4c50e194fa6d625773181d6b581d070ea3b097"
+    },
+    "324:2011": {
+      "name": "324-2011-after.png",
+      "sha256": "ffb69f95a616151760254f174f554caa4c72a8e6190160fa77e0d42b31489c08"
+    }
+  },
+  "archive": {
+    "id": "334:3966",
+    "previous": [
+      "334:3966",
+      "BugMap 상태 · auth-return/restored-editor",
+      15240,
+      9544,
+      390,
+      844
+    ],
+    "position": [
+      21782,
+      10548
+    ],
+    "name": "[보관] 분양글 작성 · 로그인 후 작성 복귀",
+    "previousReactionReferences": [],
+    "identicalPngSha256": "f225c73b16bd0cde27a6357c84db0907a6018e2fc7c9cf188d44986c05463717"
+  }
+}

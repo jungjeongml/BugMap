@@ -1,0 +1,687 @@
+{
+  "target": "BugMapHarness",
+  "pageId": "0:1",
+  "metadata": "live Figma pre/post PNGs, dual native/readback and geometry",
+  "changes": [
+    {
+      "root": "334:2933",
+      "state": "loading",
+      "screen": "adoption-detail",
+      "homeBar": "341:4165",
+      "modified": [
+        "334:2940"
+      ],
+      "created": [
+        "341:4165"
+      ],
+      "edits": [
+        {
+          "type": "fill",
+          "id": "334:2940",
+          "hex": "BDCDC2",
+          "ack": "Set fill color of node \"글을 불러오는 중이에요.\" to RGBA(0.7411764705882353, 0.803921568627451, 0.7607843137254902, 1)"
+        }
+      ],
+      "layerSettings": [
+        {
+          "id": "341:4165",
+          "root": "334:2933",
+          "args": {
+            "name": "home-bar",
+            "x": 139,
+            "y": 832,
+            "width": 112,
+            "height": 4
+          },
+          "fill": "BDCDC2",
+          "radius": 2,
+          "acks": [
+            "Set fill color of node \"home-bar\" to RGBA(0.7411764705882353, 0.803921568627451, 0.7607843137254902, 1)",
+            "Set corner radius of node \"home-bar\" to 2px"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "334:2941",
+      "state": "error",
+      "screen": "adoption-detail",
+      "homeBar": "341:4166",
+      "modified": [
+        "334:2946",
+        "334:2947"
+      ],
+      "created": [
+        "341:4166"
+      ],
+      "edits": [
+        {
+          "type": "fill",
+          "id": "334:2946",
+          "hex": "FBA69C",
+          "ack": "Set fill color of node \"글을 불러오지 못했어요\" to RGBA(0.984313725490196, 0.6509803921568628, 0.611764705882353, 1)"
+        },
+        {
+          "type": "fill",
+          "id": "334:2947",
+          "hex": "BDCDC2",
+          "ack": "Set fill color of node \"다시 시도하거나 이전 화면으로 돌아가세요.\" to RGBA(0.7411764705882353, 0.803921568627451, 0.7607843137254902, 1)"
+        },
+        {
+          "type": "copy",
+          "id": "334:2946",
+          "value": "글을 불러오지 못했어요.",
+          "ack": "Updated text content of node \"글을 불러오지 못했어요\" to \"글을 불러오지 못했어요.\""
+        }
+      ],
+      "layerSettings": [
+        {
+          "id": "341:4166",
+          "root": "334:2941",
+          "args": {
+            "name": "home-bar",
+            "x": 139,
+            "y": 832,
+            "width": 112,
+            "height": 4
+          },
+          "fill": "BDCDC2",
+          "radius": 2,
+          "acks": [
+            "Set fill color of node \"home-bar\" to RGBA(0.7411764705882353, 0.803921568627451, 0.7607843137254902, 1)",
+            "Set corner radius of node \"home-bar\" to 2px"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "334:2952",
+      "state": "unavailable",
+      "screen": "adoption-detail",
+      "homeBar": "341:4163",
+      "modified": [
+        "334:2958",
+        "334:2957"
+      ],
+      "created": [
+        "341:4163"
+      ],
+      "edits": [
+        {
+          "type": "fill",
+          "id": "334:2958",
+          "hex": "BDCDC2",
+          "ack": "Set fill color of node \"삭제되었거나 접근할 수 없는 글이에요.\" to RGBA(0.7411764705882353, 0.803921568627451, 0.7607843137254902, 1)"
+        },
+        {
+          "type": "copy",
+          "id": "334:2957",
+          "value": "이 글을 열 수 없어요.",
+          "ack": "Updated text content of node \"이 글을 열 수 없어요\" to \"이 글을 열 수 없어요.\""
+        }
+      ],
+      "layerSettings": [
+        {
+          "id": "341:4163",
+          "root": "334:2952",
+          "args": {
+            "name": "home-bar",
+            "x": 139,
+            "y": 832,
+            "width": 112,
+            "height": 4
+          },
+          "fill": "BDCDC2",
+          "radius": 2,
+          "acks": [
+            "Set fill color of node \"home-bar\" to RGBA(0.7411764705882353, 0.803921568627451, 0.7607843137254902, 1)",
+            "Set corner radius of node \"home-bar\" to 2px"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "334:3165",
+      "state": "available",
+      "screen": "adoption-detail",
+      "homeBar": "341:4164",
+      "modified": [],
+      "created": [
+        "341:4164",
+        "341:4167"
+      ],
+      "edits": [],
+      "layerSettings": [
+        {
+          "id": "341:4164",
+          "root": "334:3165",
+          "args": {
+            "name": "home-bar",
+            "x": 139,
+            "y": 832,
+            "width": 112,
+            "height": 4
+          },
+          "fill": "BDCDC2",
+          "radius": 2,
+          "acks": [
+            "Set fill color of node \"home-bar\" to RGBA(0.7411764705882353, 0.803921568627451, 0.7607843137254902, 1)",
+            "Set corner radius of node \"home-bar\" to 2px"
+          ]
+        },
+        {
+          "id": "341:4167",
+          "root": "334:3165",
+          "args": {
+            "name": "상세 하단 영역",
+            "x": 0,
+            "y": 751,
+            "width": 390,
+            "height": 93
+          },
+          "fill": "152219",
+          "index": 13,
+          "acks": [
+            "Set fill color of node \"상세 하단 영역\" to RGBA(0.08235294117647059, 0.13333333333333333, 0.09803921568627451, 1)",
+            "Moved node \"상세 하단 영역\" into \"BugMap 상태 · adoption-detail/available\" at (0, 751)"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "334:3181",
+      "state": "reserved",
+      "screen": "adoption-detail",
+      "homeBar": "341:4336",
+      "modified": [],
+      "created": [
+        "341:4336",
+        "341:4397"
+      ],
+      "edits": [],
+      "layerSettings": [
+        {
+          "id": "341:4336",
+          "root": "334:3181",
+          "args": {
+            "name": "home-bar",
+            "x": 124,
+            "y": 788,
+            "width": 112,
+            "height": 4
+          },
+          "fill": "BDCDC2",
+          "radius": 2,
+          "acks": [
+            "Set fill color of node \"home-bar\" to RGBA(0.7411764705882353, 0.803921568627451, 0.7607843137254902, 1)",
+            "Set corner radius of node \"home-bar\" to 2px"
+          ]
+        },
+        {
+          "id": "341:4397",
+          "root": "334:3181",
+          "args": {
+            "name": "상세 하단 영역",
+            "x": 0,
+            "y": 707,
+            "width": 360,
+            "height": 93
+          },
+          "fill": "152219",
+          "index": 13,
+          "acks": [
+            "Set fill color of node \"상세 하단 영역\" to RGBA(0.08235294117647059, 0.13333333333333333, 0.09803921568627451, 1)",
+            "Moved node \"상세 하단 영역\" into \"BugMap 상태 · adoption-detail/reserved\" at (0, 707)"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "334:3197",
+      "state": "complete",
+      "screen": "adoption-detail",
+      "homeBar": "341:4396",
+      "modified": [
+        "334:3211"
+      ],
+      "created": [
+        "341:4396",
+        "341:4454"
+      ],
+      "edits": [
+        {
+          "type": "fill",
+          "id": "334:3211",
+          "hex": "BDCDC2",
+          "ack": "Set fill color of node \"분양이 완료된 글이에요.\" to RGBA(0.7411764705882353, 0.803921568627451, 0.7607843137254902, 1)"
+        }
+      ],
+      "layerSettings": [
+        {
+          "id": "341:4396",
+          "root": "334:3197",
+          "args": {
+            "name": "home-bar",
+            "x": 139,
+            "y": 832,
+            "width": 112,
+            "height": 4
+          },
+          "fill": "BDCDC2",
+          "radius": 2,
+          "acks": [
+            "Set fill color of node \"home-bar\" to RGBA(0.7411764705882353, 0.803921568627451, 0.7607843137254902, 1)",
+            "Set corner radius of node \"home-bar\" to 2px"
+          ]
+        },
+        {
+          "id": "341:4454",
+          "root": "334:3197",
+          "args": {
+            "name": "상세 하단 영역",
+            "x": 0,
+            "y": 751,
+            "width": 390,
+            "height": 93
+          },
+          "fill": "152219",
+          "index": 13,
+          "acks": [
+            "Set fill color of node \"상세 하단 영역\" to RGBA(0.08235294117647059, 0.13333333333333333, 0.09803921568627451, 1)",
+            "Moved node \"상세 하단 영역\" into \"BugMap 상태 · adoption-detail/complete\" at (0, 751)"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "334:3212",
+      "state": "author",
+      "screen": "adoption-detail",
+      "homeBar": "341:4337",
+      "modified": [
+        "334:3226"
+      ],
+      "created": [
+        "341:4337",
+        "341:4394"
+      ],
+      "edits": [
+        {
+          "type": "fill",
+          "id": "334:3226",
+          "hex": "1C2C23",
+          "ack": "Set fill color of node \"예약 중으로 변경\" to RGBA(0.10980392156862745, 0.17254901960784313, 0.13725490196078433, 1)"
+        },
+        {
+          "type": "stroke",
+          "id": "334:3226",
+          "hex": "698172",
+          "ack": "Set stroke color of node \"예약 중으로 변경\" to RGBA(0.4117647058823529, 0.5058823529411764, 0.4470588235294118, 1) with weight 1"
+        }
+      ],
+      "layerSettings": [
+        {
+          "id": "341:4337",
+          "root": "334:3212",
+          "args": {
+            "name": "home-bar",
+            "x": 139,
+            "y": 832,
+            "width": 112,
+            "height": 4
+          },
+          "fill": "BDCDC2",
+          "radius": 2,
+          "acks": [
+            "Set fill color of node \"home-bar\" to RGBA(0.7411764705882353, 0.803921568627451, 0.7607843137254902, 1)",
+            "Set corner radius of node \"home-bar\" to 2px"
+          ]
+        },
+        {
+          "id": "341:4394",
+          "root": "334:3212",
+          "args": {
+            "name": "상세 하단 영역",
+            "x": 0,
+            "y": 751,
+            "width": 390,
+            "height": 93
+          },
+          "fill": "152219",
+          "index": 13,
+          "acks": [
+            "Set fill color of node \"상세 하단 영역\" to RGBA(0.08235294117647059, 0.13333333333333333, 0.09803921568627451, 1)",
+            "Moved node \"상세 하단 영역\" into \"BugMap 상태 · adoption-detail/author\" at (0, 751)"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "334:3228",
+      "state": "author-reserved",
+      "screen": "adoption-detail",
+      "homeBar": "341:4395",
+      "modified": [
+        "334:3242"
+      ],
+      "created": [
+        "341:4395",
+        "341:4455"
+      ],
+      "edits": [
+        {
+          "type": "fill",
+          "id": "334:3242",
+          "hex": "1C2C23",
+          "ack": "Set fill color of node \"분양 완료로 변경\" to RGBA(0.10980392156862745, 0.17254901960784313, 0.13725490196078433, 1)"
+        },
+        {
+          "type": "stroke",
+          "id": "334:3242",
+          "hex": "698172",
+          "ack": "Set stroke color of node \"분양 완료로 변경\" to RGBA(0.4117647058823529, 0.5058823529411764, 0.4470588235294118, 1) with weight 1"
+        }
+      ],
+      "layerSettings": [
+        {
+          "id": "341:4395",
+          "root": "334:3228",
+          "args": {
+            "name": "home-bar",
+            "x": 139,
+            "y": 832,
+            "width": 112,
+            "height": 4
+          },
+          "fill": "BDCDC2",
+          "radius": 2,
+          "acks": [
+            "Set fill color of node \"home-bar\" to RGBA(0.7411764705882353, 0.803921568627451, 0.7607843137254902, 1)",
+            "Set corner radius of node \"home-bar\" to 2px"
+          ]
+        },
+        {
+          "id": "341:4455",
+          "root": "334:3228",
+          "args": {
+            "name": "상세 하단 영역",
+            "x": 0,
+            "y": 751,
+            "width": 390,
+            "height": 93
+          },
+          "fill": "152219",
+          "index": 13,
+          "acks": [
+            "Set fill color of node \"상세 하단 영역\" to RGBA(0.08235294117647059, 0.13333333333333333, 0.09803921568627451, 1)",
+            "Moved node \"상세 하단 영역\" into \"BugMap 상태 · adoption-detail/author-reserved\" at (0, 751)"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "334:3244",
+      "state": "change-confirm",
+      "screen": "adoption-detail",
+      "homeBar": "341:4456",
+      "modified": [
+        "334:3257",
+        "334:3260",
+        "334:3261"
+      ],
+      "created": [
+        "341:4456",
+        "341:4462"
+      ],
+      "edits": [
+        {
+          "type": "fill",
+          "id": "334:3257",
+          "hex": "BDCDC2",
+          "ack": "Set fill color of node \"완료된 글은 새 문의를 받을 수 없어요.\" to RGBA(0.7411764705882353, 0.803921568627451, 0.7607843137254902, 1)"
+        },
+        {
+          "type": "fill",
+          "id": "334:3260",
+          "hex": "C5EE79",
+          "ack": "Set fill color of node \"완료로 변경\" to RGBA(0.7725490196078432, 0.9333333333333333, 0.4745098039215686, 1)"
+        },
+        {
+          "type": "fill",
+          "id": "334:3261",
+          "hex": "202E13",
+          "ack": "Set fill color of node \"완료로 변경\" to RGBA(0.12549019607843137, 0.1803921568627451, 0.07450980392156863, 1)"
+        },
+        {
+          "type": "stroke",
+          "id": "334:3260",
+          "hex": "C5EE79",
+          "ack": "Set stroke color of node \"완료로 변경\" to RGBA(0.7725490196078432, 0.9333333333333333, 0.4745098039215686, 1) with weight 1"
+        }
+      ],
+      "layerSettings": [
+        {
+          "id": "341:4456",
+          "root": "334:3244",
+          "args": {
+            "name": "home-bar",
+            "x": 139,
+            "y": 832,
+            "width": 112,
+            "height": 4
+          },
+          "fill": "BDCDC2",
+          "radius": 2,
+          "acks": [
+            "Set fill color of node \"home-bar\" to RGBA(0.7411764705882353, 0.803921568627451, 0.7607843137254902, 1)",
+            "Set corner radius of node \"home-bar\" to 2px"
+          ]
+        },
+        {
+          "id": "341:4462",
+          "root": "334:3244",
+          "args": {
+            "name": "상태 변경 확인 영역",
+            "x": 0,
+            "y": 509,
+            "width": 390,
+            "height": 149
+          },
+          "fill": "192B20",
+          "radius": 12,
+          "index": 11,
+          "acks": [
+            "Set fill color of node \"상태 변경 확인 영역\" to RGBA(0.09803921568627451, 0.16862745098039217, 0.12549019607843137, 1)",
+            "Set corner radius of node \"상태 변경 확인 영역\" to 12px",
+            "Moved node \"상태 변경 확인 영역\" into \"BugMap 상태 · adoption-detail/change-confirm\" at (0, 509)"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "334:3262",
+      "state": "change-loading",
+      "screen": "adoption-detail",
+      "homeBar": "341:4458",
+      "modified": [
+        "334:3274",
+        "334:3275"
+      ],
+      "created": [
+        "341:4458",
+        "341:4464"
+      ],
+      "edits": [
+        {
+          "type": "fill",
+          "id": "334:3274",
+          "hex": "26342D",
+          "ack": "Set fill color of node \"분양 상태 변경 중\" to RGBA(0.14901960784313725, 0.20392156862745098, 0.17647058823529413, 1)"
+        },
+        {
+          "type": "fill",
+          "id": "334:3275",
+          "hex": "A7BBAD",
+          "ack": "Set fill color of node \"분양 상태 변경 중\" to RGBA(0.6549019607843137, 0.7333333333333333, 0.6784313725490196, 1)"
+        },
+        {
+          "type": "stroke",
+          "id": "334:3274",
+          "hex": "26342D",
+          "ack": "Set stroke color of node \"분양 상태 변경 중\" to RGBA(0.14901960784313725, 0.20392156862745098, 0.17647058823529413, 1) with weight 1"
+        }
+      ],
+      "layerSettings": [
+        {
+          "id": "341:4458",
+          "root": "334:3262",
+          "args": {
+            "name": "home-bar",
+            "x": 139,
+            "y": 832,
+            "width": 112,
+            "height": 4
+          },
+          "fill": "BDCDC2",
+          "radius": 2,
+          "acks": [
+            "Set fill color of node \"home-bar\" to RGBA(0.7411764705882353, 0.803921568627451, 0.7607843137254902, 1)",
+            "Set corner radius of node \"home-bar\" to 2px"
+          ]
+        },
+        {
+          "id": "341:4464",
+          "root": "334:3262",
+          "args": {
+            "name": "상세 하단 영역",
+            "x": 0,
+            "y": 751,
+            "width": 390,
+            "height": 93
+          },
+          "fill": "152219",
+          "index": 11,
+          "acks": [
+            "Set fill color of node \"상세 하단 영역\" to RGBA(0.08235294117647059, 0.13333333333333333, 0.09803921568627451, 1)",
+            "Moved node \"상세 하단 영역\" into \"BugMap 상태 · adoption-detail/change-loading\" at (0, 751)"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "334:3276",
+      "state": "change-error",
+      "screen": "adoption-detail",
+      "homeBar": "341:4457",
+      "modified": [
+        "334:3288"
+      ],
+      "created": [
+        "341:4457",
+        "341:4465"
+      ],
+      "edits": [
+        {
+          "type": "fill",
+          "id": "334:3288",
+          "hex": "FBA69C",
+          "ack": "Set fill color of node \"상태를 변경하지 못했어요.\" to RGBA(0.984313725490196, 0.6509803921568628, 0.611764705882353, 1)"
+        }
+      ],
+      "layerSettings": [
+        {
+          "id": "341:4457",
+          "root": "334:3276",
+          "args": {
+            "name": "home-bar",
+            "x": 139,
+            "y": 832,
+            "width": 112,
+            "height": 4
+          },
+          "fill": "BDCDC2",
+          "radius": 2,
+          "acks": [
+            "Set fill color of node \"home-bar\" to RGBA(0.7411764705882353, 0.803921568627451, 0.7607843137254902, 1)",
+            "Set corner radius of node \"home-bar\" to 2px"
+          ]
+        },
+        {
+          "id": "341:4465",
+          "root": "334:3276",
+          "args": {
+            "name": "상세 하단 영역",
+            "x": 0,
+            "y": 751,
+            "width": 390,
+            "height": 93
+          },
+          "fill": "152219",
+          "index": 12,
+          "acks": [
+            "Set fill color of node \"상세 하단 영역\" to RGBA(0.08235294117647059, 0.13333333333333333, 0.09803921568627451, 1)",
+            "Moved node \"상세 하단 영역\" into \"BugMap 상태 · adoption-detail/change-error\" at (0, 751)"
+          ]
+        }
+      ]
+    },
+    {
+      "root": "334:3291",
+      "state": "change-success",
+      "screen": "adoption-detail",
+      "homeBar": "341:4459",
+      "modified": [
+        "334:3303"
+      ],
+      "created": [
+        "341:4459",
+        "341:4463"
+      ],
+      "edits": [
+        {
+          "type": "fill",
+          "id": "334:3303",
+          "hex": "C5EE79",
+          "ack": "Set fill color of node \"분양 상태를 완료로 변경했어요.\" to RGBA(0.7725490196078432, 0.9333333333333333, 0.4745098039215686, 1)"
+        }
+      ],
+      "layerSettings": [
+        {
+          "id": "341:4459",
+          "root": "334:3291",
+          "args": {
+            "name": "home-bar",
+            "x": 139,
+            "y": 832,
+            "width": 112,
+            "height": 4
+          },
+          "fill": "BDCDC2",
+          "radius": 2,
+          "acks": [
+            "Set fill color of node \"home-bar\" to RGBA(0.7411764705882353, 0.803921568627451, 0.7607843137254902, 1)",
+            "Set corner radius of node \"home-bar\" to 2px"
+          ]
+        },
+        {
+          "id": "341:4463",
+          "root": "334:3291",
+          "args": {
+            "name": "상세 하단 영역",
+            "x": 0,
+            "y": 751,
+            "width": 390,
+            "height": 93
+          },
+          "fill": "152219",
+          "index": 11,
+          "acks": [
+            "Set fill color of node \"상세 하단 영역\" to RGBA(0.08235294117647059, 0.13333333333333333, 0.09803921568627451, 1)",
+            "Moved node \"상세 하단 영역\" into \"BugMap 상태 · adoption-detail/change-success\" at (0, 751)"
+          ]
+        }
+      ]
+    }
+  ],
+  "errors": []
+}

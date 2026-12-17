@@ -1,0 +1,5 @@
+id,stage,status,finding,evidence,next_step
+F-01,6,open,"현재 Auto Layout 444건, 고정 뷰포트와 벡터 전용 SVG 294개 별도 기록",figma-lint.json,첫 구현의 텍스트·목록·폼 콘텐츠부터 라이브 상태와 정적 캡처를 확인한다.
+S-01,7,pending-approval,동일 렌더러로 갱신한 목록 기준 PNG 네 장에 대해 공식 웹 검사 위반 0건,local-baseline-refresh/review.md,변경된 기준 캡처로 5단계 사람 재승인을 기록한다.
+S-02,7,open,이전 사진 선택 334:3589가 활성 상태 매핑에 남아 있음,../06-figma/node-map.json,승인 상태표와 시안 보관 범위를 일치시킨다.
+S-03,7,pending,사람 검토 및 승인 기록 대기,report.md,6단계와 정적 웹 검사를 통과한 이후 사람이 현재 보고서를 검토한다.

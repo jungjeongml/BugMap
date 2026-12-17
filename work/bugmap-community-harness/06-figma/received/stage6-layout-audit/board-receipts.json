@@ -1,0 +1,467 @@
+{
+  "free": [
+    {
+      "nodeId": "324:952",
+      "rootId": "324:904",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 324,
+        "height": 64.91000366210938,
+        "itemSpacing": 3
+      },
+      "acknowledgments": [
+        "Set layout mode of frame \"card-main\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"card-main\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card-main\""
+      ],
+      "matchedNative": true,
+      "matchedGeometry": true,
+      "matchedPng": true
+    },
+    {
+      "nodeId": "324:970",
+      "rootId": "324:904",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 324,
+        "height": 64.91000366210938,
+        "itemSpacing": 3
+      },
+      "acknowledgments": [
+        "Set layout mode of frame \"card-main\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"card-main\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card-main\""
+      ],
+      "matchedNative": true,
+      "matchedGeometry": true,
+      "matchedPng": true
+    },
+    {
+      "nodeId": "324:988",
+      "rootId": "324:904",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 324,
+        "height": 64.91000366210938,
+        "itemSpacing": 3
+      },
+      "acknowledgments": [
+        "Set layout mode of frame \"card-main\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"card-main\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card-main\""
+      ],
+      "matchedNative": true,
+      "matchedGeometry": true,
+      "matchedPng": true
+    },
+    {
+      "nodeId": "324:1006",
+      "rootId": "324:904",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 324,
+        "height": 64.91000366210938,
+        "itemSpacing": 3
+      },
+      "acknowledgments": [
+        "Set layout mode of frame \"card-main\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"card-main\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card-main\""
+      ],
+      "matchedNative": true,
+      "matchedGeometry": true,
+      "matchedPng": true
+    },
+    {
+      "nodeId": "324:1099",
+      "rootId": "324:1051",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 306,
+        "height": 64.91000366210938,
+        "itemSpacing": 3
+      },
+      "acknowledgments": [
+        "Set layout mode of frame \"card-main\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"card-main\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card-main\""
+      ],
+      "matchedNative": true,
+      "matchedGeometry": true,
+      "matchedPng": true
+    },
+    {
+      "nodeId": "324:1117",
+      "rootId": "324:1051",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 306,
+        "height": 64.91000366210938,
+        "itemSpacing": 3
+      },
+      "acknowledgments": [
+        "Set layout mode of frame \"card-main\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"card-main\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card-main\""
+      ],
+      "matchedNative": true,
+      "matchedGeometry": true,
+      "matchedPng": true
+    },
+    {
+      "nodeId": "324:1135",
+      "rootId": "324:1051",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 306,
+        "height": 64.91000366210938,
+        "itemSpacing": 3
+      },
+      "acknowledgments": [
+        "Set layout mode of frame \"card-main\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"card-main\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card-main\""
+      ],
+      "matchedNative": true,
+      "matchedGeometry": true,
+      "matchedPng": true
+    },
+    {
+      "nodeId": "324:1153",
+      "rootId": "324:1051",
+      "settings": {
+        "layoutMode": "VERTICAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "width": 306,
+        "height": 64.91000366210938,
+        "itemSpacing": 3
+      },
+      "acknowledgments": [
+        "Set layout mode of frame \"card-main\" to VERTICAL with NO_WRAP",
+        "Updated spacing for frame \"card-main\": itemSpacing=3",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card-main\""
+      ],
+      "matchedNative": true,
+      "matchedGeometry": true,
+      "matchedPng": true
+    }
+  ],
+  "outer": [
+    {
+      "nodeId": "324:1257",
+      "rootId": "324:1198",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 94,
+        "itemSpacing": 11,
+        "paddingLeft": 12,
+        "paddingRight": 12,
+        "paddingTop": 11,
+        "paddingBottom": 11,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER"
+      },
+      "acknowledgments": [
+        "Set layout mode of frame \"card\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"card\": itemSpacing=11",
+        "Set padding (top: 11, right: 12, bottom: 11, left: 12) for frame \"card\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"card\""
+      ],
+      "nativeOtherFieldsIdentical": true,
+      "geometryIdentical": true,
+      "pngIdentical": true
+    },
+    {
+      "nodeId": "324:1269",
+      "rootId": "324:1198",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 94,
+        "itemSpacing": 11,
+        "paddingLeft": 12,
+        "paddingRight": 12,
+        "paddingTop": 11,
+        "paddingBottom": 11,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER"
+      },
+      "acknowledgments": [
+        "Set layout mode of frame \"card\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"card\": itemSpacing=11",
+        "Set padding (top: 11, right: 12, bottom: 11, left: 12) for frame \"card\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"card\""
+      ],
+      "nativeOtherFieldsIdentical": true,
+      "geometryIdentical": true,
+      "pngIdentical": true
+    },
+    {
+      "nodeId": "324:1281",
+      "rootId": "324:1198",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 350,
+        "height": 94,
+        "itemSpacing": 11,
+        "paddingLeft": 12,
+        "paddingRight": 12,
+        "paddingTop": 11,
+        "paddingBottom": 11,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER"
+      },
+      "acknowledgments": [
+        "Set layout mode of frame \"card\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"card\": itemSpacing=11",
+        "Set padding (top: 11, right: 12, bottom: 11, left: 12) for frame \"card\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"card\""
+      ],
+      "nativeOtherFieldsIdentical": true,
+      "geometryIdentical": true,
+      "pngIdentical": true
+    },
+    {
+      "nodeId": "324:1380",
+      "rootId": "324:1321",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 328,
+        "height": 94,
+        "itemSpacing": 11,
+        "paddingLeft": 10,
+        "paddingRight": 10,
+        "paddingTop": 12.25,
+        "paddingBottom": 12.25,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER"
+      },
+      "acknowledgments": [
+        "Set layout mode of frame \"card\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"card\": itemSpacing=11",
+        "Set padding (top: 12.25, right: 10, bottom: 12.25, left: 10) for frame \"card\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"card\""
+      ],
+      "nativeOtherFieldsIdentical": true,
+      "geometryIdentical": true,
+      "pngIdentical": true
+    },
+    {
+      "nodeId": "324:1392",
+      "rootId": "324:1321",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 328,
+        "height": 94,
+        "itemSpacing": 11,
+        "paddingLeft": 10,
+        "paddingRight": 10,
+        "paddingTop": 12.25,
+        "paddingBottom": 12.25,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER"
+      },
+      "acknowledgments": [
+        "Set layout mode of frame \"card\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"card\": itemSpacing=11",
+        "Set padding (top: 12.25, right: 10, bottom: 12.25, left: 10) for frame \"card\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"card\""
+      ],
+      "nativeOtherFieldsIdentical": true,
+      "geometryIdentical": true,
+      "pngIdentical": true
+    },
+    {
+      "nodeId": "324:1404",
+      "rootId": "324:1321",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "width": 328,
+        "height": 94,
+        "itemSpacing": 11,
+        "paddingLeft": 10,
+        "paddingRight": 10,
+        "paddingTop": 12.25,
+        "paddingBottom": 12.25,
+        "primaryAxisAlignItems": "MIN",
+        "counterAxisAlignItems": "CENTER"
+      },
+      "acknowledgments": [
+        "Set layout mode of frame \"card\" to HORIZONTAL with NO_WRAP",
+        "Updated spacing for frame \"card\": itemSpacing=11",
+        "Set padding (top: 12.25, right: 10, bottom: 12.25, left: 10) for frame \"card\"",
+        "Set axis alignment (primary: MIN, counter: CENTER) for frame \"card\""
+      ],
+      "nativeOtherFieldsIdentical": true,
+      "geometryIdentical": true,
+      "pngIdentical": true
+    }
+  ],
+  "additional": [
+    {
+      "rootId": "324:1198",
+      "nodeId": "324:1230",
+      "name": "search-line",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 8,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "nativeOtherFieldsIdentical": true,
+      "rootGeometryIdentical": true,
+      "pngIdentical": true
+    },
+    {
+      "rootId": "324:1321",
+      "nodeId": "324:1353",
+      "name": "search-line",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 8,
+        "paddingTop": 0,
+        "paddingRight": 0,
+        "paddingBottom": 0,
+        "paddingLeft": 0
+      },
+      "nativeOtherFieldsIdentical": true,
+      "rootGeometryIdentical": true,
+      "pngIdentical": true
+    },
+    {
+      "rootId": "324:1198",
+      "nodeId": "324:1223",
+      "name": "board tabs",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 2,
+        "paddingTop": 2,
+        "paddingRight": 2,
+        "paddingBottom": 2,
+        "paddingLeft": 2
+      },
+      "nativeOtherFieldsIdentical": true,
+      "rootGeometryIdentical": true,
+      "pngIdentical": true
+    },
+    {
+      "rootId": "324:1321",
+      "nodeId": "324:1346",
+      "name": "board tabs",
+      "settings": {
+        "layoutMode": "HORIZONTAL",
+        "layoutWrap": "NO_WRAP",
+        "layoutSizingHorizontal": "FIXED",
+        "layoutSizingVertical": "FIXED",
+        "itemSpacing": 2,
+        "paddingTop": 2,
+        "paddingRight": 2,
+        "paddingBottom": 2,
+        "paddingLeft": 2
+      },
+      "nativeOtherFieldsIdentical": true,
+      "rootGeometryIdentical": true,
+      "pngIdentical": true
+    }
+  ],
+  "restoredPartial": {
+    "id": "324:929",
+    "root": "324:904",
+    "ops": [
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Updated spacing for frame \"게시판\": itemSpacing=0"
+          }
+        ]
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Set padding (top: 0, right: 0, bottom: 0, left: 0) for frame \"게시판\""
+          }
+        ]
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Set layout mode of frame \"게시판\" to NONE"
+          }
+        ]
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Resized node \"게시판\" to width 350 and height 50"
+          }
+        ]
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Moved node \"자유게시판\" to position (3, 3)"
+          }
+        ]
+      },
+      {
+        "content": [
+          {
+            "type": "text",
+            "text": "Moved node \"분양 게시판\" to position (176, 3)"
+          }
+        ]
+      }
+    ],
+    "proof": {
+      "matchedNative": true,
+      "matchedGeometry": true,
+      "matchedPng": true
+    }
+  }
+}

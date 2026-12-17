@@ -1,0 +1,25 @@
+{
+  "results": {
+    "search": {
+      "topVsScrolled": 0,
+      "beforeVsAfter": 0,
+      "beforeVsFilterClose": 0
+    },
+    "filters": {
+      "topVsScrolled": 0,
+      "beforeVsAfter": 0,
+      "beforeVsFilterClose": 0
+    },
+    "cards": {
+      "topVsScrolled": 45367,
+      "beforeVsAfter": 0,
+      "beforeVsFilterClose": 0
+    }
+  },
+  "captures": {
+    "06-filtered-top": "2f1436a8189a3dd9841fcef78301590e25644e38b709b9052a9a0e7ac499a72d",
+    "07-before-detail": "797a4ad2de2fd487a55af4097aa6e244e882a9291e33f957eea09d5c1c687cc8",
+    "09-after-return": "797a4ad2de2fd487a55af4097aa6e244e882a9291e33f957eea09d5c1c687cc8",
+    "11-after-filter-close": "797a4ad2de2fd487a55af4097aa6e244e882a9291e33f957eea09d5c1c687cc8"
+  }
+}

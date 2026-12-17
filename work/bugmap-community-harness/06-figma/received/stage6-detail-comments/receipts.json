@@ -1,0 +1,200 @@
+{
+  "export": {
+    "liveRootCount": 97,
+    "nodeCount": 4474,
+    "firstRead": "2026-12-11T16:32:13.749Z",
+    "lastRead": "2026-12-11T16:35:33.823Z",
+    "pageId": "0:1",
+    "updatedImageBindings": [
+      {
+        "nodeId": "373:1429",
+        "fillIndex": 0,
+        "asset": "assets/photos/stag-beetle.png",
+        "imageHash": "b7e7ef8c9c1088cf74cc97ad40777441513ce3ec"
+      },
+      {
+        "nodeId": "373:1430",
+        "fillIndex": 0,
+        "asset": "assets/photos/ladybird.png",
+        "imageHash": "e870689269fe61525d01165dc58d439bde332c38"
+      },
+      {
+        "nodeId": "373:1431",
+        "fillIndex": 0,
+        "asset": "assets/photos/dragonfly.png",
+        "imageHash": "584fcb6e2e3f342f7a19eb6816cc7ee548efc5db"
+      },
+      {
+        "nodeId": "373:1432",
+        "fillIndex": 0,
+        "asset": "assets/photos/stag-beetle-detail-358x196.png",
+        "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+      },
+      {
+        "nodeId": "373:1433",
+        "fillIndex": 0,
+        "asset": "assets/photos/stag-beetle-detail-328x196.png",
+        "imageHash": "7b5ed5b1fcd1e9e94bc42b88e53a2d4ea37e06ba"
+      }
+    ],
+    "archivedImageBindings": [
+      {
+        "nodeId": "334:3977",
+        "fillIndex": 0,
+        "asset": "assets/photos/stag-beetle-editor.png",
+        "imageHash": "c54fc6746f033e9aee004256f1bb6682b4d2bbf3"
+      }
+    ],
+    "unmatchedImageSlots": [],
+    "archivedRoots": [
+      "334:3966"
+    ],
+    "source": "Cursor Talk to Figma get_node_tree; Page 1 verified root-by-root"
+  },
+  "captures": {
+    "334:3165": {
+      "screen": "adoption-detail",
+      "state": "available",
+      "width": 390,
+      "height": 844,
+      "sha256": "5f32943d127bd94f5c6b0c18be31aeb2c374a04aacb410b3dd539946050457a0",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3165-after.png"
+    },
+    "334:3181": {
+      "screen": "adoption-detail",
+      "state": "reserved",
+      "width": 360,
+      "height": 800,
+      "sha256": "5d76a830ead99fbad9af0efebfb70c3e59973444eb14c176e0411cb9ed8432e1",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3181-after.png"
+    },
+    "334:3197": {
+      "screen": "adoption-detail",
+      "state": "complete",
+      "width": 390,
+      "height": 844,
+      "sha256": "862b544a7a511333d15220400c0f1925fe3171bc39fe291c4e534ea2d525a2cd",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3197-after.png"
+    },
+    "334:3212": {
+      "screen": "adoption-detail",
+      "state": "author",
+      "width": 390,
+      "height": 844,
+      "sha256": "0416de46698da3ceeada28ca280f56bf340ff5095073a231a70cb6b995bb41d6",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3212-after.png"
+    },
+    "334:3228": {
+      "screen": "adoption-detail",
+      "state": "author-reserved",
+      "width": 390,
+      "height": 844,
+      "sha256": "71d42b792ff074c715d930567075acb46728d2fef43fd01edd39f921f783a8f5",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3228-after.png"
+    },
+    "334:3244": {
+      "screen": "adoption-detail",
+      "state": "change-confirm",
+      "width": 390,
+      "height": 844,
+      "sha256": "037078b12e35c63ef198089efa90125d6ce008e5c280a55241d49611c7130b56",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3244-after.png"
+    },
+    "334:3262": {
+      "screen": "adoption-detail",
+      "state": "change-loading",
+      "width": 390,
+      "height": 844,
+      "sha256": "6beeec8f72681b5d45448b2f3344366cf2fbd9d741309ddf2050a0c0e8b52c56",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3262-after.png"
+    },
+    "334:3276": {
+      "screen": "adoption-detail",
+      "state": "change-error",
+      "width": 390,
+      "height": 844,
+      "sha256": "4e1ffcd9eef429a5f2933ce9625d053eda0781e86dc5f8cb3c0e08b5f75843ae",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3276-after.png"
+    },
+    "334:3291": {
+      "screen": "adoption-detail",
+      "state": "change-success",
+      "width": 390,
+      "height": 844,
+      "sha256": "61814fe5328ae4376ecdac7c8b0e4fff40b63e7a2ee09c9bb03aa196c21d3bb4",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3291-after.png"
+    },
+    "334:2961": {
+      "screen": "free-detail",
+      "state": "author",
+      "width": 390,
+      "height": 844,
+      "sha256": "ae78430a599e15082786ae0442cfc570b822f46be0c5a890de322a1b7d51e4ca",
+      "capture": "06-figma/captures/stage6-detail-comments/334-2961-after.png"
+    },
+    "334:2985": {
+      "screen": "free-detail",
+      "state": "comments-empty",
+      "width": 390,
+      "height": 844,
+      "sha256": "800bf758ef7c15c464a8c76645e69bdfaf52d6ac826734d8cf5929de9199a909",
+      "capture": "06-figma/captures/stage6-detail-comments/334-2985-after.png"
+    },
+    "334:3002": {
+      "screen": "free-detail",
+      "state": "comments-loading",
+      "width": 390,
+      "height": 844,
+      "sha256": "593607272816b33698a3c272e4f84d175b9ade8277534bd9ba9b1561d76ac52c",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3002-after.png"
+    },
+    "334:3019": {
+      "screen": "free-detail",
+      "state": "comments-error",
+      "width": 390,
+      "height": 844,
+      "sha256": "5721ccbfa1893152820880a1857f1edeb29328453da08ab05cef2172d0a08576",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3019-after.png"
+    },
+    "334:3037": {
+      "screen": "free-detail",
+      "state": "reply-input",
+      "width": 360,
+      "height": 800,
+      "sha256": "1cb60f8bb50c8dcb449b28582dc0510dcb0021a08d17828ddf0bf5d3c5dfaef5",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3037-after.png"
+    },
+    "334:3065": {
+      "screen": "free-detail",
+      "state": "reply-sending",
+      "width": 390,
+      "height": 844,
+      "sha256": "d5d366a77cdafdb93608a75d355440ed055ee67efec58148271d85834067dd93",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3065-after.png"
+    },
+    "334:3085": {
+      "screen": "free-detail",
+      "state": "reply-success",
+      "width": 390,
+      "height": 844,
+      "sha256": "fda796fe4fa9fd96965c9aa2614da714da32ad55887b78bd3ca4ed96465f9f2c",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3085-after.png"
+    },
+    "334:3114": {
+      "screen": "free-detail",
+      "state": "reply-error",
+      "width": 390,
+      "height": 844,
+      "sha256": "05fdf7e4a3558cef84bacda68090abb430eb1c864877ae2825655a1f71a87a8e",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3114-after.png"
+    },
+    "334:3135": {
+      "screen": "free-detail",
+      "state": "reply-edit",
+      "width": 390,
+      "height": 844,
+      "sha256": "0975674dcefe7f5c8600d205f1bd05fb58688779d011820e804e1f4afc591054",
+      "capture": "06-figma/captures/stage6-detail-comments/334-3135-after.png"
+    }
+  }
+}

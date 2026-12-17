@@ -1,0 +1,489 @@
+{
+  "documentName": "BugMapHarness",
+  "fileKey": "Dan8qlRM20XPkk7Mtd5riw",
+  "pageId": "0:1",
+  "channel": "[redacted]",
+  "bridge": "Cursor Talk to Figma MCP",
+  "roots": [
+    {
+      "root": "334:3165",
+      "screen": "adoption-detail/available",
+      "viewport": [
+        390,
+        844
+      ],
+      "photo": "334:3172",
+      "centerLabelCleared": "334:3173",
+      "added": [
+        "343:4659",
+        "343:4660"
+      ],
+      "geometryUnchangedExceptClearedLabel": true,
+      "changedPixels": 69016,
+      "changedPixelsOutsidePhoto": 0,
+      "pixelBounds": {
+        "left": 17,
+        "top": 106,
+        "right": 372,
+        "bottom": 299
+      },
+      "before": "334-3165-before-tree.json",
+      "after": "334-3165-after-tree.json",
+      "beforeGeometry": "334-3165-before-geometry.json",
+      "afterGeometry": "334-3165-after-geometry.json",
+      "beforePng": "334-3165-before.png",
+      "afterPng": "334-3165-after.png",
+      "beforePngSha256": "2559028e280f80e0cf1abc74ca3ebbdd1b226fd663acf7cca8fbcee3ad61d528",
+      "afterPngSha256": "fb845082d2ea1339534971a9c1003461b72ff8c15bb8e29fd95947486fa6eb84",
+      "imageBinding": {
+        "nodeId": "334:3172",
+        "fillIndex": 0,
+        "asset": "assets/photos/stag-beetle-detail-358x196.png",
+        "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+      }
+    },
+    {
+      "root": "334:3181",
+      "screen": "adoption-detail/reserved",
+      "viewport": [
+        360,
+        800
+      ],
+      "photo": "334:3188",
+      "centerLabelCleared": "334:3189",
+      "added": [
+        "343:4661",
+        "343:4662"
+      ],
+      "geometryUnchangedExceptClearedLabel": true,
+      "changedPixels": 63196,
+      "changedPixelsOutsidePhoto": 0,
+      "pixelBounds": {
+        "left": 17,
+        "top": 106,
+        "right": 342,
+        "bottom": 299
+      },
+      "before": "334-3181-before-tree.json",
+      "after": "334-3181-after-tree.json",
+      "beforeGeometry": "334-3181-before-geometry.json",
+      "afterGeometry": "334-3181-after-geometry.json",
+      "beforePng": "334-3181-before.png",
+      "afterPng": "334-3181-after.png",
+      "beforePngSha256": "06c60da48fe42dc18121c3b98aebc3ee56c38b28a7b64f26f41491661bd5ee21",
+      "afterPngSha256": "dd26b7bd5dc23858ff01030a1c16ccc9af5f28f86cb99ea9a07dc3b439d83baa",
+      "imageBinding": {
+        "nodeId": "334:3188",
+        "fillIndex": 0,
+        "asset": "assets/photos/stag-beetle-detail-328x196.png",
+        "imageHash": "7b5ed5b1fcd1e9e94bc42b88e53a2d4ea37e06ba"
+      }
+    },
+    {
+      "root": "334:3197",
+      "screen": "adoption-detail/complete",
+      "viewport": [
+        390,
+        844
+      ],
+      "photo": "334:3204",
+      "centerLabelCleared": "334:3205",
+      "added": [
+        "343:4665",
+        "343:4666"
+      ],
+      "geometryUnchangedExceptClearedLabel": true,
+      "changedPixels": 69016,
+      "changedPixelsOutsidePhoto": 0,
+      "pixelBounds": {
+        "left": 17,
+        "top": 106,
+        "right": 372,
+        "bottom": 299
+      },
+      "before": "334-3197-before-tree.json",
+      "after": "334-3197-after-tree.json",
+      "beforeGeometry": "334-3197-before-geometry.json",
+      "afterGeometry": "334-3197-after-geometry.json",
+      "beforePng": "334-3197-before.png",
+      "afterPng": "334-3197-after.png",
+      "beforePngSha256": "1f168abf117bc19dc0353b20eb026b8ee85d0911982a7b7b9120ccb1f042f295",
+      "afterPngSha256": "d9e9e58bc18320d098775cf9ffe175311538f2561013207a6e5601d264e1d2f4",
+      "imageBinding": {
+        "nodeId": "334:3204",
+        "fillIndex": 0,
+        "asset": "assets/photos/stag-beetle-detail-358x196.png",
+        "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+      }
+    },
+    {
+      "root": "334:3212",
+      "screen": "adoption-detail/author",
+      "viewport": [
+        390,
+        844
+      ],
+      "photo": "334:3219",
+      "centerLabelCleared": "334:3220",
+      "added": [
+        "343:4667",
+        "343:4668"
+      ],
+      "geometryUnchangedExceptClearedLabel": true,
+      "changedPixels": 69016,
+      "changedPixelsOutsidePhoto": 0,
+      "pixelBounds": {
+        "left": 17,
+        "top": 106,
+        "right": 372,
+        "bottom": 299
+      },
+      "before": "334-3212-before-tree.json",
+      "after": "334-3212-after-tree.json",
+      "beforeGeometry": "334-3212-before-geometry.json",
+      "afterGeometry": "334-3212-after-geometry.json",
+      "beforePng": "334-3212-before.png",
+      "afterPng": "334-3212-after.png",
+      "beforePngSha256": "b27a735ae09e293842dd2311e38e791772a74d7435a5bdebbfb33cc2d108335f",
+      "afterPngSha256": "d7c8795b39064be3ec55e3d8d4471a0305d5ab913364a0d4404e3df213b4dc38",
+      "imageBinding": {
+        "nodeId": "334:3219",
+        "fillIndex": 0,
+        "asset": "assets/photos/stag-beetle-detail-358x196.png",
+        "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+      }
+    },
+    {
+      "root": "334:3228",
+      "screen": "adoption-detail/author-reserved",
+      "viewport": [
+        390,
+        844
+      ],
+      "photo": "334:3235",
+      "centerLabelCleared": "334:3236",
+      "added": [
+        "343:4663",
+        "343:4664"
+      ],
+      "geometryUnchangedExceptClearedLabel": true,
+      "changedPixels": 69016,
+      "changedPixelsOutsidePhoto": 0,
+      "pixelBounds": {
+        "left": 17,
+        "top": 106,
+        "right": 372,
+        "bottom": 299
+      },
+      "before": "334-3228-before-tree.json",
+      "after": "334-3228-after-tree.json",
+      "beforeGeometry": "334-3228-before-geometry.json",
+      "afterGeometry": "334-3228-after-geometry.json",
+      "beforePng": "334-3228-before.png",
+      "afterPng": "334-3228-after.png",
+      "beforePngSha256": "ec8b4d8752c540295669312169a54733c1d39263a19861cef238d2cc68eb96c9",
+      "afterPngSha256": "953a80450f120c8edf2c8df6a162f4e75ee82bf0cd5a90cc84979dacf1f60ab5",
+      "imageBinding": {
+        "nodeId": "334:3235",
+        "fillIndex": 0,
+        "asset": "assets/photos/stag-beetle-detail-358x196.png",
+        "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+      }
+    },
+    {
+      "root": "334:3244",
+      "screen": "adoption-detail/change-confirm",
+      "viewport": [
+        390,
+        844
+      ],
+      "photo": "334:3249",
+      "centerLabelCleared": "334:3250",
+      "added": [
+        "343:4669",
+        "343:4670"
+      ],
+      "geometryUnchangedExceptClearedLabel": true,
+      "changedPixels": 69016,
+      "changedPixelsOutsidePhoto": 0,
+      "pixelBounds": {
+        "left": 17,
+        "top": 106,
+        "right": 372,
+        "bottom": 299
+      },
+      "before": "334-3244-before-tree.json",
+      "after": "334-3244-after-tree.json",
+      "beforeGeometry": "334-3244-before-geometry.json",
+      "afterGeometry": "334-3244-after-geometry.json",
+      "beforePng": "334-3244-before.png",
+      "afterPng": "334-3244-after.png",
+      "beforePngSha256": "40a70a76bbdef7a888812a7ba048034ad6dfa3f314b6904270de4700ece9240c",
+      "afterPngSha256": "7c9687905140e38cbb088a47cab56ed06ecc7cbe3eb6e58f930cbaa1ec87f269",
+      "imageBinding": {
+        "nodeId": "334:3249",
+        "fillIndex": 0,
+        "asset": "assets/photos/stag-beetle-detail-358x196.png",
+        "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+      }
+    },
+    {
+      "root": "334:3262",
+      "screen": "adoption-detail/change-loading",
+      "viewport": [
+        390,
+        844
+      ],
+      "photo": "334:3267",
+      "centerLabelCleared": "334:3268",
+      "added": [
+        "343:4673",
+        "343:4674"
+      ],
+      "geometryUnchangedExceptClearedLabel": true,
+      "changedPixels": 69016,
+      "changedPixelsOutsidePhoto": 0,
+      "pixelBounds": {
+        "left": 17,
+        "top": 106,
+        "right": 372,
+        "bottom": 299
+      },
+      "before": "334-3262-before-tree.json",
+      "after": "334-3262-after-tree.json",
+      "beforeGeometry": "334-3262-before-geometry.json",
+      "afterGeometry": "334-3262-after-geometry.json",
+      "beforePng": "334-3262-before.png",
+      "afterPng": "334-3262-after.png",
+      "beforePngSha256": "265ba23512ff17bcc32d78619c4103d93b0771a9edfa4501a5d3b0bf8157d49f",
+      "afterPngSha256": "74e36eb6636d893ed83d46de595dc8fc03e99ceb40b4903c088121abf8350674",
+      "imageBinding": {
+        "nodeId": "334:3267",
+        "fillIndex": 0,
+        "asset": "assets/photos/stag-beetle-detail-358x196.png",
+        "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+      }
+    },
+    {
+      "root": "334:3276",
+      "screen": "adoption-detail/change-error",
+      "viewport": [
+        390,
+        844
+      ],
+      "photo": "334:3281",
+      "centerLabelCleared": "334:3282",
+      "added": [
+        "343:4671",
+        "343:4672"
+      ],
+      "geometryUnchangedExceptClearedLabel": true,
+      "changedPixels": 69016,
+      "changedPixelsOutsidePhoto": 0,
+      "pixelBounds": {
+        "left": 17,
+        "top": 106,
+        "right": 372,
+        "bottom": 299
+      },
+      "before": "334-3276-before-tree.json",
+      "after": "334-3276-after-tree.json",
+      "beforeGeometry": "334-3276-before-geometry.json",
+      "afterGeometry": "334-3276-after-geometry.json",
+      "beforePng": "334-3276-before.png",
+      "afterPng": "334-3276-after.png",
+      "beforePngSha256": "c59e0cdd97933539d900b4635c435cc6a0e34df45ee0b59442e7fdb7da342c8c",
+      "afterPngSha256": "8f2f779efe922275cb64b45803df121d8b819281edd80e9cb78d2db34bfc596e",
+      "imageBinding": {
+        "nodeId": "334:3281",
+        "fillIndex": 0,
+        "asset": "assets/photos/stag-beetle-detail-358x196.png",
+        "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+      }
+    },
+    {
+      "root": "334:3291",
+      "screen": "adoption-detail/change-success",
+      "viewport": [
+        390,
+        844
+      ],
+      "photo": "334:3296",
+      "centerLabelCleared": "334:3297",
+      "added": [
+        "343:4675",
+        "343:4676"
+      ],
+      "geometryUnchangedExceptClearedLabel": true,
+      "changedPixels": 69016,
+      "changedPixelsOutsidePhoto": 0,
+      "pixelBounds": {
+        "left": 17,
+        "top": 106,
+        "right": 372,
+        "bottom": 299
+      },
+      "before": "334-3291-before-tree.json",
+      "after": "334-3291-after-tree.json",
+      "beforeGeometry": "334-3291-before-geometry.json",
+      "afterGeometry": "334-3291-after-geometry.json",
+      "beforePng": "334-3291-before.png",
+      "afterPng": "334-3291-after.png",
+      "beforePngSha256": "871b7d9df27a68742b618311830903475d0fc70cd3a50d57cf531e23a4889825",
+      "afterPngSha256": "d0f6f51a5370b05636ad0825a4cb120a81b9a32fd4f1ca410c252f3c2de107ef",
+      "imageBinding": {
+        "nodeId": "334:3296",
+        "fillIndex": 0,
+        "asset": "assets/photos/stag-beetle-detail-358x196.png",
+        "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+      }
+    },
+    {
+      "root": "334:3539",
+      "screen": "adoption-editor/save-success",
+      "viewport": [
+        390,
+        844
+      ],
+      "photo": "334:3546",
+      "centerLabelCleared": "334:3547",
+      "added": [
+        "343:4679",
+        "343:4680"
+      ],
+      "geometryUnchangedExceptClearedLabel": true,
+      "changedPixels": 69016,
+      "changedPixelsOutsidePhoto": 0,
+      "pixelBounds": {
+        "left": 17,
+        "top": 106,
+        "right": 372,
+        "bottom": 299
+      },
+      "before": "334-3539-before-tree.json",
+      "after": "334-3539-after-tree.json",
+      "beforeGeometry": "334-3539-before-geometry.json",
+      "afterGeometry": "334-3539-after-geometry.json",
+      "beforePng": "334-3539-before.png",
+      "afterPng": "334-3539-after.png",
+      "beforePngSha256": "77cdc66c99b4667e71be73a7567f68bd225c454a2994fbc1fa2538acda84ac2a",
+      "afterPngSha256": "c70b274e92533ee4b979681856ec4cd7314fd3ba9ea4571bf8a66a30ae033a6b",
+      "imageBinding": {
+        "nodeId": "334:3546",
+        "fillIndex": 0,
+        "asset": "assets/photos/stag-beetle-detail-358x196.png",
+        "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+      }
+    },
+    {
+      "root": "334:4023",
+      "screen": "auth-return/restored-chat",
+      "viewport": [
+        390,
+        844
+      ],
+      "photo": "334:4030",
+      "centerLabelCleared": "334:4031",
+      "added": [
+        "343:4677",
+        "343:4678"
+      ],
+      "geometryUnchangedExceptClearedLabel": true,
+      "changedPixels": 69016,
+      "changedPixelsOutsidePhoto": 0,
+      "pixelBounds": {
+        "left": 17,
+        "top": 106,
+        "right": 372,
+        "bottom": 299
+      },
+      "before": "334-4023-before-tree.json",
+      "after": "334-4023-after-tree.json",
+      "beforeGeometry": "334-4023-before-geometry.json",
+      "afterGeometry": "334-4023-after-geometry.json",
+      "beforePng": "334-4023-before.png",
+      "afterPng": "334-4023-after.png",
+      "beforePngSha256": "c7fef7b94ecfc2acc269e834cbd7b5af0da31cd7939370f7f4fafe2a4819bd14",
+      "afterPngSha256": "4bddc133efb888ae522216205d0a0d0bc2995e8d4fc25cd98b2207f5a1536929",
+      "imageBinding": {
+        "nodeId": "334:4030",
+        "fillIndex": 0,
+        "asset": "assets/photos/stag-beetle-detail-358x196.png",
+        "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+      }
+    }
+  ],
+  "imageBindings": [
+    {
+      "nodeId": "334:3172",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:3188",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-328x196.png",
+      "imageHash": "7b5ed5b1fcd1e9e94bc42b88e53a2d4ea37e06ba"
+    },
+    {
+      "nodeId": "334:3204",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:3219",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:3235",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:3249",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:3267",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:3281",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:3296",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:3546",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    },
+    {
+      "nodeId": "334:4030",
+      "fillIndex": 0,
+      "asset": "assets/photos/stag-beetle-detail-358x196.png",
+      "imageHash": "d7651549c6984fc1825cd8b49b3946215369a73b"
+    }
+  ],
+  "photoCounter": "1 / 3; approved dark pill style with HORIZONTAL Auto Layout",
+  "limitations": [
+    "루트와 사진·기존 제목 등 배치를 변경하지 않았다.",
+    "카운터와 사진의 디자인 표시만 바뀌었으며 실제 사진 넘김 또는 프로토타입 동작은 검증하지 않았다."
+  ]
+}

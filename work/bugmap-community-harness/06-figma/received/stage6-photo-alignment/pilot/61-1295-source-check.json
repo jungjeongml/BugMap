@@ -1,0 +1,2407 @@
+{
+  "fileKey": null,
+  "documentName": "BugMapHarness",
+  "pageId": "0:1",
+  "exportedAt": "2026-12-10T14:26:34.768Z",
+  "node": {
+    "id": "61:1295",
+    "type": "FRAME",
+    "name": "09 · 발견·채집 기록 / 첫 진입 · 0/3장",
+    "width": 390,
+    "height": 844,
+    "opacity": 1,
+    "rotation": 0,
+    "visible": true,
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0.062745101749897,
+          "g": 0.10980392247438431,
+          "b": 0.08627451211214066
+        },
+        "boundVariables": {
+          "color": {
+            "type": "VARIABLE_ALIAS",
+            "id": "VariableID:41:83"
+          }
+        }
+      }
+    ],
+    "layoutMode": "VERTICAL",
+    "children": [
+      {
+        "id": "61:1296",
+        "type": "FRAME",
+        "name": "제목과 뒤로 가기 · 고정",
+        "width": 390,
+        "height": 108,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [],
+        "layoutMode": "VERTICAL",
+        "children": [
+          {
+            "id": "61:1297",
+            "type": "TEXT",
+            "name": "9:41",
+            "width": 32,
+            "height": 20,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.9529411792755127,
+                  "g": 0.9686274528503418,
+                  "b": 0.9333333373069763
+                },
+                "boundVariables": {
+                  "color": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:41:389"
+                  }
+                }
+              }
+            ],
+            "characters": "9:41",
+            "fontSize": 15
+          },
+          {
+            "id": "61:1312",
+            "type": "FRAME",
+            "name": "system-status",
+            "width": 68,
+            "height": 14,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "VERTICAL",
+            "children": [
+              {
+                "id": "61:1313",
+                "type": "GROUP",
+                "name": "system-status · 벡터",
+                "width": 67,
+                "height": 12.600000381469727,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "children": [
+                  {
+                    "id": "61:1299",
+                    "type": "GROUP",
+                    "name": "Group",
+                    "width": 67,
+                    "height": 12.600000381469727,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "children": [
+                      {
+                        "id": "61:1300",
+                        "type": "GROUP",
+                        "name": "Group",
+                        "width": 16.5,
+                        "height": 12,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "children": [
+                          {
+                            "id": "61:1301",
+                            "type": "VECTOR",
+                            "name": "Vector",
+                            "width": 3,
+                            "height": 4,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [
+                              {
+                                "type": "SOLID",
+                                "visible": true,
+                                "opacity": 1,
+                                "blendMode": "NORMAL",
+                                "color": {
+                                  "r": 0.9529411792755127,
+                                  "g": 0.9686274528503418,
+                                  "b": 0.9333333373069763
+                                },
+                                "boundVariables": {
+                                  "color": {
+                                    "type": "VARIABLE_ALIAS",
+                                    "id": "VariableID:41:389"
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "id": "61:1302",
+                            "type": "VECTOR",
+                            "name": "Vector",
+                            "width": 3,
+                            "height": 6,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [
+                              {
+                                "type": "SOLID",
+                                "visible": true,
+                                "opacity": 1,
+                                "blendMode": "NORMAL",
+                                "color": {
+                                  "r": 0.9529411792755127,
+                                  "g": 0.9686274528503418,
+                                  "b": 0.9333333373069763
+                                },
+                                "boundVariables": {
+                                  "color": {
+                                    "type": "VARIABLE_ALIAS",
+                                    "id": "VariableID:41:389"
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "id": "61:1303",
+                            "type": "VECTOR",
+                            "name": "Vector",
+                            "width": 3,
+                            "height": 9,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [
+                              {
+                                "type": "SOLID",
+                                "visible": true,
+                                "opacity": 1,
+                                "blendMode": "NORMAL",
+                                "color": {
+                                  "r": 0.9529411792755127,
+                                  "g": 0.9686274528503418,
+                                  "b": 0.9333333373069763
+                                },
+                                "boundVariables": {
+                                  "color": {
+                                    "type": "VARIABLE_ALIAS",
+                                    "id": "VariableID:41:389"
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "id": "61:1304",
+                            "type": "VECTOR",
+                            "name": "Vector",
+                            "width": 3,
+                            "height": 12,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [
+                              {
+                                "type": "SOLID",
+                                "visible": true,
+                                "opacity": 1,
+                                "blendMode": "NORMAL",
+                                "color": {
+                                  "r": 0.9529411792755127,
+                                  "g": 0.9686274528503418,
+                                  "b": 0.9333333373069763
+                                },
+                                "boundVariables": {
+                                  "color": {
+                                    "type": "VARIABLE_ALIAS",
+                                    "id": "VariableID:41:389"
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "61:1305",
+                        "type": "GROUP",
+                        "name": "Group",
+                        "width": 15,
+                        "height": 11.600000381469727,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "children": [
+                          {
+                            "id": "61:1306",
+                            "type": "VECTOR",
+                            "name": "Vector",
+                            "width": 15,
+                            "height": 8.800000190734863,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": []
+                          },
+                          {
+                            "id": "61:1307",
+                            "type": "VECTOR",
+                            "name": "Vector",
+                            "width": 1,
+                            "height": 1,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [
+                              {
+                                "type": "SOLID",
+                                "visible": true,
+                                "opacity": 1,
+                                "blendMode": "NORMAL",
+                                "color": {
+                                  "r": 0.9529411792755127,
+                                  "g": 0.9686274528503418,
+                                  "b": 0.9333333373069763
+                                },
+                                "boundVariables": {
+                                  "color": {
+                                    "type": "VARIABLE_ALIAS",
+                                    "id": "VariableID:41:389"
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "61:1308",
+                        "type": "GROUP",
+                        "name": "Group",
+                        "width": 22.5,
+                        "height": 11,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "children": [
+                          {
+                            "id": "61:1309",
+                            "type": "VECTOR",
+                            "name": "Vector",
+                            "width": 21,
+                            "height": 11,
+                            "opacity": 0.6200000047683716,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": []
+                          },
+                          {
+                            "id": "61:1310",
+                            "type": "VECTOR",
+                            "name": "Vector",
+                            "width": 17.200000762939453,
+                            "height": 7.200000286102295,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [
+                              {
+                                "type": "SOLID",
+                                "visible": true,
+                                "opacity": 1,
+                                "blendMode": "NORMAL",
+                                "color": {
+                                  "r": 0.9529411792755127,
+                                  "g": 0.9686274528503418,
+                                  "b": 0.9333333373069763
+                                },
+                                "boundVariables": {
+                                  "color": {
+                                    "type": "VARIABLE_ALIAS",
+                                    "id": "VariableID:41:389"
+                                  }
+                                }
+                              }
+                            ]
+                          },
+                          {
+                            "id": "61:1311",
+                            "type": "VECTOR",
+                            "name": "Vector",
+                            "width": 0,
+                            "height": 3,
+                            "opacity": 0.6200000047683716,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "61:1320",
+            "type": "INSTANCE",
+            "name": "뒤로",
+            "width": 56,
+            "height": 48,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "interactive": true,
+            "children": [
+              {
+                "id": "I61:1320;61:1318",
+                "type": "FRAME",
+                "name": "back-icon",
+                "width": 24,
+                "height": 24,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "I61:1320;61:1319",
+                    "type": "GROUP",
+                    "name": "back-icon · 벡터",
+                    "width": 14,
+                    "height": 14,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "children": [
+                      {
+                        "id": "I61:1320;61:1316",
+                        "type": "VECTOR",
+                        "name": "Vector",
+                        "width": 7,
+                        "height": 14,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": []
+                      },
+                      {
+                        "id": "I61:1320;61:1317",
+                        "type": "VECTOR",
+                        "name": "Vector",
+                        "width": 14,
+                        "height": 0,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "61:1325",
+            "type": "TEXT",
+            "name": "발견·채집 기록",
+            "width": 127,
+            "height": 26,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.9529411792755127,
+                  "g": 0.9686274528503418,
+                  "b": 0.9333333373069763
+                },
+                "boundVariables": {
+                  "color": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:41:389"
+                  }
+                }
+              }
+            ],
+            "characters": "발견·채집 기록",
+            "fontSize": 20
+          }
+        ]
+      },
+      {
+        "id": "61:1326",
+        "type": "FRAME",
+        "name": "작성 폼 · 세로 스크롤",
+        "width": 390,
+        "height": 620,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [],
+        "layoutMode": "VERTICAL",
+        "children": [
+          {
+            "id": "61:1327",
+            "type": "FRAME",
+            "name": "작성 폼 · 전체 입력",
+            "width": 390,
+            "height": 648,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "VERTICAL",
+            "children": [
+              {
+                "id": "61:1328",
+                "type": "FRAME",
+                "name": "사진",
+                "width": 390,
+                "height": 112,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "61:1329",
+                    "type": "TEXT",
+                    "name": "사진",
+                    "width": 30,
+                    "height": 22,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {
+                          "color": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:41:389"
+                          }
+                        }
+                      }
+                    ],
+                    "characters": "사진",
+                    "fontSize": 16
+                  },
+                  {
+                    "id": "61:1330",
+                    "type": "TEXT",
+                    "name": "· 필수",
+                    "width": 32,
+                    "height": 17,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.6549019813537598,
+                          "g": 0.7333333492279053,
+                          "b": 0.6784313917160034
+                        },
+                        "boundVariables": {
+                          "color": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:41:461"
+                          }
+                        }
+                      }
+                    ],
+                    "characters": "· 필수",
+                    "fontSize": 12
+                  },
+                  {
+                    "id": "61:1331",
+                    "type": "TEXT",
+                    "name": "0/3장",
+                    "width": 35,
+                    "height": 20,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.7411764860153198,
+                          "g": 0.8039215803146362,
+                          "b": 0.7607843279838562
+                        },
+                        "boundVariables": {
+                          "color": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:41:477"
+                          }
+                        }
+                      }
+                    ],
+                    "characters": "0/3장",
+                    "fontSize": 14
+                  },
+                  {
+                    "id": "61:1343",
+                    "type": "INSTANCE",
+                    "name": "촬영하기",
+                    "width": 172,
+                    "height": 48,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "children": [
+                      {
+                        "id": "I61:1343;61:1333",
+                        "type": "RECTANGLE",
+                        "name": "camera-detail-0",
+                        "width": 172,
+                        "height": 48,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.14901961386203766,
+                              "g": 0.21960784494876862,
+                              "b": 0.1725490242242813
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:61:1335"
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1343;61:1340",
+                        "type": "FRAME",
+                        "name": "camera-icon",
+                        "width": 20,
+                        "height": 20,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "layoutMode": "VERTICAL",
+                        "children": [
+                          {
+                            "id": "I61:1343;61:1341",
+                            "type": "GROUP",
+                            "name": "camera-icon · 벡터",
+                            "width": 16.66666603088379,
+                            "height": 13.333333015441895,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [],
+                            "children": [
+                              {
+                                "id": "I61:1343;61:1338",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 16.66666603088379,
+                                "height": 13.333333015441895,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "I61:1343;61:1339",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 5,
+                                "height": 5,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1343;61:1342",
+                        "type": "TEXT",
+                        "name": "촬영하기",
+                        "width": 52,
+                        "height": 20,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.9529411792755127,
+                              "g": 0.9686274528503418,
+                              "b": 0.9333333373069763
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:41:389"
+                              }
+                            }
+                          }
+                        ],
+                        "characters": "촬영하기",
+                        "fontSize": 14
+                      }
+                    ]
+                  },
+                  {
+                    "id": "61:1360",
+                    "type": "INSTANCE",
+                    "name": "사진 첨부",
+                    "width": 172,
+                    "height": 48,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "children": [
+                      {
+                        "id": "I61:1360;61:1351",
+                        "type": "RECTANGLE",
+                        "name": "gallery-detail-0",
+                        "width": 172,
+                        "height": 48,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.14901961386203766,
+                              "g": 0.21960784494876862,
+                              "b": 0.1725490242242813
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:61:1335"
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1360;61:1357",
+                        "type": "FRAME",
+                        "name": "gallery-icon",
+                        "width": 20,
+                        "height": 20,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "layoutMode": "VERTICAL",
+                        "children": [
+                          {
+                            "id": "I61:1360;61:1358",
+                            "type": "GROUP",
+                            "name": "gallery-icon · 벡터",
+                            "width": 16.66666603088379,
+                            "height": 16.66666603088379,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [],
+                            "children": [
+                              {
+                                "id": "I61:1360;61:1353",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 9.166666030883789,
+                                "height": 5.838263034820557,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "I61:1360;61:1354",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 11.666666030883789,
+                                "height": 11.666666030883789,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "I61:1360;61:1355",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 1.6666666269302368,
+                                "height": 1.6666666269302368,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "I61:1360;61:1356",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 11.666666030883789,
+                                "height": 11.666666030883789,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1360;61:1359",
+                        "type": "TEXT",
+                        "name": "사진 첨부",
+                        "width": 55,
+                        "height": 20,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.9529411792755127,
+                              "g": 0.9686274528503418,
+                              "b": 0.9333333373069763
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:41:389"
+                              }
+                            }
+                          }
+                        ],
+                        "characters": "사진 첨부",
+                        "fontSize": 14
+                      }
+                    ]
+                  },
+                  {
+                    "id": "61:1369",
+                    "type": "TEXT",
+                    "name": "사진을 1장 이상 추가해 주세요",
+                    "width": 151,
+                    "height": 17,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.7411764860153198,
+                          "g": 0.8039215803146362,
+                          "b": 0.7607843279838562
+                        },
+                        "boundVariables": {
+                          "color": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:41:477"
+                          }
+                        }
+                      }
+                    ],
+                    "characters": "사진을 1장 이상 추가해 주세요",
+                    "fontSize": 12
+                  }
+                ]
+              },
+              {
+                "id": "61:1370",
+                "type": "FRAME",
+                "name": "곤충 이름과 기록 유형",
+                "width": 390,
+                "height": 160,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "61:1371",
+                    "type": "TEXT",
+                    "name": "곤충 이름",
+                    "width": 63,
+                    "height": 22,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {
+                          "color": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:41:389"
+                          }
+                        }
+                      }
+                    ],
+                    "characters": "곤충 이름",
+                    "fontSize": 16
+                  },
+                  {
+                    "id": "61:1376",
+                    "type": "INSTANCE",
+                    "name": "곤충 이름",
+                    "width": 232,
+                    "height": 48,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "children": [
+                      {
+                        "id": "I61:1376;61:1373",
+                        "type": "RECTANGLE",
+                        "name": "species-name-detail-0",
+                        "width": 232,
+                        "height": 48,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.10980392247438431,
+                              "g": 0.1725490242242813,
+                              "b": 0.13725490868091583
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:61:1374"
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1376;61:1375",
+                        "type": "TEXT",
+                        "name": "곤충 이름 입력",
+                        "width": 84,
+                        "height": 20,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.6549019813537598,
+                              "g": 0.7333333492279053,
+                              "b": 0.6784313917160034
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:41:461"
+                              }
+                            }
+                          }
+                        ],
+                        "characters": "곤충 이름 입력",
+                        "fontSize": 14
+                      }
+                    ]
+                  },
+                  {
+                    "id": "61:1386",
+                    "type": "INSTANCE",
+                    "name": "이름 모름",
+                    "width": 110,
+                    "height": 48,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "children": [
+                      {
+                        "id": "I61:1386;61:1380",
+                        "type": "RECTANGLE",
+                        "name": "species-unknown-detail-0",
+                        "width": 110,
+                        "height": 48,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.10980392247438431,
+                              "g": 0.1725490242242813,
+                              "b": 0.13725490868091583
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:61:1374"
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1386;61:1383",
+                        "type": "FRAME",
+                        "name": "species-unknown-icon",
+                        "width": 16,
+                        "height": 16,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "layoutMode": "VERTICAL",
+                        "children": [
+                          {
+                            "id": "I61:1386;61:1384",
+                            "type": "GROUP",
+                            "name": "species-unknown-icon · 벡터",
+                            "width": 12,
+                            "height": 12,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [],
+                            "children": [
+                              {
+                                "id": "I61:1386;61:1382",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 12,
+                                "height": 12,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1386;61:1385",
+                        "type": "TEXT",
+                        "name": "이름 모름",
+                        "width": 51,
+                        "height": 18,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.9529411792755127,
+                              "g": 0.9686274528503418,
+                              "b": 0.9333333373069763
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:41:389"
+                              }
+                            }
+                          }
+                        ],
+                        "characters": "이름 모름",
+                        "fontSize": 13
+                      }
+                    ]
+                  },
+                  {
+                    "id": "61:1392",
+                    "type": "TEXT",
+                    "name": "기록 유형",
+                    "width": 63,
+                    "height": 22,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {
+                          "color": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:41:389"
+                          }
+                        }
+                      }
+                    ],
+                    "characters": "기록 유형",
+                    "fontSize": 16
+                  },
+                  {
+                    "id": "61:1400",
+                    "type": "INSTANCE",
+                    "name": "관찰",
+                    "width": 172,
+                    "height": 44,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "children": [
+                      {
+                        "id": "I61:1400;61:1394",
+                        "type": "RECTANGLE",
+                        "name": "type-observed-detail-0",
+                        "width": 172,
+                        "height": 44,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.10980392247438431,
+                              "g": 0.1725490242242813,
+                              "b": 0.13725490868091583
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:61:1374"
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1400;61:1397",
+                        "type": "FRAME",
+                        "name": "type-observed-icon",
+                        "width": 16,
+                        "height": 16,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "layoutMode": "VERTICAL",
+                        "children": [
+                          {
+                            "id": "I61:1400;61:1398",
+                            "type": "GROUP",
+                            "name": "type-observed-icon · 벡터",
+                            "width": 13.333333969116211,
+                            "height": 13.333333969116211,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [],
+                            "children": [
+                              {
+                                "id": "I61:1400;61:1396",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 13.333333969116211,
+                                "height": 13.333333969116211,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1400;61:1399",
+                        "type": "TEXT",
+                        "name": "관찰",
+                        "width": 26,
+                        "height": 20,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.9529411792755127,
+                              "g": 0.9686274528503418,
+                              "b": 0.9333333373069763
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:41:389"
+                              }
+                            }
+                          }
+                        ],
+                        "characters": "관찰",
+                        "fontSize": 14
+                      }
+                    ]
+                  },
+                  {
+                    "id": "61:1413",
+                    "type": "INSTANCE",
+                    "name": "채집",
+                    "width": 172,
+                    "height": 44,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "children": [
+                      {
+                        "id": "I61:1413;61:1407",
+                        "type": "RECTANGLE",
+                        "name": "type-collected-detail-0",
+                        "width": 172,
+                        "height": 44,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.10980392247438431,
+                              "g": 0.1725490242242813,
+                              "b": 0.13725490868091583
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:61:1374"
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1413;61:1410",
+                        "type": "FRAME",
+                        "name": "type-collected-icon",
+                        "width": 16,
+                        "height": 16,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "layoutMode": "VERTICAL",
+                        "children": [
+                          {
+                            "id": "I61:1413;61:1411",
+                            "type": "GROUP",
+                            "name": "type-collected-icon · 벡터",
+                            "width": 13.333333969116211,
+                            "height": 13.333333969116211,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [],
+                            "children": [
+                              {
+                                "id": "I61:1413;61:1409",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 13.333333969116211,
+                                "height": 13.333333969116211,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1413;61:1412",
+                        "type": "TEXT",
+                        "name": "채집",
+                        "width": 26,
+                        "height": 20,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.9529411792755127,
+                              "g": 0.9686274528503418,
+                              "b": 0.9333333373069763
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:41:389"
+                              }
+                            }
+                          }
+                        ],
+                        "characters": "채집",
+                        "fontSize": 14
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "61:1419",
+                "type": "FRAME",
+                "name": "발견 위치",
+                "width": 390,
+                "height": 76,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "61:1420",
+                    "type": "TEXT",
+                    "name": "발견 위치",
+                    "width": 63,
+                    "height": 22,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {
+                          "color": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:41:389"
+                          }
+                        }
+                      }
+                    ],
+                    "characters": "발견 위치",
+                    "fontSize": 16
+                  },
+                  {
+                    "id": "61:1434",
+                    "type": "INSTANCE",
+                    "name": "지도에서 발견 위치 선택",
+                    "width": 358,
+                    "height": 48,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "children": [
+                      {
+                        "id": "I61:1434;61:1423",
+                        "type": "RECTANGLE",
+                        "name": "location-picker-detail-0",
+                        "width": 358,
+                        "height": 48,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.10980392247438431,
+                              "g": 0.1725490242242813,
+                              "b": 0.13725490868091583
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:61:1374"
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1434;61:1427",
+                        "type": "FRAME",
+                        "name": "location-picker-icon",
+                        "width": 18,
+                        "height": 18,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "layoutMode": "VERTICAL",
+                        "children": [
+                          {
+                            "id": "I61:1434;61:1428",
+                            "type": "GROUP",
+                            "name": "location-picker-icon · 벡터",
+                            "width": 12,
+                            "height": 14.999813079833984,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [],
+                            "children": [
+                              {
+                                "id": "I61:1434;61:1425",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 12,
+                                "height": 14.999813079833984,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "I61:1434;61:1426",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 4.5,
+                                "height": 4.5,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1434;61:1429",
+                        "type": "TEXT",
+                        "name": "지도에서 발견 위치 선택",
+                        "width": 139,
+                        "height": 20,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.6549019813537598,
+                              "g": 0.7333333492279053,
+                              "b": 0.6784313917160034
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:41:461"
+                              }
+                            }
+                          }
+                        ],
+                        "characters": "지도에서 발견 위치 선택",
+                        "fontSize": 14
+                      },
+                      {
+                        "id": "I61:1434;61:1432",
+                        "type": "FRAME",
+                        "name": "location-picker-trailing",
+                        "width": 18,
+                        "height": 18,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "layoutMode": "VERTICAL",
+                        "children": [
+                          {
+                            "id": "I61:1434;61:1433",
+                            "type": "GROUP",
+                            "name": "location-picker-trailing · 벡터",
+                            "width": 4.5,
+                            "height": 9,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [],
+                            "children": [
+                              {
+                                "id": "I61:1434;61:1431",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 4.5,
+                                "height": 9,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "61:1467",
+                "type": "FRAME",
+                "name": "발견 날짜·시간",
+                "width": 390,
+                "height": 76,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "61:1468",
+                    "type": "TEXT",
+                    "name": "발견 날짜·시간",
+                    "width": 102,
+                    "height": 22,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {
+                          "color": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:41:389"
+                          }
+                        }
+                      }
+                    ],
+                    "characters": "발견 날짜·시간",
+                    "fontSize": 16
+                  },
+                  {
+                    "id": "61:1489",
+                    "type": "INSTANCE",
+                    "name": "발견 날짜 선택",
+                    "width": 172,
+                    "height": 48,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "children": [
+                      {
+                        "id": "I61:1489;61:1470",
+                        "type": "RECTANGLE",
+                        "name": "observed-date-detail-0",
+                        "width": 172,
+                        "height": 48,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.10980392247438431,
+                              "g": 0.1725490242242813,
+                              "b": 0.13725490868091583
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:61:1374"
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1489;61:1482",
+                        "type": "FRAME",
+                        "name": "observed-date-icon",
+                        "width": 18,
+                        "height": 18,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "layoutMode": "VERTICAL",
+                        "children": [
+                          {
+                            "id": "I61:1489;61:1483",
+                            "type": "GROUP",
+                            "name": "observed-date-icon · 벡터",
+                            "width": 13.5,
+                            "height": 14.25,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [],
+                            "children": [
+                              {
+                                "id": "I61:1489;61:1472",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 0,
+                                "height": 2.25,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "I61:1489;61:1473",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 0,
+                                "height": 2.25,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "I61:1489;61:1474",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 13.5,
+                                "height": 13.5,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "I61:1489;61:1475",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 13.5,
+                                "height": 0,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "I61:1489;61:1476",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 0.007500171661376953,
+                                "height": 0,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "I61:1489;61:1477",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 0.007500171661376953,
+                                "height": 0,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "I61:1489;61:1478",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 0.007500171661376953,
+                                "height": 0,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "I61:1489;61:1479",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 0.007500171661376953,
+                                "height": 0,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "I61:1489;61:1480",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 0.007500171661376953,
+                                "height": 0,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "I61:1489;61:1481",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 0.007500171661376953,
+                                "height": 0,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1489;61:1484",
+                        "type": "TEXT",
+                        "name": "날짜 선택",
+                        "width": 55,
+                        "height": 20,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.6549019813537598,
+                              "g": 0.7333333492279053,
+                              "b": 0.6784313917160034
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:41:461"
+                              }
+                            }
+                          }
+                        ],
+                        "characters": "날짜 선택",
+                        "fontSize": 14
+                      },
+                      {
+                        "id": "I61:1489;61:1487",
+                        "type": "FRAME",
+                        "name": "observed-date-trailing",
+                        "width": 18,
+                        "height": 18,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "layoutMode": "VERTICAL",
+                        "children": [
+                          {
+                            "id": "I61:1489;61:1488",
+                            "type": "GROUP",
+                            "name": "observed-date-trailing · 벡터",
+                            "width": 9,
+                            "height": 4.5,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [],
+                            "children": [
+                              {
+                                "id": "I61:1489;61:1486",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 9,
+                                "height": 4.5,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "61:1519",
+                    "type": "INSTANCE",
+                    "name": "발견 시간 선택",
+                    "width": 172,
+                    "height": 48,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "children": [
+                      {
+                        "id": "I61:1519;61:1508",
+                        "type": "RECTANGLE",
+                        "name": "observed-time-detail-0",
+                        "width": 172,
+                        "height": 48,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.10980392247438431,
+                              "g": 0.1725490242242813,
+                              "b": 0.13725490868091583
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:61:1374"
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1519;61:1512",
+                        "type": "FRAME",
+                        "name": "observed-time-icon",
+                        "width": 18,
+                        "height": 18,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "layoutMode": "VERTICAL",
+                        "children": [
+                          {
+                            "id": "I61:1519;61:1513",
+                            "type": "GROUP",
+                            "name": "observed-time-icon · 벡터",
+                            "width": 15,
+                            "height": 15,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [],
+                            "children": [
+                              {
+                                "id": "I61:1519;61:1510",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 15,
+                                "height": 15,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "I61:1519;61:1511",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 3,
+                                "height": 6,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1519;61:1514",
+                        "type": "TEXT",
+                        "name": "시간 선택",
+                        "width": 55,
+                        "height": 20,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.6549019813537598,
+                              "g": 0.7333333492279053,
+                              "b": 0.6784313917160034
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:41:461"
+                              }
+                            }
+                          }
+                        ],
+                        "characters": "시간 선택",
+                        "fontSize": 14
+                      },
+                      {
+                        "id": "I61:1519;61:1517",
+                        "type": "FRAME",
+                        "name": "observed-time-trailing",
+                        "width": 18,
+                        "height": 18,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "layoutMode": "VERTICAL",
+                        "children": [
+                          {
+                            "id": "I61:1519;61:1518",
+                            "type": "GROUP",
+                            "name": "observed-time-trailing · 벡터",
+                            "width": 9,
+                            "height": 4.5,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [],
+                            "children": [
+                              {
+                                "id": "I61:1519;61:1516",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 9,
+                                "height": 4.5,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "61:1529",
+                "type": "FRAME",
+                "name": "메모",
+                "width": 390,
+                "height": 140,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "61:1530",
+                    "type": "TEXT",
+                    "name": "메모",
+                    "width": 30,
+                    "height": 22,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {
+                          "color": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:41:389"
+                          }
+                        }
+                      }
+                    ],
+                    "characters": "메모",
+                    "fontSize": 16
+                  },
+                  {
+                    "id": "61:1531",
+                    "type": "TEXT",
+                    "name": "· 선택",
+                    "width": 32,
+                    "height": 17,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.6549019813537598,
+                          "g": 0.7333333492279053,
+                          "b": 0.6784313917160034
+                        },
+                        "boundVariables": {
+                          "color": {
+                            "type": "VARIABLE_ALIAS",
+                            "id": "VariableID:41:461"
+                          }
+                        }
+                      }
+                    ],
+                    "characters": "· 선택",
+                    "fontSize": 12
+                  },
+                  {
+                    "id": "61:1535",
+                    "type": "INSTANCE",
+                    "name": "메모",
+                    "width": 358,
+                    "height": 112,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "children": [
+                      {
+                        "id": "I61:1535;61:1533",
+                        "type": "RECTANGLE",
+                        "name": "memo-input-detail-0",
+                        "width": 358,
+                        "height": 112,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.10980392247438431,
+                              "g": 0.1725490242242813,
+                              "b": 0.13725490868091583
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:61:1374"
+                              }
+                            }
+                          }
+                        ]
+                      },
+                      {
+                        "id": "I61:1535;61:1534",
+                        "type": "TEXT",
+                        "name": "주변 환경이나 곤충 행동을 적어 주세요",
+                        "width": 222,
+                        "height": 20,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.6549019813537598,
+                              "g": 0.7333333492279053,
+                              "b": 0.6784313917160034
+                            },
+                            "boundVariables": {
+                              "color": {
+                                "type": "VARIABLE_ALIAS",
+                                "id": "VariableID:41:461"
+                              }
+                            }
+                          }
+                        ],
+                        "characters": "주변 환경이나 곤충 행동을 적어 주세요",
+                        "fontSize": 14
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "61:1538",
+        "type": "RECTANGLE",
+        "name": "scroll-indicator",
+        "width": 3,
+        "height": 593,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.4274509847164154,
+              "g": 0.5254902243614197,
+              "b": 0.46666666865348816
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:61:1336"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": "61:1539",
+        "type": "FRAME",
+        "name": "작성완료 · 고정",
+        "width": 390,
+        "height": 110,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.08235294371843338,
+              "g": 0.13333334028720856,
+              "b": 0.09803921729326248
+            },
+            "boundVariables": {
+              "color": {
+                "type": "VARIABLE_ALIAS",
+                "id": "VariableID:61:1540"
+              }
+            }
+          }
+        ],
+        "layoutMode": "VERTICAL",
+        "children": [
+          {
+            "id": "61:1541",
+            "type": "TEXT",
+            "name": "필수 항목을 입력하면 작성할 수 있어요",
+            "width": 191,
+            "height": 17,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.7411764860153198,
+                  "g": 0.8039215803146362,
+                  "b": 0.7607843279838562
+                },
+                "boundVariables": {
+                  "color": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:41:477"
+                  }
+                }
+              }
+            ],
+            "characters": "필수 항목을 입력하면 작성할 수 있어요",
+            "fontSize": 12
+          },
+          {
+            "id": "61:1542",
+            "type": "RECTANGLE",
+            "name": "footer-divider",
+            "width": 390,
+            "height": 1,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.239215686917305,
+                  "g": 0.3137255012989044,
+                  "b": 0.2666666805744171
+                },
+                "boundVariables": {
+                  "color": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:61:1543"
+                  }
+                }
+              }
+            ]
+          },
+          {
+            "id": "61:1548",
+            "type": "INSTANCE",
+            "name": "작성완료",
+            "width": 358,
+            "height": 48,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "children": [
+              {
+                "id": "I61:1548;61:1545",
+                "type": "RECTANGLE",
+                "name": "submit-detail-0",
+                "width": 358,
+                "height": 48,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.10980392247438431,
+                      "g": 0.1725490242242813,
+                      "b": 0.13725490868091583
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:61:1374"
+                      }
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "I61:1548;61:1546",
+                "type": "TEXT",
+                "name": "작성완료",
+                "width": 56,
+                "height": 20,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.5607843399047852,
+                      "g": 0.6431372761726379,
+                      "b": 0.5882353186607361
+                    },
+                    "boundVariables": {
+                      "color": {
+                        "type": "VARIABLE_ALIAS",
+                        "id": "VariableID:61:1547"
+                      }
+                    }
+                  }
+                ],
+                "characters": "작성완료",
+                "fontSize": 15
+              }
+            ]
+          },
+          {
+            "id": "61:1551",
+            "type": "RECTANGLE",
+            "name": "home-indicator",
+            "width": 134,
+            "height": 4,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.7411764860153198,
+                  "g": 0.8039215803146362,
+                  "b": 0.7607843279838562
+                },
+                "boundVariables": {
+                  "color": {
+                    "type": "VARIABLE_ALIAS",
+                    "id": "VariableID:41:477"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

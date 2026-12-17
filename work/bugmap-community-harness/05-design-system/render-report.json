@@ -1,0 +1,223 @@
+{
+  "view": "static component and screen references",
+  "captures": [
+    {
+      "id": "free-list",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/390x844-free-list.png",
+      "sha256": "db4b581e72ad2bfdbe0f210238a04c0c386e15105bb7b0d8e871a486668562b4",
+      "inspection": {
+        "tooSmall": [],
+        "overflow": [],
+        "font": true,
+        "images": true
+      }
+    },
+    {
+      "id": "free-list",
+      "width": 360,
+      "height": 800,
+      "capture": "captures/360x800-free-list.png",
+      "sha256": "aad5d0fba047626ba1f29091c2aba2d69459baaa5d87b726255044c7a8054bc5",
+      "inspection": {
+        "tooSmall": [],
+        "overflow": [],
+        "font": true,
+        "images": true
+      }
+    },
+    {
+      "id": "adoption-list",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/390x844-adoption-list.png",
+      "sha256": "e4bf0fb63e8cd925fbf470d64a5a26d9a466af9999d8ae1575903516925121fd",
+      "inspection": {
+        "tooSmall": [],
+        "overflow": [],
+        "font": true,
+        "images": true
+      }
+    },
+    {
+      "id": "adoption-list",
+      "width": 360,
+      "height": 800,
+      "capture": "captures/360x800-adoption-list.png",
+      "sha256": "448dc8ea1207aa9f8adb40f2a96b275034aef0c3ff31cd533621a22e627dfbda",
+      "inspection": {
+        "tooSmall": [],
+        "overflow": [],
+        "font": true,
+        "images": true
+      }
+    },
+    {
+      "id": "adoption-filter",
+      "width": 360,
+      "height": 800,
+      "capture": "captures/360x800-adoption-filter.png",
+      "sha256": "b5016c94dd17b7b0a7ace80c1399fb9fc81146c7a5fa2975a327e230e7591a69",
+      "inspection": {
+        "tooSmall": [],
+        "overflow": [],
+        "font": true,
+        "images": true
+      }
+    },
+    {
+      "id": "free-detail",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/390x844-free-detail.png",
+      "sha256": "5ccb80e20814bd0728ebc8250f77c20910c6feccbb540416fd763b657e47813c",
+      "inspection": {
+        "tooSmall": [],
+        "overflow": [],
+        "font": true,
+        "images": true
+      }
+    },
+    {
+      "id": "reserved-detail",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/390x844-reserved-detail.png",
+      "sha256": "afd88453683505ee3e9d37e4f2eaa53e4aa07c0ad029c40181a5a189c458e198",
+      "inspection": {
+        "tooSmall": [],
+        "overflow": [],
+        "font": true,
+        "images": true
+      }
+    },
+    {
+      "id": "chat-error",
+      "width": 360,
+      "height": 800,
+      "capture": "captures/360x800-chat-error.png",
+      "sha256": "86fc70126cd674046802fc7e65d85183eca8bb13faac0e8073629e23661f101e",
+      "inspection": {
+        "tooSmall": [],
+        "overflow": [],
+        "font": true,
+        "images": true
+      }
+    },
+    {
+      "id": "editor-price-error",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/390x844-editor-price-error.png",
+      "sha256": "f601202b65555259cc6219656de57c8b77fbb217be48868123bbbf6a1c7c8b89",
+      "inspection": {
+        "tooSmall": [],
+        "overflow": [],
+        "font": true,
+        "images": true
+      }
+    },
+    {
+      "id": "editor-keyboard",
+      "width": 360,
+      "height": 800,
+      "capture": "captures/360x800-editor-keyboard.png",
+      "sha256": "a9024dcc9e88241ca82da7707625bfc1c3e0f518acd9a7d1c9ee752d8b1b7c8c",
+      "inspection": {
+        "tooSmall": [],
+        "overflow": [],
+        "font": true,
+        "images": true
+      }
+    },
+    {
+      "id": "editor-saving",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/390x844-editor-saving.png",
+      "sha256": "529d999889a847f1f9c8905bee244e8f20f89488614c7c761e662876b3477f32",
+      "inspection": {
+        "tooSmall": [],
+        "overflow": [],
+        "font": true,
+        "images": true
+      }
+    },
+    {
+      "id": "editor-maximum",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/390x844-editor-maximum.png",
+      "sha256": "58cece22860d44a2b4df90149213e2dd563399a12daa1468660ce78c29bb2e1c",
+      "inspection": {
+        "tooSmall": [],
+        "overflow": [],
+        "font": true,
+        "images": true
+      }
+    },
+    {
+      "id": "editor-default",
+      "width": 390,
+      "height": 844,
+      "capture": "captures/390x844-editor-default.png",
+      "sha256": "616d0c39029ec29723cc9bed06caf1b4d7211c1890755e7c5d02328b9260fedb",
+      "inspection": {
+        "tooSmall": [],
+        "overflow": [],
+        "font": true,
+        "images": true
+      }
+    },
+    {
+      "id": "auth-expired",
+      "width": 360,
+      "height": 800,
+      "capture": "captures/360x800-auth-expired.png",
+      "sha256": "dd3db9472dbf14a0001c051f6f4441794e30f251e835849e004ac93988f2ad4d",
+      "inspection": {
+        "tooSmall": [],
+        "overflow": [],
+        "font": true,
+        "images": true
+      }
+    }
+  ],
+  "textScaleStress": {
+    "id": "adoption-list",
+    "width": 360,
+    "height": 800,
+    "scale": 2,
+    "oversized": [],
+    "capture": "captures/360x800-adoption-list-large-text.png",
+    "sha256": "2d6b1a146d72d547722778ba976e2f4cbda3f3395cd14a6f25f349833f29115f"
+  },
+  "inputs": {
+    "tokens.json": "22f1999e8e5b715edc4907f36d969f3bccdc7bd55ac33d8b29ce6a4cf076f55a",
+    "components.json": "49e98b6461f984e4a59b6a5601d573cb2e7354db6da147bcf31d5e47bee63acd",
+    "copy.json": "cf38510c259990a1ec8512552b934e22ca99b1d024cb6ed173f4f02b90febf1f",
+    "preview.css": "321afb828ea6824c02d158eb0f486c96264a08c215be4c3835848b38418da670",
+    "render.mjs": "ac318c7d526989bf16330387ce7eaf0f29b0b46d647bd5d8fbff532477371ba1",
+    "icons.csv": "4c0eb3a1b1ddd664a6ae46fbc553362e80159e1243068adba4e0ee39cad1472f",
+    "preview.svg": "0b46f722fd821114ddab942f15c52ef06f1bb63929c75d116144a17f186ffa0f"
+  },
+  "assets": {
+    "Pretendard-Medium.woff2": "d03481330eeba0659ab5b87f25ceb504a35de377dd90a0d0aba2982eb2d05e2c",
+    "Pretendard-Bold.woff2": "4609c3356e536fafe38f4add0daeceb3d8595d3057bce13c428c33ddbd43d362",
+    "photos/stag-beetle.png": "193d736abd3b5ff8f7dac3e81d7c41060047bef995a7ad942837c2d28571f60f",
+    "photos/ladybird.png": "4179e6c92ea6fbeecb107589a3935074b7873b6be18106cd720d6490613716ed",
+    "photos/dragonfly.png": "45da6867e9161e646a0f32d71edcbc32f90482749f8a6564f797534f9e4395b5"
+  },
+  "localBaselineRefresh": {
+    "date": "2026-12-17",
+    "browser": "Google Chrome 158.0.8127.108",
+    "review": "../07-validation/local-baseline-refresh/review.md",
+    "captures": [
+      "captures/390x844-adoption-list.png",
+      "captures/360x800-adoption-list.png",
+      "captures/390x844-free-list.png",
+      "captures/360x800-free-list.png"
+    ]
+  }
+}

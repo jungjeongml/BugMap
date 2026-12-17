@@ -1,0 +1,1868 @@
+{
+  "target": "BugMapHarness",
+  "pageId": "0:1",
+  "description": "16 390×844 non-keyboard list states, with native navigation clone reparent and scoped duplicate replacement. Layout preview and PNG evidence are live Figma.",
+  "changes": [
+    {
+      "root": "334:2351",
+      "screen": "free-list",
+      "state": "loading",
+      "created": [
+        "343:4632"
+      ],
+      "modified": [
+        "341:4084"
+      ],
+      "deleted": [
+        "334:2360",
+        "334:2361",
+        "334:2362",
+        "334:2363",
+        "334:2364",
+        "334:2365",
+        "334:2366",
+        "334:2367"
+      ],
+      "reorderAbove": {
+        "under": "343:4632",
+        "over": "341:4084"
+      },
+      "layout": {
+        "autoLayout": 9,
+        "decorativeNone": [
+          "343:4634",
+          "343:4641",
+          "343:4648",
+          "343:4653"
+        ]
+      },
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 8,
+        "nodesFailed": 0,
+        "totalNodes": 8,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2360",
+            "nodeInfo": {
+              "id": "334:2360",
+              "name": "지도",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2361",
+            "nodeInfo": {
+              "id": "334:2361",
+              "name": "지도",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2362",
+            "nodeInfo": {
+              "id": "334:2362",
+              "name": "● 커뮤니티",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2363",
+            "nodeInfo": {
+              "id": "334:2363",
+              "name": "● 커뮤니티",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2364",
+            "nodeInfo": {
+              "id": "334:2364",
+              "name": "채팅",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2365",
+            "nodeInfo": {
+              "id": "334:2365",
+              "name": "채팅",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2366",
+            "nodeInfo": {
+              "id": "334:2366",
+              "name": "마이페이지",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2367",
+            "nodeInfo": {
+              "id": "334:2367",
+              "name": "마이페이지",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 2,
+        "commandId": "cmd_2pzgprekby4gis0i7s7q2f"
+      }
+    },
+    {
+      "root": "334:2375",
+      "screen": "free-list",
+      "state": "empty",
+      "created": [
+        "343:4681"
+      ],
+      "modified": [
+        "341:4086"
+      ],
+      "deleted": [
+        "334:2384",
+        "334:2385",
+        "334:2386",
+        "334:2387",
+        "334:2388",
+        "334:2389",
+        "334:2390",
+        "334:2391"
+      ],
+      "reorderAbove": {
+        "under": "343:4681",
+        "over": "341:4086"
+      },
+      "layout": {
+        "autoLayout": 9,
+        "decorativeNone": [
+          "343:4683",
+          "343:4690",
+          "343:4697",
+          "343:4702"
+        ]
+      },
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 8,
+        "nodesFailed": 0,
+        "totalNodes": 8,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2384",
+            "nodeInfo": {
+              "id": "334:2384",
+              "name": "지도",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2385",
+            "nodeInfo": {
+              "id": "334:2385",
+              "name": "지도",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2386",
+            "nodeInfo": {
+              "id": "334:2386",
+              "name": "● 커뮤니티",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2387",
+            "nodeInfo": {
+              "id": "334:2387",
+              "name": "● 커뮤니티",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2388",
+            "nodeInfo": {
+              "id": "334:2388",
+              "name": "채팅",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2389",
+            "nodeInfo": {
+              "id": "334:2389",
+              "name": "채팅",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2390",
+            "nodeInfo": {
+              "id": "334:2390",
+              "name": "마이페이지",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2391",
+            "nodeInfo": {
+              "id": "334:2391",
+              "name": "마이페이지",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 2,
+        "commandId": "cmd_ffx3jhexsflyf1bffuyi1q"
+      }
+    },
+    {
+      "root": "334:2399",
+      "screen": "free-list",
+      "state": "error",
+      "created": [
+        "343:4708"
+      ],
+      "modified": [
+        "341:4089"
+      ],
+      "deleted": [
+        "334:2408",
+        "334:2409",
+        "334:2410",
+        "334:2411",
+        "334:2412",
+        "334:2413",
+        "334:2414",
+        "334:2415"
+      ],
+      "reorderAbove": {
+        "under": "343:4708",
+        "over": "341:4089"
+      },
+      "layout": {
+        "autoLayout": 9,
+        "decorativeNone": [
+          "343:4710",
+          "343:4717",
+          "343:4724",
+          "343:4729"
+        ]
+      },
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 8,
+        "nodesFailed": 0,
+        "totalNodes": 8,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2408",
+            "nodeInfo": {
+              "id": "334:2408",
+              "name": "지도",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2409",
+            "nodeInfo": {
+              "id": "334:2409",
+              "name": "지도",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2410",
+            "nodeInfo": {
+              "id": "334:2410",
+              "name": "● 커뮤니티",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2411",
+            "nodeInfo": {
+              "id": "334:2411",
+              "name": "● 커뮤니티",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2412",
+            "nodeInfo": {
+              "id": "334:2412",
+              "name": "채팅",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2413",
+            "nodeInfo": {
+              "id": "334:2413",
+              "name": "채팅",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2414",
+            "nodeInfo": {
+              "id": "334:2414",
+              "name": "마이페이지",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2415",
+            "nodeInfo": {
+              "id": "334:2415",
+              "name": "마이페이지",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 2,
+        "commandId": "cmd_bujukkvsno6ietb2ouixo"
+      }
+    },
+    {
+      "root": "334:2423",
+      "screen": "free-list",
+      "state": "more-loading",
+      "created": [
+        "343:4735"
+      ],
+      "modified": [
+        "341:4085"
+      ],
+      "deleted": [
+        "334:2432",
+        "334:2433",
+        "334:2434",
+        "334:2435",
+        "334:2436",
+        "334:2437",
+        "334:2438",
+        "334:2439"
+      ],
+      "reorderAbove": {
+        "under": "343:4735",
+        "over": "341:4085"
+      },
+      "layout": {
+        "autoLayout": 9,
+        "decorativeNone": [
+          "343:4737",
+          "343:4744",
+          "343:4751",
+          "343:4756"
+        ]
+      },
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 8,
+        "nodesFailed": 0,
+        "totalNodes": 8,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2432",
+            "nodeInfo": {
+              "id": "334:2432",
+              "name": "지도",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2433",
+            "nodeInfo": {
+              "id": "334:2433",
+              "name": "지도",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2434",
+            "nodeInfo": {
+              "id": "334:2434",
+              "name": "● 커뮤니티",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2435",
+            "nodeInfo": {
+              "id": "334:2435",
+              "name": "● 커뮤니티",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2436",
+            "nodeInfo": {
+              "id": "334:2436",
+              "name": "채팅",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2437",
+            "nodeInfo": {
+              "id": "334:2437",
+              "name": "채팅",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2438",
+            "nodeInfo": {
+              "id": "334:2438",
+              "name": "마이페이지",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2439",
+            "nodeInfo": {
+              "id": "334:2439",
+              "name": "마이페이지",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 2,
+        "commandId": "cmd_5lwc07sy9vlbcai2660zi"
+      }
+    },
+    {
+      "root": "334:2456",
+      "screen": "free-list",
+      "state": "more-error",
+      "created": [
+        "343:4762"
+      ],
+      "modified": [
+        "341:4090"
+      ],
+      "deleted": [
+        "334:2465",
+        "334:2466",
+        "334:2467",
+        "334:2468",
+        "334:2469",
+        "334:2470",
+        "334:2471",
+        "334:2472"
+      ],
+      "reorderAbove": {
+        "under": "343:4762",
+        "over": "341:4090"
+      },
+      "layout": {
+        "autoLayout": 9,
+        "decorativeNone": [
+          "343:4764",
+          "343:4771",
+          "343:4778",
+          "343:4783"
+        ]
+      },
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 8,
+        "nodesFailed": 0,
+        "totalNodes": 8,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2465",
+            "nodeInfo": {
+              "id": "334:2465",
+              "name": "지도",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2466",
+            "nodeInfo": {
+              "id": "334:2466",
+              "name": "지도",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2467",
+            "nodeInfo": {
+              "id": "334:2467",
+              "name": "● 커뮤니티",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2468",
+            "nodeInfo": {
+              "id": "334:2468",
+              "name": "● 커뮤니티",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2469",
+            "nodeInfo": {
+              "id": "334:2469",
+              "name": "채팅",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2470",
+            "nodeInfo": {
+              "id": "334:2470",
+              "name": "채팅",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2471",
+            "nodeInfo": {
+              "id": "334:2471",
+              "name": "마이페이지",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2472",
+            "nodeInfo": {
+              "id": "334:2472",
+              "name": "마이페이지",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 2,
+        "commandId": "cmd_86awifur1misg4zk1nhe"
+      }
+    },
+    {
+      "root": "334:2512",
+      "screen": "free-list",
+      "state": "search-result",
+      "created": [
+        "343:4789"
+      ],
+      "modified": [
+        "341:4088"
+      ],
+      "deleted": [
+        "334:2521",
+        "334:2522",
+        "334:2523",
+        "334:2524",
+        "334:2525",
+        "334:2526",
+        "334:2527",
+        "334:2528"
+      ],
+      "reorderAbove": {
+        "under": "343:4789",
+        "over": "341:4088"
+      },
+      "layout": {
+        "autoLayout": 9,
+        "decorativeNone": [
+          "343:4791",
+          "343:4798",
+          "343:4805",
+          "343:4810"
+        ]
+      },
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 8,
+        "nodesFailed": 0,
+        "totalNodes": 8,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2521",
+            "nodeInfo": {
+              "id": "334:2521",
+              "name": "지도",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2522",
+            "nodeInfo": {
+              "id": "334:2522",
+              "name": "지도",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2523",
+            "nodeInfo": {
+              "id": "334:2523",
+              "name": "● 커뮤니티",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2524",
+            "nodeInfo": {
+              "id": "334:2524",
+              "name": "● 커뮤니티",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2525",
+            "nodeInfo": {
+              "id": "334:2525",
+              "name": "채팅",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2526",
+            "nodeInfo": {
+              "id": "334:2526",
+              "name": "채팅",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2527",
+            "nodeInfo": {
+              "id": "334:2527",
+              "name": "마이페이지",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2528",
+            "nodeInfo": {
+              "id": "334:2528",
+              "name": "마이페이지",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 2,
+        "commandId": "cmd_z72adb7r624td4fo1st9p"
+      }
+    },
+    {
+      "root": "334:2539",
+      "screen": "free-list",
+      "state": "search-empty",
+      "created": [
+        "343:4816"
+      ],
+      "modified": [
+        "341:4094"
+      ],
+      "deleted": [
+        "334:2548",
+        "334:2549",
+        "334:2550",
+        "334:2551",
+        "334:2552",
+        "334:2553",
+        "334:2554",
+        "334:2555"
+      ],
+      "reorderAbove": {
+        "under": "343:4816",
+        "over": "341:4094"
+      },
+      "layout": {
+        "autoLayout": 9,
+        "decorativeNone": [
+          "343:4818",
+          "343:4825",
+          "343:4832",
+          "343:4837"
+        ]
+      },
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 8,
+        "nodesFailed": 0,
+        "totalNodes": 8,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2548",
+            "nodeInfo": {
+              "id": "334:2548",
+              "name": "지도",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2549",
+            "nodeInfo": {
+              "id": "334:2549",
+              "name": "지도",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2550",
+            "nodeInfo": {
+              "id": "334:2550",
+              "name": "● 커뮤니티",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2551",
+            "nodeInfo": {
+              "id": "334:2551",
+              "name": "● 커뮤니티",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2552",
+            "nodeInfo": {
+              "id": "334:2552",
+              "name": "채팅",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2553",
+            "nodeInfo": {
+              "id": "334:2553",
+              "name": "채팅",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2554",
+            "nodeInfo": {
+              "id": "334:2554",
+              "name": "마이페이지",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2555",
+            "nodeInfo": {
+              "id": "334:2555",
+              "name": "마이페이지",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 2,
+        "commandId": "cmd_ehovjr5y17ue061uhbziy6"
+      }
+    },
+    {
+      "root": "334:2568",
+      "screen": "free-list",
+      "state": "search-error",
+      "created": [
+        "343:4843"
+      ],
+      "modified": [
+        "341:4095"
+      ],
+      "deleted": [
+        "334:2577",
+        "334:2578",
+        "334:2579",
+        "334:2580",
+        "334:2581",
+        "334:2582",
+        "334:2583",
+        "334:2584"
+      ],
+      "reorderAbove": {
+        "under": "343:4843",
+        "over": "341:4095"
+      },
+      "layout": {
+        "autoLayout": 9,
+        "decorativeNone": [
+          "343:4845",
+          "343:4852",
+          "343:4859",
+          "343:4864"
+        ]
+      },
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 8,
+        "nodesFailed": 0,
+        "totalNodes": 8,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2577",
+            "nodeInfo": {
+              "id": "334:2577",
+              "name": "지도",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2578",
+            "nodeInfo": {
+              "id": "334:2578",
+              "name": "지도",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2579",
+            "nodeInfo": {
+              "id": "334:2579",
+              "name": "● 커뮤니티",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2580",
+            "nodeInfo": {
+              "id": "334:2580",
+              "name": "● 커뮤니티",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2581",
+            "nodeInfo": {
+              "id": "334:2581",
+              "name": "채팅",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2582",
+            "nodeInfo": {
+              "id": "334:2582",
+              "name": "채팅",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2583",
+            "nodeInfo": {
+              "id": "334:2583",
+              "name": "마이페이지",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2584",
+            "nodeInfo": {
+              "id": "334:2584",
+              "name": "마이페이지",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 2,
+        "commandId": "cmd_2he8lepz93v46gdd8ldg8h"
+      }
+    },
+    {
+      "root": "334:2595",
+      "screen": "adoption-list",
+      "state": "loading",
+      "created": [
+        "343:4870"
+      ],
+      "modified": [
+        "341:4096"
+      ],
+      "deleted": [
+        "334:2606",
+        "334:2607",
+        "334:2608",
+        "334:2609",
+        "334:2610",
+        "334:2611",
+        "334:2612",
+        "334:2613"
+      ],
+      "reorderAbove": {
+        "under": "343:4870",
+        "over": "341:4096"
+      },
+      "layout": {
+        "autoLayout": 9,
+        "decorativeNone": [
+          "343:4872",
+          "343:4879",
+          "343:4886",
+          "343:4891"
+        ]
+      },
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 8,
+        "nodesFailed": 0,
+        "totalNodes": 8,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2606",
+            "nodeInfo": {
+              "id": "334:2606",
+              "name": "지도",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2607",
+            "nodeInfo": {
+              "id": "334:2607",
+              "name": "지도",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2608",
+            "nodeInfo": {
+              "id": "334:2608",
+              "name": "● 커뮤니티",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2609",
+            "nodeInfo": {
+              "id": "334:2609",
+              "name": "● 커뮤니티",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2610",
+            "nodeInfo": {
+              "id": "334:2610",
+              "name": "채팅",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2611",
+            "nodeInfo": {
+              "id": "334:2611",
+              "name": "채팅",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2612",
+            "nodeInfo": {
+              "id": "334:2612",
+              "name": "마이페이지",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2613",
+            "nodeInfo": {
+              "id": "334:2613",
+              "name": "마이페이지",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 2,
+        "commandId": "cmd_rhhvfykgo9li2xxu92uzzg"
+      }
+    },
+    {
+      "root": "334:2621",
+      "screen": "adoption-list",
+      "state": "empty",
+      "created": [
+        "343:4897"
+      ],
+      "modified": [
+        "341:4092"
+      ],
+      "deleted": [
+        "334:2632",
+        "334:2633",
+        "334:2634",
+        "334:2635",
+        "334:2636",
+        "334:2637",
+        "334:2638",
+        "334:2639"
+      ],
+      "reorderAbove": {
+        "under": "343:4897",
+        "over": "341:4092"
+      },
+      "layout": {
+        "autoLayout": 9,
+        "decorativeNone": [
+          "343:4899",
+          "343:4906",
+          "343:4913",
+          "343:4918"
+        ]
+      },
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 8,
+        "nodesFailed": 0,
+        "totalNodes": 8,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2632",
+            "nodeInfo": {
+              "id": "334:2632",
+              "name": "지도",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2633",
+            "nodeInfo": {
+              "id": "334:2633",
+              "name": "지도",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2634",
+            "nodeInfo": {
+              "id": "334:2634",
+              "name": "● 커뮤니티",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2635",
+            "nodeInfo": {
+              "id": "334:2635",
+              "name": "● 커뮤니티",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2636",
+            "nodeInfo": {
+              "id": "334:2636",
+              "name": "채팅",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2637",
+            "nodeInfo": {
+              "id": "334:2637",
+              "name": "채팅",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2638",
+            "nodeInfo": {
+              "id": "334:2638",
+              "name": "마이페이지",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2639",
+            "nodeInfo": {
+              "id": "334:2639",
+              "name": "마이페이지",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 2,
+        "commandId": "cmd_4xieeq4krwvccgqu9byce"
+      }
+    },
+    {
+      "root": "334:2647",
+      "screen": "adoption-list",
+      "state": "error",
+      "created": [
+        "343:4924"
+      ],
+      "modified": [
+        "341:4091"
+      ],
+      "deleted": [
+        "334:2658",
+        "334:2659",
+        "334:2660",
+        "334:2661",
+        "334:2662",
+        "334:2663",
+        "334:2664",
+        "334:2665"
+      ],
+      "reorderAbove": {
+        "under": "343:4924",
+        "over": "341:4091"
+      },
+      "layout": {
+        "autoLayout": 9,
+        "decorativeNone": [
+          "343:4926",
+          "343:4933",
+          "343:4940",
+          "343:4945"
+        ]
+      },
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 8,
+        "nodesFailed": 0,
+        "totalNodes": 8,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2658",
+            "nodeInfo": {
+              "id": "334:2658",
+              "name": "지도",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2659",
+            "nodeInfo": {
+              "id": "334:2659",
+              "name": "지도",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2660",
+            "nodeInfo": {
+              "id": "334:2660",
+              "name": "● 커뮤니티",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2661",
+            "nodeInfo": {
+              "id": "334:2661",
+              "name": "● 커뮤니티",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2662",
+            "nodeInfo": {
+              "id": "334:2662",
+              "name": "채팅",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2663",
+            "nodeInfo": {
+              "id": "334:2663",
+              "name": "채팅",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2664",
+            "nodeInfo": {
+              "id": "334:2664",
+              "name": "마이페이지",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2665",
+            "nodeInfo": {
+              "id": "334:2665",
+              "name": "마이페이지",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 2,
+        "commandId": "cmd_f0tpulj5tc424zdd00004j"
+      }
+    },
+    {
+      "root": "334:2673",
+      "screen": "adoption-list",
+      "state": "more-loading",
+      "created": [
+        "343:4951"
+      ],
+      "modified": [
+        "341:4093"
+      ],
+      "deleted": [
+        "334:2684",
+        "334:2685",
+        "334:2686",
+        "334:2687",
+        "334:2688",
+        "334:2689",
+        "334:2690",
+        "334:2691"
+      ],
+      "reorderAbove": {
+        "under": "343:4951",
+        "over": "341:4093"
+      },
+      "layout": {
+        "autoLayout": 9,
+        "decorativeNone": [
+          "343:4953",
+          "343:4960",
+          "343:4967",
+          "343:4972"
+        ]
+      },
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 8,
+        "nodesFailed": 0,
+        "totalNodes": 8,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2684",
+            "nodeInfo": {
+              "id": "334:2684",
+              "name": "지도",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2685",
+            "nodeInfo": {
+              "id": "334:2685",
+              "name": "지도",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2686",
+            "nodeInfo": {
+              "id": "334:2686",
+              "name": "● 커뮤니티",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2687",
+            "nodeInfo": {
+              "id": "334:2687",
+              "name": "● 커뮤니티",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2688",
+            "nodeInfo": {
+              "id": "334:2688",
+              "name": "채팅",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2689",
+            "nodeInfo": {
+              "id": "334:2689",
+              "name": "채팅",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2690",
+            "nodeInfo": {
+              "id": "334:2690",
+              "name": "마이페이지",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2691",
+            "nodeInfo": {
+              "id": "334:2691",
+              "name": "마이페이지",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 2,
+        "commandId": "cmd_ooox81756wc2o30e2e29ex"
+      }
+    },
+    {
+      "root": "334:2714",
+      "screen": "adoption-list",
+      "state": "more-error",
+      "created": [
+        "343:4978"
+      ],
+      "modified": [
+        "341:4101"
+      ],
+      "deleted": [
+        "334:2725",
+        "334:2726",
+        "334:2727",
+        "334:2728",
+        "334:2729",
+        "334:2730",
+        "334:2731",
+        "334:2732"
+      ],
+      "reorderAbove": {
+        "under": "343:4978",
+        "over": "341:4101"
+      },
+      "layout": {
+        "autoLayout": 9,
+        "decorativeNone": [
+          "343:4980",
+          "343:4987",
+          "343:4994",
+          "343:4999"
+        ]
+      },
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 8,
+        "nodesFailed": 0,
+        "totalNodes": 8,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2725",
+            "nodeInfo": {
+              "id": "334:2725",
+              "name": "지도",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2726",
+            "nodeInfo": {
+              "id": "334:2726",
+              "name": "지도",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2727",
+            "nodeInfo": {
+              "id": "334:2727",
+              "name": "● 커뮤니티",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2728",
+            "nodeInfo": {
+              "id": "334:2728",
+              "name": "● 커뮤니티",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2729",
+            "nodeInfo": {
+              "id": "334:2729",
+              "name": "채팅",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2730",
+            "nodeInfo": {
+              "id": "334:2730",
+              "name": "채팅",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2731",
+            "nodeInfo": {
+              "id": "334:2731",
+              "name": "마이페이지",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2732",
+            "nodeInfo": {
+              "id": "334:2732",
+              "name": "마이페이지",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 2,
+        "commandId": "cmd_48rrwjs26qinsguc0a5ni"
+      }
+    },
+    {
+      "root": "334:2780",
+      "screen": "adoption-list",
+      "state": "search-result",
+      "created": [
+        "343:5005"
+      ],
+      "modified": [
+        "341:4099"
+      ],
+      "deleted": [
+        "334:2791",
+        "334:2792",
+        "334:2793",
+        "334:2794",
+        "334:2795",
+        "334:2796",
+        "334:2797",
+        "334:2798"
+      ],
+      "reorderAbove": {
+        "under": "343:5005",
+        "over": "341:4099"
+      },
+      "layout": {
+        "autoLayout": 9,
+        "decorativeNone": [
+          "343:5007",
+          "343:5014",
+          "343:5021",
+          "343:5026"
+        ]
+      },
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 8,
+        "nodesFailed": 0,
+        "totalNodes": 8,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2791",
+            "nodeInfo": {
+              "id": "334:2791",
+              "name": "지도",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2792",
+            "nodeInfo": {
+              "id": "334:2792",
+              "name": "지도",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2793",
+            "nodeInfo": {
+              "id": "334:2793",
+              "name": "● 커뮤니티",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2794",
+            "nodeInfo": {
+              "id": "334:2794",
+              "name": "● 커뮤니티",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2795",
+            "nodeInfo": {
+              "id": "334:2795",
+              "name": "채팅",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2796",
+            "nodeInfo": {
+              "id": "334:2796",
+              "name": "채팅",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2797",
+            "nodeInfo": {
+              "id": "334:2797",
+              "name": "마이페이지",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2798",
+            "nodeInfo": {
+              "id": "334:2798",
+              "name": "마이페이지",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 2,
+        "commandId": "cmd_zobfsb3nu6efyj1iu6jk"
+      }
+    },
+    {
+      "root": "334:2811",
+      "screen": "adoption-list",
+      "state": "search-empty",
+      "created": [
+        "343:5032"
+      ],
+      "modified": [
+        "341:4098"
+      ],
+      "deleted": [
+        "334:2822",
+        "334:2823",
+        "334:2824",
+        "334:2825",
+        "334:2826",
+        "334:2827",
+        "334:2828",
+        "334:2829"
+      ],
+      "reorderAbove": {
+        "under": "343:5032",
+        "over": "341:4098"
+      },
+      "layout": {
+        "autoLayout": 9,
+        "decorativeNone": [
+          "343:5034",
+          "343:5041",
+          "343:5048",
+          "343:5053"
+        ]
+      },
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 8,
+        "nodesFailed": 0,
+        "totalNodes": 8,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2822",
+            "nodeInfo": {
+              "id": "334:2822",
+              "name": "지도",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2823",
+            "nodeInfo": {
+              "id": "334:2823",
+              "name": "지도",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2824",
+            "nodeInfo": {
+              "id": "334:2824",
+              "name": "● 커뮤니티",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2825",
+            "nodeInfo": {
+              "id": "334:2825",
+              "name": "● 커뮤니티",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2826",
+            "nodeInfo": {
+              "id": "334:2826",
+              "name": "채팅",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2827",
+            "nodeInfo": {
+              "id": "334:2827",
+              "name": "채팅",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2828",
+            "nodeInfo": {
+              "id": "334:2828",
+              "name": "마이페이지",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2829",
+            "nodeInfo": {
+              "id": "334:2829",
+              "name": "마이페이지",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 2,
+        "commandId": "cmd_oqzs2dtqk8jz75mgkmr3"
+      }
+    },
+    {
+      "root": "334:2842",
+      "screen": "adoption-list",
+      "state": "search-error",
+      "created": [
+        "343:5059"
+      ],
+      "modified": [
+        "341:4100"
+      ],
+      "deleted": [
+        "334:2853",
+        "334:2854",
+        "334:2855",
+        "334:2856",
+        "334:2857",
+        "334:2858",
+        "334:2859",
+        "334:2860"
+      ],
+      "reorderAbove": {
+        "under": "343:5059",
+        "over": "341:4100"
+      },
+      "layout": {
+        "autoLayout": 9,
+        "decorativeNone": [
+          "343:5061",
+          "343:5068",
+          "343:5075",
+          "343:5080"
+        ]
+      },
+      "deletionReceipt": {
+        "success": true,
+        "nodesDeleted": 8,
+        "nodesFailed": 0,
+        "totalNodes": 8,
+        "results": [
+          {
+            "success": true,
+            "nodeId": "334:2853",
+            "nodeInfo": {
+              "id": "334:2853",
+              "name": "지도",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2854",
+            "nodeInfo": {
+              "id": "334:2854",
+              "name": "지도",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2855",
+            "nodeInfo": {
+              "id": "334:2855",
+              "name": "● 커뮤니티",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2856",
+            "nodeInfo": {
+              "id": "334:2856",
+              "name": "● 커뮤니티",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2857",
+            "nodeInfo": {
+              "id": "334:2857",
+              "name": "채팅",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2858",
+            "nodeInfo": {
+              "id": "334:2858",
+              "name": "채팅",
+              "type": "TEXT"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2859",
+            "nodeInfo": {
+              "id": "334:2859",
+              "name": "마이페이지",
+              "type": "RECTANGLE"
+            }
+          },
+          {
+            "success": true,
+            "nodeId": "334:2860",
+            "nodeInfo": {
+              "id": "334:2860",
+              "name": "마이페이지",
+              "type": "TEXT"
+            }
+          }
+        ],
+        "completedInChunks": 2,
+        "commandId": "cmd_vk8wfclptdrqjyxfy8qadf"
+      }
+    }
+  ],
+  "errors": [],
+  "keyboardUntouched": [
+    "334:2491",
+    "334:2757"
+  ]
+}

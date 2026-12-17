@@ -1,0 +1,2171 @@
+{
+  "fileKey": null,
+  "documentName": "BugMapHarness",
+  "pageId": "0:1",
+  "exportedAt": "2026-12-10T13:01:28.109Z",
+  "node": {
+    "id": "324:2093",
+    "type": "FRAME",
+    "name": "BugMap · 커뮤니티 · 390x844-editor-maximum",
+    "width": 390,
+    "height": 844,
+    "opacity": 1,
+    "rotation": 0,
+    "visible": true,
+    "fills": [
+      {
+        "type": "SOLID",
+        "visible": true,
+        "opacity": 1,
+        "blendMode": "NORMAL",
+        "color": {
+          "r": 0.062745101749897,
+          "g": 0.10980392247438431,
+          "b": 0.08627451211214066
+        },
+        "boundVariables": {}
+      }
+    ],
+    "layoutMode": "NONE",
+    "children": [
+      {
+        "id": "324:2094",
+        "type": "FRAME",
+        "name": "statusbar",
+        "width": 390,
+        "height": 41,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [],
+        "layoutMode": "NONE",
+        "children": [
+          {
+            "id": "324:2095",
+            "type": "FRAME",
+            "name": "9:41",
+            "width": 28.579999923706055,
+            "height": 20.299999237060547,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "NONE",
+            "children": [
+              {
+                "id": "324:2096",
+                "type": "TEXT",
+                "name": "9:41",
+                "width": 29,
+                "height": 21,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.9529411792755127,
+                      "g": 0.9686274528503418,
+                      "b": 0.9333333373069763
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "characters": "9:41",
+                "fontSize": 14
+              }
+            ]
+          },
+          {
+            "id": "324:2097",
+            "type": "FRAME",
+            "name": "signal",
+            "width": 61,
+            "height": 23,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "NONE",
+            "children": [
+              {
+                "id": "324:2098",
+                "type": "FRAME",
+                "name": "svg",
+                "width": 15,
+                "height": 15,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": false,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2099",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 0.0062499940395355225,
+                    "height": 0,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  },
+                  {
+                    "id": "324:2100",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 0,
+                    "height": 2.5,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  },
+                  {
+                    "id": "324:2101",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 0,
+                    "height": 5,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  },
+                  {
+                    "id": "324:2102",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 0,
+                    "height": 7.5,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  },
+                  {
+                    "id": "324:2103",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 0,
+                    "height": 10,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  }
+                ]
+              },
+              {
+                "id": "324:2104",
+                "type": "FRAME",
+                "name": "svg",
+                "width": 15,
+                "height": 15,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": false,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2105",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 0.006250143051147461,
+                    "height": 0,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  },
+                  {
+                    "id": "324:2106",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 12.5,
+                    "height": 2.3872873783111572,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  },
+                  {
+                    "id": "324:2107",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 8.75,
+                    "height": 1.7866075038909912,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  },
+                  {
+                    "id": "324:2108",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 4.375,
+                    "height": 0.8933043479919434,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  }
+                ]
+              },
+              {
+                "id": "324:2109",
+                "type": "FRAME",
+                "name": "svg",
+                "width": 23,
+                "height": 23,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": false,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2110",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 0,
+                    "height": 3.8333332538604736,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  },
+                  {
+                    "id": "324:2111",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 0,
+                    "height": 3.8333332538604736,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  },
+                  {
+                    "id": "324:2112",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 0,
+                    "height": 3.8333332538604736,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  },
+                  {
+                    "id": "324:2113",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 0,
+                    "height": 3.8333332538604736,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  },
+                  {
+                    "id": "324:2114",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 15.333333015441895,
+                    "height": 11.5,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "324:2115",
+        "type": "FRAME",
+        "name": "detail-header",
+        "width": 350,
+        "height": 44,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [],
+        "layoutMode": "NONE",
+        "children": [
+          {
+            "id": "324:2116",
+            "type": "FRAME",
+            "name": "뒤로",
+            "width": 44,
+            "height": 44,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "NONE",
+            "children": [
+              {
+                "id": "324:2117",
+                "type": "FRAME",
+                "name": "svg",
+                "width": 20,
+                "height": 20,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": false,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 1,
+                      "g": 1,
+                      "b": 1
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2118",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 5.8333330154418945,
+                    "height": 11.666666030883789,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  },
+                  {
+                    "id": "324:2119",
+                    "type": "VECTOR",
+                    "name": "Vector",
+                    "width": 11.666666030883789,
+                    "height": 0,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": []
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "324:2120",
+            "type": "FRAME",
+            "name": "분양글 작성",
+            "width": 296,
+            "height": 19.670000076293945,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "NONE",
+            "children": [
+              {
+                "id": "324:2121",
+                "type": "TEXT",
+                "name": "분양글 작성",
+                "width": 73,
+                "height": 20,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.9529411792755127,
+                      "g": 0.9686274528503418,
+                      "b": 0.9333333373069763
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "characters": "분양글 작성",
+                "fontSize": 16
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "324:2122",
+        "type": "FRAME",
+        "name": "editor",
+        "width": 390,
+        "height": 665,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [],
+        "layoutMode": "NONE",
+        "children": [
+          {
+            "id": "324:2123",
+            "type": "FRAME",
+            "name": "group",
+            "width": 350,
+            "height": 71.30000305175781,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "NONE",
+            "children": [
+              {
+                "id": "324:2124",
+                "type": "FRAME",
+                "name": "제목",
+                "width": 350,
+                "height": 20.299999237060547,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2125",
+                    "type": "TEXT",
+                    "name": "제목",
+                    "width": 25,
+                    "height": 21,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.7411764860153198,
+                          "g": 0.8039215803146362,
+                          "b": 0.7607843279838562
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "제목",
+                    "fontSize": 14
+                  }
+                ]
+              },
+              {
+                "id": "324:2126",
+                "type": "FRAME",
+                "name": "넓적사슴벌레 분양",
+                "width": 350,
+                "height": 48,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2127",
+                    "type": "TEXT",
+                    "name": "넓적사슴벌레 분양",
+                    "width": 115,
+                    "height": 24,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "넓적사슴벌레 분양",
+                    "fontSize": 16
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "324:2128",
+            "type": "FRAME",
+            "name": "group",
+            "width": 350,
+            "height": 190.58999633789062,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "NONE",
+            "children": [
+              {
+                "id": "324:2129",
+                "type": "FRAME",
+                "name": "사진 5 / 5 · 1장 이상",
+                "width": 350,
+                "height": 20.299999237060547,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2130",
+                    "type": "TEXT",
+                    "name": "사진 5 / 5 · 1장 이상",
+                    "width": 114,
+                    "height": 21,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.7411764860153198,
+                          "g": 0.8039215803146362,
+                          "b": 0.7607843279838562
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "사진 5 / 5 · 1장 이상",
+                    "fontSize": 14
+                  }
+                ]
+              },
+              {
+                "id": "324:2131",
+                "type": "FRAME",
+                "name": "attachments",
+                "width": 350,
+                "height": 97,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2132",
+                    "type": "FRAME",
+                    "name": "photo-slot",
+                    "width": 64.38999938964844,
+                    "height": 97,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "layoutMode": "NONE",
+                    "children": [
+                      {
+                        "id": "324:2133",
+                        "type": "FRAME",
+                        "name": "사진 1",
+                        "width": 64.38999938964844,
+                        "height": 50,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.14901961386203766,
+                              "g": 0.21960784494876862,
+                              "b": 0.1725490242242813
+                            },
+                            "boundVariables": {}
+                          }
+                        ],
+                        "layoutMode": "NONE",
+                        "children": [
+                          {
+                            "id": "324:2134",
+                            "type": "FRAME",
+                            "name": "svg",
+                            "width": 18,
+                            "height": 18,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [
+                              {
+                                "type": "SOLID",
+                                "visible": false,
+                                "opacity": 1,
+                                "blendMode": "NORMAL",
+                                "color": {
+                                  "r": 1,
+                                  "g": 1,
+                                  "b": 1
+                                },
+                                "boundVariables": {}
+                              }
+                            ],
+                            "layoutMode": "NONE",
+                            "children": [
+                              {
+                                "id": "324:2135",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 13.5,
+                                "height": 13.5,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "324:2136",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 3,
+                                "height": 3,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "324:2137",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 11.25,
+                                "height": 7.253679275512695,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "324:2138",
+                        "type": "FRAME",
+                        "name": "사진 1 제거",
+                        "width": 64.38999938964844,
+                        "height": 44,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "layoutMode": "NONE",
+                        "children": [
+                          {
+                            "id": "324:2139",
+                            "type": "TEXT",
+                            "name": "제거",
+                            "width": 23,
+                            "height": 19,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [
+                              {
+                                "type": "SOLID",
+                                "visible": true,
+                                "opacity": 1,
+                                "blendMode": "NORMAL",
+                                "color": {
+                                  "r": 0.7411764860153198,
+                                  "g": 0.8039215803146362,
+                                  "b": 0.7607843279838562
+                                },
+                                "boundVariables": {}
+                              }
+                            ],
+                            "characters": "제거",
+                            "fontSize": 13
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "324:2140",
+                    "type": "FRAME",
+                    "name": "photo-slot",
+                    "width": 64.41000366210938,
+                    "height": 97,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "layoutMode": "NONE",
+                    "children": [
+                      {
+                        "id": "324:2141",
+                        "type": "FRAME",
+                        "name": "사진 2",
+                        "width": 64.41000366210938,
+                        "height": 50,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.14901961386203766,
+                              "g": 0.21960784494876862,
+                              "b": 0.1725490242242813
+                            },
+                            "boundVariables": {}
+                          }
+                        ],
+                        "layoutMode": "NONE",
+                        "children": [
+                          {
+                            "id": "324:2142",
+                            "type": "FRAME",
+                            "name": "svg",
+                            "width": 18,
+                            "height": 18,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [
+                              {
+                                "type": "SOLID",
+                                "visible": false,
+                                "opacity": 1,
+                                "blendMode": "NORMAL",
+                                "color": {
+                                  "r": 1,
+                                  "g": 1,
+                                  "b": 1
+                                },
+                                "boundVariables": {}
+                              }
+                            ],
+                            "layoutMode": "NONE",
+                            "children": [
+                              {
+                                "id": "324:2143",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 13.5,
+                                "height": 13.5,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "324:2144",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 3,
+                                "height": 3,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "324:2145",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 11.25,
+                                "height": 7.253679275512695,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "324:2146",
+                        "type": "FRAME",
+                        "name": "사진 2 제거",
+                        "width": 64.41000366210938,
+                        "height": 44,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "layoutMode": "NONE",
+                        "children": [
+                          {
+                            "id": "324:2147",
+                            "type": "TEXT",
+                            "name": "제거",
+                            "width": 23,
+                            "height": 19,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [
+                              {
+                                "type": "SOLID",
+                                "visible": true,
+                                "opacity": 1,
+                                "blendMode": "NORMAL",
+                                "color": {
+                                  "r": 0.7411764860153198,
+                                  "g": 0.8039215803146362,
+                                  "b": 0.7607843279838562
+                                },
+                                "boundVariables": {}
+                              }
+                            ],
+                            "characters": "제거",
+                            "fontSize": 13
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "324:2148",
+                    "type": "FRAME",
+                    "name": "photo-slot",
+                    "width": 64.38999938964844,
+                    "height": 97,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "layoutMode": "NONE",
+                    "children": [
+                      {
+                        "id": "324:2149",
+                        "type": "FRAME",
+                        "name": "사진 3",
+                        "width": 64.38999938964844,
+                        "height": 50,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.14901961386203766,
+                              "g": 0.21960784494876862,
+                              "b": 0.1725490242242813
+                            },
+                            "boundVariables": {}
+                          }
+                        ],
+                        "layoutMode": "NONE",
+                        "children": [
+                          {
+                            "id": "324:2150",
+                            "type": "FRAME",
+                            "name": "svg",
+                            "width": 18,
+                            "height": 18,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [
+                              {
+                                "type": "SOLID",
+                                "visible": false,
+                                "opacity": 1,
+                                "blendMode": "NORMAL",
+                                "color": {
+                                  "r": 1,
+                                  "g": 1,
+                                  "b": 1
+                                },
+                                "boundVariables": {}
+                              }
+                            ],
+                            "layoutMode": "NONE",
+                            "children": [
+                              {
+                                "id": "324:2151",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 13.5,
+                                "height": 13.5,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "324:2152",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 3,
+                                "height": 3,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "324:2153",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 11.25,
+                                "height": 7.253679275512695,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "324:2154",
+                        "type": "FRAME",
+                        "name": "사진 3 제거",
+                        "width": 64.38999938964844,
+                        "height": 44,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "layoutMode": "NONE",
+                        "children": [
+                          {
+                            "id": "324:2155",
+                            "type": "TEXT",
+                            "name": "제거",
+                            "width": 23,
+                            "height": 19,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [
+                              {
+                                "type": "SOLID",
+                                "visible": true,
+                                "opacity": 1,
+                                "blendMode": "NORMAL",
+                                "color": {
+                                  "r": 0.7411764860153198,
+                                  "g": 0.8039215803146362,
+                                  "b": 0.7607843279838562
+                                },
+                                "boundVariables": {}
+                              }
+                            ],
+                            "characters": "제거",
+                            "fontSize": 13
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "324:2156",
+                    "type": "FRAME",
+                    "name": "photo-slot",
+                    "width": 64.41000366210938,
+                    "height": 97,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "layoutMode": "NONE",
+                    "children": [
+                      {
+                        "id": "324:2157",
+                        "type": "FRAME",
+                        "name": "사진 4",
+                        "width": 64.41000366210938,
+                        "height": 50,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.14901961386203766,
+                              "g": 0.21960784494876862,
+                              "b": 0.1725490242242813
+                            },
+                            "boundVariables": {}
+                          }
+                        ],
+                        "layoutMode": "NONE",
+                        "children": [
+                          {
+                            "id": "324:2158",
+                            "type": "FRAME",
+                            "name": "svg",
+                            "width": 18,
+                            "height": 18,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [
+                              {
+                                "type": "SOLID",
+                                "visible": false,
+                                "opacity": 1,
+                                "blendMode": "NORMAL",
+                                "color": {
+                                  "r": 1,
+                                  "g": 1,
+                                  "b": 1
+                                },
+                                "boundVariables": {}
+                              }
+                            ],
+                            "layoutMode": "NONE",
+                            "children": [
+                              {
+                                "id": "324:2159",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 13.5,
+                                "height": 13.5,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "324:2160",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 3,
+                                "height": 3,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "324:2161",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 11.25,
+                                "height": 7.253679275512695,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "324:2162",
+                        "type": "FRAME",
+                        "name": "사진 4 제거",
+                        "width": 64.41000366210938,
+                        "height": 44,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "layoutMode": "NONE",
+                        "children": [
+                          {
+                            "id": "324:2163",
+                            "type": "TEXT",
+                            "name": "제거",
+                            "width": 23,
+                            "height": 19,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [
+                              {
+                                "type": "SOLID",
+                                "visible": true,
+                                "opacity": 1,
+                                "blendMode": "NORMAL",
+                                "color": {
+                                  "r": 0.7411764860153198,
+                                  "g": 0.8039215803146362,
+                                  "b": 0.7607843279838562
+                                },
+                                "boundVariables": {}
+                              }
+                            ],
+                            "characters": "제거",
+                            "fontSize": 13
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "id": "324:2164",
+                    "type": "FRAME",
+                    "name": "photo-slot",
+                    "width": 64.41000366210938,
+                    "height": 97,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "layoutMode": "NONE",
+                    "children": [
+                      {
+                        "id": "324:2165",
+                        "type": "FRAME",
+                        "name": "사진 5",
+                        "width": 64.41000366210938,
+                        "height": 50,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.14901961386203766,
+                              "g": 0.21960784494876862,
+                              "b": 0.1725490242242813
+                            },
+                            "boundVariables": {}
+                          }
+                        ],
+                        "layoutMode": "NONE",
+                        "children": [
+                          {
+                            "id": "324:2166",
+                            "type": "FRAME",
+                            "name": "svg",
+                            "width": 18,
+                            "height": 18,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [
+                              {
+                                "type": "SOLID",
+                                "visible": false,
+                                "opacity": 1,
+                                "blendMode": "NORMAL",
+                                "color": {
+                                  "r": 1,
+                                  "g": 1,
+                                  "b": 1
+                                },
+                                "boundVariables": {}
+                              }
+                            ],
+                            "layoutMode": "NONE",
+                            "children": [
+                              {
+                                "id": "324:2167",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 13.5,
+                                "height": 13.5,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "324:2168",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 3,
+                                "height": 3,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              },
+                              {
+                                "id": "324:2169",
+                                "type": "VECTOR",
+                                "name": "Vector",
+                                "width": 11.25,
+                                "height": 7.253679275512695,
+                                "opacity": 1,
+                                "rotation": 0,
+                                "visible": true,
+                                "fills": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "id": "324:2170",
+                        "type": "FRAME",
+                        "name": "사진 5 제거",
+                        "width": 64.41000366210938,
+                        "height": 44,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [],
+                        "layoutMode": "NONE",
+                        "children": [
+                          {
+                            "id": "324:2171",
+                            "type": "TEXT",
+                            "name": "제거",
+                            "width": 23,
+                            "height": 19,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": [
+                              {
+                                "type": "SOLID",
+                                "visible": true,
+                                "opacity": 1,
+                                "blendMode": "NORMAL",
+                                "color": {
+                                  "r": 0.7411764860153198,
+                                  "g": 0.8039215803146362,
+                                  "b": 0.7607843279838562
+                                },
+                                "boundVariables": {}
+                              }
+                            ],
+                            "characters": "제거",
+                            "fontSize": 13
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "324:2172",
+                "type": "FRAME",
+                "name": "limit-action",
+                "width": 350,
+                "height": 44,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "VERTICAL",
+                "children": [
+                  {
+                    "id": "324:2173",
+                    "type": "FRAME",
+                    "name": "사진 추가",
+                    "width": 350,
+                    "height": 44,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.14901961386203766,
+                          "g": 0.20392157137393951,
+                          "b": 0.1764705926179886
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "layoutMode": "NONE",
+                    "children": [
+                      {
+                        "id": "324:2174",
+                        "type": "FRAME",
+                        "name": "svg",
+                        "width": 17,
+                        "height": 17,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": false,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 1,
+                              "g": 1,
+                              "b": 1
+                            },
+                            "boundVariables": {}
+                          }
+                        ],
+                        "layoutMode": "NONE",
+                        "children": [
+                          {
+                            "id": "324:2175",
+                            "type": "VECTOR",
+                            "name": "Vector",
+                            "width": 9.916666030883789,
+                            "height": 0,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": []
+                          },
+                          {
+                            "id": "324:2176",
+                            "type": "VECTOR",
+                            "name": "Vector",
+                            "width": 0,
+                            "height": 9.916666030883789,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "324:2177",
+                        "type": "TEXT",
+                        "name": "사진 추가",
+                        "width": 56,
+                        "height": 22,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.6549019813537598,
+                              "g": 0.7333333492279053,
+                              "b": 0.6784313917160034
+                            },
+                            "boundVariables": {}
+                          }
+                        ],
+                        "characters": "사진 추가",
+                        "fontSize": 15
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "id": "324:2178",
+                "type": "FRAME",
+                "name": "사진은 최대 5장까지 추가할 수 있어요.",
+                "width": 350,
+                "height": 20.299999237060547,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2179",
+                    "type": "TEXT",
+                    "name": "사진은 최대 5장까지 추가할 수 있어요.",
+                    "width": 211,
+                    "height": 21,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.7411764860153198,
+                          "g": 0.8039215803146362,
+                          "b": 0.7607843279838562
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "사진은 최대 5장까지 추가할 수 있어요.",
+                    "fontSize": 14
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "324:2180",
+            "type": "FRAME",
+            "name": "group",
+            "width": 350,
+            "height": 71.30000305175781,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "NONE",
+            "children": [
+              {
+                "id": "324:2181",
+                "type": "FRAME",
+                "name": "곤충 이름",
+                "width": 350,
+                "height": 20.299999237060547,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2182",
+                    "type": "TEXT",
+                    "name": "곤충 이름",
+                    "width": 52,
+                    "height": 21,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.7411764860153198,
+                          "g": 0.8039215803146362,
+                          "b": 0.7607843279838562
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "곤충 이름",
+                    "fontSize": 14
+                  }
+                ]
+              },
+              {
+                "id": "324:2183",
+                "type": "FRAME",
+                "name": "넓적사슴벌레",
+                "width": 350,
+                "height": 48,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2184",
+                    "type": "TEXT",
+                    "name": "넓적사슴벌레",
+                    "width": 83,
+                    "height": 24,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "넓적사슴벌레",
+                    "fontSize": 16
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "324:2185",
+            "type": "FRAME",
+            "name": "group",
+            "width": 350,
+            "height": 71.30000305175781,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "NONE",
+            "children": [
+              {
+                "id": "324:2186",
+                "type": "FRAME",
+                "name": "지역",
+                "width": 350,
+                "height": 20.299999237060547,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2187",
+                    "type": "TEXT",
+                    "name": "지역",
+                    "width": 25,
+                    "height": 21,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.7411764860153198,
+                          "g": 0.8039215803146362,
+                          "b": 0.7607843279838562
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "지역",
+                    "fontSize": 14
+                  }
+                ]
+              },
+              {
+                "id": "324:2188",
+                "type": "FRAME",
+                "name": "경기 고양시",
+                "width": 350,
+                "height": 48,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2189",
+                    "type": "TEXT",
+                    "name": "경기 고양시",
+                    "width": 74,
+                    "height": 24,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "경기 고양시",
+                    "fontSize": 16
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "324:2190",
+            "type": "FRAME",
+            "name": "group",
+            "width": 350,
+            "height": 67.30000305175781,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "NONE",
+            "children": [
+              {
+                "id": "324:2191",
+                "type": "FRAME",
+                "name": "가격 유형",
+                "width": 350,
+                "height": 20.299999237060547,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2192",
+                    "type": "TEXT",
+                    "name": "가격 유형",
+                    "width": 52,
+                    "height": 21,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.7411764860153198,
+                          "g": 0.8039215803146362,
+                          "b": 0.7607843279838562
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "가격 유형",
+                    "fontSize": 14
+                  }
+                ]
+              },
+              {
+                "id": "324:2193",
+                "type": "FRAME",
+                "name": "chips",
+                "width": 350,
+                "height": 44,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2194",
+                    "type": "FRAME",
+                    "name": "무료",
+                    "width": 171,
+                    "height": 44,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [],
+                    "layoutMode": "NONE",
+                    "children": [
+                      {
+                        "id": "324:2195",
+                        "type": "TEXT",
+                        "name": "무료",
+                        "width": 25,
+                        "height": 21,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.9529411792755127,
+                              "g": 0.9686274528503418,
+                              "b": 0.9333333373069763
+                            },
+                            "boundVariables": {}
+                          }
+                        ],
+                        "characters": "무료",
+                        "fontSize": 14
+                      }
+                    ]
+                  },
+                  {
+                    "id": "324:2196",
+                    "type": "FRAME",
+                    "name": "유료",
+                    "width": 171,
+                    "height": 44,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.18431372940540314,
+                          "g": 0.2666666805744171,
+                          "b": 0.20000000298023224
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "layoutMode": "NONE",
+                    "children": [
+                      {
+                        "id": "324:2197",
+                        "type": "FRAME",
+                        "name": "svg",
+                        "width": 15,
+                        "height": 15,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": false,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 1,
+                              "g": 1,
+                              "b": 1
+                            },
+                            "boundVariables": {}
+                          }
+                        ],
+                        "layoutMode": "NONE",
+                        "children": [
+                          {
+                            "id": "324:2198",
+                            "type": "VECTOR",
+                            "name": "Vector",
+                            "width": 10,
+                            "height": 6.875,
+                            "opacity": 1,
+                            "rotation": 0,
+                            "visible": true,
+                            "fills": []
+                          }
+                        ]
+                      },
+                      {
+                        "id": "324:2199",
+                        "type": "TEXT",
+                        "name": "유료",
+                        "width": 25,
+                        "height": 21,
+                        "opacity": 1,
+                        "rotation": 0,
+                        "visible": true,
+                        "fills": [
+                          {
+                            "type": "SOLID",
+                            "visible": true,
+                            "opacity": 1,
+                            "blendMode": "NORMAL",
+                            "color": {
+                              "r": 0.772549033164978,
+                              "g": 0.9333333373069763,
+                              "b": 0.4745098054409027
+                            },
+                            "boundVariables": {}
+                          }
+                        ],
+                        "characters": "유료",
+                        "fontSize": 14
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "324:2200",
+            "type": "FRAME",
+            "name": "group",
+            "width": 350,
+            "height": 71.30000305175781,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "NONE",
+            "children": [
+              {
+                "id": "324:2201",
+                "type": "FRAME",
+                "name": "가격",
+                "width": 350,
+                "height": 20.299999237060547,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2202",
+                    "type": "TEXT",
+                    "name": "가격",
+                    "width": 25,
+                    "height": 21,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.7411764860153198,
+                          "g": 0.8039215803146362,
+                          "b": 0.7607843279838562
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "가격",
+                    "fontSize": 14
+                  }
+                ]
+              },
+              {
+                "id": "324:2203",
+                "type": "FRAME",
+                "name": "15,000원",
+                "width": 350,
+                "height": 48,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2204",
+                    "type": "TEXT",
+                    "name": "15,000원",
+                    "width": 64,
+                    "height": 24,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "15,000원",
+                    "fontSize": 16
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "id": "324:2205",
+            "type": "FRAME",
+            "name": "group",
+            "width": 350,
+            "height": 85.30000305175781,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [],
+            "layoutMode": "NONE",
+            "children": [
+              {
+                "id": "324:2206",
+                "type": "FRAME",
+                "name": "설명",
+                "width": 350,
+                "height": 20.299999237060547,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2207",
+                    "type": "TEXT",
+                    "name": "설명",
+                    "width": 25,
+                    "height": 21,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.7411764860153198,
+                          "g": 0.8039215803146362,
+                          "b": 0.7607843279838562
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "설명",
+                    "fontSize": 14
+                  }
+                ]
+              },
+              {
+                "id": "324:2208",
+                "type": "FRAME",
+                "name": "사육 중인 두 개체입니다.",
+                "width": 350,
+                "height": 62,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [],
+                "layoutMode": "NONE",
+                "children": [
+                  {
+                    "id": "324:2209",
+                    "type": "TEXT",
+                    "name": "사육 중인 두 개체입니다.",
+                    "width": 155,
+                    "height": 24,
+                    "opacity": 1,
+                    "rotation": 0,
+                    "visible": true,
+                    "fills": [
+                      {
+                        "type": "SOLID",
+                        "visible": true,
+                        "opacity": 1,
+                        "blendMode": "NORMAL",
+                        "color": {
+                          "r": 0.9529411792755127,
+                          "g": 0.9686274528503418,
+                          "b": 0.9333333373069763
+                        },
+                        "boundVariables": {}
+                      }
+                    ],
+                    "characters": "사육 중인 두 개체입니다.",
+                    "fontSize": 16
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "324:2210",
+        "type": "FRAME",
+        "name": "bottom-action",
+        "width": 390,
+        "height": 81,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.08235294371843338,
+              "g": 0.13333334028720856,
+              "b": 0.09803921729326248
+            },
+            "boundVariables": {}
+          }
+        ],
+        "layoutMode": "NONE",
+        "children": [
+          {
+            "id": "324:2211",
+            "type": "FRAME",
+            "name": "저장",
+            "width": 350,
+            "height": 48,
+            "opacity": 1,
+            "rotation": 0,
+            "visible": true,
+            "fills": [
+              {
+                "type": "SOLID",
+                "visible": true,
+                "opacity": 1,
+                "blendMode": "NORMAL",
+                "color": {
+                  "r": 0.772549033164978,
+                  "g": 0.9333333373069763,
+                  "b": 0.4745098054409027
+                },
+                "boundVariables": {}
+              }
+            ],
+            "layoutMode": "NONE",
+            "children": [
+              {
+                "id": "324:2212",
+                "type": "TEXT",
+                "name": "저장",
+                "width": 26,
+                "height": 22,
+                "opacity": 1,
+                "rotation": 0,
+                "visible": true,
+                "fills": [
+                  {
+                    "type": "SOLID",
+                    "visible": true,
+                    "opacity": 1,
+                    "blendMode": "NORMAL",
+                    "color": {
+                      "r": 0.125490203499794,
+                      "g": 0.18039216101169586,
+                      "b": 0.07450980693101883
+                    },
+                    "boundVariables": {}
+                  }
+                ],
+                "characters": "저장",
+                "fontSize": 15
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "id": "324:2213",
+        "type": "FRAME",
+        "name": "home-bar",
+        "width": 112,
+        "height": 4,
+        "opacity": 1,
+        "rotation": 0,
+        "visible": true,
+        "fills": [
+          {
+            "type": "SOLID",
+            "visible": true,
+            "opacity": 1,
+            "blendMode": "NORMAL",
+            "color": {
+              "r": 0.7411764860153198,
+              "g": 0.8039215803146362,
+              "b": 0.7607843279838562
+            },
+            "boundVariables": {}
+          }
+        ],
+        "layoutMode": "NONE",
+        "children": []
+      }
+    ]
+  }
+}

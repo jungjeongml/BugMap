@@ -1,0 +1,94 @@
+[
+  {
+    "root": "324:1198",
+    "tree": "06-figma/received/stage6-first-layout-continuation/324-1198-tree.json",
+    "before": "06-figma/captures/stage6-first-layout-continuation/324-1198-before.png",
+    "after": "06-figma/captures/stage6-first-layout-continuation/324-1198-after.png",
+    "completed": [
+      "324:1231"
+    ],
+    "added": [
+      "426:2596"
+    ],
+    "maxDelta": 0,
+    "pixels": {
+      "exactChanged": 0,
+      "over16": 0,
+      "ratio": 0
+    },
+    "sha256": "99d4641466626a201c9d2c182c2d42c4e9f9e348f7160306f020f88422f09dcf"
+  },
+  {
+    "root": "324:1321",
+    "tree": "06-figma/received/stage6-first-layout-continuation/324-1321-tree.json",
+    "before": "06-figma/captures/stage6-first-layout-continuation/324-1321-before.png",
+    "after": "06-figma/captures/stage6-first-layout-continuation/324-1321-after.png",
+    "completed": [
+      "324:1354"
+    ],
+    "added": [
+      "426:2594"
+    ],
+    "maxDelta": 0,
+    "pixels": {
+      "exactChanged": 0,
+      "over16": 0,
+      "ratio": 0
+    },
+    "sha256": "7c368660a49e486ecac30b9173534f032fd0c2c002b325e3aad7d05f3c6c17fa"
+  },
+  {
+    "root": "324:904",
+    "tree": "06-figma/received/stage6-first-layout-continuation/324-904-tree.json",
+    "before": "06-figma/captures/stage6-first-layout-continuation/324-904-before.png",
+    "after": "06-figma/captures/stage6-first-layout-continuation/324-904-after.png",
+    "completed": [
+      "324:937"
+    ],
+    "added": [
+      "426:2597"
+    ],
+    "maxDelta": 0,
+    "pixels": {
+      "exactChanged": 0,
+      "over16": 0,
+      "ratio": 0
+    },
+    "sha256": "2aeed90b4986e2ff7239dcf584c05ebd61e27fd160de84834a71896467527cb0"
+  },
+  {
+    "root": "324:1051",
+    "tree": "06-figma/received/stage6-first-layout-continuation/324-1051-tree.json",
+    "before": "06-figma/captures/stage6-first-layout-continuation/324-1051-before.png",
+    "after": "06-figma/captures/stage6-first-layout-continuation/324-1051-after.png",
+    "completed": [
+      "324:1084"
+    ],
+    "added": [
+      "426:2595"
+    ],
+    "maxDelta": 0,
+    "pixels": {
+      "exactChanged": 0,
+      "over16": 0,
+      "ratio": 0
+    },
+    "sha256": "ace351ffb2fddd6324e8eaf0390653a66419e3f65fddb68eb2e0e44a2857e631"
+  },
+  {
+    "root": "324:1612",
+    "tree": "06-figma/received/stage6-first-layout-continuation/324-1612-tree.json",
+    "before": "06-figma/captures/stage6-first-layout-continuation/324-1612-before.png",
+    "after": "06-figma/captures/stage6-first-layout-continuation/324-1612-after.png",
+    "completed": [
+      "324:1661",
+      "324:1672"
+    ],
+    "pixels": {
+      "exactChanged": 0,
+      "over16": 0,
+      "ratio": 0
+    },
+    "sha256": "eea57a5f1f6c6e51f9e062182970f850900f7b543a228ef134863d09db469c1b"
+  }
+]

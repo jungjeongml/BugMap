@@ -1,0 +1,165 @@
+{
+  "version": 1,
+  "generator": "design-harness",
+  "command": "lint:web",
+  "at": "2026-12-17T13:18:46.093Z",
+  "inputs": {
+    "05-design-system/captures/360x800-adoption-filter.png": "b5016c94dd17b7b0a7ace80c1399fb9fc81146c7a5fa2975a327e230e7591a69",
+    "05-design-system/captures/360x800-adoption-list-large-text.png": "2d6b1a146d72d547722778ba976e2f4cbda3f3395cd14a6f25f349833f29115f",
+    "05-design-system/captures/360x800-adoption-list.png": "76958df91f1c1630cb3cd4feb95acc733a9c3ac9953d709e9217f52cb50f4812",
+    "05-design-system/captures/360x800-auth-expired.png": "dd3db9472dbf14a0001c051f6f4441794e30f251e835849e004ac93988f2ad4d",
+    "05-design-system/captures/360x800-chat-error.png": "86fc70126cd674046802fc7e65d85183eca8bb13faac0e8073629e23661f101e",
+    "05-design-system/captures/360x800-editor-keyboard.png": "a9024dcc9e88241ca82da7707625bfc1c3e0f518acd9a7d1c9ee752d8b1b7c8c",
+    "05-design-system/captures/360x800-free-list.png": "9611543e5b27e1076eb22dc55209182acfc336e6bc0edc0c09669fd91c3b1cb7",
+    "05-design-system/captures/390x844-adoption-list.png": "8c7f0a86757f1fbd19abf74a4527082b89972ffce9e7dfa9375d2d13bf616462",
+    "05-design-system/captures/390x844-editor-default.png": "616d0c39029ec29723cc9bed06caf1b4d7211c1890755e7c5d02328b9260fedb",
+    "05-design-system/captures/390x844-editor-maximum.png": "58cece22860d44a2b4df90149213e2dd563399a12daa1468660ce78c29bb2e1c",
+    "05-design-system/captures/390x844-editor-price-error.png": "f601202b65555259cc6219656de57c8b77fbb217be48868123bbbf6a1c7c8b89",
+    "05-design-system/captures/390x844-editor-saving.png": "529d999889a847f1f9c8905bee244e8f20f89488614c7c761e662876b3477f32",
+    "05-design-system/captures/390x844-free-detail.png": "5ccb80e20814bd0728ebc8250f77c20910c6feccbb540416fd763b657e47813c",
+    "05-design-system/captures/390x844-free-list.png": "6d98d29dbfdf7918e1548cc92f0bfc7f9bb80b83e9e9cf8259e2cd3f7666c4b4",
+    "05-design-system/captures/390x844-reserved-detail.png": "afd88453683505ee3e9d37e4f2eaa53e4aa07c0ad029c40181a5a189c458e198",
+    "05-design-system/components.json": "49e98b6461f984e4a59b6a5601d573cb2e7354db6da147bcf31d5e47bee63acd",
+    "05-design-system/copy.json": "cf38510c259990a1ec8512552b934e22ca99b1d024cb6ed173f4f02b90febf1f",
+    "05-design-system/tokens.json": "22f1999e8e5b715edc4907f36d969f3bccdc7bd55ac33d8b29ce6a4cf076f55a",
+    "06-figma/web/asset/Pretendard-Bold.woff2": "4609c3356e536fafe38f4add0daeceb3d8595d3057bce13c428c33ddbd43d362",
+    "06-figma/web/asset/Pretendard-Medium.woff2": "d03481330eeba0659ab5b87f25ceb504a35de377dd90a0d0aba2982eb2d05e2c",
+    "06-figma/web/asset/lucide-ISC.txt": "b495047bd93a9b06913511076f504daba17d5bbeb3e0650f3bb53a4220329c57",
+    "06-figma/web/asset/pretendard-OFL.txt": "d31ddd9f2bed32fd7e302a205cf2380ba0de6529152d239ef99cfb6f261bfc04",
+    "06-figma/web/community--adoption-list.html": "22813d6b659ddf13be9b978784cfb8d26050a9351036cf48e111926f61b43531",
+    "06-figma/web/community--free-list.html": "f4fbd5628126197149950fc0a55a81b87e61e031c401bb83b70be8c0904e9279",
+    "06-figma/web/photo/dragonfly.png": "45da6867e9161e646a0f32d71edcbc32f90482749f8a6564f797534f9e4395b5",
+    "06-figma/web/photo/ladybird.png": "4179e6c92ea6fbeecb107589a3935074b7873b6be18106cd720d6490613716ed",
+    "06-figma/web/photo/stag-beetle.png": "193d736abd3b5ff8f7dac3e81d7c41060047bef995a7ad942837c2d28571f60f",
+    "control/project.json": "3bfeac1d3609a418b9ee618e984c5bc0ef87f536185382edc123a4e3d9b279ba"
+  },
+  "outputs": {
+    "07-validation/captures/b5c3ccfb8859-390x844.png": "344cefd66a3e1b16e2c6b577e8495d6556727b57bc50c8d1f35f8e188183c63e",
+    "07-validation/captures/b5c3ccfb8859-360x800.png": "448dc8ea1207aa9f8adb40f2a96b275034aef0c3ff31cd533621a22e627dfbda",
+    "07-validation/captures/cce84b735936-390x844.png": "db4b581e72ad2bfdbe0f210238a04c0c386e15105bb7b0d8e871a486668562b4",
+    "07-validation/captures/cce84b735936-360x800.png": "aad5d0fba047626ba1f29091c2aba2d69459baaa5d87b726255044c7a8054bc5"
+  },
+  "minTarget": 44,
+  "runs": [
+    {
+      "html": "06-figma/web/community--adoption-list.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/b5c3ccfb8859-390x844.png",
+      "issues": [
+        {
+          "code": "visual-diff",
+          "selector": "document",
+          "property": "05-design-system/captures/390x844-adoption-list.png",
+          "value": "2.386% 변경 (허용 0.050%), 변경 영역 x=20 y=13 350x823"
+        }
+      ],
+      "title": "분양 게시판 목록",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-adoption-list.png",
+        "width": 390,
+        "height": 844,
+        "changed": 7854,
+        "ratio": 0.023860736419978126,
+        "box": {
+          "x": 20,
+          "y": 13,
+          "width": 350,
+          "height": 823
+        }
+      }
+    },
+    {
+      "html": "06-figma/web/community--adoption-list.html",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "capture": "07-validation/captures/b5c3ccfb8859-360x800.png",
+      "issues": [
+        {
+          "code": "visual-diff",
+          "selector": "document",
+          "property": "05-design-system/captures/360x800-adoption-list.png",
+          "value": "2.661% 변경 (허용 0.050%), 변경 영역 x=16 y=13 328x779"
+        }
+      ],
+      "title": "분양 게시판 목록",
+      "visual": {
+        "reference": "05-design-system/captures/360x800-adoption-list.png",
+        "width": 360,
+        "height": 800,
+        "changed": 7664,
+        "ratio": 0.02661111111111111,
+        "box": {
+          "x": 16,
+          "y": 13,
+          "width": 328,
+          "height": 779
+        }
+      }
+    },
+    {
+      "html": "06-figma/web/community--free-list.html",
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "capture": "07-validation/captures/cce84b735936-390x844.png",
+      "issues": [
+        {
+          "code": "visual-diff",
+          "selector": "document",
+          "property": "05-design-system/captures/390x844-free-list.png",
+          "value": "3.338% 변경 (허용 0.050%), 변경 영역 x=20 y=13 350x823"
+        }
+      ],
+      "title": "자유게시판 목록",
+      "visual": {
+        "reference": "05-design-system/captures/390x844-free-list.png",
+        "width": 390,
+        "height": 844,
+        "changed": 10989,
+        "ratio": 0.03338497994896099,
+        "box": {
+          "x": 20,
+          "y": 13,
+          "width": 350,
+          "height": 823
+        }
+      }
+    },
+    {
+      "html": "06-figma/web/community--free-list.html",
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "capture": "07-validation/captures/cce84b735936-360x800.png",
+      "issues": [
+        {
+          "code": "visual-diff",
+          "selector": "document",
+          "property": "05-design-system/captures/360x800-free-list.png",
+          "value": "3.818% 변경 (허용 0.050%), 변경 영역 x=16 y=13 328x779"
+        }
+      ],
+      "title": "자유게시판 목록",
+      "visual": {
+        "reference": "05-design-system/captures/360x800-free-list.png",
+        "width": 360,
+        "height": 800,
+        "changed": 10995,
+        "ratio": 0.038177083333333334,
+        "box": {
+          "x": 16,
+          "y": 13,
+          "width": 328,
+          "height": 779
+        }
+      }
+    }
+  ]
+}

@@ -745,3 +745,109 @@
 
 - 내 기록·내 커뮤니티 글 탭을 연결했다. 로그인 계정의 자유글·분양글만 최신순으로 조회하고, 탭별 조회·스크롤 위치와 상세 복귀를 제공한다. [마이 페이지](../src/features/records/mine/MyRecordsScreen.tsx) · [조회 API](../server/src/community/)
 - 타입·OpenAPI 검사, 구현 테스트 74개, 검토용 DB 준비 코드를 적용한 서버 테스트 46개와 Chromium 검사 5개가 통과했다. 보호 설정 검토 PR #6·#7 반영 후 PR #3 및 개발 웹에서 다시 확인한다. [검증 기록](../work/bugmap-my-page-harness/implementation/CONTEXT.md)
+
+## 2026-12-10 — 커뮤니티 Figma 작업 로컬 인계
+
+- 1~5단계 승인과 입력을 검사하고 v8의 Figma 노드 매핑 98개와 캡처를 복원했다. 프레젠테이션에서 390px 예약 상세 하단, 새 문의 및 뒤로 가기, 360px 작성 폼 양방향 스크롤을 확인했다. 6단계의 Figma lint 이슈 749건은 진행 중이다. [검수 기록](../work/bugmap-community-harness/06-figma/change-log.md)
+
+## 2026-12-10 — 커뮤니티 Figma 6단계 보정
+
+- BugMapHarness Page 1에서 두 폭의 분양 목록 카드 6곳에 세로 Auto Layout을 적용하고 360px 작성 화면 커서를 기존 색상 토큰으로 맞췄다. 전후 Figma 캡처와 라이브 노드를 기록했다. Figma lint의 Auto Layout 730건과 이미지 출처 12건은 남아 있다. [Figma 검수 기록](../work/bugmap-community-harness/06-figma/change-log.md)
+
+## 2026-12-10 — 커뮤니티 사진 자산 디자인 시스템 등록
+
+- 기존 Figma 사진 PNG 3장과 분양글 작성 슬롯용 중앙 크롭 1장을 출처와 해시를 포함해 등록했다. 5단계 디자인 시스템 재승인 대기 중이며 승인 후 6단계의 실제 Figma 이미지 바인딩을 재개한다. [자산 매니페스트](../work/bugmap-community-harness/05-design-system/assets-manifest.json) · [재승인과 재개 기록](../work/bugmap-community-harness/control/flow.md)
+
+## 2026-12-10 — 커뮤니티 사진 자산 연결 검증
+
+- 5단계 재승인을 확인하고 Figma 이미지 12곳을 승인 자산에 연결했다. 3곳의 작성용 썸네일 교체는 실제 Figma 캡처에서 사진 경계 안에만 반영됐고 이미지 출처 검사 오류는 0건이다. 자유게시판 검색창 2곳과 분양글 작성 버튼 컨테이너에도 Auto Layout을 적용했다. [Figma 검수 기록](../work/bugmap-community-harness/06-figma/change-log.md)
+
+## 2026-12-10 — 커뮤니티 Auto Layout 보정과 초안 상태별 검수
+
+- Figma 대표 화면 여섯 곳의 Auto Layout 50개를 수정했고 전후 배치와 PNG를 확인했다. 초안 87개의 Figma 캡처를 승인 와이어프레임과 대조해 수정 항목을 상태별로 기록했다. Auto Layout 677건과 초안의 시각 수정은 남아 있다. [검수 결과](../work/bugmap-community-harness/06-figma/draft-visual-review.md)
+
+## 2026-12-10 — 커뮤니티 초안 수정과 Auto Layout 추가 적용
+
+- BugMapHarness Page 1의 초안 87개에 시각 검수 보정 사항을 적용했다. 대표 분양 필터·작성 화면 5개의 Auto Layout 52곳은 전후 캡처와 좌표가 동일하다. Auto Layout 625건과 일부 디자인 시스템 차이가 남아 있다. [최신 상태별 캡처](../work/bugmap-community-harness/06-figma/draft-repairs.md)
+
+## 2026-12-10 — 분양 상세 대표 사진 자산 추가
+
+- 라이브 Figma에서 사진 영역 11곳의 비율을 확인하고 상세용 PNG 2개를 5단계 자산으로 등록했다. 치수와 SHA-256을 검증했다. 이후 사진 연결과 6단계 잔여 작업은 5단계 재승인 후 재개한다. [자산 매니페스트](../work/bugmap-community-harness/05-design-system/assets-manifest.json)
+
+## 2026-12-10 · BugMap 커뮤니티 Figma 사진·목록·필터 보정
+
+- BugMapHarness의 승인 상세 사진 11곳, 목록 제목 18곳과 하단 메뉴 16곳을 편집했다. 분양 필터에 게시글 목록 배경을 배치했다. [작업 기록](../work/bugmap-community-harness/06-figma/change-log.md)
+- 하네스 1~5단계가 통과했다. 6단계에는 Auto Layout 607건이 남고 이미지 출처 오류는 0건이다. [검사](../work/bugmap-community-harness/07-validation/figma-lint.json)
+
+## 2026-12-10 · 분양글 작성 사진 첨부 디자인 정렬
+
+- Cursor MCP 채널 `[redacted]`의 BugMapHarness Page 1에서 발견·채집 기록의 사진 첨부 인스턴스 `61:1360`을 사용했다. 반영 상태는 `initial` 390px, `edit` 390px, `photo-error` 390px이다. 분양글의 사진 1~5장 기준을 유지했다. [작업 기록](../work/bugmap-community-harness/06-figma/change-log.md)
+- 실제 캡처와 라이브 노드로 시각 변경을 확인했다. 기기 앨범 및 촬영 동작은 미검증이다. 하네스 1~5단계는 통과했고 6단계는 Auto Layout 607건으로 진행 중이다. [검사](../work/bugmap-community-harness/07-validation/figma-lint.json)
+
+## 2026-12-11 · 분양글 첨부 사진 삭제와 가로 목록
+
+사진 오른쪽 위 X와 5장 가로 목록을 Figma 시안에 반영했다. 360px·390px 브라우저 미리보기에서 좌우 스크롤과 사진별 첨부 취소를 검증했다. Figma 프로토타입 재생은 미검증이다. [화면과 작업 기록](../work/bugmap-community-harness/06-figma/change-log.md#2026-12-11--사진-우측-상단-x와-가로-사진-목록)
+
+## 2026-12-12 · 현재 Figma 커뮤니티 6단계 정적 재검수
+
+BugMapHarness의 98개 매핑 상태와 추가 시안을 현재 파일에서 새로 캡처했다. 우선 보정 대상은 분양글 첨부 컴포넌트와 필드 레이블, 상세·댓글의 공통 위계다. 프로토타입 조작이나 디자인 수정 없이 결과를 기록했다. [시각 검수](../work/bugmap-community-harness/06-figma/critique.md)
+
+## 2026-12-12 · 분양글 작성 사진 첨부와 인증 진입
+
+분양글 작성 10개 Figma 시안에서 사진 첨부와 입력 라벨을 보정하고 정적 캡처를 확인했다. 로그인 후 작성 복귀 프레임은 보관했고 로그인 선행 범위를 커뮤니티 PRD에 반영했다. 하네스는 변경된 PRD 재승인부터 대기한다. [Figma 변경과 증빙](../work/bugmap-community-harness/06-figma/change-log.md)
+
+## 2026-12-12 · 커뮤니티 상세·댓글 재개 준비
+
+PRD 재승인을 확인하고 활성 97개 와이어프레임을 재생성했다. 로그인 후 분양글 작성 복귀는 현재 활성 목록에서 제외했다. 4단계 재승인 대기 상태이며, 현재 Figma의 분양 상세·댓글 원본을 읽기 전용으로 확인했다. [검수와 재개 조건](../work/bugmap-community-harness/control/flow.md)
+
+## 2026-12-12 · 커뮤니티 디자인 시스템 재승인 준비
+
+4단계 재승인을 확인했다. 분양글 작성 전에 로그인한다는 기준으로 인증 계약과 만료 안내를 맞추고 360px 캡처를 독립 검수했다. 5단계 디자인 시스템 재승인 후 상세·댓글 Figma 시안을 재개한다. [검수와 승인 조건](../work/bugmap-community-harness/control/flow.md)
+
+## 2026-12-12 · 커뮤니티 분양 상세와 댓글 시안
+
+분양 상세 9개와 자유글·댓글 9개를 Figma에서 보정했다. 360px 예약 상세와 댓글 입력을 포함해 정적 캡처를 검수했다. 활성 Figma 노드 매핑은 97개 상태로 갱신했다. [시안과 검수 기록](../work/bugmap-community-harness/06-figma/change-log.md)
+
+## 2026-12-12 · 신고 실패 화면 복구 시안
+
+Figma 신고 실패 화면 334:3883에 제출 전 입력한 신고 내용을 표시했다. 오류 안내, 예시 내용, 재시도·닫기를 정적 캡처에서 확인했다. [변경 기록](../work/bugmap-community-harness/06-figma/change-log.md)
+
+## 2026-12-17 · 로그인 만료 안내 문구 일치
+
+BugMapHarness의 360px·390px 만료 시안에 “계속하려면 다시 로그인해 주세요.”를 적용하고 정적 PNG를 검수했다. [변경 기록](../work/bugmap-community-harness/06-figma/change-log.md)
+
+## 2026-12-17 · 커뮤니티 첫 구현 인계 초안
+
+첫 구현 범위를 로그인한 게시판 탐색과 상세·댓글 조회로 잡고 Figma 상태 40개를 연결했다. 작성·사진·문의·운영 후속 범위와 API·하네스 미해결 항목을 정리했다. [인계 초안](../work/bugmap-community-harness/08-handoff/implementation-notes.md)
+
+## 2026-12-17 · 커뮤니티 정적 검증
+
+Figma 6개 화면에 Auto Layout 12개를 적용해 다시 조회했고 전후 캡처의 일치를 확인했다. 요구사항 13개를 정적 시안과 대조하고 두 목록의 웹 비교를 실행했다. 6단계 Auto Layout 746건과 7단계 픽셀 비교 4건이 남아 있다. [검증 기록](../work/bugmap-community-harness/07-validation/report.md)
+
+## 2026-12-17 · 커뮤니티 Auto Layout 기준과 승인 캡처 재비교
+
+현재 Figma 검사 746건을 노드 성격에 따라 분류했다. 콘텐츠 배치 우선 후보 73개 중 64개가 첫 구현 시안이다. 같은 로컬 Chrome에서 승인 소스를 재생성해도 기존 승인 PNG 대비 픽셀 차이가 재현됐다. 승인 원본과 허용치는 보존했다. [검사 기준](../work/bugmap-community-harness/07-validation/auto-layout-criteria.md) · [정적 검증](../work/bugmap-community-harness/07-validation/report.md)
+
+## 2026-12-17 · 커뮤니티 공식 레이아웃 검사와 기준 캡처 갱신
+
+고정 뷰포트 97개와 벡터 전용 SVG 래퍼 197개를 공식 레이아웃 검사에서 구분하고 자유게시판 카드 정보 행 8개를 수정했다. Auto Layout 검사 444건이 남았다. 로컬에서 재생성한 기준 PNG로 웹 검사가 4건 통과했으며 5단계 재승인이 필요하다. [검증 기준과 인계 상태](../work/bugmap-community-harness/control/flow.md)
+
+## 2026-12-17 · 자유글 상세 본문과 댓글 목록 Auto Layout
+
+실제 Figma의 자유글 상세에서 본문과 댓글 목록을 세로 Auto Layout으로 수정했다. 원본 레이어와 44px 댓글 메뉴를 보존했고 정적 전후 PNG 차이는 0픽셀이었다. 공식 검사 잔여는 436건이며 첫 구현 시안에 265건, 콘텐츠 우선 검토 후보에 48건이 남았다. 6단계 진행 중이다. [변경 기록](../work/bugmap-community-harness/06-figma/change-log.md) · [분류와 잔여 검사](../work/bugmap-community-harness/07-validation/auto-layout-criteria.md)
+
+## 2026-12-17 · 목록·필터의 첫 구현 후보 48개 판정 및 수정
+
+48개 후보를 라이브 Figma에서 확인해 목록 본체 5개, 검색창 3개, 필터 열기 버튼 4개를 수정했다. 7개 정적 전체 화면의 전후 PNG가 일치했다. 6단계 공식 Auto Layout 검사는 424건이 남았다. [노드별 판정](../work/bugmap-community-harness/07-validation/first-implementation-layout-audit.csv) · [전후 캡처와 변경 기록](../work/bugmap-community-harness/06-figma/change-log.md)
+
+## 2026-12-17 · 첫 구현 Figma 검사와 후속 범위
+
+필터·자유글 상세 후보 9개를 판정해 5개를 실제 Figma에 반영했다. 전체 424건 중 242건은 검토한 예외, 177건은 후속 검사로 기록했다. 공식 Figma 위반은 0건이다. [판정표와 검사 결과](../work/bugmap-community-harness/07-validation/auto-layout-criteria.md)
+
+## 2026-12-17 · 커뮤니티 정식 개발 인계서
+
+7단계의 사람 검토와 승인을 확인하고 8단계 인계서와 검증 매니페스트를 생성했다. 첫 구현 시안 40개의 Figma 노드와 로컬 정적 캡처를 확인했다. 현재 8단계는 사람의 최종 승인 대기다. [정식 인계서](../work/bugmap-community-harness/08-handoff/HANDOFF.md)
+
+## 2026-12-17 · 커뮤니티 개발 인계 승인 완료
+
+정식 개발 인계서의 사람 승인을 확인했고 디자인 하네스 1~8단계가 모두 통과했다. 첫 구현 시안과 정적 검수 범위는 인계서에 기록했다. [정식 개발 인계서](../work/bugmap-community-harness/08-handoff/HANDOFF.md)

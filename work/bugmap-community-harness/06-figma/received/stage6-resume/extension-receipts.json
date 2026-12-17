@@ -1,0 +1,3076 @@
+{
+  "roots": [
+    {
+      "viewport": "390",
+      "rootId": "324:1198",
+      "applied": [
+        "324:1259",
+        "324:1271",
+        "324:1283"
+      ],
+      "imagesIdentical": true,
+      "geometryIdentical": true,
+      "layers": 123
+    },
+    {
+      "viewport": "360",
+      "rootId": "324:1321",
+      "applied": [
+        "324:1382",
+        "324:1394",
+        "324:1406"
+      ],
+      "imagesIdentical": true,
+      "geometryIdentical": true,
+      "layers": 123
+    }
+  ],
+  "extension": [
+    {
+      "nodeId": "324:1271",
+      "rootId": "324:1198",
+      "settings": [
+        "Set layout mode of frame \"card-main\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card-main\"",
+        "Set padding (top: 0, right: 0, bottom: 0, left: 0) for frame \"card-main\"",
+        "Set axis alignment (primary: MIN, counter: MIN) for frame \"card-main\"",
+        "Updated spacing for frame \"card-main\": itemSpacing=3",
+        "Resized node \"card-main\" to width 243 and height 67.5"
+      ],
+      "geometry": {
+        "order": true,
+        "maxDelta": 0
+      },
+      "pngIdentical": true,
+      "beforeGeometry": {
+        "id": "324:1271",
+        "name": "card-main",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+          "x": 12274,
+          "y": 129.77000427246094,
+          "width": 243,
+          "height": 67.5
+        },
+        "children": [
+          {
+            "id": "324:1272",
+            "name": "넓적사슴벌레 분양",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12274,
+              "y": 129.77000427246094,
+              "width": 243,
+              "height": 21.110000610351562
+            },
+            "children": [
+              {
+                "id": "324:1273",
+                "name": "넓적사슴벌레 분양",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#f3f7ee"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12274,
+                  "y": 130.77000427246094,
+                  "width": 115,
+                  "height": 22
+                },
+                "characters": "넓적사슴벌레 분양",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Bold",
+                  "fontWeight": 700,
+                  "fontSize": 16,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 21.1200008392334
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1274",
+            "name": "넓적사슴벌레 · 경기 고양시",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12274,
+              "y": 153.8800048828125,
+              "width": 243,
+              "height": 17.549999237060547
+            },
+            "children": [
+              {
+                "id": "324:1275",
+                "name": "넓적사슴벌레 · 경기 고양시",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#a7bbad"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12274,
+                  "y": 154.8800048828125,
+                  "width": 137,
+                  "height": 18
+                },
+                "characters": "넓적사슴벌레 · 경기 고양시",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Medium",
+                  "fontWeight": 500,
+                  "fontSize": 13,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 17.549999237060547
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1276",
+            "name": "offer-meta",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12274,
+              "y": 174.4300079345703,
+              "width": 243,
+              "height": 22.84000015258789
+            },
+            "children": [
+              {
+                "id": "324:1277",
+                "name": "15,000원",
+                "type": "FRAME",
+                "absoluteBoundingBox": {
+                  "x": 12274,
+                  "y": 174.98001098632812,
+                  "width": 62.65999984741211,
+                  "height": 21.75
+                },
+                "children": [
+                  {
+                    "id": "324:1278",
+                    "name": "15,000원",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#f3f7ee"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12274,
+                      "y": 175.98001098632812,
+                      "width": 63,
+                      "height": 22
+                    },
+                    "characters": "15,000원",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 15,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 21.75
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "324:1279",
+                "name": "예약 중",
+                "type": "FRAME",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#26342d"
+                  }
+                ],
+                "cornerRadius": 11.420000076293945,
+                "absoluteBoundingBox": {
+                  "x": 12343.66015625,
+                  "y": 174.4300079345703,
+                  "width": 52.70000076293945,
+                  "height": 22.84000015258789
+                },
+                "children": [
+                  {
+                    "id": "324:1280",
+                    "name": "예약 중",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#bdcdc2"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12351.66015625,
+                      "y": 177.4300079345703,
+                      "width": 37,
+                      "height": 19
+                    },
+                    "characters": "예약 중",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 13,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 18.850000381469727
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "afterGeometry": {
+        "id": "324:1271",
+        "name": "card-main",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+          "x": 12274,
+          "y": 129.77000427246094,
+          "width": 243,
+          "height": 67.5
+        },
+        "children": [
+          {
+            "id": "324:1272",
+            "name": "넓적사슴벌레 분양",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12274,
+              "y": 129.77000427246094,
+              "width": 243,
+              "height": 21.110000610351562
+            },
+            "children": [
+              {
+                "id": "324:1273",
+                "name": "넓적사슴벌레 분양",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#f3f7ee"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12274,
+                  "y": 130.77000427246094,
+                  "width": 115,
+                  "height": 22
+                },
+                "characters": "넓적사슴벌레 분양",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Bold",
+                  "fontWeight": 700,
+                  "fontSize": 16,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 21.1200008392334
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1274",
+            "name": "넓적사슴벌레 · 경기 고양시",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12274,
+              "y": 153.8800048828125,
+              "width": 243,
+              "height": 17.549999237060547
+            },
+            "children": [
+              {
+                "id": "324:1275",
+                "name": "넓적사슴벌레 · 경기 고양시",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#a7bbad"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12274,
+                  "y": 154.8800048828125,
+                  "width": 137,
+                  "height": 18
+                },
+                "characters": "넓적사슴벌레 · 경기 고양시",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Medium",
+                  "fontWeight": 500,
+                  "fontSize": 13,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 17.549999237060547
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1276",
+            "name": "offer-meta",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12274,
+              "y": 174.4300079345703,
+              "width": 243,
+              "height": 22.84000015258789
+            },
+            "children": [
+              {
+                "id": "324:1277",
+                "name": "15,000원",
+                "type": "FRAME",
+                "absoluteBoundingBox": {
+                  "x": 12274,
+                  "y": 174.98001098632812,
+                  "width": 62.65999984741211,
+                  "height": 21.75
+                },
+                "children": [
+                  {
+                    "id": "324:1278",
+                    "name": "15,000원",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#f3f7ee"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12274,
+                      "y": 175.98001098632812,
+                      "width": 63,
+                      "height": 22
+                    },
+                    "characters": "15,000원",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 15,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 21.75
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "324:1279",
+                "name": "예약 중",
+                "type": "FRAME",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#26342d"
+                  }
+                ],
+                "cornerRadius": 11.420000076293945,
+                "absoluteBoundingBox": {
+                  "x": 12343.66015625,
+                  "y": 174.4300079345703,
+                  "width": 52.70000076293945,
+                  "height": 22.84000015258789
+                },
+                "children": [
+                  {
+                    "id": "324:1280",
+                    "name": "예약 중",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#bdcdc2"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12351.66015625,
+                      "y": 177.4300079345703,
+                      "width": 37,
+                      "height": 19
+                    },
+                    "characters": "예약 중",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 13,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 18.850000381469727
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "native": {
+        "fileKey": null,
+        "documentName": "BugMapHarness",
+        "pageId": "0:1",
+        "exportedAt": "2026-12-10T12:13:50.026Z",
+        "node": {
+          "id": "324:1271",
+          "type": "FRAME",
+          "name": "card-main",
+          "width": 243,
+          "height": 67.5,
+          "opacity": 1,
+          "rotation": 0,
+          "visible": true,
+          "fills": [],
+          "layoutMode": "VERTICAL",
+          "children": [
+            {
+              "id": "324:1272",
+              "type": "FRAME",
+              "name": "넓적사슴벌레 분양",
+              "width": 243,
+              "height": 21.110000610351562,
+              "opacity": 1,
+              "rotation": 0,
+              "visible": true,
+              "fills": [],
+              "layoutMode": "NONE",
+              "children": [
+                {
+                  "id": "324:1273",
+                  "type": "TEXT",
+                  "name": "넓적사슴벌레 분양",
+                  "width": 115,
+                  "height": 22,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.9529411792755127,
+                        "g": 0.9686274528503418,
+                        "b": 0.9333333373069763
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "characters": "넓적사슴벌레 분양",
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "id": "324:1274",
+              "type": "FRAME",
+              "name": "넓적사슴벌레 · 경기 고양시",
+              "width": 243,
+              "height": 17.549999237060547,
+              "opacity": 1,
+              "rotation": 0,
+              "visible": true,
+              "fills": [],
+              "layoutMode": "NONE",
+              "children": [
+                {
+                  "id": "324:1275",
+                  "type": "TEXT",
+                  "name": "넓적사슴벌레 · 경기 고양시",
+                  "width": 137,
+                  "height": 18,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.6549019813537598,
+                        "g": 0.7333333492279053,
+                        "b": 0.6784313917160034
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "characters": "넓적사슴벌레 · 경기 고양시",
+                  "fontSize": 13
+                }
+              ]
+            },
+            {
+              "id": "324:1276",
+              "type": "FRAME",
+              "name": "offer-meta",
+              "width": 243,
+              "height": 22.84000015258789,
+              "opacity": 1,
+              "rotation": 0,
+              "visible": true,
+              "fills": [],
+              "layoutMode": "NONE",
+              "children": [
+                {
+                  "id": "324:1277",
+                  "type": "FRAME",
+                  "name": "15,000원",
+                  "width": 62.65999984741211,
+                  "height": 21.75,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [],
+                  "layoutMode": "NONE",
+                  "children": [
+                    {
+                      "id": "324:1278",
+                      "type": "TEXT",
+                      "name": "15,000원",
+                      "width": 63,
+                      "height": 22,
+                      "opacity": 1,
+                      "rotation": 0,
+                      "visible": true,
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.9529411792755127,
+                            "g": 0.9686274528503418,
+                            "b": 0.9333333373069763
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "characters": "15,000원",
+                      "fontSize": 15
+                    }
+                  ]
+                },
+                {
+                  "id": "324:1279",
+                  "type": "FRAME",
+                  "name": "예약 중",
+                  "width": 52.70000076293945,
+                  "height": 22.84000015258789,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.14901961386203766,
+                        "g": 0.20392157137393951,
+                        "b": 0.1764705926179886
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "layoutMode": "NONE",
+                  "children": [
+                    {
+                      "id": "324:1280",
+                      "type": "TEXT",
+                      "name": "예약 중",
+                      "width": 37,
+                      "height": 19,
+                      "opacity": 1,
+                      "rotation": 0,
+                      "visible": true,
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.7411764860153198,
+                            "g": 0.8039215803146362,
+                            "b": 0.7607843279838562
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "characters": "예약 중",
+                      "fontSize": 13
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "nodeId": "324:1283",
+      "rootId": "324:1198",
+      "settings": [
+        "Set layout mode of frame \"card-main\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card-main\"",
+        "Set padding (top: 0, right: 0, bottom: 0, left: 0) for frame \"card-main\"",
+        "Set axis alignment (primary: MIN, counter: MIN) for frame \"card-main\"",
+        "Updated spacing for frame \"card-main\": itemSpacing=3",
+        "Resized node \"card-main\" to width 243 and height 67.5"
+      ],
+      "geometry": {
+        "order": true,
+        "maxDelta": 0
+      },
+      "pngIdentical": true,
+      "beforeGeometry": {
+        "id": "324:1283",
+        "name": "card-main",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+          "x": 12274,
+          "y": 232.77000427246094,
+          "width": 243,
+          "height": 67.5
+        },
+        "children": [
+          {
+            "id": "324:1284",
+            "name": "왕잠자리 분양",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12274,
+              "y": 232.77000427246094,
+              "width": 243,
+              "height": 21.110000610351562
+            },
+            "children": [
+              {
+                "id": "324:1285",
+                "name": "왕잠자리 분양",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#f3f7ee"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12274,
+                  "y": 233.77000427246094,
+                  "width": 87,
+                  "height": 22
+                },
+                "characters": "왕잠자리 분양",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Bold",
+                  "fontWeight": 700,
+                  "fontSize": 16,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 21.1200008392334
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1286",
+            "name": "왕잠자리 · 인천 연수구",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12274,
+              "y": 256.8800048828125,
+              "width": 243,
+              "height": 17.549999237060547
+            },
+            "children": [
+              {
+                "id": "324:1287",
+                "name": "왕잠자리 · 인천 연수구",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#a7bbad"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12274,
+                  "y": 257.8800048828125,
+                  "width": 115,
+                  "height": 18
+                },
+                "characters": "왕잠자리 · 인천 연수구",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Medium",
+                  "fontWeight": 500,
+                  "fontSize": 13,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 17.549999237060547
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1288",
+            "name": "offer-meta",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12274,
+              "y": 277.42999267578125,
+              "width": 243,
+              "height": 22.84000015258789
+            },
+            "children": [
+              {
+                "id": "324:1289",
+                "name": "무료",
+                "type": "FRAME",
+                "absoluteBoundingBox": {
+                  "x": 12274,
+                  "y": 277.97998046875,
+                  "width": 25.940000534057617,
+                  "height": 21.75
+                },
+                "children": [
+                  {
+                    "id": "324:1290",
+                    "name": "무료",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#f3f7ee"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12274,
+                      "y": 278.97998046875,
+                      "width": 26,
+                      "height": 22
+                    },
+                    "characters": "무료",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 15,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 21.75
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "324:1291",
+                "name": "분양 완료",
+                "type": "FRAME",
+                "cornerRadius": 11.420000076293945,
+                "absoluteBoundingBox": {
+                  "x": 12306.9404296875,
+                  "y": 277.42999267578125,
+                  "width": 63.939998626708984,
+                  "height": 22.84000015258789
+                },
+                "children": [
+                  {
+                    "id": "324:1292",
+                    "name": "분양 완료",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#a7bbad"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12314.9404296875,
+                      "y": 280.42999267578125,
+                      "width": 48,
+                      "height": 19
+                    },
+                    "characters": "분양 완료",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 13,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 18.850000381469727
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "afterGeometry": {
+        "id": "324:1283",
+        "name": "card-main",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+          "x": 12274,
+          "y": 232.77000427246094,
+          "width": 243,
+          "height": 67.5
+        },
+        "children": [
+          {
+            "id": "324:1284",
+            "name": "왕잠자리 분양",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12274,
+              "y": 232.77000427246094,
+              "width": 243,
+              "height": 21.110000610351562
+            },
+            "children": [
+              {
+                "id": "324:1285",
+                "name": "왕잠자리 분양",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#f3f7ee"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12274,
+                  "y": 233.77000427246094,
+                  "width": 87,
+                  "height": 22
+                },
+                "characters": "왕잠자리 분양",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Bold",
+                  "fontWeight": 700,
+                  "fontSize": 16,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 21.1200008392334
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1286",
+            "name": "왕잠자리 · 인천 연수구",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12274,
+              "y": 256.8800048828125,
+              "width": 243,
+              "height": 17.549999237060547
+            },
+            "children": [
+              {
+                "id": "324:1287",
+                "name": "왕잠자리 · 인천 연수구",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#a7bbad"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12274,
+                  "y": 257.8800048828125,
+                  "width": 115,
+                  "height": 18
+                },
+                "characters": "왕잠자리 · 인천 연수구",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Medium",
+                  "fontWeight": 500,
+                  "fontSize": 13,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 17.549999237060547
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1288",
+            "name": "offer-meta",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12274,
+              "y": 277.42999267578125,
+              "width": 243,
+              "height": 22.84000015258789
+            },
+            "children": [
+              {
+                "id": "324:1289",
+                "name": "무료",
+                "type": "FRAME",
+                "absoluteBoundingBox": {
+                  "x": 12274,
+                  "y": 277.97998046875,
+                  "width": 25.940000534057617,
+                  "height": 21.75
+                },
+                "children": [
+                  {
+                    "id": "324:1290",
+                    "name": "무료",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#f3f7ee"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12274,
+                      "y": 278.97998046875,
+                      "width": 26,
+                      "height": 22
+                    },
+                    "characters": "무료",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 15,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 21.75
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "324:1291",
+                "name": "분양 완료",
+                "type": "FRAME",
+                "cornerRadius": 11.420000076293945,
+                "absoluteBoundingBox": {
+                  "x": 12306.9404296875,
+                  "y": 277.42999267578125,
+                  "width": 63.939998626708984,
+                  "height": 22.84000015258789
+                },
+                "children": [
+                  {
+                    "id": "324:1292",
+                    "name": "분양 완료",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#a7bbad"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12314.9404296875,
+                      "y": 280.42999267578125,
+                      "width": 48,
+                      "height": 19
+                    },
+                    "characters": "분양 완료",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 13,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 18.850000381469727
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "native": {
+        "fileKey": null,
+        "documentName": "BugMapHarness",
+        "pageId": "0:1",
+        "exportedAt": "2026-12-10T12:14:05.185Z",
+        "node": {
+          "id": "324:1283",
+          "type": "FRAME",
+          "name": "card-main",
+          "width": 243,
+          "height": 67.5,
+          "opacity": 1,
+          "rotation": 0,
+          "visible": true,
+          "fills": [],
+          "layoutMode": "VERTICAL",
+          "children": [
+            {
+              "id": "324:1284",
+              "type": "FRAME",
+              "name": "왕잠자리 분양",
+              "width": 243,
+              "height": 21.110000610351562,
+              "opacity": 1,
+              "rotation": 0,
+              "visible": true,
+              "fills": [],
+              "layoutMode": "NONE",
+              "children": [
+                {
+                  "id": "324:1285",
+                  "type": "TEXT",
+                  "name": "왕잠자리 분양",
+                  "width": 87,
+                  "height": 22,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.9529411792755127,
+                        "g": 0.9686274528503418,
+                        "b": 0.9333333373069763
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "characters": "왕잠자리 분양",
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "id": "324:1286",
+              "type": "FRAME",
+              "name": "왕잠자리 · 인천 연수구",
+              "width": 243,
+              "height": 17.549999237060547,
+              "opacity": 1,
+              "rotation": 0,
+              "visible": true,
+              "fills": [],
+              "layoutMode": "NONE",
+              "children": [
+                {
+                  "id": "324:1287",
+                  "type": "TEXT",
+                  "name": "왕잠자리 · 인천 연수구",
+                  "width": 115,
+                  "height": 18,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.6549019813537598,
+                        "g": 0.7333333492279053,
+                        "b": 0.6784313917160034
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "characters": "왕잠자리 · 인천 연수구",
+                  "fontSize": 13
+                }
+              ]
+            },
+            {
+              "id": "324:1288",
+              "type": "FRAME",
+              "name": "offer-meta",
+              "width": 243,
+              "height": 22.84000015258789,
+              "opacity": 1,
+              "rotation": 0,
+              "visible": true,
+              "fills": [],
+              "layoutMode": "NONE",
+              "children": [
+                {
+                  "id": "324:1289",
+                  "type": "FRAME",
+                  "name": "무료",
+                  "width": 25.940000534057617,
+                  "height": 21.75,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [],
+                  "layoutMode": "NONE",
+                  "children": [
+                    {
+                      "id": "324:1290",
+                      "type": "TEXT",
+                      "name": "무료",
+                      "width": 26,
+                      "height": 22,
+                      "opacity": 1,
+                      "rotation": 0,
+                      "visible": true,
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.9529411792755127,
+                            "g": 0.9686274528503418,
+                            "b": 0.9333333373069763
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "characters": "무료",
+                      "fontSize": 15
+                    }
+                  ]
+                },
+                {
+                  "id": "324:1291",
+                  "type": "FRAME",
+                  "name": "분양 완료",
+                  "width": 63.939998626708984,
+                  "height": 22.84000015258789,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [],
+                  "layoutMode": "NONE",
+                  "children": [
+                    {
+                      "id": "324:1292",
+                      "type": "TEXT",
+                      "name": "분양 완료",
+                      "width": 48,
+                      "height": 19,
+                      "opacity": 1,
+                      "rotation": 0,
+                      "visible": true,
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.6549019813537598,
+                            "g": 0.7333333492279053,
+                            "b": 0.6784313917160034
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "characters": "분양 완료",
+                      "fontSize": 13
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "nodeId": "324:1382",
+      "rootId": "324:1321",
+      "settings": [
+        "Set layout mode of frame \"card-main\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card-main\"",
+        "Set padding (top: 0, right: 0, bottom: 0, left: 0) for frame \"card-main\"",
+        "Set axis alignment (primary: MIN, counter: MIN) for frame \"card-main\"",
+        "Updated spacing for frame \"card-main\": itemSpacing=3",
+        "Resized node \"card-main\" to width 230 and height 67.5"
+      ],
+      "geometry": {
+        "order": true,
+        "maxDelta": 0
+      },
+      "pngIdentical": true,
+      "beforeGeometry": {
+        "id": "324:1382",
+        "name": "card-main",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+          "x": 12763,
+          "y": 23.770004272460938,
+          "width": 230,
+          "height": 67.5
+        },
+        "children": [
+          {
+            "id": "324:1383",
+            "name": "칠성무당벌레 분양",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 23.770004272460938,
+              "width": 230,
+              "height": 21.110000610351562
+            },
+            "children": [
+              {
+                "id": "324:1384",
+                "name": "칠성무당벌레 분양",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#f3f7ee"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 24.770004272460938,
+                  "width": 115,
+                  "height": 22
+                },
+                "characters": "칠성무당벌레 분양",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Bold",
+                  "fontWeight": 700,
+                  "fontSize": 16,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 21.1200008392334
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1385",
+            "name": "칠성무당벌레 · 서울 마포구",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 47.8800048828125,
+              "width": 230,
+              "height": 17.549999237060547
+            },
+            "children": [
+              {
+                "id": "324:1386",
+                "name": "칠성무당벌레 · 서울 마포구",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#a7bbad"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 48.8800048828125,
+                  "width": 137,
+                  "height": 18
+                },
+                "characters": "칠성무당벌레 · 서울 마포구",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Medium",
+                  "fontWeight": 500,
+                  "fontSize": 13,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 17.549999237060547
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1387",
+            "name": "offer-meta",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 68.43000793457031,
+              "width": 230,
+              "height": 22.84000015258789
+            },
+            "children": [
+              {
+                "id": "324:1388",
+                "name": "무료",
+                "type": "FRAME",
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 68.98001098632812,
+                  "width": 25.940000534057617,
+                  "height": 21.75
+                },
+                "children": [
+                  {
+                    "id": "324:1389",
+                    "name": "무료",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#f3f7ee"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12763,
+                      "y": 69.98001098632812,
+                      "width": 26,
+                      "height": 22
+                    },
+                    "characters": "무료",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 15,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 21.75
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "324:1390",
+                "name": "분양 중",
+                "type": "FRAME",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#2f4433"
+                  }
+                ],
+                "cornerRadius": 11.420000076293945,
+                "absoluteBoundingBox": {
+                  "x": 12795.9404296875,
+                  "y": 68.43000793457031,
+                  "width": 52.70000076293945,
+                  "height": 22.84000015258789
+                },
+                "children": [
+                  {
+                    "id": "324:1391",
+                    "name": "분양 중",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#c5ee79"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12803.9404296875,
+                      "y": 71.43000793457031,
+                      "width": 37,
+                      "height": 19
+                    },
+                    "characters": "분양 중",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 13,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 18.850000381469727
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "afterGeometry": {
+        "id": "324:1382",
+        "name": "card-main",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+          "x": 12763,
+          "y": 23.770004272460938,
+          "width": 230,
+          "height": 67.5
+        },
+        "children": [
+          {
+            "id": "324:1383",
+            "name": "칠성무당벌레 분양",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 23.770004272460938,
+              "width": 230,
+              "height": 21.110000610351562
+            },
+            "children": [
+              {
+                "id": "324:1384",
+                "name": "칠성무당벌레 분양",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#f3f7ee"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 24.770004272460938,
+                  "width": 115,
+                  "height": 22
+                },
+                "characters": "칠성무당벌레 분양",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Bold",
+                  "fontWeight": 700,
+                  "fontSize": 16,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 21.1200008392334
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1385",
+            "name": "칠성무당벌레 · 서울 마포구",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 47.8800048828125,
+              "width": 230,
+              "height": 17.549999237060547
+            },
+            "children": [
+              {
+                "id": "324:1386",
+                "name": "칠성무당벌레 · 서울 마포구",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#a7bbad"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 48.8800048828125,
+                  "width": 137,
+                  "height": 18
+                },
+                "characters": "칠성무당벌레 · 서울 마포구",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Medium",
+                  "fontWeight": 500,
+                  "fontSize": 13,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 17.549999237060547
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1387",
+            "name": "offer-meta",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 68.43000793457031,
+              "width": 230,
+              "height": 22.84000015258789
+            },
+            "children": [
+              {
+                "id": "324:1388",
+                "name": "무료",
+                "type": "FRAME",
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 68.98001098632812,
+                  "width": 25.940000534057617,
+                  "height": 21.75
+                },
+                "children": [
+                  {
+                    "id": "324:1389",
+                    "name": "무료",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#f3f7ee"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12763,
+                      "y": 69.98001098632812,
+                      "width": 26,
+                      "height": 22
+                    },
+                    "characters": "무료",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 15,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 21.75
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "324:1390",
+                "name": "분양 중",
+                "type": "FRAME",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#2f4433"
+                  }
+                ],
+                "cornerRadius": 11.420000076293945,
+                "absoluteBoundingBox": {
+                  "x": 12795.9404296875,
+                  "y": 68.43000793457031,
+                  "width": 52.70000076293945,
+                  "height": 22.84000015258789
+                },
+                "children": [
+                  {
+                    "id": "324:1391",
+                    "name": "분양 중",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#c5ee79"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12803.9404296875,
+                      "y": 71.43000793457031,
+                      "width": 37,
+                      "height": 19
+                    },
+                    "characters": "분양 중",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 13,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 18.850000381469727
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "native": {
+        "fileKey": null,
+        "documentName": "BugMapHarness",
+        "pageId": "0:1",
+        "exportedAt": "2026-12-10T12:14:18.831Z",
+        "node": {
+          "id": "324:1382",
+          "type": "FRAME",
+          "name": "card-main",
+          "width": 230,
+          "height": 67.5,
+          "opacity": 1,
+          "rotation": 0,
+          "visible": true,
+          "fills": [],
+          "layoutMode": "VERTICAL",
+          "children": [
+            {
+              "id": "324:1383",
+              "type": "FRAME",
+              "name": "칠성무당벌레 분양",
+              "width": 230,
+              "height": 21.110000610351562,
+              "opacity": 1,
+              "rotation": 0,
+              "visible": true,
+              "fills": [],
+              "layoutMode": "NONE",
+              "children": [
+                {
+                  "id": "324:1384",
+                  "type": "TEXT",
+                  "name": "칠성무당벌레 분양",
+                  "width": 115,
+                  "height": 22,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.9529411792755127,
+                        "g": 0.9686274528503418,
+                        "b": 0.9333333373069763
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "characters": "칠성무당벌레 분양",
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "id": "324:1385",
+              "type": "FRAME",
+              "name": "칠성무당벌레 · 서울 마포구",
+              "width": 230,
+              "height": 17.549999237060547,
+              "opacity": 1,
+              "rotation": 0,
+              "visible": true,
+              "fills": [],
+              "layoutMode": "NONE",
+              "children": [
+                {
+                  "id": "324:1386",
+                  "type": "TEXT",
+                  "name": "칠성무당벌레 · 서울 마포구",
+                  "width": 137,
+                  "height": 18,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.6549019813537598,
+                        "g": 0.7333333492279053,
+                        "b": 0.6784313917160034
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "characters": "칠성무당벌레 · 서울 마포구",
+                  "fontSize": 13
+                }
+              ]
+            },
+            {
+              "id": "324:1387",
+              "type": "FRAME",
+              "name": "offer-meta",
+              "width": 230,
+              "height": 22.84000015258789,
+              "opacity": 1,
+              "rotation": 0,
+              "visible": true,
+              "fills": [],
+              "layoutMode": "NONE",
+              "children": [
+                {
+                  "id": "324:1388",
+                  "type": "FRAME",
+                  "name": "무료",
+                  "width": 25.940000534057617,
+                  "height": 21.75,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [],
+                  "layoutMode": "NONE",
+                  "children": [
+                    {
+                      "id": "324:1389",
+                      "type": "TEXT",
+                      "name": "무료",
+                      "width": 26,
+                      "height": 22,
+                      "opacity": 1,
+                      "rotation": 0,
+                      "visible": true,
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.9529411792755127,
+                            "g": 0.9686274528503418,
+                            "b": 0.9333333373069763
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "characters": "무료",
+                      "fontSize": 15
+                    }
+                  ]
+                },
+                {
+                  "id": "324:1390",
+                  "type": "FRAME",
+                  "name": "분양 중",
+                  "width": 52.70000076293945,
+                  "height": 22.84000015258789,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.18431372940540314,
+                        "g": 0.2666666805744171,
+                        "b": 0.20000000298023224
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "layoutMode": "NONE",
+                  "children": [
+                    {
+                      "id": "324:1391",
+                      "type": "TEXT",
+                      "name": "분양 중",
+                      "width": 37,
+                      "height": 19,
+                      "opacity": 1,
+                      "rotation": 0,
+                      "visible": true,
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.772549033164978,
+                            "g": 0.9333333373069763,
+                            "b": 0.4745098054409027
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "characters": "분양 중",
+                      "fontSize": 13
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "nodeId": "324:1394",
+      "rootId": "324:1321",
+      "settings": [
+        "Set layout mode of frame \"card-main\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card-main\"",
+        "Set padding (top: 0, right: 0, bottom: 0, left: 0) for frame \"card-main\"",
+        "Set axis alignment (primary: MIN, counter: MIN) for frame \"card-main\"",
+        "Updated spacing for frame \"card-main\": itemSpacing=3",
+        "Resized node \"card-main\" to width 230 and height 67.5"
+      ],
+      "geometry": {
+        "order": true,
+        "maxDelta": 0
+      },
+      "pngIdentical": true,
+      "beforeGeometry": {
+        "id": "324:1394",
+        "name": "card-main",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+          "x": 12763,
+          "y": 126.77000427246094,
+          "width": 230,
+          "height": 67.5
+        },
+        "children": [
+          {
+            "id": "324:1395",
+            "name": "넓적사슴벌레 분양",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 126.77000427246094,
+              "width": 230,
+              "height": 21.110000610351562
+            },
+            "children": [
+              {
+                "id": "324:1396",
+                "name": "넓적사슴벌레 분양",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#f3f7ee"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 127.77000427246094,
+                  "width": 115,
+                  "height": 22
+                },
+                "characters": "넓적사슴벌레 분양",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Bold",
+                  "fontWeight": 700,
+                  "fontSize": 16,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 21.1200008392334
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1397",
+            "name": "넓적사슴벌레 · 경기 고양시",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 150.8800048828125,
+              "width": 230,
+              "height": 17.549999237060547
+            },
+            "children": [
+              {
+                "id": "324:1398",
+                "name": "넓적사슴벌레 · 경기 고양시",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#a7bbad"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 151.8800048828125,
+                  "width": 137,
+                  "height": 18
+                },
+                "characters": "넓적사슴벌레 · 경기 고양시",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Medium",
+                  "fontWeight": 500,
+                  "fontSize": 13,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 17.549999237060547
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1399",
+            "name": "offer-meta",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 171.4300079345703,
+              "width": 230,
+              "height": 22.84000015258789
+            },
+            "children": [
+              {
+                "id": "324:1400",
+                "name": "15,000원",
+                "type": "FRAME",
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 171.98001098632812,
+                  "width": 62.65999984741211,
+                  "height": 21.75
+                },
+                "children": [
+                  {
+                    "id": "324:1401",
+                    "name": "15,000원",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#f3f7ee"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12763,
+                      "y": 172.98001098632812,
+                      "width": 63,
+                      "height": 22
+                    },
+                    "characters": "15,000원",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 15,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 21.75
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "324:1402",
+                "name": "예약 중",
+                "type": "FRAME",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#26342d"
+                  }
+                ],
+                "cornerRadius": 11.420000076293945,
+                "absoluteBoundingBox": {
+                  "x": 12832.66015625,
+                  "y": 171.4300079345703,
+                  "width": 52.70000076293945,
+                  "height": 22.84000015258789
+                },
+                "children": [
+                  {
+                    "id": "324:1403",
+                    "name": "예약 중",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#bdcdc2"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12840.66015625,
+                      "y": 174.4300079345703,
+                      "width": 37,
+                      "height": 19
+                    },
+                    "characters": "예약 중",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 13,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 18.850000381469727
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "afterGeometry": {
+        "id": "324:1394",
+        "name": "card-main",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+          "x": 12763,
+          "y": 126.77000427246094,
+          "width": 230,
+          "height": 67.5
+        },
+        "children": [
+          {
+            "id": "324:1395",
+            "name": "넓적사슴벌레 분양",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 126.77000427246094,
+              "width": 230,
+              "height": 21.110000610351562
+            },
+            "children": [
+              {
+                "id": "324:1396",
+                "name": "넓적사슴벌레 분양",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#f3f7ee"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 127.77000427246094,
+                  "width": 115,
+                  "height": 22
+                },
+                "characters": "넓적사슴벌레 분양",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Bold",
+                  "fontWeight": 700,
+                  "fontSize": 16,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 21.1200008392334
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1397",
+            "name": "넓적사슴벌레 · 경기 고양시",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 150.8800048828125,
+              "width": 230,
+              "height": 17.549999237060547
+            },
+            "children": [
+              {
+                "id": "324:1398",
+                "name": "넓적사슴벌레 · 경기 고양시",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#a7bbad"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 151.8800048828125,
+                  "width": 137,
+                  "height": 18
+                },
+                "characters": "넓적사슴벌레 · 경기 고양시",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Medium",
+                  "fontWeight": 500,
+                  "fontSize": 13,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 17.549999237060547
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1399",
+            "name": "offer-meta",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 171.4300079345703,
+              "width": 230,
+              "height": 22.84000015258789
+            },
+            "children": [
+              {
+                "id": "324:1400",
+                "name": "15,000원",
+                "type": "FRAME",
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 171.98001098632812,
+                  "width": 62.65999984741211,
+                  "height": 21.75
+                },
+                "children": [
+                  {
+                    "id": "324:1401",
+                    "name": "15,000원",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#f3f7ee"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12763,
+                      "y": 172.98001098632812,
+                      "width": 63,
+                      "height": 22
+                    },
+                    "characters": "15,000원",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 15,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 21.75
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "324:1402",
+                "name": "예약 중",
+                "type": "FRAME",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#26342d"
+                  }
+                ],
+                "cornerRadius": 11.420000076293945,
+                "absoluteBoundingBox": {
+                  "x": 12832.66015625,
+                  "y": 171.4300079345703,
+                  "width": 52.70000076293945,
+                  "height": 22.84000015258789
+                },
+                "children": [
+                  {
+                    "id": "324:1403",
+                    "name": "예약 중",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#bdcdc2"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12840.66015625,
+                      "y": 174.4300079345703,
+                      "width": 37,
+                      "height": 19
+                    },
+                    "characters": "예약 중",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 13,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 18.850000381469727
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "native": {
+        "fileKey": null,
+        "documentName": "BugMapHarness",
+        "pageId": "0:1",
+        "exportedAt": "2026-12-10T12:14:32.102Z",
+        "node": {
+          "id": "324:1394",
+          "type": "FRAME",
+          "name": "card-main",
+          "width": 230,
+          "height": 67.5,
+          "opacity": 1,
+          "rotation": 0,
+          "visible": true,
+          "fills": [],
+          "layoutMode": "VERTICAL",
+          "children": [
+            {
+              "id": "324:1395",
+              "type": "FRAME",
+              "name": "넓적사슴벌레 분양",
+              "width": 230,
+              "height": 21.110000610351562,
+              "opacity": 1,
+              "rotation": 0,
+              "visible": true,
+              "fills": [],
+              "layoutMode": "NONE",
+              "children": [
+                {
+                  "id": "324:1396",
+                  "type": "TEXT",
+                  "name": "넓적사슴벌레 분양",
+                  "width": 115,
+                  "height": 22,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.9529411792755127,
+                        "g": 0.9686274528503418,
+                        "b": 0.9333333373069763
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "characters": "넓적사슴벌레 분양",
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "id": "324:1397",
+              "type": "FRAME",
+              "name": "넓적사슴벌레 · 경기 고양시",
+              "width": 230,
+              "height": 17.549999237060547,
+              "opacity": 1,
+              "rotation": 0,
+              "visible": true,
+              "fills": [],
+              "layoutMode": "NONE",
+              "children": [
+                {
+                  "id": "324:1398",
+                  "type": "TEXT",
+                  "name": "넓적사슴벌레 · 경기 고양시",
+                  "width": 137,
+                  "height": 18,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.6549019813537598,
+                        "g": 0.7333333492279053,
+                        "b": 0.6784313917160034
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "characters": "넓적사슴벌레 · 경기 고양시",
+                  "fontSize": 13
+                }
+              ]
+            },
+            {
+              "id": "324:1399",
+              "type": "FRAME",
+              "name": "offer-meta",
+              "width": 230,
+              "height": 22.84000015258789,
+              "opacity": 1,
+              "rotation": 0,
+              "visible": true,
+              "fills": [],
+              "layoutMode": "NONE",
+              "children": [
+                {
+                  "id": "324:1400",
+                  "type": "FRAME",
+                  "name": "15,000원",
+                  "width": 62.65999984741211,
+                  "height": 21.75,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [],
+                  "layoutMode": "NONE",
+                  "children": [
+                    {
+                      "id": "324:1401",
+                      "type": "TEXT",
+                      "name": "15,000원",
+                      "width": 63,
+                      "height": 22,
+                      "opacity": 1,
+                      "rotation": 0,
+                      "visible": true,
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.9529411792755127,
+                            "g": 0.9686274528503418,
+                            "b": 0.9333333373069763
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "characters": "15,000원",
+                      "fontSize": 15
+                    }
+                  ]
+                },
+                {
+                  "id": "324:1402",
+                  "type": "FRAME",
+                  "name": "예약 중",
+                  "width": 52.70000076293945,
+                  "height": 22.84000015258789,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.14901961386203766,
+                        "g": 0.20392157137393951,
+                        "b": 0.1764705926179886
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "layoutMode": "NONE",
+                  "children": [
+                    {
+                      "id": "324:1403",
+                      "type": "TEXT",
+                      "name": "예약 중",
+                      "width": 37,
+                      "height": 19,
+                      "opacity": 1,
+                      "rotation": 0,
+                      "visible": true,
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.7411764860153198,
+                            "g": 0.8039215803146362,
+                            "b": 0.7607843279838562
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "characters": "예약 중",
+                      "fontSize": 13
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "nodeId": "324:1406",
+      "rootId": "324:1321",
+      "settings": [
+        "Set layout mode of frame \"card-main\" to VERTICAL with NO_WRAP",
+        "Set layout sizing (horizontal: FIXED, vertical: FIXED) for frame \"card-main\"",
+        "Set padding (top: 0, right: 0, bottom: 0, left: 0) for frame \"card-main\"",
+        "Set axis alignment (primary: MIN, counter: MIN) for frame \"card-main\"",
+        "Updated spacing for frame \"card-main\": itemSpacing=3",
+        "Resized node \"card-main\" to width 230 and height 67.5"
+      ],
+      "geometry": {
+        "order": true,
+        "maxDelta": 0
+      },
+      "pngIdentical": true,
+      "beforeGeometry": {
+        "id": "324:1406",
+        "name": "card-main",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+          "x": 12763,
+          "y": 229.77000427246094,
+          "width": 230,
+          "height": 67.5
+        },
+        "children": [
+          {
+            "id": "324:1407",
+            "name": "왕잠자리 분양",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 229.77000427246094,
+              "width": 230,
+              "height": 21.110000610351562
+            },
+            "children": [
+              {
+                "id": "324:1408",
+                "name": "왕잠자리 분양",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#f3f7ee"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 230.77000427246094,
+                  "width": 87,
+                  "height": 22
+                },
+                "characters": "왕잠자리 분양",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Bold",
+                  "fontWeight": 700,
+                  "fontSize": 16,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 21.1200008392334
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1409",
+            "name": "왕잠자리 · 인천 연수구",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 253.8800048828125,
+              "width": 230,
+              "height": 17.549999237060547
+            },
+            "children": [
+              {
+                "id": "324:1410",
+                "name": "왕잠자리 · 인천 연수구",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#a7bbad"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 254.8800048828125,
+                  "width": 115,
+                  "height": 18
+                },
+                "characters": "왕잠자리 · 인천 연수구",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Medium",
+                  "fontWeight": 500,
+                  "fontSize": 13,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 17.549999237060547
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1411",
+            "name": "offer-meta",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 274.42999267578125,
+              "width": 230,
+              "height": 22.84000015258789
+            },
+            "children": [
+              {
+                "id": "324:1412",
+                "name": "무료",
+                "type": "FRAME",
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 274.97998046875,
+                  "width": 25.940000534057617,
+                  "height": 21.75
+                },
+                "children": [
+                  {
+                    "id": "324:1413",
+                    "name": "무료",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#f3f7ee"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12763,
+                      "y": 275.97998046875,
+                      "width": 26,
+                      "height": 22
+                    },
+                    "characters": "무료",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 15,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 21.75
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "324:1414",
+                "name": "분양 완료",
+                "type": "FRAME",
+                "cornerRadius": 11.420000076293945,
+                "absoluteBoundingBox": {
+                  "x": 12795.9404296875,
+                  "y": 274.42999267578125,
+                  "width": 63.939998626708984,
+                  "height": 22.84000015258789
+                },
+                "children": [
+                  {
+                    "id": "324:1415",
+                    "name": "분양 완료",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#a7bbad"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12803.9404296875,
+                      "y": 277.42999267578125,
+                      "width": 48,
+                      "height": 19
+                    },
+                    "characters": "분양 완료",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 13,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 18.850000381469727
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "afterGeometry": {
+        "id": "324:1406",
+        "name": "card-main",
+        "type": "FRAME",
+        "absoluteBoundingBox": {
+          "x": 12763,
+          "y": 229.77000427246094,
+          "width": 230,
+          "height": 67.5
+        },
+        "children": [
+          {
+            "id": "324:1407",
+            "name": "왕잠자리 분양",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 229.77000427246094,
+              "width": 230,
+              "height": 21.110000610351562
+            },
+            "children": [
+              {
+                "id": "324:1408",
+                "name": "왕잠자리 분양",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#f3f7ee"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 230.77000427246094,
+                  "width": 87,
+                  "height": 22
+                },
+                "characters": "왕잠자리 분양",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Bold",
+                  "fontWeight": 700,
+                  "fontSize": 16,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 21.1200008392334
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1409",
+            "name": "왕잠자리 · 인천 연수구",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 253.8800048828125,
+              "width": 230,
+              "height": 17.549999237060547
+            },
+            "children": [
+              {
+                "id": "324:1410",
+                "name": "왕잠자리 · 인천 연수구",
+                "type": "TEXT",
+                "fills": [
+                  {
+                    "blendMode": "NORMAL",
+                    "type": "SOLID",
+                    "color": "#a7bbad"
+                  }
+                ],
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 254.8800048828125,
+                  "width": 115,
+                  "height": 18
+                },
+                "characters": "왕잠자리 · 인천 연수구",
+                "style": {
+                  "fontFamily": "Pretendard",
+                  "fontStyle": "Medium",
+                  "fontWeight": 500,
+                  "fontSize": 13,
+                  "textAlignHorizontal": "LEFT",
+                  "letterSpacing": 0,
+                  "lineHeightPx": 17.549999237060547
+                }
+              }
+            ]
+          },
+          {
+            "id": "324:1411",
+            "name": "offer-meta",
+            "type": "FRAME",
+            "absoluteBoundingBox": {
+              "x": 12763,
+              "y": 274.42999267578125,
+              "width": 230,
+              "height": 22.84000015258789
+            },
+            "children": [
+              {
+                "id": "324:1412",
+                "name": "무료",
+                "type": "FRAME",
+                "absoluteBoundingBox": {
+                  "x": 12763,
+                  "y": 274.97998046875,
+                  "width": 25.940000534057617,
+                  "height": 21.75
+                },
+                "children": [
+                  {
+                    "id": "324:1413",
+                    "name": "무료",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#f3f7ee"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12763,
+                      "y": 275.97998046875,
+                      "width": 26,
+                      "height": 22
+                    },
+                    "characters": "무료",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 15,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 21.75
+                    }
+                  }
+                ]
+              },
+              {
+                "id": "324:1414",
+                "name": "분양 완료",
+                "type": "FRAME",
+                "cornerRadius": 11.420000076293945,
+                "absoluteBoundingBox": {
+                  "x": 12795.9404296875,
+                  "y": 274.42999267578125,
+                  "width": 63.939998626708984,
+                  "height": 22.84000015258789
+                },
+                "children": [
+                  {
+                    "id": "324:1415",
+                    "name": "분양 완료",
+                    "type": "TEXT",
+                    "fills": [
+                      {
+                        "blendMode": "NORMAL",
+                        "type": "SOLID",
+                        "color": "#a7bbad"
+                      }
+                    ],
+                    "absoluteBoundingBox": {
+                      "x": 12803.9404296875,
+                      "y": 277.42999267578125,
+                      "width": 48,
+                      "height": 19
+                    },
+                    "characters": "분양 완료",
+                    "style": {
+                      "fontFamily": "Pretendard",
+                      "fontStyle": "Bold",
+                      "fontWeight": 700,
+                      "fontSize": 13,
+                      "textAlignHorizontal": "LEFT",
+                      "letterSpacing": 0,
+                      "lineHeightPx": 18.850000381469727
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "native": {
+        "fileKey": null,
+        "documentName": "BugMapHarness",
+        "pageId": "0:1",
+        "exportedAt": "2026-12-10T12:14:46.199Z",
+        "node": {
+          "id": "324:1406",
+          "type": "FRAME",
+          "name": "card-main",
+          "width": 230,
+          "height": 67.5,
+          "opacity": 1,
+          "rotation": 0,
+          "visible": true,
+          "fills": [],
+          "layoutMode": "VERTICAL",
+          "children": [
+            {
+              "id": "324:1407",
+              "type": "FRAME",
+              "name": "왕잠자리 분양",
+              "width": 230,
+              "height": 21.110000610351562,
+              "opacity": 1,
+              "rotation": 0,
+              "visible": true,
+              "fills": [],
+              "layoutMode": "NONE",
+              "children": [
+                {
+                  "id": "324:1408",
+                  "type": "TEXT",
+                  "name": "왕잠자리 분양",
+                  "width": 87,
+                  "height": 22,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.9529411792755127,
+                        "g": 0.9686274528503418,
+                        "b": 0.9333333373069763
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "characters": "왕잠자리 분양",
+                  "fontSize": 16
+                }
+              ]
+            },
+            {
+              "id": "324:1409",
+              "type": "FRAME",
+              "name": "왕잠자리 · 인천 연수구",
+              "width": 230,
+              "height": 17.549999237060547,
+              "opacity": 1,
+              "rotation": 0,
+              "visible": true,
+              "fills": [],
+              "layoutMode": "NONE",
+              "children": [
+                {
+                  "id": "324:1410",
+                  "type": "TEXT",
+                  "name": "왕잠자리 · 인천 연수구",
+                  "width": 115,
+                  "height": 18,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [
+                    {
+                      "type": "SOLID",
+                      "visible": true,
+                      "opacity": 1,
+                      "blendMode": "NORMAL",
+                      "color": {
+                        "r": 0.6549019813537598,
+                        "g": 0.7333333492279053,
+                        "b": 0.6784313917160034
+                      },
+                      "boundVariables": {}
+                    }
+                  ],
+                  "characters": "왕잠자리 · 인천 연수구",
+                  "fontSize": 13
+                }
+              ]
+            },
+            {
+              "id": "324:1411",
+              "type": "FRAME",
+              "name": "offer-meta",
+              "width": 230,
+              "height": 22.84000015258789,
+              "opacity": 1,
+              "rotation": 0,
+              "visible": true,
+              "fills": [],
+              "layoutMode": "NONE",
+              "children": [
+                {
+                  "id": "324:1412",
+                  "type": "FRAME",
+                  "name": "무료",
+                  "width": 25.940000534057617,
+                  "height": 21.75,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [],
+                  "layoutMode": "NONE",
+                  "children": [
+                    {
+                      "id": "324:1413",
+                      "type": "TEXT",
+                      "name": "무료",
+                      "width": 26,
+                      "height": 22,
+                      "opacity": 1,
+                      "rotation": 0,
+                      "visible": true,
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.9529411792755127,
+                            "g": 0.9686274528503418,
+                            "b": 0.9333333373069763
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "characters": "무료",
+                      "fontSize": 15
+                    }
+                  ]
+                },
+                {
+                  "id": "324:1414",
+                  "type": "FRAME",
+                  "name": "분양 완료",
+                  "width": 63.939998626708984,
+                  "height": 22.84000015258789,
+                  "opacity": 1,
+                  "rotation": 0,
+                  "visible": true,
+                  "fills": [],
+                  "layoutMode": "NONE",
+                  "children": [
+                    {
+                      "id": "324:1415",
+                      "type": "TEXT",
+                      "name": "분양 완료",
+                      "width": 48,
+                      "height": 19,
+                      "opacity": 1,
+                      "rotation": 0,
+                      "visible": true,
+                      "fills": [
+                        {
+                          "type": "SOLID",
+                          "visible": true,
+                          "opacity": 1,
+                          "blendMode": "NORMAL",
+                          "color": {
+                            "r": 0.6549019813537598,
+                            "g": 0.7333333492279053,
+                            "b": 0.6784313917160034
+                          },
+                          "boundVariables": {}
+                        }
+                      ],
+                      "characters": "분양 완료",
+                      "fontSize": 13
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      }
+    }
+  ]
+}

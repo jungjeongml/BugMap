@@ -1,0 +1,91 @@
+{
+  "documentName": "BugMapHarness",
+  "pageId": "0:1",
+  "channel": "[redacted]",
+  "bridge": "Cursor Talk to Figma MCP",
+  "roots": [
+    {
+      "root": "334:3037",
+      "frameName": "BugMap 상태 · free-detail/reply-input",
+      "viewport": [
+        360,
+        800
+      ],
+      "removed": [
+        "334:3057",
+        "334:3058",
+        "334:3059",
+        "334:3060",
+        "334:3061",
+        "334:3062",
+        "334:3063",
+        "334:3064"
+      ],
+      "added": [
+        "341:4168",
+        "341:4460"
+      ],
+      "keyboard": "341:4168",
+      "caret": "341:4460",
+      "keyboardKeyCount": 26,
+      "keyboardRowModes": [
+        "HORIZONTAL",
+        "HORIZONTAL",
+        "HORIZONTAL"
+      ],
+      "before": "334-3037-before-tree.json",
+      "after": "334-3037-after-tree.json",
+      "beforeGeometry": "334-3037-before-geometry.json",
+      "afterGeometry": "334-3037-after-geometry.json",
+      "beforePng": "334-3037-before.png",
+      "afterPng": "334-3037-after.png",
+      "beforePngSha256": "51a6177d559133e2e7751ff5b339f963c2e18bfa496bb4182a0d079f0821fec4",
+      "afterPngSha256": "7574ce7d9c8168b7cc2ef227fa936d3d68cfb1ffdf06b1a1730448a944bf865f",
+      "finding": "기존 키보드 자리표시자를 승인 360px 키보드로 교체하고 커서와 포커스를 적용했다. 편집 가능한 댓글과 등록·취소 컨트롤은 키보드 바로 위에 유지했다."
+    },
+    {
+      "root": "334:3994",
+      "frameName": "BugMap 상태 · auth-return/restored-reply",
+      "viewport": [
+        360,
+        800
+      ],
+      "removed": [
+        "334:4014",
+        "334:4015",
+        "334:4016",
+        "334:4017",
+        "334:4018",
+        "334:4019",
+        "334:4020",
+        "334:4021"
+      ],
+      "added": [
+        "341:4224",
+        "341:4461"
+      ],
+      "keyboard": "341:4224",
+      "caret": "341:4461",
+      "keyboardKeyCount": 26,
+      "keyboardRowModes": [
+        "HORIZONTAL",
+        "HORIZONTAL",
+        "HORIZONTAL"
+      ],
+      "before": "334-3994-before-tree.json",
+      "after": "334-3994-after-tree.json",
+      "beforeGeometry": "334-3994-before-geometry.json",
+      "afterGeometry": "334-3994-after-geometry.json",
+      "beforePng": "334-3994-before.png",
+      "afterPng": "334-3994-after.png",
+      "beforePngSha256": "bb8587d99233d76cb5912bd73e530e2d5571e205fec79e974ca4b4f3e8e6a4db",
+      "afterPngSha256": "2429bb82392fc8f3ce91a2e8bf57d5885cfaadc773dbfaf91ec614388d0086fb",
+      "finding": "기존 키보드 자리표시자를 승인 360px 키보드로 교체하고 커서와 포커스를 적용했다. 편집 가능한 댓글과 등록·취소 컨트롤은 키보드 바로 위에 유지했다."
+    }
+  ],
+  "sourceKeyboard": "341:4107",
+  "limitations": [
+    "저장 캡처를 기준으로 시각 검증했다. 실제 키 입력 및 댓글 등록은 검증하지 않았다.",
+    "루트 FRAME의 Auto Layout은 변경하지 않았다."
+  ]
+}

@@ -1,0 +1,70 @@
+[
+  {
+    "root": "334:2871",
+    "completed": [
+      "343:4622"
+    ],
+    "added": [
+      "428:3979"
+    ],
+    "proof": {
+      "width": 390,
+      "height": 844,
+      "changedPixels": 0,
+      "over16": 0,
+      "maxChannelDelta": 0
+    },
+    "before": "06-figma/captures/stage6-first-implementation-finish/334-2871-before.png",
+    "after": "06-figma/captures/stage6-first-implementation-finish/334-2871-after.png",
+    "tree": "06-figma/received/stage6-first-implementation-finish/334-2871-tree.json",
+    "afterSha256": "164d89fdfc3cba31581a5f7b397b372a995d3e52a08ed5dd19e92a9549f3cdc3"
+  },
+  {
+    "root": "324:1444",
+    "completed": [
+      "324:1568",
+      "324:1601"
+    ],
+    "added": [
+      "428:3973",
+      "428:3974",
+      "428:3975",
+      "428:3976",
+      "428:3977"
+    ],
+    "proof": {
+      "width": 360,
+      "height": 800,
+      "changedPixels": 0,
+      "over16": 0,
+      "maxChannelDelta": 0
+    },
+    "before": "06-figma/captures/stage6-first-implementation-finish/324-1444-before.png",
+    "after": "06-figma/captures/stage6-first-implementation-finish/324-1444-after.png",
+    "tree": "06-figma/received/stage6-first-implementation-finish/324-1444-tree.json",
+    "afterSha256": "68f9887c959ea9ef2d2ff92507ec669f092c6bf26c88218f2d72f79d937bcc9b"
+  },
+  {
+    "root": "324:1612",
+    "completed": [
+      "324:1649",
+      "324:1655"
+    ],
+    "added": [
+      "428:3972"
+    ],
+    "proof": {
+      "width": 390,
+      "height": 844,
+      "changedPixels": 0,
+      "over16": 0,
+      "maxChannelDelta": 0
+    },
+    "before": "06-figma/captures/stage6-first-implementation-finish/324-1612-before.png",
+    "after": "06-figma/captures/stage6-first-implementation-finish/324-1612-after.png",
+    "tree": "06-figma/received/stage6-first-implementation-finish/324-1612-tree.json",
+    "afterSha256": "ffe6f0bc1b93459a719af4766aa8378fbc993bc14e0f4f7b1c5459bf4832f3db",
+    "previousCapture": "06-figma/captures/stage6-free-detail-layout/324-1612-after.png",
+    "baselineDifference": "작업 전 live PNG와 이전 단계 캡처를 비교했을 때 뒤로 버튼 경계 x20–63, y42–85에 주황색 윤곽이 이미 표시돼 719픽셀이 달랐다. 이번 변경 비교의 기준은 새 live PNG다."
+  }
+]

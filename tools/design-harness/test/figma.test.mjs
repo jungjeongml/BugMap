@@ -309,3 +309,94 @@ test('official Mapbox SVG needs pinned bytes and exact scoped fills, strokes and
     assert.equal(lint().status, 2);
   }
 });
+
+test('opt-in layout policy exempts approved viewports and purely vector SVG wrappers', t => {
+  const f = fixture(t);
+  const data = JSON.parse(readFileSync(join(f.base, '06-figma/nodes.json')));
+  const frame = (id, name, children = []) => ({ id, name, children, type: 'FRAME', width: 24, height: 24, layoutMode: 'NONE', fills: [] });
+  const vector = id => ({ id, name: 'Path', type: 'VECTOR', width: 18, height: 18, fills: [] });
+  const text = { id: '2:6', name: 'Title', type: 'TEXT', width: 24, height: 18, fills: [], characters: '제목', fontSize: 16 };
+  Object.assign(data.nodes[0], { layoutMode: 'NONE', children: [
+    frame('2:1', 'svg', [vector('2:2')]),
+    frame('2:3', 'svg', [vector('2:4'), text]),
+    frame('2:7', 'Content'),
+    { ...frame('2:8', 'svg', [vector('2:9')]), interactive: true },
+    frame('2:10', 'Nested', [frame('2:11', 'svg', [vector('2:12')])]),
+  ] });
+  f.put('06-figma/nodes.json', data);
+  const layoutIssues = () => {
+    const r = f.run('lint:figma', '--force', '--json');
+    assert.equal(r.status, 1, r.stderr);
+    return JSON.parse(r.stdout);
+  };
+  assert.equal(layoutIssues().issues.filter(i => i.rule === 'auto-layout').length, 7);
+  f.put('06-figma/layout-policy.json', { version: 1, mode: 'content' });
+  const report = layoutIssues();
+  assert.deepEqual(report.issues.filter(i => i.rule === 'auto-layout').map(i => i.nodeId), ['2:3', '2:7', '2:8', '2:10']);
+  assert.deepEqual(report.layoutExemptions, [
+    { nodeId: '1:1', reason: 'approved-viewport' },
+    { nodeId: '2:1', reason: 'vector-svg' },
+    { nodeId: '2:11', reason: 'vector-svg' },
+  ]);
+  assert.ok(report.issues.some(i => i.nodeId === '2:8' && i.rule === 'touch-target'));
+  assert.match(report.inputs['06-figma/layout-policy.json'], /^[a-f0-9]{64}$/);
+  data.nodes[0].width = 389;
+  f.put('06-figma/nodes.json', data);
+  assert.ok(layoutIssues().issues.some(i => i.rule === 'auto-layout' && i.nodeId === '1:1'));
+  f.put('06-figma/layout-policy.json', { version: 1, mode: 'ignore-all' });
+  assert.equal(f.run('lint:figma', '--force', '--json').status, 2);
+});
+
+test('reviewed frames and mapped later screens defer only Auto Layout and require current evidence', async t => {
+  const f = fixture(t);
+  const figma = await import('../figma.mjs');
+  const data = JSON.parse(readFileSync(join(f.base, '06-figma/nodes.json')));
+  const root = data.nodes[0];
+  const frame = (id, name, fills = []) => ({ id, name, type: 'FRAME', width: 40, height: 40, layoutMode: 'NONE', fills });
+  const badFill = [{ type: 'SOLID', color: { r: 1, g: 0, b: 1 } }];
+  const reviewed = frame('2:1', 'Fixed reviewed label');
+  const laterButton = frame('2:2', 'Write post button', badFill);
+  root.children = [reviewed, laterButton, frame('2:3', 'Needs layout')];
+  const later = { ...root, id: '3:1', children: [frame('3:2', 'Later region', badFill)] };
+  data.nodes.push(later);
+  const { screens } = JSON.parse(readFileSync(join(f.base, '04-wireframes/wireframes.json')));
+  f.put('04-wireframes/wireframes.json', { screens: [...screens, { ...screens[0], state: 'later' }] });
+  f.put('06-figma/node-map.json', { nodes: [
+    { screen: 'map', state: 'default', nodeId: '1:1' }, { screen: 'map', state: 'later', nodeId: '3:1' },
+  ] });
+  const fingerprint = figma.layoutReviewFingerprint ?? (() => '0'.repeat(64));
+  const policy = {
+    version: 2, mode: 'content',
+    reviewedFrames: [
+      { nodeId: '2:1', reason: 'fixed-layout', fingerprint: fingerprint(reviewed, root) },
+      { nodeId: '2:2', reason: 'deferred-feature', fingerprint: fingerprint(laterButton, root) },
+    ],
+    deferredScreens: [{ screen: 'map', state: 'later', nodeId: '3:1' }],
+  };
+  f.put('06-figma/nodes.json', data);
+  f.put('06-figma/layout-policy.json', policy);
+  const run = () => f.run('lint:figma', '--force', '--json');
+  let result = run();
+  assert.equal(result.status, 1, result.stderr);
+  let report = JSON.parse(result.stdout);
+  assert.deepEqual(report.issues.filter(i => i.rule === 'auto-layout').map(i => i.nodeId), ['2:3']);
+  assert.deepEqual(report.layoutExemptions, [{ nodeId: '2:1', reason: 'fixed-layout' }]);
+  assert.deepEqual(report.layoutDeferred, [
+    { nodeId: '2:2', reason: 'deferred-feature' }, { nodeId: '3:2', reason: 'deferred-screen', rootId: '3:1' },
+  ]);
+  assert.deepEqual(report.issues.filter(i => i.rule === 'color').map(i => i.nodeId), ['2:2', '3:2']);
+  assert.ok(report.issues.some(i => i.rule === 'touch-target' && i.nodeId === '2:2'));
+  reviewed.width += 1;
+  f.put('06-figma/nodes.json', data);
+  result = run();
+  report = JSON.parse(result.stdout);
+  assert.ok(report.issues.some(i => i.rule === 'auto-layout' && i.nodeId === '2:1'));
+  for (const patch of [
+    { deferredScreens: [{ screen: 'map', state: 'later', nodeId: '1:1' }] },
+    { reviewedFrames: [...policy.reviewedFrames, policy.reviewedFrames[0]] },
+    { reviewedFrames: [{ ...policy.reviewedFrames[0], nodeId: '9:9' }] },
+  ]) {
+    f.put('06-figma/layout-policy.json', { ...policy, ...patch });
+    assert.equal(run().status, 2);
+  }
+});
