@@ -1,3 +1,6 @@
+import { BoardController } from './board.controller.mjs';
+import { BoardStore } from './board.store.mjs';
+import { MediaStore } from '../media/media.store.mjs';
 import { Controller, Get, Inject, Module, Param, Query, Req, type DynamicModule } from '@nestjs/common';
 import { ApiOkResponse, ApiOperation, ApiParam, ApiQuery } from '@nestjs/swagger';
 import type { Request } from 'express';
@@ -41,13 +44,17 @@ class MyCommunityPostsController {
   }
 }
 
-@Module({ controllers: [MyCommunityPostsController] })
+@Module({ controllers: [MyCommunityPostsController, BoardController] })
 export class MyCommunityPostsModule {
-  static register(auth: DynamicModule): DynamicModule {
+  static register(auth: DynamicModule, media: DynamicModule): DynamicModule {
     return {
       module: MyCommunityPostsModule,
-      imports: [auth],
+      imports: [auth, media],
       providers: [{
+        provide: BoardStore,
+        inject: [AuthStore, MediaStore],
+        useFactory: (store: AuthStore, mediaStore: MediaStore) => new BoardStore(store.db, mediaStore),
+      }, {
         provide: MyCommunityPostsStore,
         inject: [AuthStore],
         useFactory: (store: AuthStore) => new MyCommunityPostsStore(store.db),

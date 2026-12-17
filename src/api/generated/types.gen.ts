@@ -145,6 +145,39 @@ export type MyCommunityPostDetail = {
     priceKrw: number | null;
 };
 
+export type BoardPost = {
+    id: string;
+    kind: CommunityPostKind;
+    title: string;
+    createdAt: string;
+    listingType: 'free' | 'paid';
+    status: 'available' | 'reserved' | 'completed';
+    body: string;
+    regionLabel: string | null;
+    speciesLabel: string | null;
+    priceKrw: number | null;
+    authorName: string;
+    commentCount: number;
+    photoUrls: Array<string>;
+};
+
+export type BoardPage = {
+    items: Array<BoardPost>;
+    nextCursor: string | null;
+};
+
+export type BoardComment = {
+    id: string;
+    authorName: string;
+    body: string;
+    createdAt: string;
+};
+
+export type CommentPage = {
+    items: Array<BoardComment>;
+    nextCursor: string | null;
+};
+
 export type CreateMediaUploadIntentData = {
     body: UploadIntentRequest;
     path?: never;
@@ -495,3 +528,165 @@ export type GetMyCommunityPostResponses = {
 };
 
 export type GetMyCommunityPostResponse = GetMyCommunityPostResponses[keyof GetMyCommunityPostResponses];
+
+export type ListBoardPostsData = {
+    body?: never;
+    path?: never;
+    query?: {
+        q?: string;
+        limit?: number;
+        cursor?: string;
+    };
+    url: '/v1/posts';
+};
+
+export type ListBoardPostsErrors = {
+    /**
+     * Invalid query or identifier
+     */
+    400: ApiError;
+    /**
+     * Missing, expired or revoked session
+     */
+    401: ApiError;
+};
+
+export type ListBoardPostsError = ListBoardPostsErrors[keyof ListBoardPostsErrors];
+
+export type ListBoardPostsResponses = {
+    200: BoardPage;
+};
+
+export type ListBoardPostsResponse = ListBoardPostsResponses[keyof ListBoardPostsResponses];
+
+export type ListAdoptionsData = {
+    body?: never;
+    path?: never;
+    query?: {
+        region?: string;
+        listingType?: 'free' | 'paid';
+        status?: 'available' | 'reserved' | 'completed';
+        q?: string;
+        limit?: number;
+        cursor?: string;
+    };
+    url: '/v1/adoptions';
+};
+
+export type ListAdoptionsErrors = {
+    /**
+     * Invalid query or identifier
+     */
+    400: ApiError;
+    /**
+     * Missing, expired or revoked session
+     */
+    401: ApiError;
+};
+
+export type ListAdoptionsError = ListAdoptionsErrors[keyof ListAdoptionsErrors];
+
+export type ListAdoptionsResponses = {
+    200: BoardPage;
+};
+
+export type ListAdoptionsResponse = ListAdoptionsResponses[keyof ListAdoptionsResponses];
+
+export type GetBoardPostData = {
+    body?: never;
+    path: {
+        id: string;
+    };
+    query?: never;
+    url: '/v1/posts/{id}';
+};
+
+export type GetBoardPostErrors = {
+    /**
+     * Invalid query or identifier
+     */
+    400: ApiError;
+    /**
+     * Missing, expired or revoked session
+     */
+    401: ApiError;
+    /**
+     * Post unavailable
+     */
+    404: ApiError;
+};
+
+export type GetBoardPostError = GetBoardPostErrors[keyof GetBoardPostErrors];
+
+export type GetBoardPostResponses = {
+    200: BoardPost;
+};
+
+export type GetBoardPostResponse = GetBoardPostResponses[keyof GetBoardPostResponses];
+
+export type GetAdoptionData = {
+    body?: never;
+    path: {
+        id: string;
+    };
+    query?: never;
+    url: '/v1/adoptions/{id}';
+};
+
+export type GetAdoptionErrors = {
+    /**
+     * Invalid query or identifier
+     */
+    400: ApiError;
+    /**
+     * Missing, expired or revoked session
+     */
+    401: ApiError;
+    /**
+     * Post unavailable
+     */
+    404: ApiError;
+};
+
+export type GetAdoptionError = GetAdoptionErrors[keyof GetAdoptionErrors];
+
+export type GetAdoptionResponses = {
+    200: BoardPost;
+};
+
+export type GetAdoptionResponse = GetAdoptionResponses[keyof GetAdoptionResponses];
+
+export type ListBoardCommentsData = {
+    body?: never;
+    path: {
+        id: string;
+    };
+    query?: {
+        limit?: number;
+        cursor?: string;
+    };
+    url: '/v1/posts/{id}/comments';
+};
+
+export type ListBoardCommentsErrors = {
+    /**
+     * Invalid query or identifier
+     */
+    400: ApiError;
+    /**
+     * Missing, expired or revoked session
+     */
+    401: ApiError;
+    /**
+     * Post unavailable
+     */
+    404: ApiError;
+};
+
+export type ListBoardCommentsError = ListBoardCommentsErrors[keyof ListBoardCommentsErrors];
+
+export type ListBoardCommentsResponses = {
+    200: CommentPage;
+};
+
+export type ListBoardCommentsResponse = ListBoardCommentsResponses[keyof ListBoardCommentsResponses];

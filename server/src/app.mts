@@ -44,7 +44,7 @@ export async function createAuthApp(
   const auth = AuthModule.register(store, providers, webOrigin);
   const media = MediaModule.register(auth, storage);
   @Module({
-    imports: [auth, media, SightingsModule.register(auth, media), MyCommunityPostsModule.register(auth)],
+    imports: [auth, media, SightingsModule.register(auth, media), MyCommunityPostsModule.register(auth, media)],
     controllers: [HealthController],
   })
   class AppModule {}

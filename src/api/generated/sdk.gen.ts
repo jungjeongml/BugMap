@@ -2,7 +2,7 @@
 
 import type { Client, Options as Options2, TDataShape } from './client';
 import { client } from './client.gen';
-import type { CompleteMediaUploadData, CompleteMediaUploadErrors, CompleteMediaUploadResponses, CreateMediaUploadIntentData, CreateMediaUploadIntentErrors, CreateMediaUploadIntentResponses, CreateSightingData, CreateSightingErrors, CreateSightingResponses, GetMyCommunityPostData, GetMyCommunityPostErrors, GetMyCommunityPostResponses, GetSightingData, GetSightingErrors, GetSightingResponses, ListMapSightingsData, ListMapSightingsErrors, ListMapSightingsResponses, ListMyCommunityPostsData, ListMyCommunityPostsErrors, ListMyCommunityPostsResponses, ListMySightingsData, ListMySightingsErrors, ListMySightingsResponses, SetSightingLocationData, SetSightingLocationErrors, SetSightingLocationResponses } from './types.gen';
+import type { CompleteMediaUploadData, CompleteMediaUploadErrors, CompleteMediaUploadResponses, CreateMediaUploadIntentData, CreateMediaUploadIntentErrors, CreateMediaUploadIntentResponses, CreateSightingData, CreateSightingErrors, CreateSightingResponses, GetAdoptionData, GetAdoptionErrors, GetAdoptionResponses, GetBoardPostData, GetBoardPostErrors, GetBoardPostResponses, GetMyCommunityPostData, GetMyCommunityPostErrors, GetMyCommunityPostResponses, GetSightingData, GetSightingErrors, GetSightingResponses, ListAdoptionsData, ListAdoptionsErrors, ListAdoptionsResponses, ListBoardCommentsData, ListBoardCommentsErrors, ListBoardCommentsResponses, ListBoardPostsData, ListBoardPostsErrors, ListBoardPostsResponses, ListMapSightingsData, ListMapSightingsErrors, ListMapSightingsResponses, ListMyCommunityPostsData, ListMyCommunityPostsErrors, ListMyCommunityPostsResponses, ListMySightingsData, ListMySightingsErrors, ListMySightingsResponses, SetSightingLocationData, SetSightingLocationErrors, SetSightingLocationResponses } from './types.gen';
 
 export type Options<TData extends TDataShape = TDataShape, ThrowOnError extends boolean = boolean, TResponse = unknown> = Options2<TData, ThrowOnError, TResponse> & {
     /**
@@ -189,5 +189,95 @@ export const getMyCommunityPost = <ThrowOnError extends boolean = false>(options
         }
     ],
     url: '/v1/community/posts/mine/{kind}/{id}',
+    ...options
+});
+
+export const listBoardPosts = <ThrowOnError extends boolean = false>(options?: Options<ListBoardPostsData, ThrowOnError>) => (options?.client ?? client).get<ListBoardPostsResponses, ListBoardPostsErrors, ThrowOnError>({
+    security: [
+        { scheme: 'bearer', type: 'http' },
+        {
+            in: 'cookie',
+            name: '__Host-bugmap-session',
+            type: 'apiKey'
+        },
+        {
+            in: 'cookie',
+            name: 'bugmap-session',
+            type: 'apiKey'
+        }
+    ],
+    url: '/v1/posts',
+    ...options
+});
+
+export const listAdoptions = <ThrowOnError extends boolean = false>(options?: Options<ListAdoptionsData, ThrowOnError>) => (options?.client ?? client).get<ListAdoptionsResponses, ListAdoptionsErrors, ThrowOnError>({
+    security: [
+        { scheme: 'bearer', type: 'http' },
+        {
+            in: 'cookie',
+            name: '__Host-bugmap-session',
+            type: 'apiKey'
+        },
+        {
+            in: 'cookie',
+            name: 'bugmap-session',
+            type: 'apiKey'
+        }
+    ],
+    url: '/v1/adoptions',
+    ...options
+});
+
+export const getBoardPost = <ThrowOnError extends boolean = false>(options: Options<GetBoardPostData, ThrowOnError>) => (options.client ?? client).get<GetBoardPostResponses, GetBoardPostErrors, ThrowOnError>({
+    security: [
+        { scheme: 'bearer', type: 'http' },
+        {
+            in: 'cookie',
+            name: '__Host-bugmap-session',
+            type: 'apiKey'
+        },
+        {
+            in: 'cookie',
+            name: 'bugmap-session',
+            type: 'apiKey'
+        }
+    ],
+    url: '/v1/posts/{id}',
+    ...options
+});
+
+export const getAdoption = <ThrowOnError extends boolean = false>(options: Options<GetAdoptionData, ThrowOnError>) => (options.client ?? client).get<GetAdoptionResponses, GetAdoptionErrors, ThrowOnError>({
+    security: [
+        { scheme: 'bearer', type: 'http' },
+        {
+            in: 'cookie',
+            name: '__Host-bugmap-session',
+            type: 'apiKey'
+        },
+        {
+            in: 'cookie',
+            name: 'bugmap-session',
+            type: 'apiKey'
+        }
+    ],
+    url: '/v1/adoptions/{id}',
+    ...options
+});
+
+export const listBoardComments = <ThrowOnError extends boolean = false>(options: Options<ListBoardCommentsData, ThrowOnError>) => (options.client ?? client).get<ListBoardCommentsResponses, ListBoardCommentsErrors, ThrowOnError>({
+    security: [
+        { scheme: 'bearer', type: 'http' },
+        {
+            in: 'cookie',
+            name: '__Host-bugmap-session',
+            type: 'apiKey'
+        },
+        {
+            in: 'cookie',
+            name: 'bugmap-session',
+            type: 'apiKey'
+        }
+    ],
+    url: '/v1/posts/{id}/comments',
     ...options
 });

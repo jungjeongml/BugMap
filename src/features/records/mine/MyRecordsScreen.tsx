@@ -8,6 +8,7 @@ import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { mapFlowColors as colors } from '../../../theme/tokens';
 import { RecordRow } from '../RecordRow';
 import type { MyCommunityPost, MyRecord, RecordsApi } from '../recordsApi';
+import { BoardDetail } from '../../community/BoardDetail';
 import { EditNicknameScreen } from './EditNicknameScreen';
 import { communityPostKey, MyCommunityPostRow, MyCommunityPostScreen, useMyCommunityPosts } from './MyCommunityPosts';
 import { myPageBold, myPageMedium, useMyPageFonts } from './myPageTypography';
@@ -18,6 +19,8 @@ type Props = {
   displayName: string;
   onSaveNickname: (displayName: string) => Promise<void>;
   onClose: () => void;
+  onCommunity?: () => void;
+  onLogin: () => void;
   onOpenRecord: (id: string) => void;
   active: boolean;
 };
@@ -33,7 +36,7 @@ type ListTab = 'records' | 'posts';
 
 const savedMessage = '닉네임을 수정했어요.';
 
-export function MyRecordsScreen({ api, displayName, onSaveNickname, onClose, onOpenRecord, active }: Props) {
+export function MyRecordsScreen({ api, displayName, onSaveNickname, onClose, onCommunity, onLogin, onOpenRecord, active }: Props) {
   const fontsReady = useMyPageFonts();
   const { width, fontScale } = useWindowDimensions();
   const insets = useSafeAreaInsets();
@@ -181,7 +184,7 @@ export function MyRecordsScreen({ api, displayName, onSaveNickname, onClose, onO
       pointerEvents={obscured ? 'none' : 'auto'}
       accessibilityElementsHidden={obscured} importantForAccessibility={obscured ? 'no-hide-descendants' : 'auto'}>
       {!compact && profile}
-      <ScrollView ref={scroll} style={styles.scroll} contentContainerStyle={styles.scrollContent}
+      <ScrollView testID="mine-feed" ref={scroll} style={styles.scroll} contentContainerStyle={styles.scrollContent}
         scrollEventThrottle={16} onScroll={event => {
           if (pendingOffset.current === null) offsets.current[tab] = Math.max(0, event.nativeEvent.contentOffset.y);
         }}>
@@ -221,10 +224,10 @@ export function MyRecordsScreen({ api, displayName, onSaveNickname, onClose, onO
         <View accessibilityRole="tablist" style={styles.menu}>
           {menu.map(({ label, Icon }) => {
             const selected = label === '마이';
-            const disabled = label === '커뮤니티' || label === '채팅';
+            const disabled = (label === '커뮤니티' && !onCommunity) || label === '채팅';
             const color = selected ? colors.primary : colors.textSecondary;
             return <Pressable key={label} accessibilityRole="tab" accessibilityState={{ selected, disabled }}
-              disabled={disabled} onPress={label === '지도' ? onClose : undefined}
+              disabled={disabled} onPress={label === '지도' ? onClose : label === '커뮤니티' ? onCommunity : undefined}
               style={[styles.menuTab, selected && styles.menuSelected]}>
               <Icon color={color} size={20} />
               <Text style={[styles.menuLabel, { color }]}>{label}</Text>
@@ -242,7 +245,8 @@ export function MyRecordsScreen({ api, displayName, onSaveNickname, onClose, onO
       </View>
     </View>
     {selectedPost && <View style={StyleSheet.absoluteFill}>
-      <MyCommunityPostScreen api={api} post={selectedPost} onClose={closePost} />
+      {onCommunity ? <BoardDetail api={api.board} target={selectedPost} onClose={closePost} onLogin={onLogin} />
+        : <MyCommunityPostScreen api={api} post={selectedPost} onClose={closePost} />}
     </View>}
     {editing && <View style={StyleSheet.absoluteFill}>
       <EditNicknameScreen displayName={displayName} onCancel={closeEditor} onSave={onSaveNickname} onSuccess={savedNickname} />

@@ -79,7 +79,7 @@ export function AuthFlow() {
       liveSession.current = session ?? undefined;
       setView(session
         ? { screen: 'authenticated', session, pending: false }
-        : { screen: 'login', pending: null, notice: hadSession ? '로그인 세션이 만료됐어요. 다시 로그인해 주세요.' : undefined });
+        : { screen: 'login', pending: null, notice: hadSession ? '계속하려면 다시 로그인해 주세요.' : undefined });
       return session;
     } catch (error) {
       if (!background) setView({
@@ -286,7 +286,7 @@ export function AuthFlow() {
     <DiscoveryMapScreen
       key={view.session.userId}
       recordsApi={recordsApi}
-      myProfile={{ displayName: view.session.displayName, onSaveNickname: editNickname }}
+      myProfile={{ onLogin: () => { void restoreSession(); }, displayName: view.session.displayName, onSaveNickname: editNickname }}
       sessionControls={
         <>
           <Pressable
