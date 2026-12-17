@@ -1,0 +1,9 @@
+GET /v1/community/posts/mine
+GET /v1/community/posts/mine/{kind}/{id}
+POST /v1/media/upload-intents
+POST /v1/media/{id}/complete
+POST /v1/sightings
+GET /v1/sightings
+GET /v1/sightings/mine
+GET /v1/sightings/{id}
+PATCH /v1/sightings/{id}/location
