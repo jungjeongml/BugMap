@@ -59,8 +59,8 @@ try {
   const command = process.argv[2];
   const apply = command === 'publish' && process.argv.length === 4 && process.argv[3] === '--apply';
   if ((!apply && process.argv.length !== 3) ||
-      !['triage', 'gate', 'repro', 'fix', 'review', 'publish'].includes(command) || process.stdin.isTTY) {
-    throw new Error('사용법: node tools/software-factory/cli.mjs triage|gate|repro|fix|review|publish < input.json');
+      !['triage', 'gate', 'start', 'repro', 'fix', 'review', 'publish'].includes(command) || process.stdin.isTTY) {
+    throw new Error('사용법: node tools/software-factory/cli.mjs triage|gate|start|repro|fix|review|publish < input.json');
   }
   const input = JSON.parse(readFileSync(0, 'utf8'));
   if (process.argv[2] === 'triage') {
@@ -69,7 +69,7 @@ try {
   } else {
     const reviewing = command === 'review' || command === 'publish';
     const allowed = ['issue','approval','target'];
-    if (command !== 'gate') allowed.push('test');
+    if (command !== 'gate' && command !== 'start') allowed.push('test');
     if (reviewing) allowed.push('candidate','verification','review');
     if (command === 'fix') allowed.push('proof','edit');
     if (!input || typeof input !== 'object' || Array.isArray(input) ||
@@ -85,6 +85,8 @@ try {
         const { publish, githubApi, preview } = await import('./github.mjs');
         result = apply ? await publish(result,githubApi(publisherToken())) : preview(result);
       }
+    } else if (command === 'start') {
+      result = (await import('./workspace.mjs')).start(input,classification);
     } else if (command === 'gate') {
       result = (await import('./gate.mjs')).gate(input,classification);
     } else {

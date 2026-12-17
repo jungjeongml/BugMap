@@ -96,6 +96,7 @@ test('server .mts candidate uses the server regression path and preserves the te
   f.write(server,source);
   f.git('add',server,regression);
   f.git('commit','-qm','server fixture');
+  f.git('update-ref','refs/remotes/origin/main','HEAD');
   const body = spec.replace('./nicknameEdit.ts','../src/community/count.mts');
   f.write(testPath,body);
   const input = {target:server,test:testPath};

@@ -34,6 +34,8 @@ function snapshot(input) {
   const {target,test} = input;
   const branch = git('branch','--show-current');
   if (!branch || ['main','master'].includes(branch)) return blocked('work-branch-required');
+  if (branch !== 'factory/issue-'+input.issue.number) return blocked('issue-branch-mismatch');
+  if (git('rev-parse','HEAD') !== git('rev-parse','refs/remotes/origin/main')) return blocked('workspace-stale');
   const status = git('status','--porcelain=v1','--untracked-files=all','--','src','server/src','server/test');
   if (status !== '?? ' + test) return blocked('clean-source-and-new-test-required');
   const paths = git('ls-files','-z','--','src','server/src','server/test').split('\0').filter(Boolean);

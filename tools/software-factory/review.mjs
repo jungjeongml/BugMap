@@ -15,8 +15,8 @@ export function reviewCandidate(input, classification) {
   const sha = git('rev-parse','HEAD').trim();
   const base = git('rev-parse','origin/main').trim();
   const branch = git('branch','--show-current').trim();
-  if (!branch || ['main','master'].includes(branch) || !/^[\w./-]+$/.test(branch) ||
-      git('status','--porcelain','--untracked-files=all','--','src','server/src','server/test').trim() ||
+  if (branch !== 'factory/issue-'+issue.number) return blocked('issue-branch-mismatch');
+  if (git('status','--porcelain','--untracked-files=all','--','src','server/src','server/test').trim() ||
       git('diff','--cached','--name-only').trim()) return blocked('uncommitted-candidate');
   if (candidate?.status !== 'candidate' || candidate.head !== base || candidate.number !== issue.number ||
       candidate.target !== target || candidate.test !== test || git('merge-base',base,sha).trim() !== base) {

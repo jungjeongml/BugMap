@@ -959,3 +959,8 @@ Figma 6개 화면에 Auto Layout 12개를 적용해 다시 조회했고 전후 �
 ## 2026-12-18 팩토리 구현 PR 준비
 
 - [보안 패치 PR #14](https://github.com/jungjeongml/BugMap/pull/14) 병합 커밋 be446a4에 동기화했다. 팩토리 42개 파일은 보호 경로 검사 통과. 팩토리 단독 38/39로 기본·CI 테스트 등록 검사만 실패했다. 별도 기준 변경 두 줄을 포함한 임시 복사본은 39/39 통과했다. [운영 절차](../docs/software-factory-operations.md)에 따라 테스트 등록은 별도 검토한다.
+
+## 2026-12-18 팩토리 이슈별 브랜치와 워크트리
+
+- [start](../tools/software-factory/workspace.mjs)와 [재현 절차](../.agents/skills/factory-repro/SKILL.md)를 연결했다. 승인 검사 후 origin/main 기준으로 이슈별 작업 공간을 생성하고, 기존 변경·경로 충돌·잠금·기준 변경을 확인한다. 등록·분류·승인 검사만으로는 생성하지 않는다.
+- [임시 Git 통합 검사](../tools/software-factory/test/workspace.test.mjs)에서 격리, 재사용, 충돌 차단, 재현·수정을 확인했다. 팩토리 44/44, 전체 182/182, 구현 123/123, 타입 및 보호 경로 검사 통과. GitHub 변경 없이 feat/factory-workspaces 작업 폴더에서 검증했다.
