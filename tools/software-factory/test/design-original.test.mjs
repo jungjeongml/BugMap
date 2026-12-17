@@ -1,0 +1,42 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { execFileSync } from 'node:child_process';
+import { mkdirSync, mkdtempSync, realpathSync, rmSync, writeFileSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { findOriginal, matchesOriginal } from '../design-original.mjs';
+
+test('publication permits only channel redactions and requires a unique pinned original', t => {
+  const root = mkdtempSync(join(realpathSync(tmpdir()),'factory publication '));
+  t.after(()=>rmSync(root,{recursive:true,force:true}));
+  const cwd = join(root,'public');
+  mkdirSync(cwd);
+  const git = (...args) => execFileSync('git',['-c','user.name=test','-c','user.email=test@example.invalid',
+    '-c','commit.gpgsign=false',...args],{cwd,encoding:'utf8'}).trim();
+  git('init','-q');
+  const base = join(cwd,'work/demo');
+  mkdirSync(join(base,'control'),{recursive:true});
+  mkdirSync(join(base,'06-figma/received'),{recursive:true});
+  const write = (file, data) => writeFileSync(join(base,file), JSON.stringify(data));
+  const receipt = '06-figma/received/receipts.json';
+  const config = 'control/figma.json';
+  const channels = value => ({channel:value,cursorChannel:value,sourceChannel:value,node:'1:2'});
+  write(receipt,channels('fake'));
+  write(config,{fileKey:'demo',channel:'fake'});
+  git('add','work');
+  git('commit','-qm','design');
+  git('config','--local','factory.demo.designOriginal',git('rev-parse','HEAD'));
+  git('worktree','add','--detach','-q',join(root,'original'),'HEAD');
+  const original = findOriginal(cwd,'demo');
+  const matches = () => matchesOriginal(cwd,'demo',original);
+  write(config,{fileKey:'demo'});
+  write(receipt,channels('[redacted]'));
+  assert.equal(matches(),true);
+  write(receipt,{...channels('[redacted]'),node:'1:3'});
+  assert.equal(matches(),false);
+  write(receipt,channels('[redacted]'));
+  write(config,{fileKey:'elsewhere'});
+  assert.equal(matches(),false);
+  git('worktree','add','--detach','-q',join(root,'duplicate'),'HEAD');
+  assert.throws(()=>findOriginal(cwd,'demo'));
+});

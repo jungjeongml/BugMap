@@ -1,8 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { spawnSync } from 'node:child_process';
+import { execFileSync, spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
-import { mkdtempSync, rmSync, writeFileSync, mkdirSync, realpathSync } from 'node:fs';
+import { cpSync, existsSync, readFileSync, symlinkSync, unlinkSync, mkdtempSync, rmSync, writeFileSync, mkdirSync, realpathSync } from 'node:fs';
 import { join } from 'node:path';
 import { tmpdir } from 'node:os';
 import { fillPipeline } from '../../design-harness/test/fixtures.mjs';
@@ -80,7 +80,64 @@ test('real harness rejects missing, stale and mismatched approvals and accepts a
   assert.equal(check({scope:'다른 범위'}).reason,'scope-mismatch');
   assert.equal(check({},14).reason,'scope-mismatch');
   assert.equal(check().status,'screen-verified');
+  // Keep approvals only in the original checkout, as in a published project.
+  const git = (...args) => execFileSync('git',['-c','user.name=fixture','-c','user.email=test@example.invalid',
+    '-c','commit.gpgsign=false',...args],{cwd:root,encoding:'utf8'}).trim();
+  git('init','-q');
+  git('add','work',':!work/demo/control/implementation');
+  git('commit','-qm','original');
+  const original = git('rev-parse','HEAD');
+  git('switch','--detach','-q');
+  const published = join(root,'published');
+  git('worktree','add','-qb','published',published,original);
+  const local = (change = {}) => checkScreen(published,13,{...approval,source:'local-original',...change});
+  assert.equal(local().reason,'original-unavailable');
+  git('config','--local','factory.demo.designOriginal',original);
+  assert.equal(local().status,'screen-verified');
+  assert.equal(checkScreen(published,13,approval).reason,'implementation-check');
+  // The CLI must revalidate the same approval in a new issue worktree without copying it.
+  const target = 'src/features/demo/Screen.tsx';
+  mkdirSync(join(published,'src/features/demo'),{recursive:true});
+  writeFileSync(join(published,target),'export const Screen = () => null;');
+  cpSync(new URL('../../',import.meta.url),join(published,'tools'),{recursive:true});
+  git('-C',published,'add','src','tools');
+  git('-C',published,'commit','-qm','public');
+  git('-C',published,'update-ref','refs/remotes/origin/main','HEAD');
+  const invoke = (cwd, command, status) => {
+    const run = spawnSync(process.execPath,['tools/software-factory/cli.mjs',command],{
+      cwd,env:{...process.env,HOME:root},encoding:'utf8',
+      input:JSON.stringify({issue,target,approval:{...approval,source:'local-original'}}),
+    });
+    assert.equal(run.status,status,run.stderr+run.stdout);
+    return JSON.parse(run.stdout);
+  };
+  const workspace = invoke(published,'start',0);
+  assert.equal(workspace.status,'ready');
+  assert.equal(existsSync(join(workspace.path,'work/demo/control/implementation')),false);
+  assert.equal(invoke(workspace.path,'gate',0).guard,'passed');
+  writeFileSync(join(workspace.path,'AGENTS.md'),'protected');
+  git('-C',workspace.path,'add','AGENTS.md');
+  assert.equal(invoke(workspace.path,'gate',2).reason,'verification-guard');
+  assert.equal(local({scope:'other'}).reason,'scope-mismatch');
+  assert.equal(local({channel:'foreign'}).reason,'implementation-check');
+  assert.throws(()=>local({source:'/tmp/other'}));
+  observe(Date.now()-960000);
+  assert.equal(local().reason,'implementation-check');
+  observe();
+  const file = join(published,'work/demo/06-figma/node-map.json');
+  const bytes = readFileSync(file);
+  writeFileSync(file,'{}');
+  assert.equal(local().reason,'original-mismatch');
+  unlinkSync(file);
+  symlinkSync(join(base,'06-figma/node-map.json'),file);
+  assert.equal(local().reason,'original-mismatch');
+  unlinkSync(file);
+  writeFileSync(file,bytes);
+  git('config','--local','factory.demo.designOriginal','HEAD');
+  assert.equal(local().reason,'original-unavailable');
+  git('config','--local','factory.demo.designOriginal',original);
   writeFileSync(join(base,'08-handoff/HANDOFF.md'),'changed');
+  assert.equal(local().reason,'original-mismatch');
   assert.equal(check().reason,'handoff-required');
 });
 

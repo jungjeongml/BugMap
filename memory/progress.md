@@ -964,3 +964,8 @@ Figma 6개 화면에 Auto Layout 12개를 적용해 다시 조회했고 전후 �
 
 - [start](../tools/software-factory/workspace.mjs)와 [재현 절차](../.agents/skills/factory-repro/SKILL.md)를 연결했다. 승인 검사 후 origin/main 기준으로 이슈별 작업 공간을 생성하고, 기존 변경·경로 충돌·잠금·기준 변경을 확인한다. 등록·분류·승인 검사만으로는 생성하지 않는다.
 - [임시 Git 통합 검사](../tools/software-factory/test/workspace.test.mjs)에서 격리, 재사용, 충돌 차단, 재현·수정을 확인했다. 팩토리 44/44, 전체 182/182, 구현 123/123, 타입 및 보호 경로 검사 통과. GitHub 변경 없이 feat/factory-workspaces 작업 폴더에서 검증했다.
+
+## 2026-12-18 팩토리 로컬 승인 원본 검증
+
+- feat/factory-local-design에서 [원본 대조](../tools/software-factory/design-original.mjs)와 [승인 검사](../tools/software-factory/gate.mjs), [운영 절차](../docs/software-factory.md)를 갱신했다. 명시적으로 선택한 경우 같은 저장소의 고정된 원본과 작업본을 비교한다. 기존 디자인·구현 승인과 코드 보호 검사를 유지했다.
+- 커뮤니티 원본을 로컬에 등록했다. 기준 e30c1e7에서 #13 승인과 보호 검사 통과, 승인 이력이 다른 작업본은 차단됐다. 임시 저장소에서 start 후 승인 복사 없는 재검사와 보호 변경 차단을 검증했다. 병렬 실행에서 브라우저 검사 1건 실패 후 전체 순차 실행 183/183 통과. 제품 변경과 게시 없음. 이슈 작업 재개 전 기준 브랜치 반영 및 최신 Figma 관찰이 필요하다.
